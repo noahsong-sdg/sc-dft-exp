@@ -1,0 +1,90 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "fa779e5f496c88e2bb968fc16e5af7f095181abd50ec884d2a11fa77a73ae7c9",
+  "fresh_compile_count": 4,
+  "fresh_link_count": 1,
+  "link_inputs_unchanged": true,
+  "generated_geometry_matches": true,
+  "velocity_input_required": true,
+  "cold_start_build": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "build/build-result.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/build-result.json",
+      "bytes": 124663,
+      "sha256": "deddbede772e43673b091368fe130bca9db651c710c358c9f153a32c5cb7d715"
+    },
+    "build/build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/build.log",
+      "bytes": 14381,
+      "sha256": "bb49aef0ced79cbe5f15d5d099b489afb895a13c9717895dbeb5ca4d63eeffab"
+    },
+    "build/probe/current_geometry.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/probe/current_geometry.f90",
+      "bytes": 12021,
+      "sha256": "71f07d2c2f1beda2ea59db888c94a041722f0fd7fdde542b92edebf6ae046458"
+    },
+    "build/probe/current_geometry.o": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/probe/current_geometry.o",
+      "bytes": 33560,
+      "sha256": "58c5e6a4e48f906bb64c99dff6540ee8ddacc7dbe156a1fb6850cd08a96d0f2c"
+    },
+    "build/probe/nested_velocity_input.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/probe/nested_velocity_input.mod",
+      "bytes": 1937,
+      "sha256": "8d6c74d87c938ccbd376f81ce09a6f923f796689c09d68d7f2ffdf0555cbbdaf"
+    },
+    "build/probe/nested_velocity_input.o": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/probe/nested_velocity_input.o",
+      "bytes": 5192,
+      "sha256": "c61dd0a3324791d28e4105a4ea18c8c164b231460cd38cc6a55b11ccff264911"
+    },
+    "build/probe/response_assignment_dump.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/probe/response_assignment_dump.mod",
+      "bytes": 5011,
+      "sha256": "1a95a1aaaba677f522a0eb747a56187b1ab470856b7067a4ea827eeb7d04e927"
+    },
+    "build/probe/response_assignment_dump.o": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/probe/response_assignment_dump.o",
+      "bytes": 13272,
+      "sha256": "777ea1dcf8b37d868eec1a614da51268401e522e01cec86e1eacc65718faaa59"
+    },
+    "build/probe/sctk_current_moment_geometry.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/probe/sctk_current_moment_geometry.mod",
+      "bytes": 824,
+      "sha256": "38fe8650649e117c09839decc8a2d6dd1e3ca515943dec662bb215cca5c3c47e"
+    },
+    "build/probe/velocity-moment-probe.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/probe/velocity-moment-probe.x",
+      "bytes": 7661160,
+      "sha256": "7db926bb046ce6d9e44530524129da0b0c7d3650b18afd01cbafc4547384ca7c"
+    },
+    "build/probe/velocity_moment_probe.o": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build/probe/velocity_moment_probe.o",
+      "bytes": 28640,
+      "sha256": "9b3316e1ff928de5eb9488420999fe9bd040ea32f2710ba2a3cf18a8eb3bfea8"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/build_nested_velocity_response.py",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-capacity-build-001/build",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/native-derivative-source-001/sctk_ini_delta.f90",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/build"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001",
+    "wall_s": 1.4526352500542998,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 108199936,
+    "sampled_peak_group_rss_bytes": 1392640,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 20.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "2c5a46b220f7d09c0867a475acfe0ddd7d9b025fcf5b3f924af517fe8acc1f3e"
+}

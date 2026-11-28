@@ -6031,3 +6031,12 @@ prospective measuredvalue/resource decision required before that work.
 Velocity payload/build source slice: direct fourthorder4neighbor velocityonly lookup, source-grid step at exact originalnodes, all26bands, one6.5MiBarray.3focusedpayloadtestsPASS.007s;2buildfixturetestsPASS.005s. Separatefullresponse relink prospectively20s/quiet120/3GiB only;2490pins staged3.402762s. Prior analogous1.654s/103MiB;forecast<5s/160MiB. No materialrun/expansion; await finalgate/publication.
 
 Velocitypayload/build finalgate400testsPASS72.638s,385PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate typecheck. No source edits aftergate. Publish source and20sbuildadmission beforelaunch.
+
+Nestedvelocitybuild001 terminalPASS1.4526352500542998s/108199936Bindividual,
+2490input/2507acceptedclosurepins.4freshcompiles/1link, allcompileflags/native
+library/module/source identities and exactgeneratedgeometry/outputbindingsPASS.
+Source7815134 CI46202401953PASS;400tests72.638s/385Pythoncompile/moment/
+diffcheckPASS; no source edits aftergate. Reused-librarylink only, notcoldstart
+or materialresponse. Charge25128.334623501487s/25200,remaining71.66537649851307s.
+No next run/expansion admitted. Next same32payload+cache runtimecontrol, then
+finer64velocity at original32nodes under unchangedgap/DOS/curvature.

@@ -10,34 +10,25 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Velocity-only shared geometry input prepared (not material-linked/run): both
-probe and compute_dosk use mandatory nested_velocity_input at endcalc, preserving
-coarseet/d2_et. Single-state branch also uses globald_et, so all26bands required.
-TwofocusedtestsPASS.483s including compiledloader/staledata; full395testsPASS
-73.429s;381Pythoncompile/moment/diffcheckPASS. Sourcebuild/samegridreplaynext;
-then finer64velocitiesat32nodes with originalgap/DOS/curvaturefixed. No numerical
-run or budgetexpansion;73.11801174856737s remain. See NESTED_BAND_MESH.md for
-executiontrace, required controls and forecast(two~40scacheruns needdecision).
-
-
-No live material job, watcher or owncaffeinate. Original32 sampled derivative001
-terminalPASS5.9222021251916885s/93634560B individualpeak(89.296875MiB).
-1937inputpins/1971acceptedclosurepins; fixed512points x26bands/order, bothorders.
-Max velocity errors1.11e-16/2.22e-16Ry; curvature/shiftedenergy3.55e-15Ry,
-all belowregistered1e-10Ry. This is sampled implementation agreement, not
-all851968states or convergence/physicalresponse. Native reference dense array
-6.5MiB; lazy evaluator no densecopy. Source7437da5 CI46201599148PASS;
-393localtestsPASS76.260s/379Pythoncompile/moment/nativefixtures/diffcheckPASS.
-No source edits aftergate. Accepted ledger25126.881988251433s/25200 leaves
-73.11801174856737s. No next run/budget expansion admitted. Next isolate finer
-band derivative stencils at original32gap/DOS/quadrature support; mapping all
-327680indices alreadyqualified, native/Python derivative convention nowchecked.
-Originalmap001 remainsFAIL(XML1024points vsnative897); newnative source explicit.
-Samegap stencil response sensitivity9.15–9.28%, pairedgridspread2.8551% unresolved;
-no1%orphysical acceptance. Conditioning/functional/2K/4K/publiccoldstart open.
-Sixdirection enrichmentfailed;66inverse rejected/originalFAIL; all88savedrows
-training;12fresh kernelvalidation outcomes untouched. See
-[Nested band and derivative evidence](research/NESTED_BAND_MESH.md).
+No live material job/watcher/owncaffeinate. Nestedvelocitybuild001 terminalPASS
+1.4526352500542998s/108199936B individualpeak(~103.19MiB);2490inputpins/
+2507acceptedclosurepins. Exactly4freshcompiles/1link, unchangedqualifiedlibrary
+and sourceinputs, exactgeneratedgeometry and outputidentitieschecked. Separate
+executableSHA7db926bb046ce6d9e44530524129da0b0c7d3650b18afd01cbafc4547384ca7c.
+This is reused-library relink, not coldstart/materialresponse. Source7815134
+CI46202401953PASS;400testsPASS72.638s/385Pythoncompile/moment/diffcheckPASS.
+Nativecompiledloader/syntheticcontrols included. No source edits aftergate.
+Payloadwriter now supports same32andnested64 velocities at original32nodes,
+all26bands, order4; finite/stale/freshness/analyticalmappingcontrolsPASS.
+Next generate/pin samegridpayload, replay original32cache, check unchangedgap/
+DOS/curvature/assignment and moments, then admit finer64velocitycomparison.
+Charge25128.334623501487s/25200 leaves71.66537649851307s; no next numerical
+run/budgetexpansion admitted. Priorcache39.619s, so two newcaches+setup require
+recordedresource decision. Original32sampledmaterialderivatives/native agree
+<=3.56e-15Ry, all327680meshindices match; neither proves convergence.
+Samegapstencilresponse9.15–9.28%, pairedgridspread2.8551% remainunresolved.
+Conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
+[Derivative and velocity-only evidence](research/NESTED_BAND_MESH.md).
 
 ## Active owner and next action
 

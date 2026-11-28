@@ -363,3 +363,26 @@ DFT/kernel/gap/runtime response. Prior analogous relink1.654s/~103MiB suggests
 separate workflow. Charge remains25126.881988251433s/25200; worstcase20s leaves
 53.118s. No budget expansion or material cache run admitted. A successful link
 still requires same-grid reproduction before finer-velocity interpretation.
+
+## Nestedvelocitybuild001 terminal source-link qualification
+
+GuardPASS1.4526352500542998s, individualpeak108199936B(~103.19MiB), sampled
+processgroup1392640B (shortcompiles undersampled; not simultaneouspeak bound).
+2490inputpins/2507acceptedclosurepins. Fourfreshcompile commands and one link
+match the four expected sourceobjects; each compile uses ffp-contract=off and
+fcheck=all. Generatedgeometry exactly matches pinned source generator; every
+library/module/source identity, exe/buildlog hash, owner/manifest/receipt/watch/
+readback/output binding checked. ExecutableSHA
+7db926bb046ce6d9e44530524129da0b0c7d3650b18afd01cbafc4547384ca7c.
+
+Source7815134 CI46202401953PASS;400localtestsPASS72.638s,385PythoncompilePASS,
+moment_refinement exit0,diffcheckPASS; no separate configuredtypecheck. No source
+edits aftergate. Public `nested_velocity_build001_result.json` binds outputs.
+This qualifies source-link compatibility only. Runtime payload compatibility,
+same-grid cache reproduction and finer-grid derivative sensitivity remain open.
+
+Charge25128.334623501487s/25200 leaves71.66537649851307s. No next run admitted.
+Next pin samegrid velocity payload and run original32cache; compare all unchanged
+DOS/curvature/energy/assignment fields exactly and velocity moments to roundoff.
+Only then use64energies at original32nodes. This preserves originalgap support;
+it does not import incompatible64gap/cache layouts or fit a response factor.
