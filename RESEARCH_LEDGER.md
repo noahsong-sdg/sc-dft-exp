@@ -6027,3 +6027,7 @@ numericalledgerchange/expansion. Next payloadgenerator, separatebuild,samegrid
 cachereplay then finer64velocity with strictsupport/gap/DOS/curvature equality.
 Original~39.619scachecost means2runs+setup may exceed73.118s admittedremainder;
 prospective measuredvalue/resource decision required before that work.
+
+Velocity payload/build source slice: direct fourthorder4neighbor velocityonly lookup, source-grid step at exact originalnodes, all26bands, one6.5MiBarray.3focusedpayloadtestsPASS.007s;2buildfixturetestsPASS.005s. Separatefullresponse relink prospectively20s/quiet120/3GiB only;2490pins staged3.402762s. Prior analogous1.654s/103MiB;forecast<5s/160MiB. No materialrun/expansion; await finalgate/publication.
+
+Velocitypayload/build finalgate400testsPASS72.638s,385PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate typecheck. No source edits aftergate. Publish source and20sbuildadmission beforelaunch.

@@ -334,3 +334,32 @@ The reference original32 native cache run took39.619s/~189MiB. Current73.118s
 remaining cannot silently promise both new full cache runs plus setup. Record
 actual forecast/value and any justified cap expansion before launching them.
 No numerical run or budget expansion is admitted by this source preparation.
+
+## Payload writer and separate build admission
+
+`nested_velocity_payload` evaluates order4 velocities directly from the qualified
+irreducible-energy lookup. At original node p it samples source node p*fine/coarse
+with stencil steps +/-1,+/-2 on the SOURCE grid and prefactor fine. It retains
+all26bands, including the native single-state branch outside the two Fermi bands.
+For the actual q=(1e-12,0,0), only four x-neighbor lookups per state are needed;
+no curvature is computed unnecessarily. Output is one6.5MiB original32velocity
+array, not a dense64energy expansion. This is a structural memory description,
+not measured workflow RSS. Exact provenance belongs to a future pinned run.
+Tests compare same-grid values with the qualified general stencil and nested
+values with independent Fourier symbols; output order/freshness/stale grids pass.
+
+New `build_nested_velocity_response` and dedicated makefile generate geometry
+from the pinned local source and compile the loader BEFORE its dependent module.
+The old builds remain unchanged. Parent executable/capacity and all source/
+archive/module identities are checked. Mocked build tests cover freshness,
+unchanged parent and wrong source rejection; actual full link remains pending.
+
+Scientific-value decision admits ONLY a fresh source relink in
+nested-velocity-build-001 after final checks/publication. Needed to enable a
+controlled same-grid replay; synthetic loader tests cannot establish actual
+QE module compatibility. Reuse qualified source-built public libraries; no new
+DFT/kernel/gap/runtime response. Prior analogous relink1.654s/~103MiB suggests
+<5s/160MiB; cap20s/3GiB,120continuousnormalpressure.2490pins staged3.402762s
+separate workflow. Charge remains25126.881988251433s/25200; worstcase20s leaves
+53.118s. No budget expansion or material cache run admitted. A successful link
+still requires same-grid reproduction before finer-velocity interpretation.
