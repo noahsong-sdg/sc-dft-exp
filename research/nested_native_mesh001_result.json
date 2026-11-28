@@ -1,0 +1,170 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "3efe2047626bf6de8711d215774a194efab3145843e7c3d6dcf1203c702eb704",
+  "cases": [
+    {
+      "name": "released32",
+      "grid": 32,
+      "irreducible_points": 897,
+      "full_points": 32768,
+      "all_indices_match": true,
+      "serialization_energy_max_error_ry": null,
+      "xml_band_serialization_checked": false,
+      "xml_band_rows_used": false,
+      "xml_point_count": 1024,
+      "coordinate_origin": "integer0..n-1; i3+n*i2+n*n*i1; stored native map one-based",
+      "dense_energy_array_allocated": false
+    },
+    {
+      "name": "regenerated32",
+      "grid": 32,
+      "irreducible_points": 897,
+      "full_points": 32768,
+      "all_indices_match": true,
+      "serialization_energy_max_error_ry": 0.0,
+      "xml_band_serialization_checked": true,
+      "xml_band_rows_used": false,
+      "xml_point_count": 897,
+      "coordinate_origin": "integer0..n-1; i3+n*i2+n*n*i1; stored native map one-based",
+      "dense_energy_array_allocated": false
+    },
+    {
+      "name": "finer64",
+      "grid": 64,
+      "irreducible_points": 6273,
+      "full_points": 262144,
+      "all_indices_match": true,
+      "serialization_energy_max_error_ry": 0.0,
+      "xml_band_serialization_checked": true,
+      "xml_band_rows_used": false,
+      "xml_point_count": 6273,
+      "coordinate_origin": "integer0..n-1; i3+n*i2+n*n*i1; stored native map one-based",
+      "dense_energy_array_allocated": false
+    }
+  ],
+  "shared_band_controls": [
+    {
+      "name": "released_vs_regenerated32",
+      "points": 897,
+      "energy_max_difference_ry": 4.151893149284547e-07,
+      "tolerance_ry": 1e-06
+    },
+    {
+      "name": "regenerated32_vs64",
+      "points": 897,
+      "energy_max_difference_ry": 7.366036669509413e-10,
+      "tolerance_ry": 1e-06
+    }
+  ],
+  "full_native_sctk_reader_executed": false,
+  "derivatives_evaluated": false,
+  "gap_transferred": false,
+  "full_space_conditioning_bounded": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/build-command.json",
+      "bytes": 335,
+      "sha256": "1b2913c43d8c12f50950c52c5c9e4e1effcacfbc3eb568d53856f406e4b46a28"
+    },
+    "mesh-bridge.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/mesh-bridge.x",
+      "bytes": 35376,
+      "sha256": "e8101b9940cc65f41f76d096d1bae557a84797a86d1596fc792bce814b5df7ab"
+    },
+    "released32/console.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/released32/console.log",
+      "bytes": 58,
+      "sha256": "b041a76e83d6bac7994cca34f14a12d61d9e40b0db5bf122b1c7e7c86e10d1c3"
+    },
+    "released32/mesh-control.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/released32/mesh-control.in",
+      "bytes": 30,
+      "sha256": "ff51e11ae7968e4a57cc3e4ff343db7e3fe64dc0308da2b2a7f1ce6ec081b14f"
+    },
+    "released32/mesh-coordinates.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/released32/mesh-coordinates.bin",
+      "bytes": 21528,
+      "sha256": "12f8a766c40486aaed77c8df3928dbbe1b78abb31bc1e1df671bbeaf89be71e2"
+    },
+    "released32/mesh-rotations.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/released32/mesh-rotations.bin",
+      "bytes": 1728,
+      "sha256": "69b1c33e975846ff30b67064fa6116d6f106ca415023b15f07b1b0742a2b1776"
+    },
+    "released32/native-mesh-map.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/released32/native-mesh-map.bin",
+      "bytes": 131072,
+      "sha256": "8b0eab82895fb20ea311823970b4487ef4750ed591f84632a89fee00d9e0d48b"
+    },
+    "regenerated32/console.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/regenerated32/console.log",
+      "bytes": 58,
+      "sha256": "b041a76e83d6bac7994cca34f14a12d61d9e40b0db5bf122b1c7e7c86e10d1c3"
+    },
+    "regenerated32/mesh-control.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/regenerated32/mesh-control.in",
+      "bytes": 30,
+      "sha256": "ff51e11ae7968e4a57cc3e4ff343db7e3fe64dc0308da2b2a7f1ce6ec081b14f"
+    },
+    "regenerated32/mesh-coordinates.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/regenerated32/mesh-coordinates.bin",
+      "bytes": 21528,
+      "sha256": "f94d1b514928001172519a31fa9438c149354a3006b81f33eb73c6c64b664c42"
+    },
+    "regenerated32/mesh-rotations.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/regenerated32/mesh-rotations.bin",
+      "bytes": 1728,
+      "sha256": "69b1c33e975846ff30b67064fa6116d6f106ca415023b15f07b1b0742a2b1776"
+    },
+    "regenerated32/native-mesh-map.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/regenerated32/native-mesh-map.bin",
+      "bytes": 131072,
+      "sha256": "8b0eab82895fb20ea311823970b4487ef4750ed591f84632a89fee00d9e0d48b"
+    },
+    "finer64/console.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/finer64/console.log",
+      "bytes": 58,
+      "sha256": "b041a76e83d6bac7994cca34f14a12d61d9e40b0db5bf122b1c7e7c86e10d1c3"
+    },
+    "finer64/mesh-control.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/finer64/mesh-control.in",
+      "bytes": 31,
+      "sha256": "5d4cd35359fc9a70226eef580dfed57f4ccb4500b806987b55608ada8a48828d"
+    },
+    "finer64/mesh-coordinates.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/finer64/mesh-coordinates.bin",
+      "bytes": 150552,
+      "sha256": "ae49cc7ec8354c0a87447da7b5a6e30b465b0394ebb9b0b30ec33fc2d9a4b1ac"
+    },
+    "finer64/mesh-rotations.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/finer64/mesh-rotations.bin",
+      "bytes": 1728,
+      "sha256": "69b1c33e975846ff30b67064fa6116d6f106ca415023b15f07b1b0742a2b1776"
+    },
+    "finer64/native-mesh-map.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/finer64/native-mesh-map.bin",
+      "bytes": 1048576,
+      "sha256": "6f9b36e562853a92077e1a88e14a333d8406fe007a36ae9cbedf20b45e8cab39"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/nested_mesh_native_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001",
+    "wall_s": 5.587206999771297,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 119046144,
+    "sampled_peak_group_rss_bytes": 110215168,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 45.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "aa1247190585f696b4ee23c959bd9c52371e49b0e7c3e7ba97be165fa1283ba1"
+}

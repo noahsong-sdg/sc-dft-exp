@@ -5962,3 +5962,16 @@ Corrected native001 finalsourcegate387testsPASS79.110s/372Python/moment
 PASS/nativefixtures.1906pins staged,2.696966958232224s separate workflow.
 Publish original failure and new explicit native-dense protocol before launch;
 45s/quiet120/3GiB unchanged. No code edits after finalgate.
+
+## Explicit native-dense mesh001 terminalPASS
+
+5.587206999771297s/119046144B individual peak;1906inputpins/1929accepted
+closurepins. All327680fullmap indices native/Python match; generated32/64
+XMLserialization error0, all897shared sourcepoints pass1e-6Ry withoutshift.
+Released XML1024rows remaingeometrymetadata; dense897native rows usedexplicitly.
+Originalmap001 stillFAIL. Sourceef19c72 CI46200358343PASS;387tests79.110s/
+372Python/nativefixtures/momentPASS; no code edits aftergate.
+Charge25120.95978612624s/25200 leaves79.04021387375906s. No next run or
+budgetexpansion. Compactmapping qualified, no derivatives/response/gaptransfer
+or fullnativeSCTKreader. Next same-grid derivative/momentum reproduction before
+finerstencils on originalgap/DOS/quadrature. Physicalgoal remainsincomplete.

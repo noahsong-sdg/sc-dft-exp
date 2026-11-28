@@ -10,28 +10,24 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job, watcher or owncaffeinate. Rank51fourth-stencil replay001
-terminalPASS1.985196916386485s/173.46875MiB individual peak,1867pins unchanged.
-Same51gap/support, DOS/energies/weights/curvature/indices invariant: velocity
-stencil changes response+9.2763/+9.1472%; paired-grid spread2.8551%.
-No1%continuum/physical acceptance. Fourthorder not assumedcorrect.
-48/64band-grid cache layouts fail direct gap reuse;32second/fourth pass.
-Charge25115.37257912647s/25200 leaves84.62742087353035s. No new material
-run, solver pilot or budget expansion. Sourcef236073 CI46198561738PASS;
-final local376testsPASS88.773s/364Python/nativefixtures/momentPASS. Earlier
-Mac fixture signature failures documented; no source/signing intervention.
-Versioned reader changes only explicit receipt/log label; original frozen.
-map001 terminalFAIL2.686s/40.016MiB: released XML1024points differs from
-dense897. No maps accepted. Originalsource10c1f33 CI46199780930PASS.
-New explicitnative-dense source/owner keeps XMLmetadata and energy tables
-separate; generated32/64XML still independently checked, all897sharedpoints
-required. Corrected native00145s/quiet120/3GiB admitted after final sourcegate;
-final387testsPASS79.110s,372Python/momentPASS;1906pins for native001.
-No derivative/gaptransfer yet. Preserve original failure and pinned sources.
-Broader spectrum six-direction gate failed;66inverse rejected/originalFAIL.
-All88saved rows viewedtraining;12fresh kernel-validation outcomes untouched.
-Conditioning/functional/2K/4K/griderror and public coldstart gates remain open.
-[Stencil result and next control](research/RANK51_STENCIL_REPLAY.md).
+No live material job, watcher or owncaffeinate. nested-native-mesh001 terminal
+PASS5.587206999771297s/113.53125MiB individual peak;1906inputpins/1929
+acceptedclosurepins. All327680native/Python indices match across released32,
+regenerated32,finer64; generatedXML serialization error0. All897sharedpoints
+pass: released/regenerated32max4.1519e-7Ry, regenerated32/64max7.3660e-10Ry.
+Originalmap001 remainsFAIL2.686s: released XML1024point set is distinct from
+native897dense points. Versioned source uses native bands explicitly; XML
+geometry separate. No derivative, gap transfer, response or fullSCTKreader ran.
+Sourceef19c72 CI46200358343PASS;387localtestsPASS79.110s/372Python/native/
+momentPASS. Charge25120.95978612624s/25200 leaves79.04021387375906s.
+No further numerical run or budget expansion admitted. Next qualify native
+same-grid derivatives/momentum convention, then isolate finer derivative data
+on original32gap/quadrature support. Samegap stencil response sensitivity
+9.15–9.28%, paired-grid spread2.8551% unresolved; no1%orphysical acceptance.
+Six-direction enrichmentgate failed,66inverse rejected/originalFAIL. All88
+savedrows viewedtraining,12fresh kernel-validation outcomes untouched.
+Conditioning/functional/2K/4K/griderror/publiccoldstart requirements remain open.
+[Mapping qualification and next action](research/NESTED_BAND_MESH.md).
 
 ## Active owner and next action
 

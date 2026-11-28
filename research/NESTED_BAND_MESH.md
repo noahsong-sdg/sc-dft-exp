@@ -124,3 +124,40 @@ Corrected native001 staging:1906pins,2.696966958232224s separate workflow.
 Finalsourcegate387testsPASS79.110s, including native bridge/fixtures;372Python
 compilePASS,moment_refinement exit0,diffcheckPASS. No source changed aftergate.
 Publish explicit-source protocol and originalfailure before launching native001.
+
+## native001 terminal mapping qualification
+
+TerminalPASS5.587206999771297s,119046144B individual peak (113.53125MiB),
+sampled group110215168B.1906inputpins/1929accepted closurepins, owner/cwd/
+manifest/guard/receipt/readback/output bindings PASS. Sourceef19c72 public
+CI46200358343PASS;387localtestsPASS79.110s/372Python/nativefixtures/moment.
+No source changed after finalgate. Original map001 remains failed.
+
+| Source | Irreducible points | Expanded points | Native/Python indices |
+| --- | ---: | ---: | --- |
+| Released32 native dense data | 897 | 32768 | All match |
+| Regenerated32 native dense data | 897 | 32768 | All match |
+| Finer64 native dense data | 6273 | 262144 | All match |
+
+All327680indices match. Generated32/64XML-to-serialization energy errors are
+exactly0 for all26bands at every supplied point, with strict coordinate checks.
+The released1024point XML was used only for lattice/symmetry metadata; its band
+rows were not substituted or compared as if they were the897dense rows.
+
+All897released/regenerated32shared points agree within4.151893149284547e-7Ry;
+all897regenerated32/64shared points within7.366036669509413e-10Ry, both beneath
+the pre-existing1e-6Ry criterion, without a shift. These are data-consistency
+checks, not independently bounded band-energy or derivative errors. Division
+by a stencil step can amplify energy differences; carry that issue into the
+next control rather than interpreting energy agreement as response accuracy.
+
+The64map payload is1MiB and energies remain irreducible. Measured113.53MiB
+includes Python/native workflow; it is not a same-workload speedup or memory
+comparison with another study. No dense26band expansion, new DFT calculation,
+QE tetrahedron runtime, kernel, gap transfer, derivative or response ran.
+
+Charge25120.95978612624s/25200 leaves79.04021387375906s. No further numerical
+run or budget expansion admitted by this result. Next qualify exact same-grid
+native velocity/curvature and momentum factors against this representation;
+only then register finer-band derivative stencils at original32coordinates.
+The physical response goal and1% uncertainty requirements remain open.
