@@ -6051,3 +6051,10 @@ seconds (<5mincombined),3GiB/quiet120, noautorerun or otherstudy/expansion.
 2509pins staged3.664222s for same32payload; sourcechecks/publicationpending.
 
 Velocitypreparation finalgate401testsPASS105.884s;387PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate typecheck. No source changes aftergate. Publish source/conditionalresource decision and same32payload protocol before launch.
+
+prepare32_001 terminalPASS8.031893291510642s/49872896B (~47.56MiB),2509input/
+2517acceptedclosurepins,851968finitevelocities/6815744bytes. Source468976d
+CI46202906056PASS;401tests105.884s/387Pythoncompile/moment/diffcheckPASS.
+Charge25136.366516792998s/26100. Freshsamegridcachecontrol2521pins staged
+.037259s,90s/quiet120/3GiB;forecast<50s/230MiB from39.619s/189MiB prior.
+Publish beforelaunch; no source changes aftergate. No64run untilreproduction.

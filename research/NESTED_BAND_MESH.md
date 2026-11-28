@@ -423,3 +423,18 @@ differ by at most512eps times the global maxabs of each compared field. This
 absolute field-scale bound admits arithmeticorder roundoff, not a changed
 support/response. Require original native consistency and second-moment/direct
 reference conservation controls too. Only a passed samegridcontrol permits64.
+
+## Same32 payload terminal and cache runtime admission
+
+prepare32_001 guardPASS8.031893291510642s,49872896B individual/samplegroup
+(~47.56MiB),2509input/2517acceptedclosurepins. All851968velocities finite;
+6,815,744byte array,32->32,order4,q=(1e-12,0,0). Source468976d public
+CI46202906056PASS;401localtestsPASS105.884s/387Pythoncompile/moment/diffcheck
+PASS; no source changes aftergate. Charge25136.366516792998s/26100.
+
+Fresh control32_001 staged with2521pins; staging0.037259s separate workflow.
+Consumes this exact payload and separate source-built executable, originalpublic
+inputs/native32bands, no finer data or candidate changes. Prior39.619s/189MiB
+cache gives <50s/230MiB forecast, hard90s/3GiB/quiet120. Registered samegrid
+unchangedfield/roundoff/nativecontrols above must all pass; preserve baseline.
+No64payload/cache yet admitted operationally until this control readback passes.
