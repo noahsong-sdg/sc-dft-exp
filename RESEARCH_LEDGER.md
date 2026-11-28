@@ -6070,3 +6070,5 @@ Charge25180.178918501213s/26100 leaves919.821081498787s. Conditionalfiner64
 payload/cache noweligible, notyetstaged/running; nootherstudy/expansion.
 Next isolate64velocity at original32nodes with originalgap/DOS/curvature and
 strictsupport checks; physicalresponseuncertainty notyetdecreased.
+
+Conditionalfiner64velocity preparation admitted after samegridbitwisePASS.2535pins,30s/quiet120/3GiB; measuredsame32payload8.032s/47.56MiB, forecast64map+XML<15s/160MiB. All851968order4velocities at original32nodes/all26bands/q=(1e-12,0,0); no newDFT/gap/response. Existing conditional26100scap unchanged,charge25180.178918501213s. No source edits;401testgate/CIvalid. Publish protocol beforelaunch.
