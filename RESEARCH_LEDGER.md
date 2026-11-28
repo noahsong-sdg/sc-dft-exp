@@ -5501,3 +5501,18 @@ fullnorm/expansion. Protocol ITERATIVE_ACTION_PASS.md.
 Final source gate349testsPASS59.380s including native fixture builds;334Python
 sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
 configured typecheck.
+
+### 2026-11-28 — fresh-validation source build accepted; selected pilot admitted
+
+Build001 terminalPASS3.7617899579927325s/133136384B (~126.97MiB),614closure
+pins/37outputs/receipt/watcher/exact19compile-plan/902cache checks PASS.
+Source99da752 CI46155982982PASS. Charge23205.57856867075s/25200 leaves
+1994.4214313292487s. Admit selectedpilot001 only2085pins/90s/quiet120/3GiB,
+64left rows/3newinputs; no complete A/P/inverse/fullnorm/retry/expansion.
+Parentstage2.443727749865502s separate. Future full-owner and63-column diagnostic
+source/native denseB*J/refbaseline/stale-owner fixtures pass, but no material
+admission for them. See ITERATIVE_ACTION_PASS.md/ITERATIVE_INVERSE_PROTOCOL.md.
+
+Final source gate352testsPASS62.006s including native fixture builds;340Python
+sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
+configured typecheck.
