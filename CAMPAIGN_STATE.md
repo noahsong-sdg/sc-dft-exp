@@ -17,12 +17,14 @@ all9completerows independently PASS. Original iterated-inverse001 remainsFAIL
 <1 but5of6validationrows>=1,max3.8099763743496933. No fullnorm/adoption.
 Source9a5cf3e CI46195099838PASS;369testsPASS81.643s/358Python/native/moment.
 Charge25097.71125933513s/25200 leaves102.28874066487s. No newnative admitted.
-Stop first64-left-only augmentation loop. Next safe work: audit saved kernelrow
-coverage/physicalstate identity across bothgrids and design representative
-training with separately registered freshvalidation before further material
-compute/budget decision. Side/index undercoverage is inference, not provedcause.
+Stop first64-left-only augmentation loop. Saved-row inventory now verified88complete reusable rows:76left+12right,
+same physicalstate, duplicate kernels bitwiseequal, four fullclosures rechecked.
+Next safe work: qualify broader saved-row diagnosis across bothgrids and inspect
+input energy/weight/layout coverage; then register training and freshvalidation
+before any materialcompute/budget decision. Side/index undercoverage is inference, not provedcause.
 All previous validation rows now viewedhistory. Physicalresponse goal incomplete.
-[Full evidence](research/FAILED_INVERSE_DIAGNOSIS.md).
+[Full evidence](research/FAILED_INVERSE_DIAGNOSIS.md);
+[coverage inventory](research/SAVED_ROW_COVERAGE.md).
 
 ## Active owner and next action
 

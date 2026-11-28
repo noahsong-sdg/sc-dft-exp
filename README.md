@@ -10,8 +10,8 @@ Current checkpoint: the [independent saved-data diagnosis](research/FAILED_INVER
 rejects the66-column inverse candidate: its3training rows pass, but5of6validation
 rows still fail. No full-norm sweep was run. The original inverse job timed out
 across Mac sleep and remains failed; a separate44.95s/128.89MiB readback checked
-its data without rerunning the inverse. Next is a saved-row coverage audit across
-both grids before further kernel work. The scientific goal remains open.
+its data without rerunning the inverse. A [saved-row audit](research/SAVED_ROW_COVERAGE.md) verified88reusable rows
+across both grids for broader diagnosis before further kernel work. The scientific goal remains open.
 
 Latest: the fresh source-only8.05K niobium candidate passes both registered full
 stationary-residual thresholds. A separately checked inverse-correction step
