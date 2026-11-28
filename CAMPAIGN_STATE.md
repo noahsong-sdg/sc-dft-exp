@@ -14,8 +14,10 @@ No live material job or quiet watcher. Iterated-native-context001 terminalPASS
 5.823133166413754s/29.98MiB,2184closurepins; all134807 P63records checked bitwise,
 Q/U/state lineage PASS. Source0e3dd56 CI46159458787PASS. Charge23807.631070419997s/
 25200 leaves1392.368929580003s. Prepared three inputs independent/orthogonal.
-Next sourcegate: iterated_action variants retain baseline63/trial3 and fixed
-fresh validation rows. No kernel action/fullnorm/inverseadoption admitted yet.
+Next admitted owner iterated-action-build001 only571pins/60s/quiet120/3GiB.
+New action variants retain baseline63/trial3 and fixed fresh validation rows.
+363testsPASS63.765s/352Python/nativefixtures/moment/diffcheckPASS.
+No kernel pilot/fullpass/fullnorm/inverseadoption admitted yet.
 [Context](research/ITERATED_NATIVE_CONTEXT.md). Scientific objective remains open.
 
 ## Active owner and next action

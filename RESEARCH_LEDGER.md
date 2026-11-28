@@ -5621,3 +5621,16 @@ CI46159458787PASS. Charge23807.631070419997s/25200 leaves1392.368929580003s.
 No new kernels. Next separate action sources retain three inputs and baseline63,
 using already registered left68/26747/60181 and right4/27176/61146 validation.
 No kernel action admitted merely by this assembly result.
+
+### 2026-11-28 — qualify next three-input action sources; admit build only
+
+Separate iterated_action variants preserve frozen previous producers and change
+only preregistered validation rows/owners. Build001571pins/60s/quiet120/3GiB;
+currentcharge23807.631070419997s leaves1392.368929580003s; parentstage
+0.2006206251680851s separate. No kernel pilot/fullpass/inverse/fullnorm admitted.
+Protocol research/ITERATED_ACTION_PASS.md.
+
+Finalsourcegate363testsPASS63.765s including compiled native fixtures;352Python
+sourcescompilePASS; moment_refinement exit0; diffcheckPASS. No configured
+separate typecheck. Reviewed changed kernel sample indices and matching scalar
+reader against dense native fixtures; existing arithmetic/state checks retained.

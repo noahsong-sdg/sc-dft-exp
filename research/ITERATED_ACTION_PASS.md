@@ -1,0 +1,38 @@
+# Third three-input action protocol
+
+Accepted saved native context63 and three independent iterated training inputs
+justify qualifying their A*v and v^T*D*A actions. The frozen preceding action
+pass saved already viewed validation rows. Separate iterated_action variants
+change only native/readback saved-row indices and owner/build/readback names;
+all kernels, weights, state checks, derivative checks and three-input arithmetic
+remain unchanged. No new physics, inverse adoption or norm claim.
+
+Registered training1/32/64; leftvalidation min(68,left),ceil(2left/5),ceil(9left/10)
+=68/26747/60181; rightvalidation4,floor(2right/5),floor(9right/10)
+=4/27176/61146. Globalright66871/94043/128013. These were fixed before spectrum.
+Any complete inverse test row>=1 will reject a later candidate for unweighted
+contraction. No test-row tuning; all previously viewed rows are history.
+
+Execution path: fresh source build -> selected64row pilot -> separately admitted
+complete ordered pass -> separately tested inverse66 if actions pass. Baseline
+native context63 fits unchanged reader<=64; actioncore trial3 fits existingbound.
+Later inverse66 must explicitly qualify a new bound; this action protocol does
+not bypass reader limits or admit an inverse/fullnorm sweep.
+
+## Prospective build001 only
+
+571pins/60s/quiet120/3GiB. Charge23807.631070419997s/25200 leaves
+1392.368929580003s; worst60 leaves1332.368929580003s. Parentstage
+0.2006206251680851s separate workflow. Previous matching build3.76s/127MiB.
+Fresh exact source plan/console19compiles, explicitBLASbeforearchives and902cache
+controls required. Stop on source/guard/build failure; no retry/pilot/material/
+fullnorm/adoption/expansion admitted. Brave/Docker/other study untouched.
+
+Focused5testsPASS2.761s include compiled native driver with exact-rational dense
+A*v/P comparisons, all saved kernel samples, full/partial/finalshorttile and
+stale shape/meta/pin/console boundaries. 
+
+Finalsourcegate363testsPASS63.765s including compiled native fixtures;352Python
+sourcescompilePASS; moment_refinement exit0; diffcheckPASS. No configured
+separate typecheck. Reviewed changed kernel sample indices and matching scalar
+reader against dense native fixtures; existing arithmetic/state checks retained.
