@@ -8,6 +8,17 @@ public progress in sc-dft-exp. **Not achieved.** Started27November2026 at
 [goal prompt](TWO_WEEK_GOAL_PROMPT.md) and [ledger](RESEARCH_LEDGER.md).
 The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
+## Current continuation
+
+No live material job. Iterated-spectrum001 PASS7.300137249752879s/305.53MiB;
+2162closurepins and independent training/Gram/eigenpair checks PASS. Top3energy
+99.9894875% passes fixed99.9% preparation gate, not contraction/physical success.
+Charge23788.972742962036s/25200 leaves1411.027257037964s.
+Next admitted owner iterated-trials001 only90s/quiet120/3GiB,2162pins, frozen
+sensitivity_enrichment.py, no new kernels. Require mapped input independence,
+reconstruction/orthogonality before any further action admission.
+[Protocol](research/ITERATED_TRAINING_SPECTRUM.md). Source d14ae9e CI46158429410PASS.
+
 ## Active owner and next action
 
 Reduced004 terminalPASS1.473093417007476s/178372608B; strict1365pins,

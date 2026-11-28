@@ -41,3 +41,21 @@ No tuning on these results; all previously viewed validation remains history.
 Final source gate354testsPASS62.722s including native fixture builds;342Python
 sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
 configured typecheck.
+
+## Terminal diagnosis and next bounded preparation
+
+Analysis001 PASS7.300137249752879s/320372736B (~305.53MiB),2162closurepins.
+All64training rows/Gram/eigenpairs/actions independently checked; three shared
+training rows reproduce E63 elementwise exactly. Top3energy0.9998948750124026
+passes fixed0.999gate; trainingmax5.384062448613881 remains >1, not full norm.
+No inverse adoption, outward certification or physical response verified.
+Source d14ae9e CI46158429410 PASS. Charge23788.972742962036s/25200 leaves
+1411.027257037964s. Saved kernels only; no new kernel computation.
+
+Admit iterated-trials001 only:2162pins/90s/quiet120/3GiB, existing frozen
+sensitivity_enrichment.py twice-reorthogonalized D*v against Q63, three inputs.
+Previous analogous preparation11.73s/102MiB supports this bounded step.
+Worst90s leaves1321.027257037964s. Parentstage2.36657766578719s separate
+workflow cost. Require independent mapped inputs, reconstruction/orthogonality
+checks; stop on guard/provenance/numeric failure. No material action/inverse/
+fullnorm/retry/adoption/budget expansion admitted by this preparation.
