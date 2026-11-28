@@ -1,0 +1,58 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "0dcbee6fad39a5cbad801a8856ae3770f3993d62fa30bfbf84604ccaf0481a78",
+  "records": [
+    {
+      "mapped_norm": 0.9962049579891176,
+      "old_basis_projection_squared_fraction": 8.166093447046177e-06,
+      "residual_fraction": 0.9999959169449408,
+      "trial_orthogonality_error": 3.599726706127411e-18,
+      "reconstruction_relative_error": 3.995262008985904e-16
+    },
+    {
+      "mapped_norm": 0.998090161433765,
+      "old_basis_projection_squared_fraction": 4.030185447213429e-06,
+      "residual_fraction": 0.9999979319293854,
+      "trial_orthogonality_error": 3.638085743855351e-18,
+      "reconstruction_relative_error": 3.942320674306885e-16
+    },
+    {
+      "mapped_norm": 0.9977975803021029,
+      "old_basis_projection_squared_fraction": 7.314159705961042e-06,
+      "residual_fraction": 0.9999963241379377,
+      "trial_orthogonality_error": 5.230131363117195e-18,
+      "reconstruction_relative_error": 3.6900864774306333e-16
+    }
+  ],
+  "order": "largest singular value first; twice reorthogonalized D*v",
+  "extra_columns": 3,
+  "A_actions_available": false,
+  "inverse_adopted": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "trial-inputs.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-trials-001/trial-inputs.bin",
+      "bytes": 3235368,
+      "sha256": "2d4dd830316a02ccaf418b52966b14ea96f65a057297a1d95ce8d3d523164742"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/sensitivity_enrichment.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-trials-001",
+    "wall_s": 11.727362958714366,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 107184128,
+    "sampled_peak_group_rss_bytes": 107118592,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 90.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "7d2d911335cad0484512d5e25edc943722410375ec43eafabdcb958625ac581f"
+}

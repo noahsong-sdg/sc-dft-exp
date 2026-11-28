@@ -5459,3 +5459,15 @@ future native context must bind accepted W60 explicitly. Full protocol/results
 in UPDATED_TRAINING_SPECTRUM.md. No automatic material pass/retry/expansion.
 
 Trial preparation2007pins, parentstage2.1375870001502335s separate workflow cost.
+
+### 2026-11-28 — updated three-input preparation accepted
+
+TerminalPASS11.727362958714366s/107184128B (~102.22MiB),2014closure pins and
+exact receipt/watcher/output hash checked. Three mapped inputs retain>0.9999959
+residualnorm outsideQ60; twice MGS ortho<=5.24e-18/reconstruction<=4.00e-16.
+Source10d4a79 CI46154938245PASS. Charge23196.47209562905s/25200 leaves
+2003.5279043709495s. All owners terminal. No A action/native context/inverse/
+fullnorm/physical acceptance. Next distinct native Q60/U60/W60/state and bitwise
+P60 composition, then source/fixture-qualify fresh-validation three-input action
+variant; compute only three missing A/P actions, preserve old nine. No automatic
+material pass/retry/budget expansion. Detailed path in UPDATED_TRAINING_SPECTRUM.md.

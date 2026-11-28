@@ -93,3 +93,34 @@ validation results. A sampled pass alone never certifies full space/outward erro
 No such material/inverse pass is admitted by this checkpoint.
 
 Trial preparation2007pins, parentstage2.1375870001502335s separate workflow cost.
+
+## Updated trial preparation001 accepted
+
+TerminalPASS11.727362958714366s/107184128B (~102.22MiB),2007staged/2014closure
+pins, exact receipt/watcher/output identity checked. Source10d4a79
+CI46154938245PASS. Three mapped targets have squared existing-basis fractions
+4.03e-6–8.17e-6, residual norm fractions>=0.9999959. Twice MGS yields maximum
+orthogonality5.230131363117195e-18 and reconstruction3.995262008985904e-16.
+[Result](updated_trials001_result.json). No A action, native context, augmented
+inverse, global error or physical response accepted. Charge23196.47209562905s/
+25200 leaves2003.5279043709495s. All owners terminal.
+
+### Next concrete execution path, not an admitted material pass
+
+Prepare a distinct compact60 native input context using the accepted merged
+Q60/U60/state, accepted W60 from resolved-inverse-001, and these three new trials.
+Verify byte identities/shapes and preserved operator/gap/Z/derivative lineage.
+The rejected W60 is only a diagnostic preconditioner, never an adopted inverse.
+For a later63-column diagnostic, the baseline projection P60 can be composed
+row-by-row from frozen complete P51 and accepted extra P9 with bitwise replay;
+C60 and original state stay unchanged. Copy/interleave in bounded buffers.
+Do not alter the already pinned analysis view to insert missing W.
+
+Then a distinct three-input action variant can reuse the frozen accumulation
+core and physics, changing only saved validation indices to the registered set.
+Compute only the three missing A/P actions, not all twelve accumulated inputs.
+Native read_compact_defect will require consistent Q60/U60/W60/state; a fresh
+source build and selected pilot must precede complete-pass admission. The saved
+old nine actions remain exact accepted inputs. A separate63-column diagnostic
+can reuse the three-input small-matrix algebra with this60-column baseline.
+No kernel pass/retry/inverse adoption/budget increase admitted by this checkpoint.
