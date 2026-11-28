@@ -1,0 +1,196 @@
+{
+  "cases": [
+    {
+      "order": 2,
+      "states": 1024,
+      "max_errors_ry": [
+        2.220446049250313e-16,
+        4.440892098500626e-16,
+        8.881784197001252e-16
+      ],
+      "tolerance_ry": 1e-12
+    },
+    {
+      "order": 4,
+      "states": 1024,
+      "max_errors_ry": [
+        4.440892098500626e-16,
+        4.440892098500626e-16,
+        8.881784197001252e-16
+      ],
+      "tolerance_ry": 1e-12
+    }
+  ],
+  "material_run": false,
+  "physical_response_verified": false,
+  "upstream_revision": "4bc883e5dfd8a2b38f47f2cb6efba26b773d5b33",
+  "upstream_sha256": "2cc0458b5c98016567919d8d0c6d60cc2438f5a4e07c5e1ed43f8021e2305d80",
+  "scope": "Synthetic fixture only; source generator uses unchanged upstream finite-Q arithmetic, fourth-order velocity-only variant",
+  "files": [
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/bridge.f90",
+      "bytes": 5624,
+      "sha256": "e1f045c322ef6bf73b48d3a2269d9894abcf3f781fa2062003ba93c79a9c95bd"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/bridge.x",
+      "bytes": 35720,
+      "sha256": "1f98365ff277448b6ba6f2dd087ba851e016a9b35dffe48f97c16183ce287e72"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/build-command.json",
+      "bytes": 291,
+      "sha256": "8de82207069192eded93b0cff3e2d0ed033507a0edd8a3e18ed6d3b78d37355a"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/console.log",
+      "bytes": 47,
+      "sha256": "0281d08587cac713b40e7c315db304b32224f7ccb919e4b64ba04e29a24d2996"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/derivative-control.in",
+      "bytes": 37,
+      "sha256": "74ed7e5fd9532216e932d1093e60374632d7c4df9470bc6f7539c271ab3eb03b"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/derivative-energy.bin",
+      "bytes": 8192,
+      "sha256": "68ddbf3fdea38844af6e4be9a1e0c7b65116be93e00f97a1881cf4ffcf0eccd2"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/derivative-native.bin",
+      "bytes": 24576,
+      "sha256": "a226e733b653eb5133290a08bc1b7814fd8b2fd181734eef18dcb66ef888c350"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/kinds.mod",
+      "bytes": 282,
+      "sha256": "a5059061b503aa00ce685eb77e3f735e678fd03703925b6084750c128d8fbe0f"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/klist.mod",
+      "bytes": 216,
+      "sha256": "878604005e98224415e8c5971b3b6bb85b5cfa12ef582ef134f77643d842d646"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/native_derivative.mod",
+      "bytes": 254,
+      "sha256": "7f642220deeec845d463035a8feae669ddcda1992beffc35465e1661becb8a04"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/sctk_val.mod",
+      "bytes": 452,
+      "sha256": "5791f15f36634e28ab37a7f172cffb263f8b7cc40445988a7e9d359c1d85dc24"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/start_k.mod",
+      "bytes": 249,
+      "sha256": "2ed9cb1b61b37c2ce16ed8135ead85c50e5f554027ea8f9a1ee7839fa52f19b3"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/2/wvfct.mod",
+      "bytes": 396,
+      "sha256": "8b6899f9de686fa0f22bcc680cfda0217e490ef965b6f3e9428940589fe21a3b"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/bridge.f90",
+      "bytes": 6061,
+      "sha256": "fde82f00988b9073d904b98e4b51481920868617bcd3228606c91a4fb012dd97"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/bridge.x",
+      "bytes": 35720,
+      "sha256": "43a26b446ff278ba782d3af01478ed61b291d78099af1702ad43bc27d0afedf4"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/build-command.json",
+      "bytes": 291,
+      "sha256": "098c3676bcec8e8ceab67558bcf6857a84de9c3365a234fad5133ee09ea55786"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/console.log",
+      "bytes": 47,
+      "sha256": "0281d08587cac713b40e7c315db304b32224f7ccb919e4b64ba04e29a24d2996"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/derivative-control.in",
+      "bytes": 37,
+      "sha256": "74ed7e5fd9532216e932d1093e60374632d7c4df9470bc6f7539c271ab3eb03b"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/derivative-energy.bin",
+      "bytes": 8192,
+      "sha256": "68ddbf3fdea38844af6e4be9a1e0c7b65116be93e00f97a1881cf4ffcf0eccd2"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/derivative-native.bin",
+      "bytes": 24576,
+      "sha256": "2d68953a6d5536006aa621159bb5dfbbf331b4423f7b031c79c6f3b7f30f6fbd"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/kinds.mod",
+      "bytes": 282,
+      "sha256": "a5059061b503aa00ce685eb77e3f735e678fd03703925b6084750c128d8fbe0f"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/klist.mod",
+      "bytes": 216,
+      "sha256": "878604005e98224415e8c5971b3b6bb85b5cfa12ef582ef134f77643d842d646"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/native_derivative.mod",
+      "bytes": 254,
+      "sha256": "7f642220deeec845d463035a8feae669ddcda1992beffc35465e1661becb8a04"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/sctk_val.mod",
+      "bytes": 452,
+      "sha256": "5791f15f36634e28ab37a7f172cffb263f8b7cc40445988a7e9d359c1d85dc24"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/start_k.mod",
+      "bytes": 249,
+      "sha256": "2ed9cb1b61b37c2ce16ed8135ead85c50e5f554027ea8f9a1ee7839fa52f19b3"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/4/wvfct.mod",
+      "bytes": 396,
+      "sha256": "8b6899f9de686fa0f22bcc680cfda0217e490ef965b6f3e9428940589fe21a3b"
+    },
+    {
+      "path": "research/raw/native-derivative-fixture-001/fixture-result.json",
+      "bytes": 498,
+      "sha256": "5eaa6f10bcdd8adaf0f61827b5b95f6ecabca45118008e5890e146a7178f0657"
+    },
+    {
+      "path": "research/native_derivative_bridge.py",
+      "bytes": 2392,
+      "sha256": "0738cc1af927d58eaabea7884b4ad1c8305080d0dd984ba9d942c968c547ba83"
+    },
+    {
+      "path": "research/native_derivative_fixture.py",
+      "bytes": 2928,
+      "sha256": "5c246d6792964d4c1068f5414bdb04e6d617eb45bbe181e48f2fbf791a2f76d1"
+    },
+    {
+      "path": "research/nested_band_derivatives.py",
+      "bytes": 1512,
+      "sha256": "5da5e3e9b3da5e3b5d7c58fe4388828b38e37060f83ed6ac18aa148a046cc665"
+    },
+    {
+      "path": "research/raw/native-derivative-source-001/sctk_ini_delta.f90",
+      "bytes": 24667,
+      "sha256": "2cc0458b5c98016567919d8d0c6d60cc2438f5a4e07c5e1ed43f8021e2305d80"
+    }
+  ]
+}

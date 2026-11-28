@@ -215,3 +215,32 @@ orders, changed mesh dimensions, incomplete/stale maps and invalid controls.
 This establishes analytic fixture agreement only. Full material native output
 comparison remains required before using finer-band stencils in the response.
 No native material run or budget expansion is admitted by these tests.
+
+## Compiled pinned-native synthetic derivative control
+
+New `native_derivative_bridge.py` extracts only `calc_d_xi_q` from the exact
+pinned SCTK revision4bc883e5dfd8a2b38f47f2cb6efba26b773d5b33, SHA256
+2cc0458b5c98016567919d8d0c6d60cc2438f5a4e07c5e1ed43f8021e2305d80.
+An attempted older retained-tree source was correctly rejected by that hash;
+the exact24667byte source was retrieved and verified instead. Its license
+notice is retained in generated ignored source. No unlicensed source copied
+into the public tree. Native arithmetic and finite-Q energy shift are retained;
+the fourth-order variant changes velocity only using the frozen transformer.
+Tiny substitute modules provide only arrays/dimensions; this is not fullSCTK.
+
+Reproduction after obtaining the pinned file:
+
+```
+python3 research/native_derivative_fixture.py PATH_TO_PINNED_SOURCE FRESH_ROOT
+```
+
+Both variants compiled with gfortran16.2 `-O2 -ffp-contract=off -fcheck=all`.
+At every8^3point and both bands (1024states/order), mixed-direction velocity,
+quadratic shift and shifted energy match independent lazy lookup. Order2 max
+errors respectively2.22e-16/4.44e-16/8.88e-16Ry; order4
+4.44e-16/4.44e-16/8.88e-16Ry, all below1e-12Ry. Public
+`native_derivative_fixture001_result.json` records output/source identities.
+This is synthetic fixture work, charged separately from material native ledger;
+no material derivative, gap, kernel or response ran and no budget expansion.
+The prior analytic Fourier-symbol check is independent of this native agreement.
+Next register and bound the original32 material comparison before finer data.

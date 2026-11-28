@@ -5989,3 +5989,15 @@ separate typecheck. No material run or budget expansion;25120.95978612624s
 charged/25200 unchanged. Analytic qualification does not prove native material
 agreement, derivative convergence or physical response. Next native same-grid
 comparison before finer derivative data on fixed gap/DOS/quadrature.
+
+Pinned-native derivative synthetic comparison: generator rejects mismatched
+upstream; verified24667byte source SHA2cc0458b...30b80 retrieved for revision
+4bc883e5dfd8a2b38f47f2cb6efba26b773d5b33. Only calc_d_xi_q extracted;
+substitute modules provide storage, actual arithmetic/finiteQ shift retained.
+Reproducible fixture compares all1024states/order,2orders against lazy Python.
+Max velocity errors2.22e-16/4.44e-16Ry; curvature4.44e-16, shifted-energy
+8.88e-16Ry;1e-12thresholdPASS. Both native builds/runsPASS;2focusedtestsPASS.
+Full392testsPASS72.804s;377PythoncompilePASS,moment_refinement exit0,
+diffcheckPASS. Fixture costs separate/unmeasured wall/RSS; material ledger
+25120.95978612624s unchanged. No scientific accuracy or material acceptance,
+no budget expansion. Published source/command/output identities and result.

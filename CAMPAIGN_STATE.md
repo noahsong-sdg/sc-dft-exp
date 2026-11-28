@@ -10,6 +10,16 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Pinned-native synthetic derivative fixture PASS: both orders,1024states/order,
+all velocity/curvature/shifted-energy errors<=8.89e-16Ry vs1e-12criterion.
+`native_derivative_bridge` preserves pinned upstream arithmetic and uses small
+storage-only module stubs; `native_derivative_fixture` is reproducible with
+verified source. Older retained source rejected; exact pinned source retrieved.
+Full392testsPASS72.804s;377Pythoncompile/moment/diffcheckPASS; two native
+fixture builds/runsPASS. No material run or admission, ledger unchanged.
+Next original32 native material comparison, then finer derivatives on samegap.
+
+
 Lazy derivative source prepared: `nested_band_derivatives.directional` uses
 qualified periodic lookup, with both velocity stencils and unchanged native
 curvature. Three analytic/control tests PASS (all512fixture points, mixed
