@@ -10,17 +10,19 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job/watcher. Iterated-inverse001 terminalFAIL646.7322584167123s/
-240s deadline, exit-15. Mac maintenance sleep16:04:32UTC->16:14:44UTC crossed
-continuousdeadline; native files exist but original Python readback absent.
-Original run unaccepted; no automatic retry. CI640f948 test-only MacSDK lookup
-on Linux repaired without numericalsource changes.369testsPASS81.643s/
-358Python/nativefixtures/moment/diffcheckPASS.
-Charge25052.760403252058s/25200 leaves147.239596747942s.
-Next admitted failed-inverse-diagnosis001 only2292pins/90s/quiet120/3GiB,
-read-only original outputs under own guard and temporary job-only caffeinate-i.
-No native reexecution/kernel/fullnorm/adoption/expansion. Scientificgoal open.
-[Protocol](research/FAILED_INVERSE_DIAGNOSIS.md).
+No live material job, watcher or owncaffeinate. Failed-inverse-diagnosis001
+terminalPASS44.95085608307272s/128.89MiB,2298closurepins; allM/inverse/Csample/
+all9completerows independently PASS. Original iterated-inverse001 remainsFAIL
+646.73s sleep-crossing deadline/unaccepted. Candidate66 REJECTED:3trainingrows
+<1 but5of6validationrows>=1,max3.8099763743496933. No fullnorm/adoption.
+Source9a5cf3e CI46195099838PASS;369testsPASS81.643s/358Python/native/moment.
+Charge25097.71125933513s/25200 leaves102.28874066487s. No newnative admitted.
+Stop first64-left-only augmentation loop. Next safe work: audit saved kernelrow
+coverage/physicalstate identity across bothgrids and design representative
+training with separately registered freshvalidation before further material
+compute/budget decision. Side/index undercoverage is inference, not provedcause.
+All previous validation rows now viewedhistory. Physicalresponse goal incomplete.
+[Full evidence](research/FAILED_INVERSE_DIAGNOSIS.md).
 
 ## Active owner and next action
 

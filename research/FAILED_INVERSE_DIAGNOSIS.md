@@ -43,3 +43,44 @@ Focused2diagnosis testsPASS0.025s include unchanged original bytes, stale native
 receipt/owner/output/finalpin and nonfailedreceipt rejection. SDK-fixture repair
 is included in final369testsPASS81.643s;358Python sourcescompilePASS;
 moment_refinement exit0; diffcheckPASS. No configured separate typecheck.
+
+## Terminal diagnosis001: reject this candidate, do not run fullnorm
+
+AnalysisPASS44.95085608307272s/135151616B (~128.89MiB),2298closurepins;
+original native run staysFAIL/unaccepted. All4356Mentries, bothinverseproducts,
+396Csamplecomponents and everyelement/norm of all9complete rows independently
+PASS. Mmaxerror8.304468224196171e-14, inverseerror2.2538352134695596e-13,
+Cerror2.1163626406917047e-16, rowerror3.0357660829594124e-18. Smallmatrix
+singularratio2456.155861472238 is not a globalconditionbound.
+Source9a5cf3e CI46195099838PASS including Linux SDKfixture repair.
+
+| Globalrow | E63 rowL1 | E66 rowL1 |
+|---|---:|---:|
+| 1 | 4.83944673189 | 0.845060014354 |
+| 32 | 3.65016262808 | 0.617461690804 |
+| 64 | 2.16992207168 | 0.365450318311 |
+| 68 | 4.57988383265 | 0.770520500949 |
+| 26747 | 2.71765354583 | 2.24650548604 |
+| 60181 | 3.71859075793 | 2.75601395159 |
+| 66871 | 5.92749042994 | 3.80997637435 |
+| 94043 | 5.15288929188 | 2.52925588222 |
+| 128013 | 4.62390798151 | 2.13732666242 |
+
+All3training rows<1, but5of6validation rows>=1; REJECT this66candidate for
+unweighted infinity contraction. No fullnorm sweep/adoption/outwardcertificate/
+physicalresponse. All9rows are now viewed history, never fresh again. This
+negative result does not reject niobium physics or all possible norms/methods.
+
+Charge25097.71125933513s/25200 leaves102.28874066487s. Caffeinate utility exited
+with the diagnostic; its specific process is absent. Other jobs/assertions,
+Brave and Docker untouched. No source changes since369test gate.
+
+Verified pattern: training and nearby left68 shrink to~0.17 of baseline, while
+farther left and right validations shrink to~0.46–0.83. Coverage of the first
+64left training rows is therefore a plausible limitation, not a proven cause.
+A read-only row-coordinate table binds exact state/result hashes and records
+xi/dk/Z/D; side/index alone is not a causal explanation. Stop the first64-only
+augmentation loop here. Next work must audit available saved-row coverage across
+both grids and justify representative training plus separately registered fresh
+validation before another costly action run. No new kernel/inverse/fullnorm or
+budget expansion admitted. Preserve the actual physical-response objective.

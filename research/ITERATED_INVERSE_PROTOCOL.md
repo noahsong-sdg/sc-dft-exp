@@ -57,3 +57,9 @@ result/adopted inverse. CI640f948 failed in test-only Mac SDK lookup on Linux;
 fixture repair leaves numerical source unchanged. Fullcharge25052.760403252058s
 leaves147.239596747942s. Separate saved-data diagnosis, no native rerun:
 [protocol](FAILED_INVERSE_DIAGNOSIS.md).
+
+Separate read-only diagnosis001 subsequently PASS44.95s/128.89MiB and rejects
+this candidate: all3trainingrows<1 but5of6validationrows>=1 (max3.80997637435).
+Original native receipt remainsFAIL; no fullnorm/inverseadoption. See
+FAILED_INVERSE_DIAGNOSIS.md for allrows/provenance. Stop first64-only iteration;
+next work is saved-row coverage audit across bothgrids before newcompute.
