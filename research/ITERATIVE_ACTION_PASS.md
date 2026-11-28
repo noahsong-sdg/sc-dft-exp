@@ -63,3 +63,25 @@ ITERATIVE_INVERSE_PROTOCOL.md.
 Final source gate352testsPASS62.006s including native fixture builds;340Python
 sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
 configured typecheck.
+
+## Selected pilot001 accepted; complete pass001 admission
+
+TerminalPASS34.390211374964565s/1070481408B (~1020.89MiB),sampledgroup
+1099382784B (~1048.45MiB);2085staged/2097closure pins and exact
+receipt/watcher/output hashes checked.18saved-row action/9bilinear controls PASS;
+maxabsoluteerror2.6454533008646308e-17, maxerror/bound1.4204455197790045e-5.
+Native derivativeerror4.44e-16;64rows only, complete_A_and_P=false.
+[Result](iterative_action_material001_result.json). Source89aa0ee CI46156382336PASS.
+
+Fresh complete0012106pins,900s/quiet120/3GiB. Same compact60 context,3trials,
+counts and executable hash as accepted pilot, fresh endpoint66867. Expected
+27saved-row action/9bilinear controls, all left rows including final19-row tile.
+Prior3-input full pass507.83s plus current34.39s/1020.89MiB pilot support this
+bounded run; forecast~510s, actual full runtime/RSS unmeasured. Parentstage
+4.9658134169876575s separate workflow cost. Charge23239.968780045714s/25200 leaves
+1960.031219954286s; worst900 leaves1060.031219954286s.
+Stop on guard/provenance/coverage/numeric failure; no automatic retry, inverse
+material pass, fullnorm sweep, adoption or budget expansion. Brave/other study
+untouched.352testsPASS62.006s/340Python sources/native fixtures/moment/diffcheck
+PASS, no new source edits for this admission. The complete owner was qualified
+in that source gate. No accepted full-space error or physical response yet.

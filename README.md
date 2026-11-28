@@ -32,6 +32,14 @@ projection rows](research/FULL_ENRICHMENT_ADMISSION.md), computed in507.83s at
 all nine row sums about tenfold but left11.67–25.69, still above one. That
 candidate is rejected for this contraction route; no full sweep or inverse
 adoption. The diagnostic took30.27s at312.83MiB peak.
+Completing the original nine resolved training directions also [failed the
+fixed inverse gate](research/RESOLVED_INVERSE_PROTOCOL.md): checked row sums
+remain11.19–25.49. The selected directions disappear accurately, but remaining
+error persists. An [updated training-residual diagnosis](research/UPDATED_TRAINING_SPECTRUM.md)
+identified three different candidate directions. Their [saved native context](research/UPDATED_NATIVE_CONTEXT.md)
+was assembled in5.34s using29.69MiB, preserving every projection record bitwise.
+The [next action test](research/ITERATIVE_ACTION_PASS.md) computes only the three
+missing actions; it does not adopt an inverse or qualify a response.
 This is a numerical-route result, not rejection of the niobium solution. The [budget decision and
 resource limits](research/COMPLETE_P_ADMISSION.md) are public.
 Converged gaps at2K/4K, complete conditioning/error transport, response normalization,

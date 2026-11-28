@@ -5516,3 +5516,15 @@ admission for them. See ITERATIVE_ACTION_PASS.md/ITERATIVE_INVERSE_PROTOCOL.md.
 Final source gate352testsPASS62.006s including native fixture builds;340Python
 sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
 configured typecheck.
+
+### 2026-11-28 — fresh-validation pilot accepted; complete missing-action pass admitted
+
+Pilot001 terminalPASS34.390211374964565s/1070481408B (~1020.89MiB),2097closure
+pins/receipt/watcher/outputs checked.18action/9bilinear checks PASS,maxerror
+2.65e-17,64rows only. Source89aa0ee CI46156382336PASS. Charge23239.968780045714s/25200
+leaves1960.031219954286s. Admit complete001 only2106pins/900s/quiet120/3GiB,
+samebinary/context/trials/full66867endpoint. Parentstage4.9658134169876575s
+separate. No inverse/fullnorm/adoption/retry/expansion; fixed fresh validation
+rule remains.352testsPASS62.006s/340Python/native fixtures/moment/diffcheckPASS.
+README now includes rejected60candidate and updated training route, without
+changing physical claims. Full protocol ITERATIVE_ACTION_PASS.md.
