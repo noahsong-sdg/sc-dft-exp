@@ -6001,3 +6001,7 @@ Full392testsPASS72.804s;377PythoncompilePASS,moment_refinement exit0,
 diffcheckPASS. Fixture costs separate/unmeasured wall/RSS; material ledger
 25120.95978612624s unchanged. No scientific accuracy or material acceptance,
 no budget expansion. Published source/command/output identities and result.
+
+Prospective original32 sampled derivative control:1937pins staged2.624749s;512fixedpoints x26bands x2orders; native d_et,d2_et,shiftedenergy vs lazy lookup <=1e-10Ry. Forecast<20s/256MiB, hard60s/quiet120/3GiB. Value: material ordering/arithmetic control before finer derivatives; no newDFT/gap/kernel/response. Worstcase total25180.9598s below25200s cap; no expansion. Await finalsourcegate/publication.
+
+Original32 derivative finalsourcegate393testsPASS76.260s;379PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate configuredtypecheck. No source edits aftergate. Publish prospective protocol before guarded launch.

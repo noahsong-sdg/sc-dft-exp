@@ -244,3 +244,28 @@ This is synthetic fixture work, charged separately from material native ledger;
 no material derivative, gap, kernel or response ran and no budget expansion.
 The prior analytic Fourier-symbol check is independent of this native agreement.
 Next register and bound the original32 material comparison before finer data.
+
+## Original32 sampled material derivative admission
+
+Scientific-value decision: before finer energies affect the fixed-gap response,
+verify that native/lazy arithmetic agrees on the released32 material bands.
+Synthetic controls cannot expose actual mesh/data ordering mistakes. Existing
+all-index material map agreement and analytic/native fixture checks make a
+fixed sampled arithmetic comparison sufficient for this implementation control;
+it is not an all-state material comparison or derivative convergence bound.
+No new DFT/kernel/gap work is needed. This is cheaper than response rebuilding.
+
+Register512points `(i,j,k)` with each coordinate0,4,...,28, all26bands, mixed
+fractional direction(.31,-.7,.23), bothorders. Check d_et,d2_et and shifted
+energy against separately compiled pinned native arithmetic, maxabsolute error
+<=1e-10Ry peroutput/order. Tolerance covers operation-order roundoff only;
+it is not a scientific accuracy bound. State dimensions/indexing/pins unchanged.
+The native reference has a6,815,744byte dense energy array; the lazy evaluator
+does not. Expected workflow below256MiB/<20s, hard60s. Use normalpressure120s,
+3GiBguard, freshroot native-band-derivative-001;1937pins. Staging2.624749s is
+separate workflow cost. Nativebuild/output source stays ignored.
+
+This registers at most60s against remaining79.04021387375906s, with worst-case
+19.0402s left and no admitted total expansion. Any mismatch/inputchange/pressure/
+cap/deadline stops own group; no automatic rerun. Launch only after final source
+checks and public prospective publication. No physical/1%/gap acceptance follows.
