@@ -5670,3 +5670,18 @@ inverse/fullnorm must use actual terminal charge and separate admission.
 Require all27actions/9bilinear controls and complete finite/zero/state checks.
 Stop on guard/provenance/numerical failure. No retry/inverse/fullnorm/adoption/
 expansion admitted; no physical response claim. Brave/Docker/other study untouched.
+
+### 2026-11-28 — complete third three-input action pass verified
+
+## Complete action001 terminal
+
+PASS559.9092055000365s/1075281920Bindividualpeak/1104265216Bsampledgroup
+(~1053.11MiB),2273closurepins; all66867leftrows/final19tile and completefinite
+outputs PASS. All27actions/9bilinearcontrols independently checked; maxabsolute
+error5.377642775528102e-17/maxratio4.1862495345316915e-5; derivative4.44e-16.
+Kernel/contractionCPU494.34948900000006/24.863074000001006s. Source7554bbb
+CI46159858861PASS; prospective1dd8fc0 CI46160471321PASS.
+Charge24406.028144835345s/25200 leaves793.971855164655s.
+This establishes saved three-input actions, not an inverse/norm/physical result.
+Next standalone inverse66 source/shape gate remains separate; no fullnorm or
+budget expansion admitted. Brave/Docker/other study untouched.
