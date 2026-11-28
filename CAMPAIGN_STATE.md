@@ -10,13 +10,15 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job or quiet watcher. Iterated-action-build001 terminalPASS
-3.7897315826267004s/126.94MiB,614closurepins/19compiles/902cachechecksPASS.
-Source7554bbb CI46159858861PASS. Charge23811.420802002624s/25200 leaves
-1388.579197997376s. Context63 and independent three inputs qualified as inputs.
-Next admitted iterated-action-material001 selected64rowpilot only2240pins/90s/
-quiet120/3GiB.363testsPASS63.765s/352Python/nativefixtures/moment/diffcheckPASS.
-No fullpass/inverse/fullnorm/adoption admitted. Scientific objective still open.
+Iterated-action-material001 selectedpilot terminalPASS34.69813733268529s/
+~1038.28MiBsampledgroup,2252closurepins;18actions/9bilinear controls PASS,
+maxerror2.5153490401663703e-17. Source7554bbb CI46159858861PASS; prospective
+d188d38 CI46160126462PASS. Charge23846.11893933531s/25200 leaves1353.88106066469s.
+Next admitted iterated-action-complete001 only2261pins/900s/quiet120/3GiB,
+all66867leftrows, exactpilotexecutable/context/trialidentity; no inverse/fullnorm/
+adoption/retry/expansion.363testsPASS63.765s/352Python/native/moment/diffPASS.
+Future inverse66 needs new standalone bound/reader and baseline E63 reference;
+fixed fresh test rows stay unchanged. Scientific response objective remains open.
 [Protocol](research/ITERATED_ACTION_PASS.md).
 
 ## Active owner and next action

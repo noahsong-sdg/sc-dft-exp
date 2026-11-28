@@ -49,3 +49,22 @@ pilot34.39s/~1021MiB supports this bounded kernel test; no lowerpeak claim for
 new pilot. Worst90 leaves1298.579197997376s. Require unchanged physicalstate,
 native derivative, exact coverage, independent action/bilinear/savedkernel checks.
 No fullpass/inverse/fullnorm/adoption/retry/expansion admitted by this pilot.
+
+## Selected pilot terminal; complete pass admission
+
+Material001 terminalPASS34.69813733268529s/1077035008Bindividualpeak,
+1088716800Bsampledgroup (~1038.28MiB),2252closurepins. All18actions/9bilinear
+controls PASS; maxabsoluteerror2.5153490401663703e-17, maxratio
+1.2872880529531136e-5, derivative4.440892098500626e-16; unvisited outputs zero.
+Source7554bbb CI46159858861PASS; prospective d188d38 CI46160126462PASS.
+Charge23846.11893933531s/25200 leaves1353.88106066469s. No lower-memory
+claim than previous analogous material runs; saved-file preparations stay small.
+
+Admit iterated-action-complete001 only2261pins/900s/quiet120/3GiB, exactpilot
+executable/context/trialidentity, ordered66867leftrows with final19rowtile.
+Parentstage5.440120459068567s separateworkflow. Prior complete action503.86s/
+~1GiB supports this bounded pass. Worst900 leaves453.88106066469s; further
+inverse/fullnorm must use actual terminal charge and separate admission.
+Require all27actions/9bilinear controls and complete finite/zero/state checks.
+Stop on guard/provenance/numerical failure. No retry/inverse/fullnorm/adoption/
+expansion admitted; no physical response claim. Brave/Docker/other study untouched.
