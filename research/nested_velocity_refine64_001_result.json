@@ -1,0 +1,284 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "51fdb892673d3f2d9a635f2afcd8c59a7bcb721c320f14820702d4a88638aa91",
+  "cache_comparisons": [
+    {
+      "phase": "raw",
+      "field": "xi0",
+      "required_unchanged": true,
+      "bitwise_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "phase": "raw",
+      "field": "dx0",
+      "required_unchanged": true,
+      "bitwise_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "phase": "raw",
+      "field": "dos",
+      "required_unchanged": true,
+      "bitwise_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "phase": "raw",
+      "field": "first",
+      "required_unchanged": false,
+      "bitwise_equal": false,
+      "max_absolute_difference": 8.646134492554027e-16
+    },
+    {
+      "phase": "raw",
+      "field": "second",
+      "required_unchanged": false,
+      "bitwise_equal": false,
+      "max_absolute_difference": 2.4837003129647364e-27
+    },
+    {
+      "phase": "raw",
+      "field": "curvature",
+      "required_unchanged": true,
+      "bitwise_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "phase": "averaged",
+      "field": "xi0",
+      "required_unchanged": true,
+      "bitwise_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "phase": "averaged",
+      "field": "dx0",
+      "required_unchanged": true,
+      "bitwise_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "phase": "averaged",
+      "field": "dos",
+      "required_unchanged": true,
+      "bitwise_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "phase": "averaged",
+      "field": "first",
+      "required_unchanged": false,
+      "bitwise_equal": false,
+      "max_absolute_difference": 1.4941518582951727e-28
+    },
+    {
+      "phase": "averaged",
+      "field": "second",
+      "required_unchanged": false,
+      "bitwise_equal": false,
+      "max_absolute_difference": 5.194967502070638e-28
+    },
+    {
+      "phase": "averaged",
+      "field": "curvature",
+      "required_unchanged": true,
+      "bitwise_equal": true,
+      "max_absolute_difference": 0.0
+    }
+  ],
+  "assignment_comparisons": [
+    {
+      "field": "xi0",
+      "required_unchanged": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "field": "dx0",
+      "required_unchanged": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "field": "xi",
+      "required_unchanged": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "field": "dk",
+      "required_unchanged": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "field": "dxq",
+      "required_unchanged": false,
+      "exact_equal": false,
+      "max_absolute_difference": 7.723130445693296e-13
+    },
+    {
+      "field": "d2xq",
+      "required_unchanged": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "field": "kindx",
+      "required_unchanged": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0
+    },
+    {
+      "field": "bindx",
+      "required_unchanged": true,
+      "exact_equal": true,
+      "max_absolute_difference": 0
+    }
+  ],
+  "native_controls": {
+    "sha256": "f3721d6c6a1d33a2026e57c96a2191692db3c847eefa05fa85bded8f8facb024",
+    "dimensions": [
+      100,
+      6,
+      7,
+      32768,
+      512
+    ],
+    "qnorm": 1.4213149536207327e-12,
+    "volume": 122.17535992426924,
+    "native_control_max_absolute_errors": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "negative_fine_weights": 1164403,
+    "negative_fine_weight_absolute_sum": 42.86565944990891,
+    "fine_weight_absolute_sum": 801.6763201504745,
+    "cases": [
+      {
+        "temperature_kelvin": 2,
+        "imposed_gap_mev": 1.5,
+        "mean_squared_active": [
+          -1.5838590630946606e-07,
+          -1.5841649183047032e-07
+        ],
+        "second_moment_active": [
+          0.008835262441706836,
+          0.008835254127358968
+        ],
+        "second_moment_all": [
+          0.008835164120815649,
+          0.008835164120815576
+        ],
+        "fine_grid_reference": 0.008835164120815414,
+        "direct_reference_max_absolute_error": 2.3418766925686896e-16
+      },
+      {
+        "temperature_kelvin": 4,
+        "imposed_gap_mev": 1.5,
+        "mean_squared_active": [
+          -1.5542205069404963e-07,
+          -1.554519411951863e-07
+        ],
+        "second_moment_active": [
+          0.008214570697165476,
+          0.008214562963595974
+        ],
+        "second_moment_all": [
+          0.008214479280411913,
+          0.008214479280411838
+        ],
+        "fine_grid_reference": 0.008214479280411476,
+        "direct_reference_max_absolute_error": 4.371503159461554e-16
+      },
+      {
+        "temperature_kelvin": 8,
+        "imposed_gap_mev": 1.5,
+        "mean_squared_active": [
+          -1.4743638949451923e-07,
+          -1.4746437458795173e-07
+        ],
+        "second_moment_active": [
+          0.0051299414905543374,
+          0.005129936647836501
+        ],
+        "second_moment_all": [
+          0.00512988438949999,
+          0.005129884389500095
+        ],
+        "fine_grid_reference": 0.00512988438949978,
+        "direct_reference_max_absolute_error": 3.148523108897905e-16
+      }
+    ],
+    "scope": "Matched-energy constant-gap closure diagnostic; not a converged material response"
+  },
+  "symmetries_identical": true,
+  "unchanged_support_DOS_curvature_pass": true,
+  "velocity_changed": true,
+  "derivative_convergence_bounded": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "velocity-moments.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/velocity-moments.txt",
+      "bytes": 924,
+      "sha256": "f3721d6c6a1d33a2026e57c96a2191692db3c847eefa05fa85bded8f8facb024"
+    },
+    "response-assignment.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/response-assignment.txt",
+      "bytes": 205,
+      "sha256": "11059fa33166bf168df8fb5914c334fa5b62876a5804c4db263a2dce39ca9328"
+    },
+    "response-assignment.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/response-assignment.bin",
+      "bytes": 5436800,
+      "sha256": "bb128649e82047d2659e3a709dce41f212692cfc041006d4798ad25061f687ed"
+    },
+    "response-symmetry.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/response-symmetry.txt",
+      "bytes": 5388,
+      "sha256": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe"
+    },
+    "cell-moments-raw.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-raw.txt",
+      "bytes": 277,
+      "sha256": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828"
+    },
+    "cell-moments-raw.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-raw.bin",
+      "bytes": 6555200,
+      "sha256": "161f6b4e94e8e6cb1191c32465e725002bd98d726f2b108bfe16354d589da6f6"
+    },
+    "cell-moments-averaged.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-averaged.txt",
+      "bytes": 282,
+      "sha256": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d"
+    },
+    "cell-moments-averaged.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-averaged.bin",
+      "bytes": 6555200,
+      "sha256": "8b526742f55e01151660cac7906e8453eaf1b12bb7dde9328aaa385a594fc8e8"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/velocity-moment-probe.x",
+      "-in",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/native.in"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001",
+    "wall_s": 36.38840987533331,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 207536128,
+    "sampled_peak_group_rss_bytes": 202588160,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 90.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "b46252ccce8ed01153f1e2928aa77e27a6dc2244cac91521cda4f9736440cb50"
+}
