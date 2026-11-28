@@ -386,3 +386,40 @@ Next pin samegrid velocity payload and run original32cache; compare all unchange
 DOS/curvature/energy/assignment fields exactly and velocity moments to roundoff.
 Only then use64energies at original32nodes. This preserves originalgap support;
 it does not import incompatible64gap/cache layouts or fit a response factor.
+
+## Bounded resource decision: velocity isolation controls
+
+Per TWO_WEEK_GOAL_PROMPT.md resource policy (four-hour pilot expandable toward
+sixteen cumulative hours on a credible measured path), expand the admitted cap
+from25200s to26100s (7h15m), not to the full16h allowance. Current charged
+25128.334623501487s leaves971.6653764985131s under this narrower cap.
+
+Evidence supporting return: source-only full stationary8.05K gap exists; gap
+basis38->51 changes response only3–4ppm, but holding that gap/support fixed while
+changing native velocity stencil changes response9.15–9.28%. All mesh indices,
+analytic stencil symbols, pinned-native synthetic and sampled material arithmetic
+are now checked. A velocity-only full response-cache relink is built at1.453s/
+103MiB. Prior original32cache runtime39.619s/~189MiB provides an actual baseline.
+Thus the next experiment isolates a dominant numerical uncertainty with existing
+bands; it does not require another DFT/kernel/gap run or incompatible gap mapping.
+Existing full-grid refinement results mixed quadrature and velocity changes and
+cannot answer this narrower causal question. Further synthetic tests cannot.
+
+Authorize only one same32payload/controlcache and, conditional on reproduction,
+one64payload/fixed32supportcache plus strict readback/candidate contraction.
+Forecast two~40scaches, two<15spayloads and shortreadbacks:~2min measurednative
+work expectation, with bounded uncertainty; ceilings30s/payload,90s/cache and
+20s/readback (<5min combined worstcase). Stop on stalecontext/mapping/unchanged
+field failure, numericalmismatch, pressure/memory/disk caps or deadline. No
+automaticrerun, temperature/kernel study or further expansion admitted. No claim
+that two spacings establish1%convergence: a result may instead reject this path.
+
+First admission: nested-velocity-prepare32-001,2509pins,30s/quiet120/3GiB,
+all851968finite velocities at original32nodes,source32/order4/q=(1e-12,0,0),
+6.5MiBpayload. Staging3.664222s separateworkflow. Then pin payload into a fresh
+samegrid nativecache run. Nativecache must reproduce DOS/curvature/xi0/dx0/
+assignment indices and weights exactly; velocity moments and assigned dxq may
+differ by at most512eps times the global maxabs of each compared field. This
+absolute field-scale bound admits arithmeticorder roundoff, not a changed
+support/response. Require original native consistency and second-moment/direct
+reference conservation controls too. Only a passed samegridcontrol permits64.

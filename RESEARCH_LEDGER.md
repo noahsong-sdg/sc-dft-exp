@@ -6040,3 +6040,14 @@ diffcheckPASS; no source edits aftergate. Reused-librarylink only, notcoldstart
 or materialresponse. Charge25128.334623501487s/25200,remaining71.66537649851307s.
 No next run/expansion admitted. Next same32payload+cache runtimecontrol, then
 finer64velocity at original32nodes under unchangedgap/DOS/curvature.
+
+Resource decision: admittedcap25200->26100s(7h15m), current25128.334623501487s.
+Conditional expansion authorized by TWO_WEEK_GOAL_PROMPT; no full16hadmission.
+Value:9%velocitystencil sensitivity vsppm gapbasis, nowqualifiednative/lazy
+mapping/arithmetic+1.453srelink enables isolatedvelocitytest withfixedsupport.
+Priorcache39.619s/189MiB. Admitone32payload/controlcache; onlyonPASSone64
+payload/cache andreadbacks. Forecast~2minnative, hard30/payload90/cache20/readback
+seconds (<5mincombined),3GiB/quiet120, noautorerun or otherstudy/expansion.
+2509pins staged3.664222s for same32payload; sourcechecks/publicationpending.
+
+Velocitypreparation finalgate401testsPASS105.884s;387PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate typecheck. No source changes aftergate. Publish source/conditionalresource decision and same32payload protocol before launch.
