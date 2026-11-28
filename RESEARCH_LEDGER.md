@@ -5634,3 +5634,18 @@ Finalsourcegate363testsPASS63.765s including compiled native fixtures;352Python
 sourcescompilePASS; moment_refinement exit0; diffcheckPASS. No configured
 separate typecheck. Reviewed changed kernel sample indices and matching scalar
 reader against dense native fixtures; existing arithmetic/state checks retained.
+
+### 2026-11-28 — fresh third-action build passes; admit selected pilot
+
+## Build001 terminal and selected pilot admission
+
+BuildPASS3.7897315826267004s/133103616B (~126.94MiB),614closurepins/37outputs.
+Exact19freshcompiles/plan-console identity/902cachecontrolsPASS. Source7554bbb
+CI46159858861PASS. Charge23811.420802002624s/25200 leaves1388.579197997376s.
+
+Admit iterated-action-material001 selected64leftrows only2240pins/90s/quiet120/
+3GiB. Parentstage3.3168304581195116s separateworkflow. Previous equivalent
+pilot34.39s/~1021MiB supports this bounded kernel test; no lowerpeak claim for
+new pilot. Worst90 leaves1298.579197997376s. Require unchanged physicalstate,
+native derivative, exact coverage, independent action/bilinear/savedkernel checks.
+No fullpass/inverse/fullnorm/adoption/retry/expansion admitted by this pilot.

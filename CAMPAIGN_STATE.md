@@ -10,15 +10,14 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job or quiet watcher. Iterated-native-context001 terminalPASS
-5.823133166413754s/29.98MiB,2184closurepins; all134807 P63records checked bitwise,
-Q/U/state lineage PASS. Source0e3dd56 CI46159458787PASS. Charge23807.631070419997s/
-25200 leaves1392.368929580003s. Prepared three inputs independent/orthogonal.
-Next admitted owner iterated-action-build001 only571pins/60s/quiet120/3GiB.
-New action variants retain baseline63/trial3 and fixed fresh validation rows.
-363testsPASS63.765s/352Python/nativefixtures/moment/diffcheckPASS.
-No kernel pilot/fullpass/fullnorm/inverseadoption admitted yet.
-[Context](research/ITERATED_NATIVE_CONTEXT.md). Scientific objective remains open.
+No live material job or quiet watcher. Iterated-action-build001 terminalPASS
+3.7897315826267004s/126.94MiB,614closurepins/19compiles/902cachechecksPASS.
+Source7554bbb CI46159858861PASS. Charge23811.420802002624s/25200 leaves
+1388.579197997376s. Context63 and independent three inputs qualified as inputs.
+Next admitted iterated-action-material001 selected64rowpilot only2240pins/90s/
+quiet120/3GiB.363testsPASS63.765s/352Python/nativefixtures/moment/diffcheckPASS.
+No fullpass/inverse/fullnorm/adoption admitted. Scientific objective still open.
+[Protocol](research/ITERATED_ACTION_PASS.md).
 
 ## Active owner and next action
 
