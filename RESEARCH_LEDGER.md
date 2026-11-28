@@ -5943,3 +5943,22 @@ fullsuite pending. Charge unchanged25112.686398876216s/25200.
 Finalsourcegate383testsPASS83.270s includingnativebuilds;368Python compile
 PASS,moment_refinement exit0. No configured separate typecheck. Publish source
 and prospective map001 before launch; no code edits after this gate.
+
+## map001 failure: released XML and dense bands are distinct data tables
+
+FAIL2.6861802502535284s/41959424B individual;1896pins unchanged. No case
+map created. Released XML1024bandpoints, native dense897; generated pairs
+897/897 and6273/6273. Original XMLtable-as-dense assumption false; no tolerance
+relaxation/truncation/interpolation. Source10c1f33 CI46199780930PASS.
+Charge25115.37257912647s/25200 leaves84.62742087353035s.
+Versioned native_dense context/owner explicitly reads native Rydberg data; XML
+geometry separate, generatedXML verified independently. Regression differentiates
+counts/energies/units;4focusedtestsPASS.005s,372Python/momentPASS; fullgatepending.
+Newvalue decision admits only corrected native00145s/quiet120/3GiB aftergate,
+not rerun of failed001; allnative indices and897shared bandcontrols required.
+No kernel/derivative/gaptransfer/response or budgetexpansion admitted.
+
+Corrected native001 finalsourcegate387testsPASS79.110s/372Python/moment
+PASS/nativefixtures.1906pins staged,2.696966958232224s separate workflow.
+Publish original failure and new explicit native-dense protocol before launch;
+45s/quiet120/3GiB unchanged. No code edits after finalgate.

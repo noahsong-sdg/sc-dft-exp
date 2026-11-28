@@ -1,0 +1,38 @@
+{
+  "terminal_guard_pass": false,
+  "inputs_unchanged": true,
+  "manifest_sha256": "6de734f8ad6476eb028dc3d217b3154cac743c2aafefba594b4bca8bd3c304bb",
+  "verified_input_count": 1896,
+  "receipt": {
+    "status": "FAIL",
+    "error": "RuntimeError: Native command exit 1",
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/nested_mesh_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-mesh-001",
+    "wall_s": 2.6861802502535284,
+    "exit": 1,
+    "max_individual_descendant_rss_bytes": 41959424,
+    "sampled_peak_group_rss_bytes": 24166400,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 45.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "console": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-mesh-001/results/analysis/console.log",
+    "bytes": 511,
+    "sha256": "bc9078cdf9cccc5f995aa5135ff3f4256b6058fb93b1f2ec22c11f32cc61fbfa"
+  },
+  "failure": "XML/native point counts differ",
+  "failed_case": "released32",
+  "xml_points": 1024,
+  "native_dense_points": 897,
+  "source_kind": "two distinct band point sets; not a failed serializer",
+  "maps_accepted": false,
+  "derivatives_evaluated": false,
+  "physical_response_verified": false,
+  "charged_native_total_s": 25115.37257912647,
+  "admitted_native_remaining_s": 84.62742087353035
+}

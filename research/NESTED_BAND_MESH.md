@@ -73,3 +73,54 @@ response. After material mapping qualification, reproduce the native same-grid
 velocity/curvature expressions and momentum convention before a nested-mesh
 stencil comparison. Finer derivatives alone cannot qualify original DOS,
 quadrature, stationary gap error, response functional,2K/4K or1%total uncertainty.
+
+## map001 terminal failure and traced data boundary
+
+Original map001 FAIL2.6861802502535284s/41959424B individual peak. All1896pins
+unchanged. The owner stopped at `XML/native point counts differ` for released32,
+before any case directory, accepted map, derivative or response was produced.
+The source10c1f33 CI46199780930PASS does not make this material protocol pass.
+Preserve nested_mesh001_failure.json and all original bytes.
+
+The released XML is a band calculation with1024points; its accompanying native
+32-grid a2Fsave has897irreducible points. They are distinct point sets. This is
+not failed native serialization and neither dataset is discarded. The generated
+32pair has897/897points; generated64has6273/6273. Existing band and serializer
+receipts/whole-shared-point controls establish that latter relationship.
+
+Technical root cause: context() treated XML band rows as the dense data for all
+three cases. That assumption is false for the released input bundle. In simple
+terms, it read energies from the wrong table. Do not truncate, interpolate,
+relax count checks or pretend the1024rows serialized to897rows.
+
+## Explicit native-dense source variant and prospective native001
+
+native_dense_band_mesh.context explicitly reads energies and coordinates from
+native a2Fsave in Rydberg; the XML validates the lattice/nonmagnetic26-band
+symmetry metadata. Its old XML band rows remain a separate reference. The new
+nested_mesh_native_run owner checks the generated32/64XML against serialization
+at every point, while recording that the released XML is geometry metadata only.
+This is an explicit source role by named case, not a fallback on failed matching.
+Original mapper/owner remain frozen. The regression supplies different XML and
+dense row counts and energies to prove the correct data source and units.
+
+For the released case, require all897native dense coordinates to match the
+regenerated32control and all897regenerated32points to match64, each within the
+already registered1e-6Ry absolute energy criterion without a fitted offset.
+These are shared-input consistency checks, not accuracy at new64points. All
+three full index maps still must match the independent native bridge exactly.
+Native full SCTK initialization, derivatives and physical response are not run.
+
+New scientific-value/resource decision: qualify the corrected, explicit input
+path because same-gap stencil sensitivity9.15–9.28% remains unresolved and the
+new mapping avoids unqualified gap transfer. Prior failure identified an input
+selection error at2.686s/40.016MiB, not excessive kernel cost. Admit only a new
+fresh-root native00145s/quiet120/3GiB control after final source verification;
+no automatic rerun of failed map001, no kernel study or budget expansion.
+Charge25115.37257912647s/25200 leaves84.62742087353035s; worst45 leaves39.6274s.
+Inputs remain prospectively pinned; actual count and terminal costs follow.
+
+Corrected native001 staging:1906pins,2.696966958232224s separate workflow.
+Finalsourcegate387testsPASS79.110s, including native bridge/fixtures;372Python
+compilePASS,moment_refinement exit0,diffcheckPASS. No source changed aftergate.
+Publish explicit-source protocol and originalfailure before launching native001.

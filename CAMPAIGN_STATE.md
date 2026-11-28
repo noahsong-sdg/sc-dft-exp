@@ -16,15 +16,18 @@ Same51gap/support, DOS/energies/weights/curvature/indices invariant: velocity
 stencil changes response+9.2763/+9.1472%; paired-grid spread2.8551%.
 No1%continuum/physical acceptance. Fourthorder not assumedcorrect.
 48/64band-grid cache layouts fail direct gap reuse;32second/fourth pass.
-Charge25112.686398876216s/25200 leaves87.31360112378388s. No new material
+Charge25115.37257912647s/25200 leaves84.62742087353035s. No new material
 run, solver pilot or budget expansion. Sourcef236073 CI46198561738PASS;
 final local376testsPASS88.773s/364Python/nativefixtures/momentPASS. Earlier
 Mac fixture signature failures documented; no source/signing intervention.
 Versioned reader changes only explicit receipt/log label; original frozen.
-Nested mesh-map producer/native bridge qualified7focused tests/368Python/
-moment; full383testsPASS83.270s. Only map00145s/1896pins/quiet120/3GiB admitted
-after final gate: all32/64native indices and XML/a2Fsource rows must match.
-No derivative/gap-transfer result presumed; keep gap/quadrature fixed.
+map001 terminalFAIL2.686s/40.016MiB: released XML1024points differs from
+dense897. No maps accepted. Originalsource10c1f33 CI46199780930PASS.
+New explicitnative-dense source/owner keeps XMLmetadata and energy tables
+separate; generated32/64XML still independently checked, all897sharedpoints
+required. Corrected native00145s/quiet120/3GiB admitted after final sourcegate;
+final387testsPASS79.110s,372Python/momentPASS;1906pins for native001.
+No derivative/gaptransfer yet. Preserve original failure and pinned sources.
 Broader spectrum six-direction gate failed;66inverse rejected/originalFAIL.
 All88saved rows viewedtraining;12fresh kernel-validation outcomes untouched.
 Conditioning/functional/2K/4K/griderror and public coldstart gates remain open.
