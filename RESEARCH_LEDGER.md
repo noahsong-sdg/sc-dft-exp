@@ -5912,3 +5912,17 @@ Final source gate: full Mac376testsPASS88.773s (secondfullrun, unchangedsource);
 prior signature failures preserved, no signing intervention. Sourcef236073
 CI46198561738PASS.364Python compilePASS,moment exit0, numericalbody comparison
 PASS. Admit staged fourth001 saved-cache analysis only; no new material compute.
+
+## Rank51 fourth-stencil replay001 terminalPASS
+
+Guard1.985196916386485s/181895168B individual peak;1867pins unchanged, exact
+owner/manifest/receipt/guard and completedwatcher checked. Fixedgap/support/
+DOS/weights/energies/curvature/indices: stencil response+9.2763258/+9.1472471%,
+pairedquadrature spread2.85510456%. Averagingbound1.60/1.78ppm remains small.
+No1%accuracy/physicalresponse accepted; fourthorder not assumedtruth.
+Charge25112.686398876216s/25200 leaves87.31360112378388s. No new material
+run or budgetexpansion. Sourcef236073 CI46198561738PASS;final Mac376tests
+PASS88.773s/364Python/moment/nativefixtures; no subsequent code edits.
+Next trace nested derivatives from existing finerband data on original32nodes
+without changing quadrature or gap assignment. Qualify same-grid derivative/
+coordinate reproduction first; no p=4 extrapolation from nonmonotonic controls.

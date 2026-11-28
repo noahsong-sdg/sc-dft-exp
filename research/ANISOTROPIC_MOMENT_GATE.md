@@ -138,3 +138,14 @@ while the grid disagreement remains2.736936%. Averaging-bound fractions are
 GuardPASS.882s/174.375MiB individual peak;1807pins checked before/after.
 No gap-error radius, physical response or1% total uncertainty accepted. Existing
 rank31–38figure is historical and does not include this later diagnostic.
+
+## Rank51 same-support velocity stencil control
+
+RANK51_STENCIL_REPLAY.md records an existing-cache comparison with identical
+rank51gap, energies/DOS/weights/curvature/indices. Fourth-order velocity changes
+combined response+9.2763/+9.1472%; paired-grid disagreement2.8551%. Runtime
+1.985s/173.469MiB;1867pins/nativecontrols/orbitreadbackPASS. This rules out
+accepting1%accuracy from the current discretization; fourthorder is not itself
+certified. Finer48/64cache assignment fails strict reuse, so no gap was remapped.
+Next isolate finer derivative information on original support before any new
+material run. Conditioning and physical-response flags remain false.

@@ -1,0 +1,327 @@
+{
+  "grids": [
+    {
+      "raw_second": 0.00011158591765274217,
+      "averaged_second": 0.00011158591799135617,
+      "averaged_mean_squared": -1.192875058353796e-09,
+      "coefficient_range_bound": 1.785009338558332e-10,
+      "raw_absolute_term_sum": 0.00011161408346302353,
+      "observed_replay_allowance": 2.857777927145161e-20,
+      "roundoff_scale": 0.00022333817663651055,
+      "floating_roundoff_allowance": 3.173826380539574e-18,
+      "averaging_absolute_bound": 1.7850093705823736e-10,
+      "retained_resolved_states": 54579,
+      "averaging_difference": 3.386139974101074e-13,
+      "averaging_bound_over_raw_response": 1.5996726183113554e-06,
+      "raw_cancellation_ratio": 1.0002524136636042,
+      "unchanged_single_state_branch_response": 3.162719859039354e-11,
+      "combined_raw_second": 0.00011158594927994077,
+      "combined_averaged_second": 0.00011158594961855477,
+      "combined_averaged_mean_squared": -1.1612478597634024e-09,
+      "averaging_bound_over_combined_response": 1.5996721649105112e-06
+    },
+    {
+      "raw_second": 0.0001084448213023424,
+      "averaged_second": 0.00010844482326903157,
+      "averaged_mean_squared": -1.2327195827019942e-09,
+      "coefficient_range_bound": 1.926330019495188e-10,
+      "raw_absolute_term_sum": 0.00010845686381818763,
+      "observed_replay_allowance": 2.8178890638040976e-20,
+      "roundoff_scale": 0.00021704287975063858,
+      "floating_roundoff_allowance": 3.0843648311053837e-18,
+      "averaging_absolute_bound": 1.9263300506206252e-10,
+      "retained_resolved_states": 55652,
+      "averaging_difference": 1.966689167748857e-12,
+      "averaging_bound_over_raw_response": 1.7763227671794934e-06,
+      "raw_cancellation_ratio": 1.000111047403653,
+      "unchanged_single_state_branch_response": 7.265784886799685e-11,
+      "combined_raw_second": 0.00010844489396019127,
+      "combined_averaged_second": 0.00010844489592688043,
+      "combined_averaged_mean_squared": -1.1600617338339973e-09,
+      "averaging_bound_over_combined_response": 1.776321577047008e-06
+    }
+  ],
+  "averaging_replay_max_absolute_errors": {
+    "dos": 2.220446049250313e-16,
+    "first": 2.2553602613746725e-30,
+    "second": 5.0222536961401444e-42,
+    "curvature": 3.4438311059246704e-41
+  },
+  "averaging_replay_reference_scales": {
+    "dos": 0.3220548358875283,
+    "first": 7.750165692719119e-15,
+    "second": 6.2803694861920036e-27,
+    "curvature": 1.5277207744844465e-25
+  },
+  "averaging_replay_relative_tolerance": 1e-12,
+  "scope": "Versioned anisotropic cache replay with an explicit native receipt label.\n\nThe original reader remains immutable. Its numerical execution path and strict\nmapping/controls are retained; shared pure functions come from that version.\n",
+  "dimensions": [
+    100,
+    6,
+    7,
+    512,
+    2
+  ],
+  "qnorm": 1.4213149536207327e-12,
+  "volume": 122.17535992426924,
+  "beta": 19613.355577892344,
+  "omitted_native_states": [
+    12288,
+    12288
+  ],
+  "cached_constant_control_max_absolute_error": 2.914335439641036e-16,
+  "constant_gap_native_controls": {
+    "sha256": "2a59791a0e561c945ee034bdfa5fd85beade38f61eb3ee455c8145c66ae2ced1",
+    "dimensions": [
+      100,
+      6,
+      7,
+      32768,
+      512
+    ],
+    "qnorm": 1.4213149536207327e-12,
+    "volume": 122.17535992426924,
+    "native_control_max_absolute_errors": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "negative_fine_weights": 1164403,
+    "negative_fine_weight_absolute_sum": 42.86565944990891,
+    "fine_weight_absolute_sum": 801.6763201504745,
+    "cases": [
+      {
+        "temperature_kelvin": 2,
+        "imposed_gap_mev": 1.5,
+        "mean_squared_active": [
+          -1.5838590630946606e-07,
+          -1.5841649183047032e-07
+        ],
+        "second_moment_active": [
+          0.008876233885690987,
+          0.008876224314685004
+        ],
+        "second_moment_all": [
+          0.008876134490485911,
+          0.008876134490485823
+        ],
+        "fine_grid_reference": 0.00887613449048529,
+        "direct_reference_max_absolute_error": 6.210310043996969e-16
+      },
+      {
+        "temperature_kelvin": 4,
+        "imposed_gap_mev": 1.5,
+        "mean_squared_active": [
+          -1.5542205069404963e-07,
+          -1.554519411951863e-07
+        ],
+        "second_moment_active": [
+          0.008252661156396182,
+          0.008252652254583872
+        ],
+        "second_moment_all": [
+          0.008252568740912984,
+          0.008252568740912822
+        ],
+        "fine_grid_reference": 0.008252568740912828,
+        "direct_reference_max_absolute_error": 1.5612511283791264e-16
+      },
+      {
+        "temperature_kelvin": 8,
+        "imposed_gap_mev": 1.5,
+        "mean_squared_active": [
+          -1.4743638949451923e-07,
+          -1.4746437458795173e-07
+        ],
+        "second_moment_active": [
+          0.005153724185516206,
+          0.005153718613590179
+        ],
+        "second_moment_all": [
+          0.0051536664610701095,
+          0.0051536664610702465
+        ],
+        "fine_grid_reference": 0.005153666461070597,
+        "direct_reference_max_absolute_error": 4.874572967494828e-16
+      }
+    ],
+    "scope": "Matched-energy constant-gap closure diagnostic; not a converged material response"
+  },
+  "assignment": {
+    "dimensions": [
+      66867,
+      67940,
+      67940,
+      100,
+      512,
+      1,
+      26
+    ],
+    "native_counts": [
+      66867,
+      67940,
+      67940,
+      100,
+      512,
+      26,
+      32768
+    ],
+    "shape_matches": true,
+    "mapping_compatible": true,
+    "differences": {
+      "xi0": {
+        "max_absolute_difference": 0.0,
+        "entries_beyond_64eps_relative": 0
+      },
+      "dx0": {
+        "max_absolute_difference": 0.0,
+        "entries_beyond_64eps_relative": 0
+      },
+      "xi": {
+        "max_absolute_difference": 0.0,
+        "entries_beyond_64eps_relative": 0
+      },
+      "dk": {
+        "max_absolute_difference": 0.0,
+        "entries_beyond_64eps_relative": 0
+      },
+      "kindx": {
+        "mismatches": 0
+      },
+      "bindx": {
+        "mismatches": 0
+      }
+    },
+    "qnorm": 1.4213149536207327e-12,
+    "volume": 122.17535992426924,
+    "tolerance": "64eps elementwise relative; zeros exact; indices exact",
+    "gap_transfer_verified": false,
+    "physical_response_verified": false,
+    "sha256": {
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/response-assignment.txt": "11059fa33166bf168df8fb5914c334fa5b62876a5804c4db263a2dce39ca9328",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/response-assignment.bin": "2acaaa2dc56a8bb936224d8e4996c7fbe21ad32ee857933e374d38fa444db2b6",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+    },
+    "scope": "Compare exported response assignment with a gap's initialized native layout."
+  },
+  "reduced_readback": {
+    "dimensions": [
+      66867,
+      67940,
+      67940,
+      100,
+      51
+    ],
+    "beta": 19613.355577892344,
+    "initial_amplitude_mev": 0.15,
+    "iterations": 4,
+    "coefficient_residual": 6.288372600415926e-17,
+    "orthogonality_error": 3.597122599785507e-14,
+    "mode_projection_error": 1.0582190505814548e-11,
+    "fermi_averages_mev": [
+      0.15338589025376448,
+      0.15248045857965492
+    ],
+    "min_positive_weight_fermi_gap_mev": 0.11729744593672312,
+    "max_absolute_gap_ry": 2.3642826163377732e-05,
+    "rytoev": 13.605693122994017,
+    "full_native_residual_verified": false,
+    "sha256": {
+      "reduced-result.txt": "029dc89a42f046b7b0f34336939be2e07c18146973ea07c73f11e49acd087181",
+      "reduced-gap.bin": "303b379af5a563e82e1a9c54bec0b36fada9ff94cd4622d7e1a83d6df296f3d7",
+      "native-init.meta": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+      "native-init.bin": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+    },
+    "scope": "Read a reduced candidate; a separate full native residual is mandatory."
+  },
+  "sha256": {
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/cell-moments-raw.txt": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/cell-moments-raw.bin": "93948d0b6b0eac4d67dad5fb0544004db359685a883d9f0169abf2c8965e0985",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/cell-moments-averaged.txt": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/cell-moments-averaged.bin": "fcf753b74827f2140c26d5425f9eb9f74ebf92694bbc4c8d24201832be75911b",
+    "/Users/noahs/Developer/sc-dft-exp/research/public_fourth_response32_manifest.json": "a87fc033a58aa0a345a60b363e92f15e8a267faf811542b3e92ab0c15ca26486",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/results/response/receipt.json": "68c3580ec1712dc86abe3185b6d35546c7ab16c66c9c7a235962a22689a0dd62",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/results/response/console.log": "e53cbb5d3d274c3b7383ddb18e1a0ae58d16df45a84af4a79fa626bd5342a9b8",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/response-symmetry.txt": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/velocity-moments.txt": "2a59791a0e561c945ee034bdfa5fd85beade38f61eb3ee455c8145c66ae2ced1",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-reduced-gap-004/reduced-gap.bin": "303b379af5a563e82e1a9c54bec0b36fada9ff94cd4622d7e1a83d6df296f3d7"
+  },
+  "bound_scope": "Change of moments on native resolved support; native single-state contribution held identical in combined totals; discarded DOS support not reconstructed",
+  "terminal_receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/velocity-moment-probe.x",
+      "-in",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/native.in"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001",
+    "wall_s": 39.61923912493512,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 197935104,
+    "sampled_peak_group_rss_bytes": 194625536,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 120.0,
+    "guard_source_sha256": "2740874650a93797646622838dc00ccb1226538a45feb32dc5c301c2d9f0127b"
+  },
+  "bound_is_formal_interval_certificate": false,
+  "roundoff_scope": "Triangle bound on computed coefficients with measured cache replay error and 64eps contraction allowance; not interval-certified transcendental functions",
+  "gap_modified": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "fb0a50280773c9a239f30e608f539ad4769d2419ebec07423f535d389cd70494",
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/anisotropic_moment_analysis_v2.py",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-reduced-gap-004",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001",
+      "/Users/noahs/Developer/sc-dft-exp/research/public_fourth_response32_manifest.json"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/rank51-fourth-replay-001",
+    "wall_s": 1.985196916386485,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 181895168,
+    "sampled_peak_group_rss_bytes": 6258688,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 60.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "raw_json": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/rank51-fourth-replay-001/results/analysis/console.log",
+    "bytes": 11241,
+    "sha256": "bb51d1c4ca8e025fc4f261cc018ed7fed484fde88ff501b0e00f12885a2f8a54"
+  },
+  "comparison": {
+    "second_order_combined_raw_second": [
+      0.00010211356253466746,
+      9.935650863582611e-05
+    ],
+    "fourth_order_combined_raw_second": [
+      0.00011158594927994077,
+      0.00010844489396019127
+    ],
+    "relative_stencil_changes": [
+      0.09276325798600395,
+      0.09147247069315849
+    ],
+    "fourth_signed_grid_difference_over_mean": 0.02855104560337927,
+    "second_signed_grid_difference_over_mean": 0.0273693644204672,
+    "averaging_bound_fractions": [
+      1.5996721649105112e-06,
+      1.776321577047008e-06
+    ],
+    "not_a_continuum_error_bound": true
+  },
+  "verified_input_count": 1867,
+  "charged_native_total_s": 25112.686398876216,
+  "admitted_native_remaining_s": 87.31360112378388
+}

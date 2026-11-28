@@ -74,3 +74,49 @@ in the record. Public sourcef236073 CI46198561738PASS (complete Linux suite
 and moment replay).364Python compilePASS; source body comparison and focused
 10Mac testsPASS. All required gates for this reader now pass; admit the staged
 saved-cache analysis only.
+
+## Terminal fourth001 result
+
+GuardPASS1.985196916386485s,181895168B individual peak (173.46875MiB),
+1867inputpins unchanged before/after. Group2second sampling missed the short
+child peak;6258688B sampledgroup is not a simultaneous group maximum. Exact
+manifest/command/cwd/guard/receipt/completedwatcher and unchanged51gap checked.
+Native constant controls, strict geometry, full orbit/cache replay and original
+single-state branch all pass. No kernel or native build executed.
+
+| Fixed-gap code-unit response | Grid1 | Grid2 |
+| --- | ---: | ---: |
+| Second-order velocity | .00010211356253466746 | .00009935650863582611 |
+| Fourth-order velocity | .00011158594927994077 | .00010844489396019127 |
+| Relative stencil change | +9.2763258% | +9.1472471% |
+| Fourth-order averaging bound, ppm | 1.5996722 | 1.7763216 |
+
+Signed grid disagreement divided by mean becomes2.85510456%, from2.73693644%.
+These two grids are the native paired quadratures, distinct from the32/48/64
+band grids. The stencil sensitivity is much larger than either averaging bound
+or the observed rank38to51 gap-basis change. It is not an error bound, proof
+that fourthorder is correct, or a measured physical discrepancy. Accept neither
+a1% continuum error bar nor a physical length from this calculation.
+
+Charge25112.686398876216s/25200 leaves87.31360112378388s. No new material
+run or budget expansion. Full-source f236073CI46198561738PASS; final local
+376testsPASS88.773s/364Python compilePASS/moment exit0; no code changed after
+that gate. Historical code-signature failures remain explicitly documented.
+
+## Next control to qualify
+
+Trace a nested derivative calculation at the original32band-grid coordinates
+using existing finer-band data, while retaining original energies/DOS/weights/
+assignment for quadrature. Its purpose would be to refine velocity alone on
+unchanged gap support, avoiding the unqualified48/64gap remapping. It must first
+reconstruct the native same-grid derivatives and full coordinate/band mapping,
+including reciprocal periodicity and native half-momentum factors. Preserve
+curvature or refine it as a separately registered variable; no silent mixing.
+A finer mesh's stored energies are not guaranteed bitwise identical at shared
+points, so input regeneration must remain a separate control.
+
+This is an execution-path investigation, not an admitted run or claimed working
+implementation. Even a successful velocity-only control would leave energy/DOS/
+response-grid convergence, gap conditioning, other temperatures and physical
+functional/normalization requirements open. Existing imposed-gap32/48/64 values
+contract but reverse direction; they do not justify a p=4 extrapolation here.

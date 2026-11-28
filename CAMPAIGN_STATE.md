@@ -10,23 +10,23 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job, watcher or owncaffeinate. Latest rank51response replay
-terminalPASS.8820430827327073s/174.375MiB individual peak,1807inputpins
-unchanged before/after; full16segment residual ancestry independently recertified.
-Same-support response change from rank38 only+4.15/+3.46ppm; two-grid spread
-still2.736936%, averaging bound1.60/1.77ppm. No physical/error acceptance.
-Sourcefd24f6c CI46197737586PASS; unchanged375test/362Python/native/moment gate.
-Charge25110.70120195983s/25200 leaves89.29879804017037s.
-Broader spectrum fixed6gate failed (.8141<.999); no augmentation/material run/
-budget expansion admitted. Candidate66 rejected; original inverse remainsFAIL.
-Matrix-free route audit: new solve residual alone cannot supply missing full
-inverse/error bound; serial kernel passes remain expensive. Same-support fourth-order32cache now input-qualified;48/64cache layout fails.
-Only60s fourth-stencil analysis admitted,1867pins/quiet120/3GiB, final376Mac testsPASS88.773s/364Python/momentPASS; sourcef236073
-CI46198561738PASS for versioned explicit receipt-label reader. No kernel/native build.
-Preserve conditioning/functional/2K/4K and1%uncertainty gates.
-All88saved rows viewed training;12fresh validation outcomes untouched.
-[Response result](research/RANK51_RESPONSE_REPLAY.md);
-[solver cost/acceptance audit](research/MATRIX_FREE_ROUTE_AUDIT.md).
+No live material job, watcher or owncaffeinate. Rank51fourth-stencil replay001
+terminalPASS1.985196916386485s/173.46875MiB individual peak,1867pins unchanged.
+Same51gap/support, DOS/energies/weights/curvature/indices invariant: velocity
+stencil changes response+9.2763/+9.1472%; paired-grid spread2.8551%.
+No1%continuum/physical acceptance. Fourthorder not assumedcorrect.
+48/64band-grid cache layouts fail direct gap reuse;32second/fourth pass.
+Charge25112.686398876216s/25200 leaves87.31360112378388s. No new material
+run, solver pilot or budget expansion. Sourcef236073 CI46198561738PASS;
+final local376testsPASS88.773s/364Python/nativefixtures/momentPASS. Earlier
+Mac fixture signature failures documented; no source/signing intervention.
+Versioned reader changes only explicit receipt/log label; original frozen.
+Next trace nested finer-band derivatives at original32nodes, preservinggap/
+quadrature and qualifying coordinate/derivative replay before any run.
+Broader spectrum six-direction gate failed;66inverse rejected/originalFAIL.
+All88saved rows viewedtraining;12fresh kernel-validation outcomes untouched.
+Conditioning/functional/2K/4K/griderror and public coldstart gates remain open.
+[Stencil result and next control](research/RANK51_STENCIL_REPLAY.md).
 
 ## Active owner and next action
 
