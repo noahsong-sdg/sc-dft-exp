@@ -39,7 +39,11 @@ error persists. An [updated training-residual diagnosis](research/UPDATED_TRAINI
 identified three different candidate directions. Their [saved native context](research/UPDATED_NATIVE_CONTEXT.md)
 was assembled in5.34s using29.69MiB, preserving every projection record bitwise.
 The [next action test](research/ITERATIVE_ACTION_PASS.md) computes only the three
-missing actions; it does not adopt an inverse or qualify a response.
+missing actions. They are now complete and independently checked. The
+[63-column inverse](research/ITERATIVE_INVERSE_PROTOCOL.md) improves tested row
+defects to2.17–5.99 but still fails the below-one gate; it is rejected and no full
+norm sweep is launched. The next [saved-row diagnosis](research/ITERATED_TRAINING_SPECTRUM.md)
+uses original training data only. No inverse or physical response is qualified.
 This is a numerical-route result, not rejection of the niobium solution. The [budget decision and
 resource limits](research/COMPLETE_P_ADMISSION.md) are public.
 Converged gaps at2K/4K, complete conditioning/error transport, response normalization,

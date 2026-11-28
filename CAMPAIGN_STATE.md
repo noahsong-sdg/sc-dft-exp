@@ -229,15 +229,19 @@ Fresh-validation three-input source build001 terminalPASS3.7617899579927325s/
 Selected materialpilot001 terminalPASS34.390211374964565s/1070481408B
 (~1020.89MiB),2097closure pins/18action/9bilinear controls PASS.
 Complete001 terminalPASS503.8569662082009s/1068711936B (~1019.20MiB),2118closure
-pins,all66867rows/27action/9bilinear checks PASS. Next63-column diagnostic001
-staged2122pins,240s/quiet120/3GiB, fixed fresh validation rows. No fullnorm/
-adoption/expansion admitted; see [inverse protocol](research/ITERATIVE_INVERSE_PROTOCOL.md). See [new action variant](research/ITERATIVE_ACTION_PASS.md).
+pins,all66867rows/27action/9bilinear checks PASS. 63-column diagnostic001 terminalPASS37.84685945836827s/376487936B
+(~359.05MiB),2138closure pins/independent arithmetic PASS, but all tested rows
+2.17–5.99>1: REJECTED; no fullnorm/adoption. Selected3directions removed<=3.99e-15.
+Next original64training-row E63analysis001 staged2145pins,90s/quiet120/3GiB;
+training-only next decision/fresh validation fixed before result. No further
+material iteration/expansion admitted; see [next protocol](research/ITERATED_TRAINING_SPECTRUM.md). See [new action variant](research/ITERATIVE_ACTION_PASS.md).
 See [native context](research/UPDATED_NATIVE_CONTEXT.md).
 Fresh next validation rows registered in protocol before possible new actions.
 See [updated training protocol](research/UPDATED_TRAINING_SPECTRUM.md).
-See [inverse protocol](research/RESOLVED_INVERSE_PROTOCOL.md). Latest validation
-rows left66/16717/50150,right2/16985/50955 were fixed prospectively but are now
-viewed; all old/new heldouts remain validation history, not fresh tests.
+See [inverse protocol](research/RESOLVED_INVERSE_PROTOCOL.md). All preceding validation
+sets, including left67/22289/55723 and right3/22646/56616, are now viewed history.
+Possible next rows left68/26747/60181,right4/27176/61146 were fixed prospectively
+in the iterated-training protocol; no next material pass admitted.
 New second-pass native driver and independent coefficient/row readback now pass
 compiled full/partial denseI-BJ controls, both same-side blocks, final short tiles,
 stale predecessor and finite corruption regressions. New owning selected gate
@@ -301,8 +305,8 @@ FullZSHA4fb37410679421519e6dbae552f800ba197ca4db8c9303ffabf4781cec486426.
 Fresh native geometry and full Z source/oracle checks are in the ledger; six
 uncached Z samples are controls, not exhaustive equality. Do not import old Z/AQ.
 
-Actual guarded campaign wall23743.825746253915s; revised local ceiling25200s
-leaves1456.174253746085s. Fixed63-column diagnostic001 admitted240s; charge
+Actual guarded campaign wall23781.672605712283s; revised local ceiling25200s
+leaves1418.3273942877167s. Original64-row E63analysis001 admitted90s; charge
 terminal actuals before any next admission. No automatic retry/fullnorm pass or further budget
 increase admitted. [Decision and termination plan](research/COMPLETE_P_ADMISSION.md).
 Historical11357.646588s remain separate. Charge terminal actuals, including
@@ -329,8 +333,8 @@ Conditional gap-to-response derivative and outward ratio helpers exist, but no
 material gap radius/stiffness intervals are certified. Analytic parabolic/current
 controls do not qualify the Nb functional or fit a physical normalization.
 
-Latest code checks:352tests PASS62.006s including native fixture builds;
-340maintained Python sources compilePASS; moment_refinement exit0; diffcheckPASS.
+Latest code checks:354tests PASS62.722s including native fixture builds;
+342maintained Python sources compilePASS; moment_refinement exit0; diffcheckPASS.
 Spectrum source/admission5444ebf CI46146669175PASS.
 Enrichment source/admission31bad38 CI46147295398PASS.
 Joint action source/admissionc888baf CI46148038612PASS.

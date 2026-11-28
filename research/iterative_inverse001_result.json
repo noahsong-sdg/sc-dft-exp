@@ -1,0 +1,197 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "38355059e9a5e45a80724b935a0aef9034b1cf5470fcd529f3d3524729b6a204",
+  "indices_one_based": [
+    1,
+    32,
+    64,
+    67,
+    22289,
+    55723,
+    66870,
+    89513,
+    123483
+  ],
+  "training_positions": [
+    0,
+    1,
+    2
+  ],
+  "heldout_positions": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "old_row_norms": [
+    24.640201288880796,
+    18.65490409121551,
+    11.193435980069713,
+    17.342208885602922,
+    17.75072936662826,
+    23.526809751978806,
+    24.57432219524309,
+    20.75267492401609,
+    16.588110811920068
+  ],
+  "enriched_row_norms": [
+    4.839446731893866,
+    3.650162628084907,
+    2.1699220716811656,
+    3.372056991223773,
+    5.985037938518071,
+    5.022081353411181,
+    5.927490429996093,
+    4.3834810409153695,
+    3.9521593198387706
+  ],
+  "sampled_contraction_gate_pass": false,
+  "small_matrix_max_error": 8.304468224196171e-14,
+  "small_matrix_max_error_over_bound": 0.00026164815258147465,
+  "inverse_two_sided_max_error": 1.2393608249657647e-13,
+  "singular_values": [
+    5.043099803780503,
+    4.170814900552769,
+    1.8367712743732805,
+    1.8114995395035003,
+    1.5399008230968951,
+    1.5103471190372384,
+    1.5075778328165272,
+    1.501245808078876,
+    1.5001196886996728,
+    1.493631705111341,
+    1.3869924720295201,
+    1.361644897898939,
+    1.291022194241207,
+    1.2449656823411128,
+    1.2377407197271535,
+    1.2282646465403004,
+    1.210233757603768,
+    1.2058219530754568,
+    1.1960976258908589,
+    1.1898419438031047,
+    1.1846549883168476,
+    1.175608769301119,
+    1.1625834673922602,
+    1.145681491101522,
+    1.142360187351979,
+    1.1342600362917337,
+    1.1115303165184172,
+    1.1099860174210185,
+    1.0719393159792,
+    1.0484349341642445,
+    1.0232615793250326,
+    1.00655985384532,
+    1.0022707821969532,
+    1.0014416077694401,
+    0.9857097192241915,
+    0.9716310743789427,
+    0.9187745812120184,
+    0.9164587408737226,
+    0.9002212307610159,
+    0.8924377402541206,
+    0.8778164311125064,
+    0.8679930875747747,
+    0.8609606080456392,
+    0.8299530149623863,
+    0.8278448475015783,
+    0.8209137490775108,
+    0.8127582997292621,
+    0.8048421832573965,
+    0.7969278362514522,
+    0.779209875713304,
+    0.7732430950989136,
+    0.7608240452938155,
+    0.7197521934840003,
+    0.6916318067434953,
+    0.6651558386263628,
+    0.5086422732727227,
+    0.5068154306370741,
+    0.5055528889309675,
+    0.5021182376368375,
+    0.49232470867872885,
+    0.48989172373497286,
+    0.17450644067970555,
+    0.00207287811650492
+  ],
+  "small_matrix_singular_ratio": 2432.897411394199,
+  "coefficient_max_error": 2.8167572441173405e-16,
+  "row_element_max_error": 6.071532165918825e-18,
+  "inverse_adopted": false,
+  "full_space_norm_measured": false,
+  "outward_certified": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "inverse.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/inverse.x",
+      "bytes": 52504,
+      "sha256": "f3d8f09738d95f42e0fda827c8d5d4b175dab16f96131395354f747dd6f39155"
+    },
+    "inverse-build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/inverse-build-command.json",
+      "bytes": 379,
+      "sha256": "efae0af168817b96aaba47494cfdb5a5d84b110e7be4eefb18e03377fe7fd733"
+    },
+    "enriched-m.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/enriched-m.bin",
+      "bytes": 31752,
+      "sha256": "21c2949b2c3b7595459aa0c52809247289d93a47084fd3de8f4a6add56e740c0"
+    },
+    "enriched-w.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/enriched-w.bin",
+      "bytes": 31752,
+      "sha256": "7c32c60ab2c94840b98b87b83716dbed4a0a7c5c550a3b857e59e68289c009d8"
+    },
+    "enriched-c.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/enriched-c.bin",
+      "bytes": 67942728,
+      "sha256": "e82ce30c4259e0a2b9cc717cd00e7052dfacbd985f8fd3ff32b689cc15633616"
+    },
+    "enriched-rows.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/enriched-rows.bin",
+      "bytes": 9706104,
+      "sha256": "ead9df8a2c4d9683c7b884cba38f1512fa8583407de45bd738eb1fdb970d2395"
+    },
+    "baseline-rows.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/baseline-rows.bin",
+      "bytes": 9706104,
+      "sha256": "d7051da2e3e8c3570e2ad4788f4578de7ebf5c3b0f742ea5bea8e5bf9e7ff83d"
+    },
+    "enriched-norms.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/enriched-norms.bin",
+      "bytes": 144,
+      "sha256": "311fe3678862702f26276cfc2fd8680bfef49ccd8feaf47c993e594afbf50b40"
+    },
+    "enriched-qgram.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/enriched-qgram.bin",
+      "bytes": 31752,
+      "sha256": "7bf847e2952dc84de710fd7b44e5e6d932386dcd0cfac2d0e9e6bb4eb58cdebc"
+    },
+    "enriched-singular.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/enriched-singular.bin",
+      "bytes": 504,
+      "sha256": "aa087083f0c8c77b84611a3a4bf79a0c294224834f78c79e2d3c0ca1348f1f13"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/iterative_inverse_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001",
+    "wall_s": 37.84685945836827,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 376487936,
+    "sampled_peak_group_rss_bytes": 128876544,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 240.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "7bf9af6d869332ff0d0d694bc40217894dea4015ac61a9f172a343f14256c1ef"
+}

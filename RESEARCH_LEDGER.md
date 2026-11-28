@@ -5540,3 +5540,21 @@ PASS,maxabsoluteerror1.11e-16; no inverse/fullnorm/response acceptance. Source
 Parentstage2.7602952499873936s separate.352testsPASS62.006s/340Python/native
 fixtures/moment/diffcheck PASS; no source changes. Fixed fresh-row rejection
 rule retained. Protocol ITERATIVE_INVERSE_PROTOCOL.md.
+
+### 2026-11-28 — sixty-three-column candidate rejected; next no-kernel diagnosis
+
+Inverse001 terminalPASS37.84685945836827s/376487936B (~359.05MiB),2138closure
+pins/3969Mentries/bothinverseproducts/378Ccomponents/all9complete rows independent
+PASS. But complete rowdefects2.17–5.99>1: REJECTED, no fullnorm/adoption. Source
+89aa0ee CI46156382336PASS; prospective9a02395 CI46157793416PASS. Charge
+23781.672605712283s/25200 leaves1418.3273942877167s. Separate scalar direction postread
+0.4077197499573231s/157728768B finds all27E63*vcomponents<=3.99e-15.
+Admit original64training-row E63spectrum001 only2145pins/90s/quiet120/3GiB.
+Parentstage2.5737122921273112s separate. Fix top3energy>=0.999/independence gate
+and next fresh validation rows before spectrum; no next action/adoption/retry/
+fullnorm/expansion. Table and postread recipe ITERATIVE_INVERSE_PROTOCOL.md;
+next source/decision ITERATED_TRAINING_SPECTRUM.md.
+
+Final source gate354testsPASS62.722s including native fixture builds;342Python
+sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
+configured typecheck.
