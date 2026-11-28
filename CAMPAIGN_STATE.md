@@ -16,12 +16,14 @@ all9completerows independently PASS. Original iterated-inverse001 remainsFAIL
 646.73s sleep-crossing deadline/unaccepted. Candidate66 REJECTED:3trainingrows
 <1 but5of6validationrows>=1,max3.8099763743496933. No fullnorm/adoption.
 Source9a5cf3e CI46195099838PASS;369testsPASS81.643s/358Python/native/moment.
-Charge25097.71125933513s/25200 leaves102.28874066487s. No newnative admitted.
+Charge25097.71125933513s/25200 leaves102.28874066487s. Only saved88-row spectrum001 analysis now admitted:90s/quiet120/3GiB,
+2398pins, temporary job-only idle-sleep assertion. No material run admitted.
 Stop first64-left-only augmentation loop. Saved-row inventory now verified88complete reusable rows:76left+12right,
 same physicalstate, duplicate kernels bitwiseequal, four fullclosures rechecked.
-Next safe work: qualify broader saved-row diagnosis across bothgrids and inspect
-input energy/weight/layout coverage; then register training and freshvalidation
-before any materialcompute/budget decision. Side/index undercoverage is inference, not provedcause.
+Broader producer qualified375testsPASS81.280s/362Python/momentPASS.
+Inputcoverage and12fresh validation rows registered before outcomes; three
+right-side energy/weight bins lack training rows. Run saved-row analysis only;
+fixed atmost6directions/energy>=.999 gate, no automatic materialcompute or budget expansion. Side/index undercoverage is inference, not provedcause.
 All previous validation rows now viewedhistory. Physicalresponse goal incomplete.
 [Full evidence](research/FAILED_INVERSE_DIAGNOSIS.md);
 [coverage inventory](research/SAVED_ROW_COVERAGE.md).

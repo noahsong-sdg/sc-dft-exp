@@ -1,0 +1,172 @@
+{
+  "scope": "Input coverage only; no residual outputs or physical accuracy certified.",
+  "state": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-native-context-001/compact-state.bin",
+    "bytes": 5392280,
+    "sha256": "a983162b0df28353ab3d6fed2248d47ed452508ad2422cbca3f337fcea0a028c"
+  },
+  "inventory": {
+    "path": "research/saved_kernel_row_inventory001.json",
+    "bytes": 26175,
+    "sha256": "aafc04b88993aa54846c10917869eb1364cf268037c3beeaa04ebc057cc67307"
+  },
+  "counts": [
+    66867,
+    67940
+  ],
+  "beta": 19613.355577892344,
+  "kBT_Ry": 5.098566617163529e-05,
+  "energy_boundary_rule": "lower open except zero; upper closed",
+  "weight_boundary_rule": "within-side/energy upper-middle sample median; ties belong to low group",
+  "sample_counts": {
+    "original64": 64,
+    "available88": 88
+  },
+  "strata": [
+    {
+      "side": "left",
+      "energy_stratum": "abs_xi_le_kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "population": 7365,
+      "population_dk_sum": 3.947872698448116e-05,
+      "median_dk": 1.9733992426862694e-08,
+      "samples": {
+        "original64": 9,
+        "available88": 11
+      }
+    },
+    {
+      "side": "left",
+      "energy_stratum": "abs_xi_le_kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "population": 7356,
+      "population_dk_sum": 0.0009515508929841701,
+      "median_dk": 1.9733992426862694e-08,
+      "samples": {
+        "original64": 12,
+        "available88": 13
+      }
+    },
+    {
+      "side": "left",
+      "energy_stratum": "kBT_lt_abs_xi_le_10kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "population": 4210,
+      "population_dk_sum": 0.0012793209326888398,
+      "median_dk": 7.984465931067989e-07,
+      "samples": {
+        "original64": 6,
+        "available88": 6
+      }
+    },
+    {
+      "side": "left",
+      "energy_stratum": "kBT_lt_abs_xi_le_10kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "population": 4202,
+      "population_dk_sum": 0.008289686269204247,
+      "median_dk": 7.984465931067989e-07,
+      "samples": {
+        "original64": 6,
+        "available88": 6
+      }
+    },
+    {
+      "side": "left",
+      "energy_stratum": "abs_xi_gt_10kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "population": 21885,
+      "population_dk_sum": 0.28516289685090424,
+      "median_dk": 4.579726900587821e-05,
+      "samples": {
+        "original64": 24,
+        "available88": 29
+      }
+    },
+    {
+      "side": "left",
+      "energy_stratum": "abs_xi_gt_10kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "population": 21849,
+      "population_dk_sum": 25.69025716501216,
+      "median_dk": 4.579726900587821e-05,
+      "samples": {
+        "original64": 7,
+        "available88": 11
+      }
+    },
+    {
+      "side": "right",
+      "energy_stratum": "abs_xi_le_kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "population": 7644,
+      "population_dk_sum": 3.393793960521864e-05,
+      "median_dk": 1.6324410451547344e-08,
+      "samples": {
+        "original64": 0,
+        "available88": 4
+      }
+    },
+    {
+      "side": "right",
+      "energy_stratum": "abs_xi_le_kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "population": 7560,
+      "population_dk_sum": 0.0009570776615497693,
+      "median_dk": 1.6324410451547344e-08,
+      "samples": {
+        "original64": 0,
+        "available88": 1
+      }
+    },
+    {
+      "side": "right",
+      "energy_stratum": "kBT_lt_abs_xi_le_10kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "population": 4364,
+      "population_dk_sum": 0.0010087366891575757,
+      "median_dk": 6.986925954257974e-07,
+      "samples": {
+        "original64": 0,
+        "available88": 0
+      }
+    },
+    {
+      "side": "right",
+      "energy_stratum": "kBT_lt_abs_xi_le_10kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "population": 4324,
+      "population_dk_sum": 0.008560136176804154,
+      "median_dk": 6.986925954257974e-07,
+      "samples": {
+        "original64": 0,
+        "available88": 0
+      }
+    },
+    {
+      "side": "right",
+      "energy_stratum": "abs_xi_gt_10kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "population": 22034,
+      "population_dk_sum": 0.28241619567159193,
+      "median_dk": 5.235264902353869e-05,
+      "samples": {
+        "original64": 0,
+        "available88": 0
+      }
+    },
+    {
+      "side": "right",
+      "energy_stratum": "abs_xi_gt_10kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "population": 22014,
+      "population_dk_sum": 25.69298428340475,
+      "median_dk": 5.235264902353869e-05,
+      "samples": {
+        "original64": 0,
+        "available88": 7
+      }
+    }
+  ],
+  "workflow_wall_s": 0.08001833269372582
+}

@@ -1,0 +1,156 @@
+{
+  "scope": "Prospective validation only for a later candidate; never select training directions from these outcomes.",
+  "seed": "sc-dft-exp-both-grid-validation-2026-11-28-v1",
+  "rule": "Smallest SHA256(seed|state_sha256|side|energy_stratum|weight_stratum|global_index), excluding all88 viewed kernel rows.",
+  "state": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-native-context-001/compact-state.bin",
+    "bytes": 5392280,
+    "sha256": "a983162b0df28353ab3d6fed2248d47ed452508ad2422cbca3f337fcea0a028c"
+  },
+  "coverage": {
+    "path": "research/saved_row_input_coverage001.json",
+    "bytes": 4829,
+    "sha256": "3f495eab439cdf54ae3ba2b9e0a79128e19b3b0bff30cea59366e6fa0c6a82b0"
+  },
+  "inventory": {
+    "path": "research/saved_kernel_row_inventory001.json",
+    "bytes": 26175,
+    "sha256": "aafc04b88993aa54846c10917869eb1364cf268037c3beeaa04ebc057cc67307"
+  },
+  "rows": [
+    {
+      "side": "left",
+      "energy_stratum": "abs_xi_le_kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "global_index": 46960,
+      "local_index": 46960,
+      "selection_hash": "002a4627c56173a2dc9bdca4ff698789b5b8e5efafe9e665d51799894feb73ae",
+      "eligible_count": 7354,
+      "xi_Ry": -1.774721069962596e-07,
+      "dk": 1.876548649961104e-09
+    },
+    {
+      "side": "left",
+      "energy_stratum": "abs_xi_le_kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "global_index": 13177,
+      "local_index": 13177,
+      "selection_hash": "00006544bd5e3f4a55d4d19c5c5a8358d945506f0eac1a1190449d6dc1606a25",
+      "eligible_count": 7343,
+      "xi_Ry": 2.6062809604161562e-05,
+      "dk": 1.4649691610487798e-07
+    },
+    {
+      "side": "left",
+      "energy_stratum": "kBT_lt_abs_xi_le_10kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "global_index": 10704,
+      "local_index": 10704,
+      "selection_hash": "002d7ab256f94237943032442c5cb49e57a0c5535b446d6e1f66846b95724e88",
+      "eligible_count": 4204,
+      "xi_Ry": 0.00014219031842320286,
+      "dk": 1.3998016334144513e-08
+    },
+    {
+      "side": "left",
+      "energy_stratum": "kBT_lt_abs_xi_le_10kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "global_index": 26760,
+      "local_index": 26760,
+      "selection_hash": "000b0a1aaa16f010559423938299b2adae9e9df3dacc138a1dfdb7f715602379",
+      "eligible_count": 4196,
+      "xi_Ry": -0.00020286525455700326,
+      "dk": 9.742864914353554e-07
+    },
+    {
+      "side": "left",
+      "energy_stratum": "abs_xi_gt_10kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "global_index": 30120,
+      "local_index": 30120,
+      "selection_hash": "0000fd3aae699192661f92c9259ed179ecd6be159a298a7d23c77a2eb38e80cd",
+      "eligible_count": 21856,
+      "xi_Ry": -0.05263621816204711,
+      "dk": 1.0745672754352914e-05
+    },
+    {
+      "side": "left",
+      "energy_stratum": "abs_xi_gt_10kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "global_index": 13876,
+      "local_index": 13876,
+      "selection_hash": "0002874af206cc280da220c0cebb8c08e2c72eb53410066d1d1907cd522751c9",
+      "eligible_count": 21838,
+      "xi_Ry": 0.8628737313426429,
+      "dk": 0.001953125
+    },
+    {
+      "side": "right",
+      "energy_stratum": "abs_xi_le_kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "global_index": 133790,
+      "local_index": 66923,
+      "selection_hash": "00095425168318ee384cd755a2fba61451450ce4d690cfadcac21426af242ebe",
+      "eligible_count": 7640,
+      "xi_Ry": 1.0812582929401653e-06,
+      "dk": 5.950767703830347e-09
+    },
+    {
+      "side": "right",
+      "energy_stratum": "abs_xi_le_kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "global_index": 111986,
+      "local_index": 45119,
+      "selection_hash": "0001e12eafbec1ef6b6cd90732743a51a8419f15de13c322c588431a54aede82",
+      "eligible_count": 7559,
+      "xi_Ry": -3.971302700245162e-05,
+      "dk": 4.683469325649467e-07
+    },
+    {
+      "side": "right",
+      "energy_stratum": "kBT_lt_abs_xi_le_10kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "global_index": 109240,
+      "local_index": 42373,
+      "selection_hash": "001f2cb3f628cc9ebe4d8da39f2ad04e550341472aefd7d20e83a0665a67a66d",
+      "eligible_count": 4364,
+      "xi_Ry": -9.18644532541104e-05,
+      "dk": 3.34048324344561e-07
+    },
+    {
+      "side": "right",
+      "energy_stratum": "kBT_lt_abs_xi_le_10kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "global_index": 105838,
+      "local_index": 38971,
+      "selection_hash": "00148cf5a3a36dad1bcca4aaf55a70752eb524f7e3b4510b05286fc0104c1e73",
+      "eligible_count": 4324,
+      "xi_Ry": 0.0004525091150246721,
+      "dk": 1.4498544727641494e-06
+    },
+    {
+      "side": "right",
+      "energy_stratum": "abs_xi_gt_10kBT",
+      "weight_stratum": "weight_le_stratum_median",
+      "global_index": 117897,
+      "local_index": 51030,
+      "selection_hash": "00090990078ffa8d73b62142112da66767139c461fb6b8f6c3389b6073540156",
+      "eligible_count": 22034,
+      "xi_Ry": 0.002581182165164128,
+      "dk": 1.649634434619742e-05
+    },
+    {
+      "side": "right",
+      "energy_stratum": "abs_xi_gt_10kBT",
+      "weight_stratum": "weight_gt_stratum_median",
+      "global_index": 87754,
+      "local_index": 20887,
+      "selection_hash": "000060624954db66963f351d091b35b39975f90e6331c7bcb077e32d4cce1cbf",
+      "eligible_count": 22007,
+      "xi_Ry": 2.484718798772843,
+      "dk": 0.001953125
+    }
+  ],
+  "outcomes_evaluated": false,
+  "candidate_admitted": false
+}

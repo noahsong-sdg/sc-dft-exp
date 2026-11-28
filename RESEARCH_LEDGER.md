@@ -5836,3 +5836,16 @@ Charge25097.71125933513s/25200 leaves102.28874066487s. A new material run would
 require a recorded value/resource decision; preserve the two-week objective,
 conditioning, physical-functional and1% uncertainty gates. Source unchanged
 since369testsPASS/358Python/nativefixtures/moment; documentation/data only here.
+
+## Broader saved-row spectrum admission
+
+See research/BOTH_GRID_SPECTRUM.md. All88 saved rows form training;12fresh
+input-only validation rows registered prospectively. Same-state coverage misses
+three right-side strata. New bounded rank66/88row producer and independent
+reader qualified:375testsPASS81.280s,362Python compilePASS,moment_refinement
+exit0. Small and88row native fixtures independently compare explicit I-BJ.
+Only analysis001 admitted:2398pins/90s/quiet120/3GiB; charge unchanged
+25097.71125933513s/25200. Estimated arrays below0.5GiB, actual RSS unmeasured.
+Fixed next gate atmost6resolved directions retaining>=.999 weighted training
+energy plus independent mapped-input reconstruction/orthogonality. No kernel,
+inverse, fullnorm, adoption, retry or budget expansion admitted.
