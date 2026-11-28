@@ -48,3 +48,12 @@ Finalsourcegate367testsPASS70.628s including compiled native fixtures;
 Reviewed changed stage ancestry, fixed fresh indices, native/reader bounds and
 baseline checks. No configured separate typecheck. Inverse001 admission above
 is now sourcequalified; no further material/native fullnorm admission.
+
+## Terminal001 not accepted
+
+GuardFAIL646.7322584167123s/240s deadline, exit-15; original run stays failed.
+Power log and file chronology establish maintenance-sleep crossing. No ordinary
+result/adopted inverse. CI640f948 failed in test-only Mac SDK lookup on Linux;
+fixture repair leaves numerical source unchanged. Fullcharge25052.760403252058s
+leaves147.239596747942s. Separate saved-data diagnosis, no native rerun:
+[protocol](FAILED_INVERSE_DIAGNOSIS.md).

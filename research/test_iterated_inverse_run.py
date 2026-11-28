@@ -55,7 +55,11 @@ class IteratedInverseRunTest(unittest.TestCase):
                 pins={str(p):identity(p) for p in (context,inv,ref,compact/'compact-c.bin',compact/'compact-p.bin')}
                 if fault=='reference':ref.write_bytes(b'changed after receipt')
                 recorded=dict(complete_A_and_P=True)
-                with patch.object(owner,'RESEARCH',research),patch.object(owner,'accepted',return_value=(full,recorded,pins)),patch.object(owner,'controls',return_value=recorded):
+                sdk=base/'fixture-Accelerate.tbd';sdk.write_bytes(b'fixture SDK identity')
+                macsdk='/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks/Accelerate.framework/Accelerate.tbd'
+                def fixture_identity(path):
+                    return dict(identity(sdk),path=str(path)) if str(path)==macsdk else identity(path)
+                with patch.object(owner,'identity',side_effect=fixture_identity),patch.object(owner,'RESEARCH',research),patch.object(owner,'accepted',return_value=(full,recorded,pins)),patch.object(owner,'controls',return_value=recorded):
                     if fault=='none':
                         m=owner.stage(base/'full-manifest',base/'full-result',base/'new')
                         self.assertEqual(m['reference'],str(reference));self.assertEqual(m['counts'],[65,67,63])

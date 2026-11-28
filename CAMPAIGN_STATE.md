@@ -10,16 +10,17 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job/watcher. Iterated-action-complete001 terminalPASS
-559.9092055000365s/~1053.11MiBsampledgroup,2273closurepins; all66867leftrows,
-27actions/9bilinear controls independently PASS. Maxerror5.377642775528102e-17.
-Source7554bbb CI46159858861PASS; prospective1dd8fc0 CI46160471321PASS.
-Charge24406.028144835345s/25200 leaves793.971855164655s.
-Next admitted: iterated-inverse001 only2277pins/240s/quiet120/3GiB; standalone
-66bound tested, fixed fresh validation rows and baseline accepted E63.
-367testsPASS70.628s/356Python/nativefixtures/moment/diffcheckPASS. No new
-kernels/fullnorm/retry/adoption/expansion. Scientific response objective remains open.
-[Protocol](research/ITERATED_ACTION_PASS.md).
+No live material job/watcher. Iterated-inverse001 terminalFAIL646.7322584167123s/
+240s deadline, exit-15. Mac maintenance sleep16:04:32UTC->16:14:44UTC crossed
+continuousdeadline; native files exist but original Python readback absent.
+Original run unaccepted; no automatic retry. CI640f948 test-only MacSDK lookup
+on Linux repaired without numericalsource changes.369testsPASS81.643s/
+358Python/nativefixtures/moment/diffcheckPASS.
+Charge25052.760403252058s/25200 leaves147.239596747942s.
+Next admitted failed-inverse-diagnosis001 only2292pins/90s/quiet120/3GiB,
+read-only original outputs under own guard and temporary job-only caffeinate-i.
+No native reexecution/kernel/fullnorm/adoption/expansion. Scientificgoal open.
+[Protocol](research/FAILED_INVERSE_DIAGNOSIS.md).
 
 ## Active owner and next action
 

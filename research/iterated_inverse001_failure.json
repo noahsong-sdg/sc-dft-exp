@@ -1,0 +1,23 @@
+{
+  "terminal_guard_pass": false,
+  "original_native_run_accepted": false,
+  "diagnosis_only": true,
+  "receipt": {
+    "status": "FAIL",
+    "error": "TimeoutError: Native continuous deadline",
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/iterated_inverse_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-inverse-001",
+    "wall_s": 646.7322584167123,
+    "exit": -15,
+    "max_individual_descendant_rss_bytes": 392822784,
+    "sampled_peak_group_rss_bytes": 281444352,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 240.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "scope": "Failed continuous deadline; raw native outputs unaccepted; no automatic retry."
+}
