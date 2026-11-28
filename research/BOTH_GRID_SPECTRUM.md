@@ -96,3 +96,31 @@ corruption, owner/console/finalpins, signedzero packing, legacy relative artifac
 identity, stale registered inventory and conflicting extra parent closures.
 362Python sources compilePASS; moment_refinement exit0. Final full source gate375testsPASS81.280s, including compiled native fixtures;
 no configured separate typecheck.
+
+## Terminal result and decision
+
+Analysis001 terminalPASS12.107899541966617s; individual peak323158016B
+(308.19MiB), sampled group62930944B. Two-second samples miss short peaks;
+these are not a measured simultaneous process-group maximum. All2398pins and
+independent shared-row/scalar/Gram/eigenpair/action/orthogonality controls PASS.
+Source3889b87 public CI46197098438PASS;375testsPASS81.280s.
+
+Top1/3/6 weighted training energy fractions .43666330657393493 /
+.6846596002688595 / .8140865911933409. Six-direction gate FAILS .999.
+Even13 retain only .9612890480664399; do not tune rank on this outcome.
+Shared9complete rows match prior readback exactly; scalar row maxerror
+5.21772295508649e-19; sensitivity action maxerror9.80118763926896e-17.
+Selected unweighted row maxima left4.55361459025543/right5.121713875012146
+also reject candidate66; they are lower bounds, not full-space norms.
+
+Stop proposed six-input augmentation: no mapping/action/inverse run admitted.
+The earlier first64-only near-rank3 pattern does not generalize to these88
+viewed rows under the registered two-grid weighting. This is a numerical
+coverage diagnosis, not proof of physical causation or computational impossibility.
+Twelve prospective validation outcomes remain untouched.
+
+Charged25109.819158877097s/25200 leaves90.180841122903s. No retry or
+budget expansion. Next useful work is source-level comparison of a matrix-free
+residual/response solve versus repeated low-rank enrichment, with a concrete
+acceptance and cost argument before any new material compute. Physicalresponse
+functional, conditioning and uncertainty gates remain open.

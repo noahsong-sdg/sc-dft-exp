@@ -5849,3 +5849,16 @@ Only analysis001 admitted:2398pins/90s/quiet120/3GiB; charge unchanged
 Fixed next gate atmost6resolved directions retaining>=.999 weighted training
 energy plus independent mapped-input reconstruction/orthogonality. No kernel,
 inverse, fullnorm, adoption, retry or budget expansion admitted.
+
+## Broader spectrum001 terminal: fixed six-direction gate fails
+
+12.107899541966617s,323158016B individual peak,2398pins; independent
+readback PASS. Top6 weighted training energy .8140865911933409<.999:
+stop proposed augmentation, do not tune rank or launch kernels. Max sampled
+row norms left4.55361459025543/right5.121713875012146 reject66candidate.
+No fullnorm/conditioning/response accepted;12fresh validation outcomes untouched.
+Source3889b87 CI46197098438PASS. Charge25109.819158877097s/25200,
+remainder90.180841122903s. Readback/protocol publication only after final
+375test/362Python/native/moment source gate; no code changed since gate.
+Next source-level assessment: matrix-free residual/response route versus further
+low-rank enrichment, requiring a cost and acceptance argument before compute.

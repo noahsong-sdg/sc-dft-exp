@@ -10,23 +10,19 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job, watcher or owncaffeinate. Failed-inverse-diagnosis001
-terminalPASS44.95085608307272s/128.89MiB,2298closurepins; allM/inverse/Csample/
-all9completerows independently PASS. Original iterated-inverse001 remainsFAIL
-646.73s sleep-crossing deadline/unaccepted. Candidate66 REJECTED:3trainingrows
-<1 but5of6validationrows>=1,max3.8099763743496933. No fullnorm/adoption.
-Source9a5cf3e CI46195099838PASS;369testsPASS81.643s/358Python/native/moment.
-Charge25097.71125933513s/25200 leaves102.28874066487s. Only saved88-row spectrum001 analysis now admitted:90s/quiet120/3GiB,
-2398pins, temporary job-only idle-sleep assertion. No material run admitted.
-Stop first64-left-only augmentation loop. Saved-row inventory now verified88complete reusable rows:76left+12right,
-same physicalstate, duplicate kernels bitwiseequal, four fullclosures rechecked.
-Broader producer qualified375testsPASS81.280s/362Python/momentPASS.
-Inputcoverage and12fresh validation rows registered before outcomes; three
-right-side energy/weight bins lack training rows. Run saved-row analysis only;
-fixed atmost6directions/energy>=.999 gate, no automatic materialcompute or budget expansion. Side/index undercoverage is inference, not provedcause.
-All previous validation rows now viewedhistory. Physicalresponse goal incomplete.
-[Full evidence](research/FAILED_INVERSE_DIAGNOSIS.md);
-[coverage inventory](research/SAVED_ROW_COVERAGE.md).
+No live material job, watcher or owncaffeinate. Both-grid saved-row analysis001
+terminalPASS12.107899541966617s/308.19MiB individual peak,2398closurepins.
+Six-direction gate FAILS: weighted training energy .8140865911933409<.999.
+Stop proposed six-input augmentation; no mapping/action/inverse/budget expansion
+admitted. Candidate66 remains rejected; sampled maxrow left4.5536/right5.1217.
+Original failed inverse remains failed. Source3889b87 CI46197098438PASS;
+375testsPASS81.280s/362Python/nativefixtures/momentPASS.
+Charge25109.819158877097s/25200 leaves90.180841122903s.
+All88existing rows are viewed training;12fresh input-only registered validation
+outcomes untouched. Three right-side coverage strata missing. Next work: trace
+matrix-free residual/response alternatives and establish value/cost/acceptance
+before new material compute. No general impossibility claim. Goal incomplete.
+[Evidence and decision](research/BOTH_GRID_SPECTRUM.md).
 
 ## Active owner and next action
 
