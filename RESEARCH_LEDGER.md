@@ -5597,3 +5597,15 @@ producer; use this analysis receipt, accepted iterative-inverse001, and saved
 P60+P3 interleaved bitwise to P63. Baseline63 remains within native IOlimit64;
 future standalone inverse66 needs an explicit tested bound. Fresh validation
 registration above remains fixed. No new kernel pass yet admitted.
+
+### 2026-11-28 — admit saved63 native context only
+
+Traced old producer's nine-column/prepare-label mismatch; new independent
+three-column/analysis-label producer preserves pinned history.2170pins,90s/
+quiet120/3GiB; currentcharge23801.807937253583s leaves1398.192062746417s.
+Stage5.721557749900967s separate. No kernels/fullnorm/inverseadoption admitted.
+Protocol research/ITERATED_NATIVE_CONTEXT.md.
+
+Final source gate358testsPASS64.285s including compiled native fixtures;
+344Python sources compilePASS; moment_refinement exit0; diffcheck PASS.
+No configured separate typecheck. Only saved native-context assembly admitted.

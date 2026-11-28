@@ -16,8 +16,10 @@ three independent inputs pass reconstruction4.06e-16/orthogonality6.43e-18.
 Trial preparation12.83519429154694s/108.05MiB,2169closurepins. Actual guard label
 analysis: validate results/analysis/receipt.json for this parent, not prepare.
 Charge23801.807937253583s/25200 leaves1398.192062746417s.
-Next: separately tested context63 producer joining saved P60+P3; baseline63
+Next admitted: iterated-native-context001 only90s/quiet120/3GiB,2170pins;
+new context63 producer joins saved P60+P3 bitwise; baseline63
 fits native IOlimit64, future standalone inverse66 needs explicit testedbound.
+358testsPASS64.285s/344Python/nativefixtures/moment/diffcheckPASS.
 No new kernel action/fullnorm/adoption yet admitted. Physical objective open.
 [Protocol](research/ITERATED_TRAINING_SPECTRUM.md). Source d14ae9e CI46158429410PASS.
 
