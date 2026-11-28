@@ -30,7 +30,7 @@ fullnorm/adoption/expansion admitted. Brave/Docker/other study untouched.
 
 Focused5testsPASS2.761s include compiled native driver with exact-rational dense
 A*v/P comparisons, all saved kernel samples, full/partial/finalshorttile and
-stale shape/meta/pin/console boundaries. 
+stale shape/meta/pin/console boundaries.
 
 Finalsourcegate363testsPASS63.765s including compiled native fixtures;352Python
 sourcescompilePASS; moment_refinement exit0; diffcheckPASS. No configured
