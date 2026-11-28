@@ -101,7 +101,7 @@ no configured separate typecheck.
 
 Analysis001 terminalPASS12.107899541966617s; individual peak323158016B
 (308.19MiB), sampled group62930944B. Two-second samples miss short peaks;
-these are not a measured simultaneous process-group maximum. All2398pins and
+these are not a measured simultaneous process-group maximum. All2398inputpins/2415acceptedclosurepins and
 independent shared-row/scalar/Gram/eigenpair/action/orthogonality controls PASS.
 Source3889b87 public CI46197098438PASS;375testsPASS81.280s.
 

@@ -5852,7 +5852,7 @@ inverse, fullnorm, adoption, retry or budget expansion admitted.
 
 ## Broader spectrum001 terminal: fixed six-direction gate fails
 
-12.107899541966617s,323158016B individual peak,2398pins; independent
+12.107899541966617s,323158016B individual peak,2398inputpins/2415acceptedclosurepins; independent
 readback PASS. Top6 weighted training energy .8140865911933409<.999:
 stop proposed augmentation, do not tune rank or launch kernels. Max sampled
 row norms left4.55361459025543/right5.121713875012146 reject66candidate.

@@ -11,7 +11,7 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 ## Current continuation
 
 No live material job, watcher or owncaffeinate. Both-grid saved-row analysis001
-terminalPASS12.107899541966617s/308.19MiB individual peak,2398closurepins.
+terminalPASS12.107899541966617s/308.19MiB individual peak,2398inputpins/2415acceptedclosurepins.
 Six-direction gate FAILS: weighted training energy .8140865911933409<.999.
 Stop proposed six-input augmentation; no mapping/action/inverse/budget expansion
 admitted. Candidate66 remains rejected; sampled maxrow left4.5536/right5.1217.
