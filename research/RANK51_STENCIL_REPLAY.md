@@ -67,3 +67,10 @@ macOS crash record identifies code-signature rejection; see
 MACOS_FIXTURE_SIGNATURE_FINDING.md. No newreader numerical test failed.
 Require complete public Linux CI before launch, reporting local full-suite
 failures separately. No full Mac suite success is claimed.
+
+Final qualification: the second full Mac run376testsPASS88.773s; no source
+changes between failed and passing runs. The earlier signature failures remain
+in the record. Public sourcef236073 CI46198561738PASS (complete Linux suite
+and moment replay).364Python compilePASS; source body comparison and focused
+10Mac testsPASS. All required gates for this reader now pass; admit the staged
+saved-cache analysis only.

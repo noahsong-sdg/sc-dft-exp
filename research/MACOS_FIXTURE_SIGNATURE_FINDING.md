@@ -31,3 +31,9 @@ For this Python-only reader change, require its actual-file Mac regression and
 the complete public Linux source/native-fixture suite. Report the local full
 suite failures separately; Linux success is not a successful full Mac suite.
 No new material native executable or source is introduced by the cache replay.
+
+Subsequent terminal evidence: the already-running full local rerun passed all
+376tests in88.773s without source changes or signing intervention. Public
+sourcef236073 CI46198561738 also passed. This records intermittent signature
+rejection rather than claiming a fixture fix; the Mac full-suite gate now also
+has a passing run. No further repeats are justified for this source change.

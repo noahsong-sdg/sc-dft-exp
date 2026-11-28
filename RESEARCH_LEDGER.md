@@ -5907,3 +5907,8 @@ proves CODESIGNING/Taskgated Invalid Signature; inferred cause is overwrite of
 previous fixture executable. No numerical assertion failure established.
 No unrelated/pinned fixture edits or signing bypass. Full Linux CI plus focused
 Mac reader regressions required for Python-only replay; local failure reported.
+
+Final source gate: full Mac376testsPASS88.773s (secondfullrun, unchangedsource);
+prior signature failures preserved, no signing intervention. Sourcef236073
+CI46198561738PASS.364Python compilePASS,moment exit0, numericalbody comparison
+PASS. Admit staged fourth001 saved-cache analysis only; no new material compute.
