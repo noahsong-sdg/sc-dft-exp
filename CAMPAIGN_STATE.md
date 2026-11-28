@@ -21,8 +21,10 @@ run, solver pilot or budget expansion. Sourcef236073 CI46198561738PASS;
 final local376testsPASS88.773s/364Python/nativefixtures/momentPASS. Earlier
 Mac fixture signature failures documented; no source/signing intervention.
 Versioned reader changes only explicit receipt/log label; original frozen.
-Next trace nested finer-band derivatives at original32nodes, preservinggap/
-quadrature and qualifying coordinate/derivative replay before any run.
+Nested mesh-map producer/native bridge qualified7focused tests/368Python/
+moment; full383testsPASS83.270s. Only map00145s/1896pins/quiet120/3GiB admitted
+after final gate: all32/64native indices and XML/a2Fsource rows must match.
+No derivative/gap-transfer result presumed; keep gap/quadrature fixed.
 Broader spectrum six-direction gate failed;66inverse rejected/originalFAIL.
 All88saved rows viewedtraining;12fresh kernel-validation outcomes untouched.
 Conditioning/functional/2K/4K/griderror and public coldstart gates remain open.

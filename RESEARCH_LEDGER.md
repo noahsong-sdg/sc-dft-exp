@@ -5926,3 +5926,20 @@ PASS88.773s/364Python/moment/nativefixtures; no subsequent code edits.
 Next trace nested derivatives from existing finerband data on original32nodes
 without changing quadrature or gap assignment. Qualify same-grid derivative/
 coordinate reproduction first; no p=4 extrapolation from nonmonotonic controls.
+
+## Nested band-mesh mapping source and prospective control
+
+Previous turn progress: fixed51gap stencil sensitivity9.15–9.28% falsifies1%
+acceptance from current discretization. Trace native XML/irred expansion and
+periodic ordering before using existing64band data at original32points.
+New bounded index representation avoids a dense26band energy expansion; exact
+coordinate/units/rotation and inversion domain checked. New standalone bridge
+uses already brute-force-qualified mesh_equivalence; all indices must agree.
+Threecases released32/regenerated32/finer64,1896pins/45s/quiet120/3GiB.
+Only mapping admitted after finalsourcegate; no derivative/kernel/gaptransfer
+or budgetexpansion. Focused7testsPASS.641s,368Python compilePASS,moment exit0;
+fullsuite pending. Charge unchanged25112.686398876216s/25200.
+
+Finalsourcegate383testsPASS83.270s includingnativebuilds;368Python compile
+PASS,moment_refinement exit0. No configured separate typecheck. Publish source
+and prospective map001 before launch; no code edits after this gate.
