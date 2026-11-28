@@ -5862,3 +5862,15 @@ remainder90.180841122903s. Readback/protocol publication only after final
 375test/362Python/native/moment source gate; no code changed since gate.
 Next source-level assessment: matrix-free residual/response route versus further
 low-rank enrichment, requiring a cost and acceptance argument before compute.
+
+## Solver-route audit and rank51 response replay admission
+
+Previous turn is progress: broader saved-row measurement falsified fixed6gate.
+Current source trace shows iterative solves regenerate costly kernels and do
+not supply the missing full-space inverse/error bound. Four measured batch
+passes503.86–559.91s inform conditional scenarios, not a convergence forecast.
+No matrix-free pilot or budget expansion. See MATRIX_FREE_ROUTE_AUDIT.md.
+Recertified all16full-residual segments and rank51seed before staging a60s
+unchanged moment-cache replay,1807pins/quiet120/3GiB. Compare rank38same-support
+response and grid discrepancy; no physical or conditioned-error acceptance.
+Chargebefore25109.819158877097s; no source edits since final375test gate.

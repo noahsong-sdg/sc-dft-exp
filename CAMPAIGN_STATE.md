@@ -19,9 +19,10 @@ Original failed inverse remains failed. Source3889b87 CI46197098438PASS;
 375testsPASS81.280s/362Python/nativefixtures/momentPASS.
 Charge25109.819158877097s/25200 leaves90.180841122903s.
 All88existing rows are viewed training;12fresh input-only registered validation
-outcomes untouched. Three right-side coverage strata missing. Next work: trace
-matrix-free residual/response alternatives and establish value/cost/acceptance
-before new material compute. No general impossibility claim. Goal incomplete.
+outcomes untouched. Three right-side coverage strata missing. Matrix-free source/cost audit rejects automatic solver pilot: residuals alone
+do not bound response error. Only unchanged rank51response cache replay admitted:
+60s/1807pins/quiet120/3GiB; whole16segment residual ancestry recertified.
+Compare rank38same-support result; no new kernels or physical acceptance. No general impossibility claim. Goal incomplete.
 [Evidence and decision](research/BOTH_GRID_SPECTRUM.md).
 
 ## Active owner and next action

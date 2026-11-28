@@ -1,0 +1,115 @@
+{
+  "scope": "Source-traced cost and missing-certificate audit; no GMRES material pilot",
+  "sources": [
+    {
+      "path": "research/enrichment_action_complete001_result.json",
+      "bytes": 2967,
+      "sha256": "929ff5105aa516685d9588befe6080dfb556b6fb4f6848399b511a3beeb8fbd7"
+    },
+    {
+      "path": "research/resolved_action_complete001_result.json",
+      "bytes": 2949,
+      "sha256": "bf5115c24f3c47575ffbb33998c94c3016a7e418026fad6e83dc2e2bb6cc772c"
+    },
+    {
+      "path": "research/iterative_action_complete001_result.json",
+      "bytes": 2959,
+      "sha256": "1d83b6a8403c26b61225eca20c2f9630d487960792fb088d287ad5847d42feaa"
+    },
+    {
+      "path": "research/iterated_action_complete001_result.json",
+      "bytes": 2950,
+      "sha256": "c0a5e4ca8432ac03e5b34fe4e2450f808bec1c4c3708f71cd7fab04beb84a666"
+    }
+  ],
+  "measured_complete_passes": [
+    {
+      "source": "enrichment_action_complete001",
+      "simultaneous_actions": 3,
+      "wall_s": 507.8289217497222,
+      "kernel_cpu_s": 451.51347599999843,
+      "contraction_cpu_s": 22.361699000000783,
+      "kernel_cpu_fraction": 0.9528109928949099,
+      "max_individual_rss_bytes": 1014677504
+    },
+    {
+      "source": "resolved_action_complete001",
+      "simultaneous_actions": 9,
+      "wall_s": 507.71250912500545,
+      "kernel_cpu_s": 445.7703519999983,
+      "contraction_cpu_s": 26.174540999999635,
+      "kernel_cpu_fraction": 0.9445389887924908,
+      "max_individual_rss_bytes": 1045757952
+    },
+    {
+      "source": "iterative_action_complete001",
+      "simultaneous_actions": 3,
+      "wall_s": 503.8569662082009,
+      "kernel_cpu_s": 446.82341299999985,
+      "contraction_cpu_s": 22.492706000000453,
+      "kernel_cpu_fraction": 0.9520734424210126,
+      "max_individual_rss_bytes": 1068711936
+    },
+    {
+      "source": "iterated_action_complete001",
+      "simultaneous_actions": 3,
+      "wall_s": 559.9092055000365,
+      "kernel_cpu_s": 494.34948900000006,
+      "contraction_cpu_s": 24.863074000001006,
+      "kernel_cpu_fraction": 0.9521138821134401,
+      "max_individual_rss_bytes": 1075281920
+    }
+  ],
+  "serial_action_scenarios": [
+    {
+      "actions": 10,
+      "projected_wall_s_range": [
+        5038.569662082009,
+        5599.092055000365
+      ],
+      "measured": false,
+      "assumption": "One serial full kernel pass per action at prior batch-pass wall cost; not a single-action benchmark or convergence prediction"
+    },
+    {
+      "actions": 20,
+      "projected_wall_s_range": [
+        10077.139324164018,
+        11198.18411000073
+      ],
+      "measured": false,
+      "assumption": "One serial full kernel pass per action at prior batch-pass wall cost; not a single-action benchmark or convergence prediction"
+    },
+    {
+      "actions": 40,
+      "projected_wall_s_range": [
+        20154.278648328036,
+        22396.36822000146
+      ],
+      "measured": false,
+      "assumption": "One serial full kernel pass per action at prior batch-pass wall cost; not a single-action benchmark or convergence prediction"
+    }
+  ],
+  "krylov_vector_payload_bytes": [
+    {
+      "restart": 20,
+      "one_basis": 22647576,
+      "two_bases": 44216696,
+      "scope": "Binary64 active-vector payload only; excludes operator, RHS/work vectors, Hessenberg and runtime"
+    },
+    {
+      "restart": 40,
+      "one_basis": 44216696,
+      "two_bases": 87354936,
+      "scope": "Binary64 active-vector payload only; excludes operator, RHS/work vectors, Hessenberg and runtime"
+    }
+  ],
+  "dense_two_orientation_payload_bytes": 72687103680,
+  "observed_disk_free_bytes": 67451887616,
+  "charged_native_s": 25109.819158877097,
+  "admitted_native_ceiling_s": 25200,
+  "remaining_native_s": 90.18084112290308,
+  "full_inverse_error_bound_available": false,
+  "new_material_run_admitted": false,
+  "budget_expansion_admitted": false,
+  "physical_response_verified": false
+}
