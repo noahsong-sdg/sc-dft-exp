@@ -10,6 +10,16 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Velocity-only shared geometry input prepared (not material-linked/run): both
+probe and compute_dosk use mandatory nested_velocity_input at endcalc, preserving
+coarseet/d2_et. Single-state branch also uses globald_et, so all26bands required.
+TwofocusedtestsPASS.483s including compiledloader/staledata; full395testsPASS
+73.429s;381Pythoncompile/moment/diffcheckPASS. Sourcebuild/samegridreplaynext;
+then finer64velocitiesat32nodes with originalgap/DOS/curvaturefixed. No numerical
+run or budgetexpansion;73.11801174856737s remain. See NESTED_BAND_MESH.md for
+executiontrace, required controls and forecast(two~40scacheruns needdecision).
+
+
 No live material job, watcher or owncaffeinate. Original32 sampled derivative001
 terminalPASS5.9222021251916885s/93634560B individualpeak(89.296875MiB).
 1937inputpins/1971acceptedclosurepins; fixed512points x26bands/order, bothorders.

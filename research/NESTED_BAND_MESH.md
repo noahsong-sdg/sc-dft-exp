@@ -295,3 +295,42 @@ before the run; do not transfer the gap into an incompatible finer cache.
 
 Charge25126.881988251433s/25200 leaves73.11801174856737s; no next numerical
 run or budget expansion admitted. No newDFT/kernel/gap/response was run.
+
+## Velocity-only refinement execution path prepared
+
+Traced `velocity_moment_probe.f90`: direct calc_d_xi_q feeds fine DOS-weighted
+first/second velocity moments; later compute_dosk independently calls the same
+calc_d_xi_q. Native store_d3k also interpolates global d_et in its single-state
+branch (retained source lines560–561). Therefore changing only the top-level
+probe arrays would leave its consistency check and single-state behavior
+inconsistent. This is the root requirement for a shared replacement point.
+
+`nested_velocity_geometry.generate` now injects a mandatory velocity input at
+the END of the pinned native calc_d_xi_q, after its OpenMP loop. It retains
+unshifted coarse energies and original coarse curvature exactly; both direct
+and compute_dosk callers see the same new d_et. Old source remains immutable.
+The loader reads directly into d_et: no second dense velocity allocation.
+Cubic-grid shape, source/coarse mesh relationship, order4, exact fractional q,
+payload size/finiteness and no trailing controls are enforced. Changed data
+provenance must additionally be rejected by the eventual pinned run owner;
+these file controls alone do not certify where velocity values came from.
+
+Two focused tests pass, including a compiled loader: exact Fortran array order,
+same-grid and nested-grid schemas, stale version/grid/direction/order, extra/
+missing bytes, trailing controls and NaN rejection. Generator tests prove its
+only changes are the import, cubic-domain check and velocity call; et/d2_et are
+preserved. It has not yet been linked against the full response libraries or
+run on material inputs. Native same-grid replay must reproduce the old moments,
+DOS/curvature/state layout before accepting a finer-velocity replay.
+
+Next source/build slice: generate all26band velocities at original32nodes
+from qualified native32 energies (control) or native64 energies (refinement),
+with correct fractional step32/64 and original q=(1e-12,0,0). Pin generated
+payload, lattice/bands/q and source parent. Build a separate executable using
+this geometry plus the loader; reuse qualified public libraries. First compare
+same-grid cache/support bitwise where unchanged and moments within roundoff;
+then admit finer-data cache runtime, holding original gap/DOS/curvature fixed.
+The reference original32 native cache run took39.619s/~189MiB. Current73.118s
+remaining cannot silently promise both new full cache runs plus setup. Record
+actual forecast/value and any justified cap expansion before launching them.
+No numerical run or budget expansion is admitted by this source preparation.

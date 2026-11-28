@@ -6015,3 +6015,15 @@ diffcheckPASS. No source changes aftergate. Total25126.881988251433s/25200,
 remaining73.11801174856737s. Sampled implementation agreement only, not all
 states/derivativeconvergence/physicalresponse. No next run/expansion admitted.
 Next finer64energy stencil at original32nodes with fixedgap/DOS/quadrature.
+
+Shared velocity-only refinement source slice: trace directprobe->calc and
+compute_dosk->calc plus store_d3k singlestate globald_et; override only after
+calc OpenMPloop. Newgenerator+nativeinputloader preserve coarse energies,
+curvature,DOS; read directly into d_et. Old pinned sources unchanged.
+2focusedtestsPASS.483s includingcompiledinput/stalecontext/truncated/trailing/
+NaNcontrols; final395testsPASS73.429s,381PythoncompilePASS,moment_refinement
+exit0,diffcheckPASS. No separate typecheck. Not fullmateriallinked/run. No
+numericalledgerchange/expansion. Next payloadgenerator, separatebuild,samegrid
+cachereplay then finer64velocity with strictsupport/gap/DOS/curvature equality.
+Original~39.619scachecost means2runs+setup may exceed73.118s admittedremainder;
+prospective measuredvalue/resource decision required before that work.
