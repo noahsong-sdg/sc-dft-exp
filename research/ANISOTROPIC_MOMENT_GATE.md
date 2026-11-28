@@ -127,3 +127,14 @@ The improved stationary residual does not remove the two-grid/derivative or
 physical-functional gates. The bound applies only to this averaging operation;
 response sensitivity to basis enrichment is not conditioned error. The summary
 figure includes ranks31–38and labels this limited acceptance explicitly.
+
+## Rank51 full-residual-qualified gap at the unchanged cache
+
+See RANK51_RESPONSE_REPLAY.md and rank51_response_replay001_result.json.
+The source-identical diagnostic now gives.00010211356253466746 /
+.00009935650863582611 code units. Changes from rank38 are+4.15/+3.46ppm,
+while the grid disagreement remains2.736936%. Averaging-bound fractions are
+1.60/1.77ppm, with unchanged single-state treatment and native controls.
+GuardPASS.882s/174.375MiB individual peak;1807pins checked before/after.
+No gap-error radius, physical response or1% total uncertainty accepted. Existing
+rank31–38figure is historical and does not include this later diagnostic.

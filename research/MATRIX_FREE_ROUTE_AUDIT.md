@@ -19,7 +19,7 @@ Applying the stored low-rank B is cheap relative to regenerating A, but it canno
 turn the measured rejection of I-BJ into a full inverse bound.
 
 Four complete batched passes took 503.86–559.91 seconds; kernel CPU was
-445.77–494.35 seconds, about 94.5–95.2% of kernel-plus-contraction CPU. These are
+445.77–494.35 seconds, about 94.5–95.3% of kernel-plus-contraction CPU. These are
 3/9-vector batch measurements, not single-vector GMRES timings. Batch width
 therefore cannot be multiplied into a serial iteration speedup. Ten serial
 passes at those observed wall costs project to 1.40–1.56 hours; twenty to

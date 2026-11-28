@@ -36,3 +36,33 @@ leave30.180841122903seconds. Actual wall/RSS and terminal input hash checks must
 be published before using the output. No code changed since375testsPASS81.280s,
 362Python compilePASS, compiled native fixtures and moment_refinement exit0;
 source3889b87 CI46197098438PASS. New files are prospective documents/data only.
+
+## Terminal result
+
+GuardPASS0.8820430827327073seconds,182845440B individual peak (174.375MiB).
+Two-second group sampling misses this short child peak;704512B group sample is
+not its simultaneous memory maximum. All1807pins unchanged before/after, exact
+owner command/cwd/manifest/guard/receipt and completed watcher checked. Source
+fd24f6c CI46197737586PASS. No analysis source changed.
+
+| Fixed-support code-unit quantity | Grid1 | Grid2 |
+| --- | ---: | ---: |
+| Rank38 combined raw-second response | .0001021131388146685 | .00009935616532578613 |
+| Rank51 combined raw-second response | .00010211356253466746 | .00009935650863582611 |
+| Relative change from rank38, ppm | +4.14951498 | +3.45534712 |
+| Computed averaging-bound fraction, ppm | 1.60242264 | 1.77288076 |
+
+Signed grid difference divided by their mean is.0273693644204672 (2.736936%).
+It was.02736867038524483 at rank38. The gap-basis change is much smaller than
+the persistent grid spread. This is observed sensitivity on the same support,
+not a proof that solver error is small or that the grid spread bounds continuum
+error. No extrapolation, averaging of the two estimates, fitted normalization or
+physical penetration depth accepted. All previous functional/conditioning flags
+remain false; no fresh validation kernel outcomes were evaluated.
+
+Charge25110.70120195983s/25200 leaves89.29879804017037s. This result supports
+prioritizing the existing derivative/grid execution path and its unresolved
+assignment/refinement controls, rather than another residual-only solve. A
+changed support still requires qualified gap transfer; fixed-grid derivative
+controls must isolate stencil changes from band/input/assignment changes. No
+new material run or budget expansion admitted here.

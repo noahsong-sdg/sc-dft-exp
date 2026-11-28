@@ -10,20 +10,22 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job, watcher or owncaffeinate. Both-grid saved-row analysis001
-terminalPASS12.107899541966617s/308.19MiB individual peak,2398inputpins/2415acceptedclosurepins.
-Six-direction gate FAILS: weighted training energy .8140865911933409<.999.
-Stop proposed six-input augmentation; no mapping/action/inverse/budget expansion
-admitted. Candidate66 remains rejected; sampled maxrow left4.5536/right5.1217.
-Original failed inverse remains failed. Source3889b87 CI46197098438PASS;
-375testsPASS81.280s/362Python/nativefixtures/momentPASS.
-Charge25109.819158877097s/25200 leaves90.180841122903s.
-All88existing rows are viewed training;12fresh input-only registered validation
-outcomes untouched. Three right-side coverage strata missing. Matrix-free source/cost audit rejects automatic solver pilot: residuals alone
-do not bound response error. Only unchanged rank51response cache replay admitted:
-60s/1807pins/quiet120/3GiB; whole16segment residual ancestry recertified.
-Compare rank38same-support result; no new kernels or physical acceptance. No general impossibility claim. Goal incomplete.
-[Evidence and decision](research/BOTH_GRID_SPECTRUM.md).
+No live material job, watcher or owncaffeinate. Latest rank51response replay
+terminalPASS.8820430827327073s/174.375MiB individual peak,1807inputpins
+unchanged before/after; full16segment residual ancestry independently recertified.
+Same-support response change from rank38 only+4.15/+3.46ppm; two-grid spread
+still2.736936%, averaging bound1.60/1.77ppm. No physical/error acceptance.
+Sourcefd24f6c CI46197737586PASS; unchanged375test/362Python/native/moment gate.
+Charge25110.70120195983s/25200 leaves89.29879804017037s.
+Broader spectrum fixed6gate failed (.8141<.999); no augmentation/material run/
+budget expansion admitted. Candidate66 rejected; original inverse remainsFAIL.
+Matrix-free route audit: new solve residual alone cannot supply missing full
+inverse/error bound; serial kernel passes remain expensive. Next useful work:
+trace existing derivative/grid refinement path and isolate unchanged-support
+controls, preserving conditioning/functional/2K/4K and1%uncertainty gates.
+All88saved rows viewed training;12fresh validation outcomes untouched.
+[Response result](research/RANK51_RESPONSE_REPLAY.md);
+[solver cost/acceptance audit](research/MATRIX_FREE_ROUTE_AUDIT.md).
 
 ## Active owner and next action
 

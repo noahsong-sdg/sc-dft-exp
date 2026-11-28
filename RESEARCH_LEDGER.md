@@ -5874,3 +5874,15 @@ Recertified all16full-residual segments and rank51seed before staging a60s
 unchanged moment-cache replay,1807pins/quiet120/3GiB. Compare rank38same-support
 response and grid discrepancy; no physical or conditioned-error acceptance.
 Chargebefore25109.819158877097s; no source edits since final375test gate.
+
+## Rank51 response replay terminalPASS
+
+Unchanged cache/analysis,1807pins unchanged before/after; exact command/cwd/
+manifest/guard/receipt/completedwatcher and rank51seed/fullresidual bindings
+checked. Wall.8820430827327073s,individual182845440B; sampledgroup misses
+short child peak. Sourcefd24f6c CI46197737586PASS. Response+4.15/+3.46ppm
+fromrank38, gridspread2.736936%, averagingbound1.60/1.77ppm. No certified
+gap radius, physicalresponse,1%totaluncertainty or fullconditioning accepted.
+Charge25110.70120195983s/25200 leaves89.29879804017037s. No materialrun
+or budgetexpansion. Next trace existing derivative/grid path for controls that
+isolate stencil error without silently changing gap assignment or support.
