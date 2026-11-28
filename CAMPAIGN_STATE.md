@@ -20,9 +20,10 @@ Charge25110.70120195983s/25200 leaves89.29879804017037s.
 Broader spectrum fixed6gate failed (.8141<.999); no augmentation/material run/
 budget expansion admitted. Candidate66 rejected; original inverse remainsFAIL.
 Matrix-free route audit: new solve residual alone cannot supply missing full
-inverse/error bound; serial kernel passes remain expensive. Next useful work:
-trace existing derivative/grid refinement path and isolate unchanged-support
-controls, preserving conditioning/functional/2K/4K and1%uncertainty gates.
+inverse/error bound; serial kernel passes remain expensive. Same-support fourth-order32cache now input-qualified;48/64cache layout fails.
+Only60s fourth-stencil analysis admitted,1867pins/quiet120/3GiB, pending final
+source gate for versioned explicit receipt-label reader. No kernel/native build.
+Preserve conditioning/functional/2K/4K and1%uncertainty gates.
 All88saved rows viewed training;12fresh validation outcomes untouched.
 [Response result](research/RANK51_RESPONSE_REPLAY.md);
 [solver cost/acceptance audit](research/MATRIX_FREE_ROUTE_AUDIT.md).

@@ -5886,3 +5886,24 @@ gap radius, physicalresponse,1%totaluncertainty or fullconditioning accepted.
 Charge25110.70120195983s/25200 leaves89.29879804017037s. No materialrun
 or budgetexpansion. Next trace existing derivative/grid path for controls that
 isolate stencil error without silently changing gap assignment or support.
+
+## Same-support stencil replay staging and reader qualification
+
+Previous turn progress: rank51 observable replay measured small basis change
+and persistent2.737%gridspread. Input-only strict audits now show32second/
+fourthcache compatible,48/64notcompatible. Originalsecond cache and public
+capacity32 bitwiseequal. Fourth32 retains DOS/curvature/xi/weights/indices.
+Frozen analyser hardcodes results/moment; fourthnative receipt is results/response.
+Stage failed beforeoutputs. Add versioned125line explicitlabel reader, preserving
+frozen source/numericalbody; actualfile regression covers bothlabels/legacy
+equality/singlestate/staleinput/failedreceipt/invalidlabel. Focused10testsPASS
+.066s;364Python compilePASS,moment_refinement exit0; finalfullsuite pending.
+Only fourth00160s/1867pins/quiet120/3GiB admitted after finalsourcegate.
+No new kernels/native executable/budget expansion;charge unchanged.
+
+Full local376test run108.557s failed one unchanged native step fixture with
+SIGKILL; narrow3test rerun6.207s failed a different subcase. Kernel/crash record
+proves CODESIGNING/Taskgated Invalid Signature; inferred cause is overwrite of
+previous fixture executable. No numerical assertion failure established.
+No unrelated/pinned fixture edits or signing bypass. Full Linux CI plus focused
+Mac reader regressions required for Python-only replay; local failure reported.

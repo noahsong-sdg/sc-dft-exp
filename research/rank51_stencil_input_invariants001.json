@@ -1,0 +1,91 @@
+{
+  "scope": "Pre-outcome stencil input invariants, no anisotropic response evaluated",
+  "checks": [
+    {
+      "phase": "raw",
+      "field": "xi0",
+      "sha256": "598a8fb9783a1e3d1541e6da5f122fa6accbd2ed13d93f145bca7f50e50bdddd",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "raw",
+      "field": "dx0",
+      "sha256": "db2f5b6e70df8dd7dd8e630e1d9e53b4cf7a230b915a26d28f0e603d39fd8b84",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "raw",
+      "field": "dos",
+      "sha256": "cdd121636e6b705fea11dd1dab793dac2bb7b7c8dcc2097b977cfe06431a90d4",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "raw",
+      "field": "curvature",
+      "sha256": "3e5a382966d76745ae5b02b9e2d75ca7dfb66375f89549b69a1d4b5269960985",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "averaged",
+      "field": "xi0",
+      "sha256": "598a8fb9783a1e3d1541e6da5f122fa6accbd2ed13d93f145bca7f50e50bdddd",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "averaged",
+      "field": "dx0",
+      "sha256": "db2f5b6e70df8dd7dd8e630e1d9e53b4cf7a230b915a26d28f0e603d39fd8b84",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "averaged",
+      "field": "dos",
+      "sha256": "06fabaa15179b82e875b7d49480f57a8cdb049dbfc126eca4e3738138ed75622",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "averaged",
+      "field": "curvature",
+      "sha256": "75ff9fc90843e0f47d48bec3526d34382b508c497ac4511909e55d1a32550a00",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "assignment",
+      "field": "xi0",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "assignment",
+      "field": "dx0",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "assignment",
+      "field": "xi",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "assignment",
+      "field": "dk",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "assignment",
+      "field": "d2xq",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "assignment",
+      "field": "kindx",
+      "bitwise_equal": true
+    },
+    {
+      "phase": "assignment",
+      "field": "bindx",
+      "bitwise_equal": true
+    }
+  ],
+  "layout_changed": false,
+  "curvature_changed": false,
+  "scalar_dos_changed": false
+}

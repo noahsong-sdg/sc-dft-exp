@@ -1,0 +1,267 @@
+{
+  "scope": "Input-only strict assignment audit before any anisotropic stencil outcomes; no transfer/interpolation",
+  "cases": [
+    {
+      "case": "public_fourth_response32",
+      "parent_result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/public_fourth_response32_result.json",
+        "bytes": 8323,
+        "sha256": "5205a6a2d589949efdce11da3e5ce3bbe8fea449fb32fa8f7fb92fe20bed6c1f"
+      },
+      "assignment": {
+        "dimensions": [
+          66867,
+          67940,
+          67940,
+          100,
+          512,
+          1,
+          26
+        ],
+        "native_counts": [
+          66867,
+          67940,
+          67940,
+          100,
+          512,
+          26,
+          32768
+        ],
+        "shape_matches": true,
+        "mapping_compatible": true,
+        "differences": {
+          "xi0": {
+            "max_absolute_difference": 0.0,
+            "entries_beyond_64eps_relative": 0
+          },
+          "dx0": {
+            "max_absolute_difference": 0.0,
+            "entries_beyond_64eps_relative": 0
+          },
+          "xi": {
+            "max_absolute_difference": 0.0,
+            "entries_beyond_64eps_relative": 0
+          },
+          "dk": {
+            "max_absolute_difference": 0.0,
+            "entries_beyond_64eps_relative": 0
+          },
+          "kindx": {
+            "mismatches": 0
+          },
+          "bindx": {
+            "mismatches": 0
+          }
+        },
+        "qnorm": 1.4213149536207327e-12,
+        "volume": 122.17535992426924,
+        "tolerance": "64eps elementwise relative; zeros exact; indices exact",
+        "gap_transfer_verified": false,
+        "physical_response_verified": false,
+        "sha256": {
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/response-assignment.txt": "11059fa33166bf168df8fb5914c334fa5b62876a5804c4db263a2dce39ca9328",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/response-assignment.bin": "2acaaa2dc56a8bb936224d8e4996c7fbe21ad32ee857933e374d38fa444db2b6",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+        },
+        "scope": "Compare exported response assignment with a gap's initialized native layout."
+      }
+    },
+    {
+      "case": "public_indexed_fourth_response48",
+      "parent_result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/public_indexed_fourth_response48_result.json",
+        "bytes": 9995,
+        "sha256": "154c3e02abf7ec213340e69955b11a2ee123ab3bf30106d40407f9541dd3e30e"
+      },
+      "assignment": {
+        "dimensions": [
+          67631,
+          68950,
+          68950,
+          100,
+          512,
+          1,
+          26
+        ],
+        "native_counts": [
+          66867,
+          67940,
+          67940,
+          100,
+          512,
+          26,
+          32768
+        ],
+        "shape_matches": false,
+        "mapping_compatible": false,
+        "differences": {},
+        "qnorm": 1.4213149536207327e-12,
+        "volume": 122.17535992426924,
+        "tolerance": "64eps elementwise relative; zeros exact; indices exact",
+        "gap_transfer_verified": false,
+        "physical_response_verified": false,
+        "sha256": {
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response48-001/response-assignment.txt": "17e35d1d1c9a362bbaac05d4b028e798823040dae28d10a2621d7a851d1a87bb",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response48-001/response-assignment.bin": "65f3a29cd1a2b84e8436f8f9e60c91f4949c673228474bde79ab0c4c811bd924",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+        },
+        "scope": "Compare exported response assignment with a gap's initialized native layout."
+      }
+    },
+    {
+      "case": "public_indexed_fourth_response64",
+      "parent_result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/public_indexed_fourth_response64_result.json",
+        "bytes": 7380,
+        "sha256": "5b9c67a984af7bc82a014732b3e111e390892ec3aca286537c649754863527b1"
+      },
+      "assignment": {
+        "dimensions": [
+          68086,
+          70592,
+          70592,
+          100,
+          512,
+          1,
+          26
+        ],
+        "native_counts": [
+          66867,
+          67940,
+          67940,
+          100,
+          512,
+          26,
+          32768
+        ],
+        "shape_matches": false,
+        "mapping_compatible": false,
+        "differences": {},
+        "qnorm": 1.4213149536207327e-12,
+        "volume": 122.17535992426924,
+        "tolerance": "64eps elementwise relative; zeros exact; indices exact",
+        "gap_transfer_verified": false,
+        "physical_response_verified": false,
+        "sha256": {
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response64-001/response-assignment.txt": "825b41e3522f7a15f2b1c3ddd371ddf0a21c0f13b456a620d2e9fe7104fbbaf9",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response64-001/response-assignment.bin": "74ce4596d9c582e03ded88c2dd01296c1d38d599ded66000d635cf815ad3872b",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+        },
+        "scope": "Compare exported response assignment with a gap's initialized native layout."
+      }
+    },
+    {
+      "case": "public_indexed_second_response64",
+      "parent_result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/public_indexed_second_response64_result.json",
+        "bytes": 7377,
+        "sha256": "e69cfeaec506fd08352e191cbe20921f1cfa4f518c5723ece5704b3bfc1e2297"
+      },
+      "assignment": {
+        "dimensions": [
+          68086,
+          70592,
+          70592,
+          100,
+          512,
+          1,
+          26
+        ],
+        "native_counts": [
+          66867,
+          67940,
+          67940,
+          100,
+          512,
+          26,
+          32768
+        ],
+        "shape_matches": false,
+        "mapping_compatible": false,
+        "differences": {},
+        "qnorm": 1.4213149536207327e-12,
+        "volume": 122.17535992426924,
+        "tolerance": "64eps elementwise relative; zeros exact; indices exact",
+        "gap_transfer_verified": false,
+        "physical_response_verified": false,
+        "sha256": {
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-second-response64-001/response-assignment.txt": "825b41e3522f7a15f2b1c3ddd371ddf0a21c0f13b456a620d2e9fe7104fbbaf9",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-second-response64-001/response-assignment.bin": "5a44906c64aec0c788daef20180ef5a7f8377870422920083fccf3d157ea8ccc",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+        },
+        "scope": "Compare exported response assignment with a gap's initialized native layout."
+      }
+    },
+    {
+      "case": "public_capacity_response",
+      "parent_result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/public_capacity_response_result.json",
+        "bytes": 5911,
+        "sha256": "ffedee8741b12d8bc3247484b0fd214a10fff4c54ae9d7ac0cadc5d7818f1163"
+      },
+      "assignment": {
+        "dimensions": [
+          66867,
+          67940,
+          67940,
+          100,
+          512,
+          1,
+          26
+        ],
+        "native_counts": [
+          66867,
+          67940,
+          67940,
+          100,
+          512,
+          26,
+          32768
+        ],
+        "shape_matches": true,
+        "mapping_compatible": true,
+        "differences": {
+          "xi0": {
+            "max_absolute_difference": 0.0,
+            "entries_beyond_64eps_relative": 0
+          },
+          "dx0": {
+            "max_absolute_difference": 0.0,
+            "entries_beyond_64eps_relative": 0
+          },
+          "xi": {
+            "max_absolute_difference": 0.0,
+            "entries_beyond_64eps_relative": 0
+          },
+          "dk": {
+            "max_absolute_difference": 0.0,
+            "entries_beyond_64eps_relative": 0
+          },
+          "kindx": {
+            "mismatches": 0
+          },
+          "bindx": {
+            "mismatches": 0
+          }
+        },
+        "qnorm": 1.4213149536207327e-12,
+        "volume": 122.17535992426924,
+        "tolerance": "64eps elementwise relative; zeros exact; indices exact",
+        "gap_transfer_verified": false,
+        "physical_response_verified": false,
+        "sha256": {
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-capacity-response-001/response-assignment.txt": "11059fa33166bf168df8fb5914c334fa5b62876a5804c4db263a2dce39ca9328",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/public-capacity-response-001/response-assignment.bin": "829fd98c5f690597edd44a2e211a8c8695a81a743b40c417618499a2d10849ed",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+          "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+        },
+        "scope": "Compare exported response assignment with a gap's initialized native layout."
+      }
+    }
+  ],
+  "workflow_s": 0.43766762502491474
+}
