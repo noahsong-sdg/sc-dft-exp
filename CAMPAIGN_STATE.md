@@ -217,10 +217,12 @@ Fixed60-column diagnostic001 terminalPASS34.69732995843515s/350666752B
 complete row defects11.19–25.49>1: REJECTED, no fullnorm sweep/adoption.
 Read-only original9-direction postread maxcomponent1.08e-14; selected directions
 removed, remaining error persists. Next diagnose updated original64training rows
-from retained kernels and accepted60-column U/C; no new kernels/adaptive
-enrichment/budget expansion admitted. All owners terminal.
-See [current protocol](research/RESOLVED_INVERSE_PROTOCOL.md). Fresh heldouts left66/16717/50150,
-right2/16985/50955 fixed before new results; oldholdouts remain validation history.
+from retained kernels and accepted60-column U/C. Analysis001 now staged1990pins,
+90s/quiet120/3GiB; no new kernels/adaptive enrichment/budget expansion admitted.
+See [updated training protocol](research/UPDATED_TRAINING_SPECTRUM.md).
+See [inverse protocol](research/RESOLVED_INVERSE_PROTOCOL.md). Latest validation
+rows left66/16717/50150,right2/16985/50955 were fixed prospectively but are now
+viewed; all old/new heldouts remain validation history, not fresh tests.
 New second-pass native driver and independent coefficient/row readback now pass
 compiled full/partial denseI-BJ controls, both same-side blocks, final short tiles,
 stale predecessor and finite corruption regressions. New owning selected gate
@@ -312,8 +314,8 @@ Conditional gap-to-response derivative and outward ratio helpers exist, but no
 material gap radius/stiffness intervals are certified. Analytic parabolic/current
 controls do not qualify the Nb functional or fit a physical normalization.
 
-Latest code checks:340tests PASS58.871s including native fixture builds;
-323maintained Python sources compilePASS; moment_refinement exit0; diffcheckPASS.
+Latest code checks:342tests PASS58.675s including native fixture builds;
+326maintained Python sources compilePASS; moment_refinement exit0; diffcheckPASS.
 Spectrum source/admission5444ebf CI46146669175PASS.
 Enrichment source/admission31bad38 CI46147295398PASS.
 Joint action source/admissionc888baf CI46148038612PASS.

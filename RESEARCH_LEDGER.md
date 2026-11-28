@@ -5429,3 +5429,18 @@ direction explains the remaining error. Workflow time separate from nativeledger
 Next diagnose updated original64trainingrows from retained kernels/accepted60U/C,
 without a new kernel sweep or automatic adaptive enrichment/budget expansion.
 Full table, reproducible postread recipe and limits in RESOLVED_INVERSE_PROTOCOL.md.
+
+### 2026-11-28 — updated training residual diagnosis staged
+
+New separately pinned merged Q60/U60/C60 view leaves physical state bytes and
+frozen producers unchanged. Reuse freshly compiled original64row spectrum
+program; reader verifies three shared training rows against accepted diagnostic.
+Native B*J fixture and stale reference/owner boundaries PASS. No heldout used
+for selecting directions. Admit analysis001 only1990pins/90s/quiet120/3GiB,
+no kernels/adoption/retry/enrichment/fullnorm/expansion. Charged23177.884741212558s
+unchanged until terminal actual. Parent stage/copy2.983929959125817s separate.
+Previous result75853d5 CI46154288853PASS. See UPDATED_TRAINING_SPECTRUM.md.
+
+Final source gate342testsPASS58.675s including native fixture builds;326Python
+sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
+configured typecheck.
