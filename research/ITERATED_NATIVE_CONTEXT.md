@@ -35,3 +35,13 @@ PASS; moment_refinement exit0; diffcheck PASS. No configured separate typecheck.
 Final source gate358testsPASS64.285s including compiled native fixtures;
 344Python sources compilePASS; moment_refinement exit0; diffcheck PASS.
 No configured separate typecheck. Only saved native-context assembly admitted.
+
+## Terminal context001
+
+PASS5.823133166413754s/31440896B (~29.98MiB),2184closurepins. All134807
+projection records replayed bitwise; Q/U/state identity and all file checks
+PASS. No material runtime/inverse/physical qualification. Source0e3dd56
+CI46159458787PASS. Charge23807.631070419997s/25200 leaves1392.368929580003s.
+No new kernels. Next separate action sources retain three inputs and baseline63,
+using already registered left68/26747/60181 and right4/27176/61146 validation.
+No kernel action admitted merely by this assembly result.
