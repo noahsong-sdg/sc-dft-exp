@@ -5528,3 +5528,15 @@ separate. No inverse/fullnorm/adoption/retry/expansion; fixed fresh validation
 rule remains.352testsPASS62.006s/340Python/native fixtures/moment/diffcheckPASS.
 README now includes rejected60candidate and updated training route, without
 changing physical claims. Full protocol ITERATIVE_ACTION_PASS.md.
+
+### 2026-11-28 — complete missing actions accepted; sixty-three-column diagnostic admitted
+
+Complete001 terminalPASS503.8569662082009s/1068711936B (~1019.20MiB),2118closure
+pins/receipt/watcher/outputs checked. All66867leftrows,27action/9bilinear checks
+PASS,maxabsoluteerror1.11e-16; no inverse/fullnorm/response acceptance. Source
+89aa0ee CI46156382336PASS; prospective91c9cf1 CI46156763776PASS. Charge
+23743.825746253915s/25200 leaves1456.174253746085s. Admit diagnostic001 only2122pins/
+240s/quiet120/3GiB, no kernel regeneration/retry/adoption/fullnorm/expansion.
+Parentstage2.7602952499873936s separate.352testsPASS62.006s/340Python/native
+fixtures/moment/diffcheck PASS; no source changes. Fixed fresh-row rejection
+rule retained. Protocol ITERATIVE_INVERSE_PROTOCOL.md.

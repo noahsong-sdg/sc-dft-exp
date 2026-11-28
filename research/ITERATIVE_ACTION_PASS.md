@@ -85,3 +85,15 @@ material pass, fullnorm sweep, adoption or budget expansion. Brave/other study
 untouched.352testsPASS62.006s/340Python sources/native fixtures/moment/diffcheck
 PASS, no new source edits for this admission. The complete owner was qualified
 in that source gate. No accepted full-space error or physical response yet.
+
+## Complete pass001 accepted
+
+TerminalPASS503.8569662082009s/1068711936B (~1019.20MiB), sampledgroup
+1097564160B (~1046.72MiB).2106staged/2118closure pins and exact
+receipt/watcher/manifest/output identities checked. All66867leftrows/final19row
+tile,27action/9bilinear controls PASS; complete_A_and_P=true. Maxabsoluteerror
+1.1102230246251565e-16,maxerror/bound4.6757248735247426e-5. Kernel/contraction
+CPU446.82341299999985/22.492706000000453s.
+[Result](iterative_action_complete001_result.json). Source89aa0ee CI46156382336PASS;
+prospective91c9cf1 CI46156763776PASS. No inverse/fullnorm/response accepted.
+Charge23743.825746253915s/25200 leaves1456.174253746085s.

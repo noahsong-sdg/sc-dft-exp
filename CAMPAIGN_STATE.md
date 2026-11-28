@@ -228,8 +228,10 @@ Fresh-validation three-input source build001 terminalPASS3.7617899579927325s/
 133136384B (~126.97MiB),614closure pins/19compiles/902cache checks PASS.
 Selected materialpilot001 terminalPASS34.390211374964565s/1070481408B
 (~1020.89MiB),2097closure pins/18action/9bilinear controls PASS.
-Complete001 now staged2106pins,900s/quiet120/3GiB, same binary/context/trials,
-full66867endpoint. No inverse/fullnorm/adoption/expansion admitted. See [new action variant](research/ITERATIVE_ACTION_PASS.md).
+Complete001 terminalPASS503.8569662082009s/1068711936B (~1019.20MiB),2118closure
+pins,all66867rows/27action/9bilinear checks PASS. Next63-column diagnostic001
+staged2122pins,240s/quiet120/3GiB, fixed fresh validation rows. No fullnorm/
+adoption/expansion admitted; see [inverse protocol](research/ITERATIVE_INVERSE_PROTOCOL.md). See [new action variant](research/ITERATIVE_ACTION_PASS.md).
 See [native context](research/UPDATED_NATIVE_CONTEXT.md).
 Fresh next validation rows registered in protocol before possible new actions.
 See [updated training protocol](research/UPDATED_TRAINING_SPECTRUM.md).
@@ -299,8 +301,8 @@ FullZSHA4fb37410679421519e6dbae552f800ba197ca4db8c9303ffabf4781cec486426.
 Fresh native geometry and full Z source/oracle checks are in the ledger; six
 uncached Z samples are controls, not exhaustive equality. Do not import old Z/AQ.
 
-Actual guarded campaign wall23239.968780045714s; revised local ceiling25200s
-leaves1960.031219954286s. Fresh-validation complete pass001 admitted900s; charge
+Actual guarded campaign wall23743.825746253915s; revised local ceiling25200s
+leaves1456.174253746085s. Fixed63-column diagnostic001 admitted240s; charge
 terminal actuals before any next admission. No automatic retry/fullnorm pass or further budget
 increase admitted. [Decision and termination plan](research/COMPLETE_P_ADMISSION.md).
 Historical11357.646588s remain separate. Charge terminal actuals, including

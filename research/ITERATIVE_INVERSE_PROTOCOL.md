@@ -39,3 +39,20 @@ by this source-only checkpoint.
 Final source gate352testsPASS62.006s including native fixture builds;340Python
 sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
 configured typecheck.
+
+## Prospective diagnostic001 only
+
+Complete three-input A/P parent now accepted503.8569662082009s/1019.20MiB,
+2118closure pins/all66867leftrows/27action/9bilinear controls PASS. The sources
+were already qualified in352testsPASS62.006s/340Python sources/native fixtures/
+moment/diffcheck PASS; source89aa0ee CI46156382336PASS, prospective91c9cf1
+CI46156763776PASS. No source changes for this admission.
+
+Admit diagnostic0012122pins/240s/quiet120/3GiB, fresh standalone compile/run/
+readback from saved inputs; no kernel regeneration. Old60diagnostic34.70s/334MiB
+supports this bounded run; actual63runtime/RSS unmeasured. Charge23743.825746253915s/
+25200 leaves1456.174253746085s; worst240 leaves1216.174253746085s.
+Parentstage2.7602952499873936s separate workflow cost. Stop on guard/provenance/
+numeric failure. Any tested complete row>=1 rejects this candidate for unweighted
+contraction. No automatic retry/fullnorm sweep/inverse adoption/budget expansion.
+Brave/other study untouched.
