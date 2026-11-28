@@ -10,13 +10,15 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job. Iterated-spectrum001 PASS7.300137249752879s/305.53MiB;
-2162closurepins and independent training/Gram/eigenpair checks PASS. Top3energy
-99.9894875% passes fixed99.9% preparation gate, not contraction/physical success.
-Charge23788.972742962036s/25200 leaves1411.027257037964s.
-Next admitted owner iterated-trials001 only90s/quiet120/3GiB,2162pins, frozen
-sensitivity_enrichment.py, no new kernels. Require mapped input independence,
-reconstruction/orthogonality before any further action admission.
+No live material job or quiet watcher. Iterated-spectrum001 and iterated-trials001
+terminal PASS. Spectrum top3energy99.9894875% passes fixed99.9% gate; prepared
+three independent inputs pass reconstruction4.06e-16/orthogonality6.43e-18.
+Trial preparation12.83519429154694s/108.05MiB,2167closurepins. Actual guard label
+analysis: validate results/analysis/receipt.json for this parent, not prepare.
+Charge23801.807937253583s/25200 leaves1398.192062746417s.
+Next: separately tested context63 producer joining saved P60+P3; baseline63
+fits native IOlimit64, future standalone inverse66 needs explicit testedbound.
+No new kernel action/fullnorm/adoption yet admitted. Physical objective open.
 [Protocol](research/ITERATED_TRAINING_SPECTRUM.md). Source d14ae9e CI46158429410PASS.
 
 ## Active owner and next action
