@@ -63,7 +63,7 @@ fullnorm/retry/adoption/budget expansion admitted by this preparation.
 ## Terminal three-input preparation
 
 Iterated-trials001 terminalPASS12.83519429154694s/113295360B (~108.05MiB),
-2167closurepins. Run used guard label analysis (receipt results/analysis),
+2169closurepins. Run used guard label analysis (receipt results/analysis),
 not prepare; downstream lineage must validate the actual analysis receipt.
 Three D*v inputs independent of Q63: residual fractions>=0.9999945818;
 maxorthogonality6.426770933584713e-18, maxreconstruction4.0556783570318844e-16.

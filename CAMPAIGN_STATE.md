@@ -13,7 +13,7 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 No live material job or quiet watcher. Iterated-spectrum001 and iterated-trials001
 terminal PASS. Spectrum top3energy99.9894875% passes fixed99.9% gate; prepared
 three independent inputs pass reconstruction4.06e-16/orthogonality6.43e-18.
-Trial preparation12.83519429154694s/108.05MiB,2167closurepins. Actual guard label
+Trial preparation12.83519429154694s/108.05MiB,2169closurepins. Actual guard label
 analysis: validate results/analysis/receipt.json for this parent, not prepare.
 Charge23801.807937253583s/25200 leaves1398.192062746417s.
 Next: separately tested context63 producer joining saved P60+P3; baseline63
