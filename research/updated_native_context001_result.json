@@ -1,0 +1,74 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "0fd598101be0828888f62e4d22d7c0a37c2f66ed321e539f76b7a47c1f5f80d4",
+  "native_context_payload_ready": true,
+  "material_runtime_qualified": false,
+  "extra_columns": 3,
+  "A_actions_available": false,
+  "inverse_adopted": false,
+  "physical_response_verified": false,
+  "merged_basis_bitwise_equal": true,
+  "physical_state_bitwise_equal": true,
+  "projection_records_bitwise_equal": 134807,
+  "outputs": {
+    "compact-q.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001/compact-q.bin",
+      "bytes": 64707360,
+      "sha256": "11be0216eb7b919428346e433b31a09806fed09125531cffe13917a4f3ca6794"
+    },
+    "compact-u.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001/compact-u.bin",
+      "bytes": 64707360,
+      "sha256": "68f0f3e2eb80653c1e699cdcb38771907e593d06837e65cb40b11b4494e9673c"
+    },
+    "compact-state.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001/compact-state.bin",
+      "bytes": 5392280,
+      "sha256": "a983162b0df28353ab3d6fed2248d47ed452508ad2422cbca3f337fcea0a028c"
+    },
+    "compact-state.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001/compact-state.meta",
+      "bytes": 297,
+      "sha256": "a498d754577a0473e98a00c9c12f9a6e7a3fd57abf112364c8c5c05d0ba62c9a"
+    },
+    "compact-w.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001/compact-w.bin",
+      "bytes": 28800,
+      "sha256": "9ef176cdaf016f593ef4735f0f04f78dd6a0045e9eefece99533cdf8184159ac"
+    },
+    "compact-c.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001/compact-c.bin",
+      "bytes": 64707360,
+      "sha256": "61f4131ca60a47194a888080b6dc40907850773cb50c10f1299f92f13fed6fa0"
+    },
+    "trial-inputs.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001/trial-inputs.bin",
+      "bytes": 3235368,
+      "sha256": "2d4dd830316a02ccaf418b52966b14ea96f65a057297a1d95ce8d3d523164742"
+    },
+    "compact-p.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001/compact-p.bin",
+      "bytes": 64707360,
+      "sha256": "e9b965753e798cf2a034798ecb4d1c2989423366af66879fb698f475e99681f4"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/updated_native_context.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001",
+    "wall_s": 5.344683083705604,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 31129600,
+    "sampled_peak_group_rss_bytes": 30998528,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 90.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "5928742f371d673dc1e1c2ae983c895e660b10cbc939ae56aa5b49fa67f7e323"
+}

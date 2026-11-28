@@ -5486,3 +5486,18 @@ Staged preparation0012015pins; parentstage5.193609042093158s separate workflow
 cost. Final345testsPASS58.535s including native fixture builds;328Python sources
 compilePASS; moment_refinement exit0; git diff --check PASS. No separate configured
 typecheck. Previous result04cae1f CI46155235791PASS.
+
+### 2026-11-28 — saved native context accepted; missing-three-action build admitted
+
+Context001 terminalPASS5.344683083705604s/31129600B (~29.69MiB),2029closure
+pins and exact receipt/watcher/output checks; Q/U/state and134807P60records
+bitwise PASS. Sourcea2b0f3f CI46155593473PASS. Charge23201.816778712757s/25200
+leaves1998.1832212872434s. Distinct three-input action driver changes only saved
+validation indices; dense native partial/full/final-short-tile A/P and owner/
+plan/cache fixtures PASS. Admit sourcebuild001 only571pins/60s/quiet120/3GiB.
+Parentstage/plan0.3326021251268685s separate; no material pass/retry/adoption/
+fullnorm/expansion. Protocol ITERATIVE_ACTION_PASS.md.
+
+Final source gate349testsPASS59.380s including native fixture builds;334Python
+sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
+configured typecheck.

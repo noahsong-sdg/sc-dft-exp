@@ -222,10 +222,11 @@ from retained kernels and accepted60-column U/C. Analysis001 terminalPASS
 training directions explain99.9977% energy, outsidecurrentQ60. Shared training
 row elements match bitwise. Updated-trials001 terminalPASS
 11.727362958714366s/107184128B (~102.22MiB),2014closure pins; three mapped inputs
-orthogonality<=5.24e-18/reconstruction<=4.00e-16. Native context preparation001 staged2015pins,90s/quiet120/3GiB; byte-preserving
-Q60/U60/W60/state/C60/trials and P51+P9 composition. Then source/fixture-qualify
-a fresh-validation three-input action variant computing only missing actions.
-No A actions/inverse/fullnorm/expansion admitted.
+orthogonality<=5.24e-18/reconstruction<=4.00e-16. Native context preparation001 terminalPASS5.344683083705604s/31129600B
+(~29.69MiB),2029closure pins; Q/U/state and all134807P60records bitwise checked.
+Fresh-validation three-input source build001 staged571pins,60s/quiet120/3GiB.
+Only missing3actions will be needed; no material A pass/inverse/fullnorm/expansion
+admitted. See [new action variant](research/ITERATIVE_ACTION_PASS.md).
 See [native context](research/UPDATED_NATIVE_CONTEXT.md).
 Fresh next validation rows registered in protocol before possible new actions.
 See [updated training protocol](research/UPDATED_TRAINING_SPECTRUM.md).
@@ -295,8 +296,8 @@ FullZSHA4fb37410679421519e6dbae552f800ba197ca4db8c9303ffabf4781cec486426.
 Fresh native geometry and full Z source/oracle checks are in the ledger; six
 uncached Z samples are controls, not exhaustive equality. Do not import old Z/AQ.
 
-Actual guarded campaign wall23196.47209562905s; revised local ceiling25200s
-leaves2003.5279043709495s. Native context preparation001 admitted90s; charge
+Actual guarded campaign wall23201.816778712757s; revised local ceiling25200s
+leaves1998.1832212872434s. Fresh-validation source build001 admitted60s; charge
 terminal actuals before any next admission. No automatic retry/fullnorm pass or further budget
 increase admitted. [Decision and termination plan](research/COMPLETE_P_ADMISSION.md).
 Historical11357.646588s remain separate. Charge terminal actuals, including
@@ -323,8 +324,8 @@ Conditional gap-to-response derivative and outward ratio helpers exist, but no
 material gap radius/stiffness intervals are certified. Analytic parabolic/current
 controls do not qualify the Nb functional or fit a physical normalization.
 
-Latest code checks:345tests PASS58.535s including native fixture builds;
-328maintained Python sources compilePASS; moment_refinement exit0; diffcheckPASS.
+Latest code checks:349tests PASS59.380s including native fixture builds;
+334maintained Python sources compilePASS; moment_refinement exit0; diffcheckPASS.
 Spectrum source/admission5444ebf CI46146669175PASS.
 Enrichment source/admission31bad38 CI46147295398PASS.
 Joint action source/admissionc888baf CI46148038612PASS.
