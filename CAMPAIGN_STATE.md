@@ -15,9 +15,10 @@ No live material job/watcher. Iterated-action-complete001 terminalPASS
 27actions/9bilinear controls independently PASS. Maxerror5.377642775528102e-17.
 Source7554bbb CI46159858861PASS; prospective1dd8fc0 CI46160471321PASS.
 Charge24406.028144835345s/25200 leaves793.971855164655s.
-Next: qualify separate standalone inverse66, explicit oldrank<=63 bound,
-fixed fresh validation rows, baseline accepted E63. No inverse/fullnorm/retry/
-adoption/expansion admitted yet. Scientific response objective remains open.
+Next admitted: iterated-inverse001 only2277pins/240s/quiet120/3GiB; standalone
+66bound tested, fixed fresh validation rows and baseline accepted E63.
+367testsPASS70.628s/356Python/nativefixtures/moment/diffcheckPASS. No new
+kernels/fullnorm/retry/adoption/expansion. Scientific response objective remains open.
 [Protocol](research/ITERATED_ACTION_PASS.md).
 
 ## Active owner and next action

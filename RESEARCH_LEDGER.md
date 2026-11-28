@@ -5685,3 +5685,17 @@ Charge24406.028144835345s/25200 leaves793.971855164655s.
 This establishes saved three-input actions, not an inverse/norm/physical result.
 Next standalone inverse66 source/shape gate remains separate; no fullnorm or
 budget expansion admitted. Brave/Docker/other study untouched.
+
+### 2026-11-28 — qualify and admit saved66 inverse diagnostic only
+
+2277pins/240s/quiet120/3GiB. Currentcharge24406.028144835345s leaves
+793.971855164655s; worst240 leaves553.971855164655s. Parentstage
+4.704810915980488s separateworkflow. Baseline63ancestry/fixed fresh rows,
+explicit standalone<=66 bound; unchanged compactreader<=64. No new kernels,
+retry/fullnorm/adoption/expansion. Protocol research/ITERATED_INVERSE_PROTOCOL.md.
+
+Finalsourcegate367testsPASS70.628s including compiled native fixtures;
+356Python sourcescompilePASS; moment_refinement exit0; diffcheckPASS.
+Reviewed changed stage ancestry, fixed fresh indices, native/reader bounds and
+baseline checks. No configured separate typecheck. Inverse001 admission above
+is now sourcequalified; no further material/native fullnorm admission.
