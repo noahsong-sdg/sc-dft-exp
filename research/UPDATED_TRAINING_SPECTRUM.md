@@ -52,3 +52,44 @@ Staged analysis0011990pins; separate parent staging/merged-view copy
 Final source gate342testsPASS58.675s including native fixture builds;326Python
 sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
 configured typecheck.
+
+## Analysis001 accepted; trial-only preparation admitted
+
+TerminalPASS6.8599914577789605s/310673408B (~296.28MiB),1990staged/2007closure
+pins, exact receipt/watcher/output hashes checked. Shared training row elements
+match accepted E60 bitwise (maxerror0). Independent Gram/eigenpair/action/overlap
+and A-only baselines PASS. Sourcecd033f4 CI46154642603PASS.
+[Result](updated_spectrum001_result.json).
+
+Largest1/3updated training energy fractions0.9995663143686925/0.999976818496677;
+three selected eigenvalues2.6973597552388576e-5,1.964302067188452e-4,
+0.5439821478719523. Their squared Q60 projection norms1.8454e-6/1.0168e-6/
+2.0495e-6. Orthogonality4.21e-12; sensitivity actionerror7.15e-14.
+Updated training maximum27.457857475655597 still exceeds1. These are limited
+training diagnostics, not a global low-rank/error claim. Inference: testing
+three new mapped directions is more justified than repeating the original nine.
+
+Admit only updated-trials-001 using frozen sensitivity_enrichment.py: twice
+reorthogonalize D*v against all60existing Q columns, verify reconstruction and
+orthogonality, write3new trial inputs. No A actions, W/inverse adoption or
+native physical context qualification. The merged analysis view lacks compact W;
+a future native context must explicitly bind accepted W60, Q60/U60 and original
+state before it could be used by a native action driver.
+
+90s/quiet120/3GiB; charge23184.744732670337s/25200 leaves2015.255267329663s;
+worst90 leaves1925.255267329663s. No automatic retry/kernel sweep/expansion.
+Reuse existing frozen tested producer;342testsPASS58.675s/326Python/native
+fixtures/moment/diffcheck PASS, no new source changes for this preparation.
+
+### Register any next validation before action/candidate results
+
+For a possible subsequent63-column candidate, report training1/32/64 and fresh
+left67/22289/55723, right3/22646/56616 (global66870/89513/123483). The matching
+geometry formulas are min(67,left),ceil(left/3),ceil(5left/6), and3,floor(right/3),
+floor(5right/6). These rows have not been used in the preceding inverse row
+diagnostics. Existing viewed validation rows remain history. Any tested complete
+row>=1 rejects the candidate for unweighted contraction; no tuning on new
+validation results. A sampled pass alone never certifies full space/outward error.
+No such material/inverse pass is admitted by this checkpoint.
+
+Trial preparation2007pins, parentstage2.1375870001502335s separate workflow cost.

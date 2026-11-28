@@ -5444,3 +5444,18 @@ Previous result75853d5 CI46154288853PASS. See UPDATED_TRAINING_SPECTRUM.md.
 Final source gate342testsPASS58.675s including native fixture builds;326Python
 sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
 configured typecheck.
+
+### 2026-11-28 — changed residual training spectrum accepted
+
+Analysis001 terminalPASS6.8599914577789605s/310673408B (~296.28MiB),2007closure
+pins and independent checks PASS; shared training row elements maxerror0. Three
+updated training directions explain99.9977% energy and have Q60projection²~2e-6;
+no global claim/adopted inverse. Sourcecd033f4 CI46154642603PASS. Charge
+23184.744732670337s/25200 leaves2015.255267329663s. Admit only updated-trials001
+frozen sensitivity preparation90s/quiet120/3GiB, no A actions or native context.
+Register next validation left67/22289/55723,right3/22646/56616 before possible
+new action/candidate results; fixed reject>=1. Merged analysis view lacks W,
+future native context must bind accepted W60 explicitly. Full protocol/results
+in UPDATED_TRAINING_SPECTRUM.md. No automatic material pass/retry/expansion.
+
+Trial preparation2007pins, parentstage2.1375870001502335s separate workflow cost.

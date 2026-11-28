@@ -217,8 +217,12 @@ Fixed60-column diagnostic001 terminalPASS34.69732995843515s/350666752B
 complete row defects11.19–25.49>1: REJECTED, no fullnorm sweep/adoption.
 Read-only original9-direction postread maxcomponent1.08e-14; selected directions
 removed, remaining error persists. Next diagnose updated original64training rows
-from retained kernels and accepted60-column U/C. Analysis001 now staged1990pins,
-90s/quiet120/3GiB; no new kernels/adaptive enrichment/budget expansion admitted.
+from retained kernels and accepted60-column U/C. Analysis001 terminalPASS
+6.8599914577789605s/310673408B (~296.28MiB),2007closure pins; three updated
+training directions explain99.9977% energy, outsidecurrentQ60. Shared training
+row elements match bitwise. Updated-trials001 now admitted90s/quiet120/3GiB using
+frozen preparation only; no A actions/native context/inverse/fullnorm/expansion.
+Fresh next validation rows registered in protocol before possible new actions.
 See [updated training protocol](research/UPDATED_TRAINING_SPECTRUM.md).
 See [inverse protocol](research/RESOLVED_INVERSE_PROTOCOL.md). Latest validation
 rows left66/16717/50150,right2/16985/50955 were fixed prospectively but are now
@@ -286,9 +290,9 @@ FullZSHA4fb37410679421519e6dbae552f800ba197ca4db8c9303ffabf4781cec486426.
 Fresh native geometry and full Z source/oracle checks are in the ledger; six
 uncached Z samples are controls, not exhaustive equality. Do not import old Z/AQ.
 
-Actual guarded campaign wall23177.884741212558s; revised local ceiling25200s
-leaves2022.1152587874418s. All owners terminal; charge terminal actuals before
-any next admission. No automatic retry/fullnorm pass or further budget
+Actual guarded campaign wall23184.744732670337s; revised local ceiling25200s
+leaves2015.255267329663s. Updated trial preparation admitted90s; charge terminal
+actuals before any next admission. No automatic retry/fullnorm pass or further budget
 increase admitted. [Decision and termination plan](research/COMPLETE_P_ADMISSION.md).
 Historical11357.646588s remain separate. Charge terminal actuals, including
 Python preparation, before any next admission. No automatic budget expansion.
