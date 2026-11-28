@@ -6072,3 +6072,5 @@ Next isolate64velocity at original32nodes with originalgap/DOS/curvature and
 strictsupport checks; physicalresponseuncertainty notyetdecreased.
 
 Conditionalfiner64velocity preparation admitted after samegridbitwisePASS.2535pins,30s/quiet120/3GiB; measuredsame32payload8.032s/47.56MiB, forecast64map+XML<15s/160MiB. All851968order4velocities at original32nodes/all26bands/q=(1e-12,0,0); no newDFT/gap/response. Existing conditional26100scap unchanged,charge25180.178918501213s. No source edits;401testgate/CIvalid. Publish protocol beforelaunch.
+
+prepare64_001 terminalPASS6.883621791377664s/96321536B,2535input/2543acceptedpins; all851968finite order4velocities at original32nodes. Charge25187.06254029259s/26100. Refine64cache2548pins staged.027628s;90s/quiet120/3GiB, forecast<60s/160MiB fromsamegrid43.812s/126.52MiB. Onlyvelocitychanges; requireDOS/curvature/energy/assignment supportexact+nativecontrols. Separate34ishfile(singlecache)inputmanifest for existingrank51reader, boundinfullguardmanifest; no sourcechange. Publishbeforelaunch.
