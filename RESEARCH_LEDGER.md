@@ -5471,3 +5471,18 @@ fullnorm/physical acceptance. Next distinct native Q60/U60/W60/state and bitwise
 P60 composition, then source/fixture-qualify fresh-validation three-input action
 variant; compute only three missing A/P actions, preserve old nine. No automatic
 material pass/retry/budget expansion. Detailed path in UPDATED_TRAINING_SPECTRUM.md.
+
+### 2026-11-28 — saved sixty-column native context preparation admitted
+
+New bounded-copy/bitwise P51+P9 interleave producer binds updated trial ancestor
+to exact accepted inverse60. Native compact reader roundtrip, final short-block/
+signed-zero and stale owner/output/input/final-pin tests PASS. Admit preparation
+001 only2015pins/90s/quiet120/3GiB, no kernels or adopted inverse. Charge
+23196.47209562905s unchanged untilactual. Rootcause missingW in analysis-only
+view addressed in a fresh context; original pinned files remain unchanged.
+See UPDATED_NATIVE_CONTEXT.md. No automatic material pass/retry/expansion.
+
+Staged preparation0012015pins; parentstage5.193609042093158s separate workflow
+cost. Final345testsPASS58.535s including native fixture builds;328Python sources
+compilePASS; moment_refinement exit0; git diff --check PASS. No separate configured
+typecheck. Previous result04cae1f CI46155235791PASS.
