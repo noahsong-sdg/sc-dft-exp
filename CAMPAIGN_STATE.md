@@ -212,8 +212,13 @@ reconstruct<=4.08e-16, old3prefix bitwise unchanged, totaltrial9. No new A actio
 Nine-input complete001 now accepted507.71250912500545s/1045757952B
 (~997.31MiB),1962closure pins,81action/81bilinear checks PASS,all66867rows.
 [Full result](research/resolved_action_complete001_result.json).
-Next fixed60-column diagnostic001 staged1966pins,240s/quiet120/3GiB;
-no new kernel pass/fullnorm/inverse adoption admitted.
+Fixed60-column diagnostic001 terminalPASS34.69732995843515s/350666752B
+(~334.42MiB),1982closure pins and independent arithmetic PASS; but all tested
+complete row defects11.19–25.49>1: REJECTED, no fullnorm sweep/adoption.
+Read-only original9-direction postread maxcomponent1.08e-14; selected directions
+removed, remaining error persists. Next diagnose updated original64training rows
+from retained kernels and accepted60-column U/C; no new kernels/adaptive
+enrichment/budget expansion admitted. All owners terminal.
 See [current protocol](research/RESOLVED_INVERSE_PROTOCOL.md). Fresh heldouts left66/16717/50150,
 right2/16985/50955 fixed before new results; oldholdouts remain validation history.
 New second-pass native driver and independent coefficient/row readback now pass
@@ -279,9 +284,9 @@ FullZSHA4fb37410679421519e6dbae552f800ba197ca4db8c9303ffabf4781cec486426.
 Fresh native geometry and full Z source/oracle checks are in the ledger; six
 uncached Z samples are controls, not exhaustive equality. Do not import old Z/AQ.
 
-Actual guarded campaign wall23143.187411254123s; revised local ceiling25200s
-leaves2056.812588745877s. Fixed60-column diagnostic001 admitted240s; charge terminal
-actual before any next admission. No automatic retry/fullnorm pass or further budget
+Actual guarded campaign wall23177.884741212558s; revised local ceiling25200s
+leaves2022.1152587874418s. All owners terminal; charge terminal actuals before
+any next admission. No automatic retry/fullnorm pass or further budget
 increase admitted. [Decision and termination plan](research/COMPLETE_P_ADMISSION.md).
 Historical11357.646588s remain separate. Charge terminal actuals, including
 Python preparation, before any next admission. No automatic budget expansion.

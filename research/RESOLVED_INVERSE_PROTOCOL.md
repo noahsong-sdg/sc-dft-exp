@@ -51,3 +51,62 @@ untouched. Fixed pass/rejection rules above remain unchanged.
 Source final gate:340testsPASS58.871s including native fixture builds;323Python
 sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
 configured typecheck.
+
+## Material001 accepted as arithmetic; candidate rejected
+
+TerminalPASS34.69732995843515s/350666752B (~334.42MiB),1966staged/1982closure
+pins, exact guard receipt/watcher/manifest/output hashes checked. Sourcec383d27
+CI46153768533PASS. Every3600Mentry, both inverse products,360sampledCcomponents
+and every element/norm of nine saved complete rows PASS. Merror8.304468224196171e-14,
+inverseerror1.8223030044823283e-13, Cerror1.249000902703301e-16, rowerror
+3.122502256758253e-17. Small singular ratio2349.238100378954 is not a full-space
+condition estimate. [Result](resolved_inverse001_result.json).
+
+| Global row | Set | Original51 defect | New60 defect |
+|---|---|---:|---:|
+| 1 | training | 272.463383305 | 24.6402012889 |
+| 32 | training | 205.75858845 | 18.6549040912 |
+| 64 | training | 123.741233289 | 11.1934359801 |
+| 66 | held out | 170.202905244 | 15.4022036009 |
+| 16717 | held out | 247.834121128 | 22.7827064637 |
+| 50150 | held out | 219.161431389 | 19.7345986181 |
+| 66869 | held out | 275.966255744 | 25.4928279747 |
+| 83852 | held out | 231.085927619 | 20.474349703 |
+| 117822 | held out | 228.042177585 | 20.6993240661 |
+
+All tested rows remain11.19–25.49, above1: **REJECT this candidate for unweighted
+infinity contraction. No full norm sweep, adopted inverse or physical response.**
+The three shared training rows improved only about4.1% vs rejected54candidate.
+The fresh heldouts are now validation history; never relabel them untouched.
+Charge23177.884741212558s/25200 leaves2022.1152587874418s. No heavy owner running.
+
+### Read-only diagnosis and its limits
+
+A separately timed scalar math.fsum postread reconstructs the six omitted raw
+vectors using the frozen original training spectrum, adds its stored leading
+three, and checks E60*v for all nine saved rows/directions. Every81component is
+<=1.0759248702318932e-14. Raw resolved-component norm / new row2norm ranges
+2.42e-14–1.67e-13. This is consistent with removal of the selected right
+directions; the remaining row2norms are still nonzero. It is not evidence that
+a full-space approximation is accurate, or a causal proof of the remaining
+error's source. Raw reconstructed Gram error2.58e-7 is reported, not hidden.
+
+[Postread](resolved_inverse001_direction_postread.json) binds/hashes all inputs
+before/after, reports every81component for baseline and candidate, row2norms,
+4.84767625015229s workflow time and168493056B (~160.69MiB) peak Python RSS.
+No kernel run, modified inputs or native/material ledger charge. This workflow
+time remains separate from guarded native/material time, not free total cost.
+
+Reproduce from repository root with PYTHONPATH=research: use
+resolved_sensitivity_prepare.omitted_directions(spectrum,134807), append its
+vectors after defect_spectrum_readback.matrix(spectrum/'sensitivity-directions.bin',134807,3).
+For each enriched-rows.bin/baseline-rows.bin read matrix(path,9,134807), transpose
+to nine rows, then math.fsum(a*b for a,b in zip(row,v)) for every vector. Row2norm
+is sqrt(fsum(x*x for x in row)); raw overlap diagnostic is norm(components)/
+row2norm. Input identities and reconstruction diagnostics must match the JSON.
+
+Next investigate the updated residual on the original64training rows using
+retained kernels and accepted60-column U/C; no new kernel pass is needed for
+that diagnosis. Do not assume additional old-spectrum directions fix it: all
+nine chosen directions already disappear from the measured updated residual.
+No new adaptive enrichment/full sweep or resource expansion admitted here.

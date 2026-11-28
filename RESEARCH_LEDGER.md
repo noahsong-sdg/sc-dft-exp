@@ -5415,3 +5415,17 @@ Parentstage4.621996500063688s separate. See RESOLVED_INVERSE_PROTOCOL.md.
 Source final gate:340testsPASS58.871s including native fixture builds;323Python
 sources compilePASS; moment_refinement exit0; git diff --check PASS. No separate
 configured typecheck.
+
+### 2026-11-28 — sixty-column candidate rejected despite direction removal
+
+Diagnostic001 terminalPASS34.69732995843515s/350666752B (~334.42MiB),1982closure
+pins,3600Mentries/bothinverseproducts/360Ccomponents/all9rows independentPASS.
+Sourcec383d27 CI46153768533PASS. Tested complete rowdefects11.19–25.49>1;
+REJECTED for unweighted contraction, no fullsweep/adoption/response. Charge
+23177.884741212558s/25200 leaves2022.1152587874418s. All owners terminal.
+Separate read-only scalar postread4.84767625015229s/168493056B checks all81
+E60*v components on original9rawtrainingdirections <=1.08e-14; no missing selected
+direction explains the remaining error. Workflow time separate from nativeledger.
+Next diagnose updated original64trainingrows from retained kernels/accepted60U/C,
+without a new kernel sweep or automatic adaptive enrichment/budget expansion.
+Full table, reproducible postread recipe and limits in RESOLVED_INVERSE_PROTOCOL.md.

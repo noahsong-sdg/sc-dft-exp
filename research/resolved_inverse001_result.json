@@ -1,0 +1,194 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "32bc827373c7d6b1a5d0a4b4fcfe564f559d862875ad8cbb1d167dc5f3a8d8a7",
+  "indices_one_based": [
+    1,
+    32,
+    64,
+    66,
+    16717,
+    50150,
+    66869,
+    83852,
+    117822
+  ],
+  "training_positions": [
+    0,
+    1,
+    2
+  ],
+  "heldout_positions": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "old_row_norms": [
+    272.46338330480893,
+    205.75858845030228,
+    123.74123328866376,
+    170.20290524375355,
+    247.83412112826414,
+    219.16143138851132,
+    275.96625574398007,
+    231.08592761889938,
+    228.04217758509745
+  ],
+  "enriched_row_norms": [
+    24.640201288880796,
+    18.65490409121551,
+    11.193435980069713,
+    15.402203600851735,
+    22.78270646366057,
+    19.734598618138474,
+    25.492827974733135,
+    20.474349702959973,
+    20.699324066121637
+  ],
+  "sampled_contraction_gate_pass": false,
+  "small_matrix_max_error": 8.304468224196171e-14,
+  "small_matrix_max_error_over_bound": 0.00026164815258147465,
+  "inverse_two_sided_max_error": 1.8223030044823283e-13,
+  "singular_values": [
+    4.898987225526985,
+    4.1621924893512,
+    1.829040519490784,
+    1.7980150814528961,
+    1.5284623366902041,
+    1.5094448283307527,
+    1.507366282691151,
+    1.5007239713119738,
+    1.5000616761325054,
+    1.4933239695987262,
+    1.3765308484298535,
+    1.3517555872187161,
+    1.2900716347493535,
+    1.2363733519667408,
+    1.234804444792677,
+    1.2245933168878003,
+    1.2070533832596642,
+    1.201765167754443,
+    1.1939241518590018,
+    1.1831580297818414,
+    1.1799010179722282,
+    1.1752971935041743,
+    1.1529856983968994,
+    1.14199538526485,
+    1.1392460418966892,
+    1.1317063378139787,
+    1.107858174304322,
+    1.101972114986966,
+    1.0181258614398412,
+    1.00682081619022,
+    1.001774665162679,
+    1.0007625608561734,
+    0.9958378839913195,
+    0.9850208879927999,
+    0.9511093798731739,
+    0.9163126681450319,
+    0.9013758114946434,
+    0.8794883258024612,
+    0.8729795662378854,
+    0.868001022738036,
+    0.8360619741059615,
+    0.8301535398858804,
+    0.8262238662553968,
+    0.8163443956563268,
+    0.8126081274078352,
+    0.8056304582666985,
+    0.784423597795022,
+    0.7748985627552535,
+    0.7684566309188375,
+    0.7402510095022043,
+    0.7158007142869236,
+    0.6914954259189002,
+    0.5087832463365424,
+    0.5071174133640775,
+    0.5062659446709639,
+    0.5050292582892756,
+    0.4924110120126762,
+    0.4899925092573635,
+    0.1759521255591147,
+    0.002085351512363405
+  ],
+  "small_matrix_singular_ratio": 2349.238100378954,
+  "coefficient_max_error": 1.249000902703301e-16,
+  "row_element_max_error": 3.122502256758253e-17,
+  "inverse_adopted": false,
+  "full_space_norm_measured": false,
+  "outward_certified": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "inverse.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/inverse.x",
+      "bytes": 52504,
+      "sha256": "aff5f63afe30b592fc43c030ca6b126660348d3b4f4b9a71556837661d312156"
+    },
+    "inverse-build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/inverse-build-command.json",
+      "bytes": 377,
+      "sha256": "9ed1a90383a5b5f172a2fa0d6a00743e38600dfcd00e56b2ea441670f9eee779"
+    },
+    "enriched-m.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/enriched-m.bin",
+      "bytes": 28800,
+      "sha256": "32a6e8a1ce2bced5edff715ad35978785fc3986eccfb952c7340e8e950cdc6da"
+    },
+    "enriched-w.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/enriched-w.bin",
+      "bytes": 28800,
+      "sha256": "9ef176cdaf016f593ef4735f0f04f78dd6a0045e9eefece99533cdf8184159ac"
+    },
+    "enriched-c.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/enriched-c.bin",
+      "bytes": 64707360,
+      "sha256": "61f4131ca60a47194a888080b6dc40907850773cb50c10f1299f92f13fed6fa0"
+    },
+    "enriched-rows.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/enriched-rows.bin",
+      "bytes": 9706104,
+      "sha256": "1d8f98165741d0d9a207f69d3e0300627c6a51862785a01df0298f45ec8637af"
+    },
+    "baseline-rows.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/baseline-rows.bin",
+      "bytes": 9706104,
+      "sha256": "3e3fe38666df8629cdd2c6c6209b486d5b80963d905b22b8d775d1879c5715da"
+    },
+    "enriched-norms.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/enriched-norms.bin",
+      "bytes": 144,
+      "sha256": "002639702592d94c2ecb127029b2bc0e9099f2ba0dc5817e740a25dac8dd90ed"
+    },
+    "enriched-qgram.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/enriched-qgram.bin",
+      "bytes": 28800,
+      "sha256": "114ddbdc7eabc831a62197eeef9b692c6a1445280a14958971e14f95c0214164"
+    },
+    "enriched-singular.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/enriched-singular.bin",
+      "bytes": 480,
+      "sha256": "c0aee7e50571b4b0834ada0d174d1412ec9da56572436f25eadcecc65fdeda50"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/resolved_inverse_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001",
+    "wall_s": 34.69732995843515,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 350666752,
+    "sampled_peak_group_rss_bytes": 127254528,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 240.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "976fa3143c627e82881fe0ca999ce39713e5fa550f561cf49667e7969b2dfa29"
+}
