@@ -10,25 +10,25 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job/watcher/owncaffeinate. Nestedvelocitybuild001 terminalPASS
-1.4526352500542998s/108199936B individualpeak(~103.19MiB);2490inputpins/
-2507acceptedclosurepins. Exactly4freshcompiles/1link, unchangedqualifiedlibrary
-and sourceinputs, exactgeneratedgeometry and outputidentitieschecked. Separate
-executableSHA7db926bb046ce6d9e44530524129da0b0c7d3650b18afd01cbafc4547384ca7c.
-This is reused-library relink, not coldstart/materialresponse. Source7815134
-CI46202401953PASS;400testsPASS72.638s/385Pythoncompile/moment/diffcheckPASS.
-Nativecompiledloader/syntheticcontrols included. No source edits aftergate.
-Payloadwriter now supports same32andnested64 velocities at original32nodes,
-all26bands, order4; finite/stale/freshness/analyticalmappingcontrolsPASS.
-Next generate/pin samegridpayload, replay original32cache, check unchangedgap/
-DOS/curvature/assignment and moments, then admit finer64velocitycomparison.
-Charge25128.334623501487s/25200 leaves71.66537649851307s; no next numerical
-run/budgetexpansion admitted. Priorcache39.619s, so two newcaches+setup require
-recordedresource decision. Original32sampledmaterialderivatives/native agree
-<=3.56e-15Ry, all327680meshindices match; neither proves convergence.
-Samegapstencilresponse9.15–9.28%, pairedgridspread2.8551% remainunresolved.
-Conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
-[Derivative and velocity-only evidence](research/NESTED_BAND_MESH.md).
+No live material job/watcher/owncaffeinate. Samegridvelocitycontrol32_001
+terminalPASS43.812401708215475s/132661248B individualpeak(~126.52MiB).
+2521inputpins/2535acceptedclosurepins. ALL raw/averaged cachefields bitwiseequal
+baseline (including first/second moments); ALL assignmentarrays exactlyequal;
+symmetry/nativeconsistency/directreferenceconservationPASS. Velocity-only shared
+input path therefore reproduces baseline; finer64velocity test noweligible.
+Priorprepare32_001PASS8.031893291510642s/49872896B, all851968velocities/6.5MiB.
+Source468976d CI46202906056PASS;401tests105.884s/387Pythoncompile/moment/
+diffcheckPASS; protocol57e6e94 CI46203172164PASS. No source changes aftergate.
+Recordedvalue/resource decision expands cap25200->26100s(7h15m), conditionally
+onlyone32control andone64velocitycomparison pluspayload/readback. Currentcharge
+25180.178918501213s/26100 leaves919.821081498787s; no otherstudy/expansion.
+Next samecodeprepare64payload(order4at32nodes/all26bands), then fresh32cache
+with originalgap/DOS/curvature/supportheldfixed, strict unchangedfieldchecks and
+rank51contraction. No finerpayload/cache yetstaged or running. Measuredcost
+suggests payload<15s andcache~44s; registered30s/90s ceilings/3GiB/quiet120.
+Samegapstencilresponse9.15–9.28%, pairedgridspread2.8551% remainunresolved;
+conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
+[Velocity-only controls and cost decision](research/NESTED_BAND_MESH.md).
 
 ## Active owner and next action
 

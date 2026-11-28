@@ -6058,3 +6058,15 @@ CI46202906056PASS;401tests105.884s/387Pythoncompile/moment/diffcheckPASS.
 Charge25136.366516792998s/26100. Freshsamegridcachecontrol2521pins staged
 .037259s,90s/quiet120/3GiB;forecast<50s/230MiB from39.619s/189MiB prior.
 Publish beforelaunch; no source changes aftergate. No64run untilreproduction.
+
+Same32velocitycontrol_001 terminalPASS43.812401708215475s/132661248Bindividual,
+123289600Bsampledgroup;2521input/2535acceptedclosurepins. Allraw/averagedcache
+fields BITWISEbaselineequal; allassignmentarrays EXACTequal, symmetry/dimensions/
+scales equal; nativeconsistency/directfineconservationPASS. Thusmandatoryshared
+velocityinput reproduces baseline withzerodifferences, not merelyroundoffbound.
+Source468976d CI46202906056PASS;401tests105.884s/387Pythoncompile/moment/
+diffcheckPASS; protocol57e6e94 CI46203172164PASS. No source edits aftergate.
+Charge25180.178918501213s/26100 leaves919.821081498787s. Conditionalfiner64
+payload/cache noweligible, notyetstaged/running; nootherstudy/expansion.
+Next isolate64velocity at original32nodes with originalgap/DOS/curvature and
+strictsupport checks; physicalresponseuncertainty notyetdecreased.

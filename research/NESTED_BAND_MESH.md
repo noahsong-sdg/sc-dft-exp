@@ -438,3 +438,33 @@ inputs/native32bands, no finer data or candidate changes. Prior39.619s/189MiB
 cache gives <50s/230MiB forecast, hard90s/3GiB/quiet120. Registered samegrid
 unchangedfield/roundoff/nativecontrols above must all pass; preserve baseline.
 No64payload/cache yet admitted operationally until this control readback passes.
+
+## Same32 velocity-input cache terminal: exact reproduction
+
+control32_001 guardPASS43.812401708215475s; individualpeak132661248B
+(~126.52MiB),sampledgroup123289600B.2521input/2535acceptedclosurepins;
+owner/manifest/pins/receipt/watch/readback/output identities all checked.
+
+Every raw AND averaged cache field is BITWISE identical to the retained
+public-fourth-response32-001 baseline: xi0,dx0,DOS,firstmoment,secondmoment,
+curvature. Every assignment array is exactly equal too: xi0,dx0,xi,dk,dxq,
+d2xq,kindx,bindx, including padding. Dimensions/physicalscales/symmetry match.
+All registered velocityroundoff bounds therefore pass with ZERO differences.
+Native consistency and second-moment/direct fine-reference conservation controls
+pass via the unchanged reader. This establishes baseline reproduction through
+the shared velocity-input path, including single-state assignment behavior.
+No gap changed and no finergrid data entered this control.
+
+Source468976d CI46202906056PASS;401localtestsPASS105.884s/387Pythoncompile/
+moment/diffcheckPASS; prospectiveprotocol57e6e94 CI46203172164PASS. No source
+changes aftergate. Public `nested_velocity_control32_001_result.json` binds all
+compared fields and output identities. Peakmeasurements describe this execution;
+they do not establish a controlled wholeworkflow memory improvement.
+
+Charge25180.178918501213s/26100 leaves919.821081498787s. Conditional64route
+is now eligible under the recorded resource decision: generate64energy velocity
+stencils at original32nodes, originaltinyq/all26bands, then freshsame32cache.
+Require unchanged DOS,coarsecurvature,energy/assignment support exactly; velocity
+changes are the intended experimental variable. Replay the unchangedrank51gap
+only after strictsupport checks. The9%stencil discrepancy/1%physical goal remain
+unresolved until refinement results and justified error analysis are available.
