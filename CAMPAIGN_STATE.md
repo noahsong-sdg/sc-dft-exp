@@ -10,43 +10,24 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Pinned-native synthetic derivative fixture PASS: both orders,1024states/order,
-all velocity/curvature/shifted-energy errors<=8.89e-16Ry vs1e-12criterion.
-`native_derivative_bridge` preserves pinned upstream arithmetic and uses small
-storage-only module stubs; `native_derivative_fixture` is reproducible with
-verified source. Older retained source rejected; exact pinned source retrieved.
-Full392testsPASS72.804s;377Pythoncompile/moment/diffcheckPASS; two native
-fixture builds/runsPASS. No material run or admission, ledger unchanged.
-Next original32 native material comparison, then finer derivatives on samegap.
-
-
-Lazy derivative source prepared: `nested_band_derivatives.directional` uses
-qualified periodic lookup, with both velocity stencils and unchanged native
-curvature. Three analytic/control tests PASS (all512fixture points, mixed
-Fourier modes, scaling, wrapping, stale mesh). Full390testsPASS76.206s;
-374Python sources compilePASS; moment_refinement exit0; diffcheckPASS.
-No material derivative run admitted or performed; native same-grid comparison
-is next. Numerical ledger unchanged. No dense multiband energy copy added.
-
-
-No live material job, watcher or owncaffeinate. nested-native-mesh001 terminal
-PASS5.587206999771297s/113.53125MiB individual peak;1906inputpins/1929
-acceptedclosurepins. All327680native/Python indices match across released32,
-regenerated32,finer64; generatedXML serialization error0. All897sharedpoints
-pass: released/regenerated32max4.1519e-7Ry, regenerated32/64max7.3660e-10Ry.
-Originalmap001 remainsFAIL2.686s: released XML1024point set is distinct from
-native897dense points. Versioned source uses native bands explicitly; XML
-geometry separate. No derivative, gap transfer, response or fullSCTKreader ran.
-Sourceef19c72 CI46200358343PASS;387localtestsPASS79.110s/372Python/native/
-momentPASS. Charge25120.95978612624s/25200 leaves79.04021387375906s.
-No further numerical run or budget expansion admitted. Next qualify native
-same-grid derivatives/momentum convention, then isolate finer derivative data
-on original32gap/quadrature support. Samegap stencil response sensitivity
-9.15–9.28%, paired-grid spread2.8551% unresolved; no1%orphysical acceptance.
-Six-direction enrichmentgate failed,66inverse rejected/originalFAIL. All88
-savedrows viewedtraining,12fresh kernel-validation outcomes untouched.
-Conditioning/functional/2K/4K/griderror/publiccoldstart requirements remain open.
-[Mapping qualification and next action](research/NESTED_BAND_MESH.md).
+No live material job, watcher or owncaffeinate. Original32 sampled derivative001
+terminalPASS5.9222021251916885s/93634560B individualpeak(89.296875MiB).
+1937inputpins/1971acceptedclosurepins; fixed512points x26bands/order, bothorders.
+Max velocity errors1.11e-16/2.22e-16Ry; curvature/shiftedenergy3.55e-15Ry,
+all belowregistered1e-10Ry. This is sampled implementation agreement, not
+all851968states or convergence/physicalresponse. Native reference dense array
+6.5MiB; lazy evaluator no densecopy. Source7437da5 CI46201599148PASS;
+393localtestsPASS76.260s/379Pythoncompile/moment/nativefixtures/diffcheckPASS.
+No source edits aftergate. Accepted ledger25126.881988251433s/25200 leaves
+73.11801174856737s. No next run/budget expansion admitted. Next isolate finer
+band derivative stencils at original32gap/DOS/quadrature support; mapping all
+327680indices alreadyqualified, native/Python derivative convention nowchecked.
+Originalmap001 remainsFAIL(XML1024points vsnative897); newnative source explicit.
+Samegap stencil response sensitivity9.15–9.28%, pairedgridspread2.8551% unresolved;
+no1%orphysical acceptance. Conditioning/functional/2K/4K/publiccoldstart open.
+Sixdirection enrichmentfailed;66inverse rejected/originalFAIL; all88savedrows
+training;12fresh kernelvalidation outcomes untouched. See
+[Nested band and derivative evidence](research/NESTED_BAND_MESH.md).
 
 ## Active owner and next action
 

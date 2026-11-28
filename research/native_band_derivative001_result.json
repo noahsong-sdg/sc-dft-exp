@@ -1,0 +1,196 @@
+{
+  "cases": [
+    {
+      "order": 2,
+      "checked_states": 13312,
+      "total_states": 851968,
+      "max_errors_ry": [
+        1.1102230246251565e-16,
+        3.552713678800501e-15,
+        3.552713678800501e-15
+      ],
+      "tolerance_ry": 1e-10,
+      "all_states_checked": false
+    },
+    {
+      "order": 4,
+      "checked_states": 13312,
+      "total_states": 851968,
+      "max_errors_ry": [
+        2.220446049250313e-16,
+        3.552713678800501e-15,
+        3.552713678800501e-15
+      ],
+      "tolerance_ry": 1e-10,
+      "all_states_checked": false
+    }
+  ],
+  "inputs_unchanged": true,
+  "terminal_guard_pass": true,
+  "manifest_sha256": "8e5ce56cf167a5f888427e2f9ea4904916627ec1faac7934a584a93f64cf9574",
+  "dense_reference_energy_bytes": 6815744,
+  "lazy_evaluator_dense_copy": false,
+  "derivative_convergence_bounded": false,
+  "gap_transferred": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "2/bridge.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/bridge.f90",
+      "bytes": 5624,
+      "sha256": "e1f045c322ef6bf73b48d3a2269d9894abcf3f781fa2062003ba93c79a9c95bd"
+    },
+    "2/bridge.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/bridge.x",
+      "bytes": 35720,
+      "sha256": "9dc37a94279cbfb5c8ac6607053f256a86b4e14bd6bbc7afe69bff7e73e54de1"
+    },
+    "2/build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/build-command.json",
+      "bytes": 285,
+      "sha256": "4814f2d7527b54f11f73b25275d83031b68a124eb453a6bcf7be76b66f332d3f"
+    },
+    "2/build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2/console.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/console.log",
+      "bytes": 47,
+      "sha256": "0281d08587cac713b40e7c315db304b32224f7ccb919e4b64ba04e29a24d2996"
+    },
+    "2/derivative-control.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/derivative-control.in",
+      "bytes": 39,
+      "sha256": "6bb2b0aa557a967e179edf12e5036181a507222951ba20ce418830d6e41f45e2"
+    },
+    "2/derivative-energy.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/derivative-energy.bin",
+      "bytes": 6815744,
+      "sha256": "05a4857b9623e0fa08bea0b8812defd19f7a6ccdce82e783f586658ead86b0b6"
+    },
+    "2/derivative-native.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/derivative-native.bin",
+      "bytes": 20447232,
+      "sha256": "5a8e1263a490729d981dee5400949ad723ac1651298fb46ec609a0177e9f4f82"
+    },
+    "2/kinds.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/kinds.mod",
+      "bytes": 282,
+      "sha256": "a5059061b503aa00ce685eb77e3f735e678fd03703925b6084750c128d8fbe0f"
+    },
+    "2/klist.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/klist.mod",
+      "bytes": 216,
+      "sha256": "878604005e98224415e8c5971b3b6bb85b5cfa12ef582ef134f77643d842d646"
+    },
+    "2/native_derivative.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/native_derivative.mod",
+      "bytes": 254,
+      "sha256": "7f642220deeec845d463035a8feae669ddcda1992beffc35465e1661becb8a04"
+    },
+    "2/sctk_val.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/sctk_val.mod",
+      "bytes": 452,
+      "sha256": "5791f15f36634e28ab37a7f172cffb263f8b7cc40445988a7e9d359c1d85dc24"
+    },
+    "2/start_k.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/start_k.mod",
+      "bytes": 249,
+      "sha256": "2ed9cb1b61b37c2ce16ed8135ead85c50e5f554027ea8f9a1ee7839fa52f19b3"
+    },
+    "2/wvfct.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/2/wvfct.mod",
+      "bytes": 396,
+      "sha256": "8b6899f9de686fa0f22bcc680cfda0217e490ef965b6f3e9428940589fe21a3b"
+    },
+    "4/bridge.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/bridge.f90",
+      "bytes": 6061,
+      "sha256": "fde82f00988b9073d904b98e4b51481920868617bcd3228606c91a4fb012dd97"
+    },
+    "4/bridge.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/bridge.x",
+      "bytes": 35720,
+      "sha256": "66bb19dd8bd2540bc869f23aa888f0b68cb505ebb23bb6fb3466b321ad95b187"
+    },
+    "4/build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/build-command.json",
+      "bytes": 285,
+      "sha256": "51e208c42b4463e9f050d959efeab0a78228aa3992f0d78754e0f1623b1f3b7e"
+    },
+    "4/build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "4/console.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/console.log",
+      "bytes": 47,
+      "sha256": "0281d08587cac713b40e7c315db304b32224f7ccb919e4b64ba04e29a24d2996"
+    },
+    "4/derivative-control.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/derivative-control.in",
+      "bytes": 39,
+      "sha256": "6bb2b0aa557a967e179edf12e5036181a507222951ba20ce418830d6e41f45e2"
+    },
+    "4/derivative-energy.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/derivative-energy.bin",
+      "bytes": 6815744,
+      "sha256": "05a4857b9623e0fa08bea0b8812defd19f7a6ccdce82e783f586658ead86b0b6"
+    },
+    "4/derivative-native.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/derivative-native.bin",
+      "bytes": 20447232,
+      "sha256": "a9cb02f6945dbdd4be8c9000b99569bca93ccabd71d2b8bc76849ea581e47784"
+    },
+    "4/kinds.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/kinds.mod",
+      "bytes": 282,
+      "sha256": "a5059061b503aa00ce685eb77e3f735e678fd03703925b6084750c128d8fbe0f"
+    },
+    "4/klist.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/klist.mod",
+      "bytes": 216,
+      "sha256": "878604005e98224415e8c5971b3b6bb85b5cfa12ef582ef134f77643d842d646"
+    },
+    "4/native_derivative.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/native_derivative.mod",
+      "bytes": 254,
+      "sha256": "7f642220deeec845d463035a8feae669ddcda1992beffc35465e1661becb8a04"
+    },
+    "4/sctk_val.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/sctk_val.mod",
+      "bytes": 452,
+      "sha256": "5791f15f36634e28ab37a7f172cffb263f8b7cc40445988a7e9d359c1d85dc24"
+    },
+    "4/start_k.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/start_k.mod",
+      "bytes": 249,
+      "sha256": "2ed9cb1b61b37c2ce16ed8135ead85c50e5f554027ea8f9a1ee7839fa52f19b3"
+    },
+    "4/wvfct.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/4/wvfct.mod",
+      "bytes": 396,
+      "sha256": "8b6899f9de686fa0f22bcc680cfda0217e490ef965b6f3e9428940589fe21a3b"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/native_band_derivative_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001",
+    "wall_s": 5.9222021251916885,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 93634560,
+    "sampled_peak_group_rss_bytes": 87343104,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 60.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "a13c930d3b46d4149734b3e7a72a07699613766ee1f0156774ba6fbd22c3e85b"
+}

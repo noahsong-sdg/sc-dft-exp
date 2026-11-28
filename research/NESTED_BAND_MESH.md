@@ -269,3 +269,29 @@ This registers at most60s against remaining79.04021387375906s, with worst-case
 19.0402s left and no admitted total expansion. Any mismatch/inputchange/pressure/
 cap/deadline stops own group; no automatic rerun. Launch only after final source
 checks and public prospective publication. No physical/1%/gap acceptance follows.
+
+## Original32 sampled derivative001 terminal result
+
+GuardPASS5.9222021251916885s; individualpeak93634560B(89.296875MiB), sampled
+group87343104B.1937inputs and1971acceptedclosurepins; source7437da5 public
+CI46201599148PASS. Final393testsPASS76.260s/379Pythoncompile/moment/native
+fixtures/diffcheckPASS. No source changes aftergate. Manifest/command/cwd/
+guard/receipt/watch/readback/output identities and all inputpins certified.
+
+For bothorders, all26bands at512registered points were compared (13312states
+perorder out of851968). Velocity maxerror1.1102230246251565e-16Ry(order2),
+2.220446049250313e-16Ry(order4); curvature and shiftedenergy errors each
+3.552713678800501e-15Ry. Every registered1e-10Ry control passes. This does
+not cover every material state or establish a derivative error bound. Native
+reference alone expands6.5MiB energies; lazy evaluator does not require it.
+
+The synthetic Fourier controls, compiled pinned-native synthetic comparison,
+all-index material map agreement and this material sampled comparison now
+support using the lazy stencil representation for the next refinement test.
+They do not explain away the9%stencil response sensitivity. Next change only
+energy lookup spacing using finer64bands at original32nodes, with existing
+gap/DOS/quadrature heldfixed. Register validity checks/error interpretation
+before the run; do not transfer the gap into an incompatible finer cache.
+
+Charge25126.881988251433s/25200 leaves73.11801174856737s; no next numerical
+run or budget expansion admitted. No newDFT/kernel/gap/response was run.

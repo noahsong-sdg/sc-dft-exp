@@ -6005,3 +6005,13 @@ no budget expansion. Published source/command/output identities and result.
 Prospective original32 sampled derivative control:1937pins staged2.624749s;512fixedpoints x26bands x2orders; native d_et,d2_et,shiftedenergy vs lazy lookup <=1e-10Ry. Forecast<20s/256MiB, hard60s/quiet120/3GiB. Value: material ordering/arithmetic control before finer derivatives; no newDFT/gap/kernel/response. Worstcase total25180.9598s below25200s cap; no expansion. Await finalsourcegate/publication.
 
 Original32 derivative finalsourcegate393testsPASS76.260s;379PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate configuredtypecheck. No source edits aftergate. Publish prospective protocol before guarded launch.
+
+Original32 sampled derivative001 terminalPASS5.9222021251916885s,
+93634560B individual/87343104Bsampledgroup,1937input/1971acceptedpins.
+All13312fixedstates/order pass native-vs-lazy d_et,d2_et,shiftedenergy1e-10Ry;
+velocitymax1.11e-16/2.22e-16Ry, curvature/shiftmax3.55e-15Ry. Source7437da5
+CI46201599148PASS;393tests76.260s/379Pythoncompile/moment/nativefixtures/
+diffcheckPASS. No source changes aftergate. Total25126.881988251433s/25200,
+remaining73.11801174856737s. Sampled implementation agreement only, not all
+states/derivativeconvergence/physicalresponse. No next run/expansion admitted.
+Next finer64energy stencil at original32nodes with fixedgap/DOS/quadrature.
