@@ -5975,3 +5975,5 @@ Charge25120.95978612624s/25200 leaves79.04021387375906s. No next run or
 budgetexpansion. Compactmapping qualified, no derivatives/response/gaptransfer
 or fullnativeSCTKreader. Next same-grid derivative/momentum reproduction before
 finerstencils on originalgap/DOS/quadrature. Physicalgoal remainsincomplete.
+
+Native derivative source trace: documented exact periodic indexing, second/fourth velocity factors, mixed curvature and fractional-to-Cartesian momentum conversion in research/NESTED_BAND_MESH.md. Evidence: retained pinned SCTK calc_d_xi_q, generated fourth-order routine, stdin lines212–213. No numerical job, code change or budget expansion; source preparation continues.

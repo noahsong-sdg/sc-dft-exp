@@ -161,3 +161,38 @@ run or budget expansion admitted by this result. Next qualify exact same-grid
 native velocity/curvature and momentum factors against this representation;
 only then register finer-band derivative stencils at original32coordinates.
 The physical response goal and1% uncertainty requirements remain open.
+
+## Native derivative trace before the next admission
+
+Verified the retained pinned native `SCTK/src/sctk_ini_delta.f90`
+`calc_d_xi_q`, the generated fourth-order `current_geometry.f90`, and
+`SCTK/src/sctk_stdin.f90` lines 212–213. These establish conventions,
+not a new material derivative result:
+
+- Full-grid indexing is zero-origin `(i1,i2,i3)` with i3 contiguous and
+  periodic modulo in every stencil. Native band energies are Ry.
+- With fractional reciprocal-coordinate q, the second-order directional
+  output is sum_i n_i (E(k+e_i)-E(k-e_i)) q_i / 4.
+  The fourth-order diagnostic replaces only the first derivative, yielding
+  sum_i n_i (-E(k+2e_i)+8E(k+e_i)-8E(k-e_i)+E(k-2e_i)) q_i / 24.
+- Curvature is unchanged between those variants. Its diagonal is
+  n_i^2 (E(k+e_i)+E(k-e_i)-2E(k)). Its off-diagonal for i,j is
+  n_i n_j [(E(k+e_i+e_j)+E(k-e_i-e_j))/2
+  -(E(k+e_i)+E(k-e_i))/2-(E(k+e_j)+E(k-e_j))/2+E(k)].
+  Native `d2_et` is q^T C q / 8. The unshifted response variant preserves
+  the original energies while the finite-Q routine adds that shift.
+- stdin converts to Cartesian inverse Angstrom separately:
+  `qvec = matmul(bg,q_fflo)*tpiba/BOHR_RADIUS_ANGS` and
+  `qnorm = sqrt(dot_product(qvec,qvec))`. Raw fractional q components
+  therefore cannot be substituted for Cartesian normalization.
+
+Next implementation should compare an independently written lazy lookup
+against the extracted native routine on the SAME grid first, including mixed
+q directions, periodic boundaries and nonorthogonal lattice conversion.
+Compare every output, not just aggregate response. Use a small analytic
+periodic fixture to expose axis/factor errors independently of native code;
+include stale-grid rejection. The material pilot should use the original32
+mapping before testing64 energies at the original32 nodes. Retain immutable
+gap/DOS/quadrature support. This is a proposed verification sequence, not an
+admission or a claim that the response error has decreased. No derivative
+job ran during this trace; numerical ledger and remaining79.0402s unchanged.
