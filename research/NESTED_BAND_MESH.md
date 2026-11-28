@@ -196,3 +196,22 @@ mapping before testing64 energies at the original32 nodes. Retain immutable
 gap/DOS/quadrature support. This is a proposed verification sequence, not an
 admission or a claim that the response error has decreased. No derivative
 job ran during this trace; numerical ledger and remaining79.0402s unchanged.
+
+## Lazy derivative evaluator: analytic fixture qualification
+
+`nested_band_derivatives.directional` evaluates the two native velocity
+stencils and unchanged mixed/diagonal curvature through the already qualified
+periodic lookup. It returns native-convention directional energy and quadratic
+shift in Ry, not Cartesian velocity or physical response. The reason for this
+separate helper is to change derivative data without changing the gap support
+or allocating full dense multiband energies. Existing pinned helpers stay intact.
+
+Three focused tests pass. A sum of independent periodic Fourier modes supplies
+closed-form **discrete stencil symbols**, checking both orders at all512points
+with a mixed-sign direction and translated periodic coordinates. Modes couple
+multiple axes to exercise mixed curvature. Separate controls check linear and
+quadratic momentum scaling, zero direction, exactly unchanged curvature between
+orders, changed mesh dimensions, incomplete/stale maps and invalid controls.
+This establishes analytic fixture agreement only. Full material native output
+comparison remains required before using finer-band stencils in the response.
+No native material run or budget expansion is admitted by these tests.

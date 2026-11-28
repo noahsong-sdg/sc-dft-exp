@@ -10,6 +10,15 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Lazy derivative source prepared: `nested_band_derivatives.directional` uses
+qualified periodic lookup, with both velocity stencils and unchanged native
+curvature. Three analytic/control tests PASS (all512fixture points, mixed
+Fourier modes, scaling, wrapping, stale mesh). Full390testsPASS76.206s;
+374Python sources compilePASS; moment_refinement exit0; diffcheckPASS.
+No material derivative run admitted or performed; native same-grid comparison
+is next. Numerical ledger unchanged. No dense multiband energy copy added.
+
+
 No live material job, watcher or owncaffeinate. nested-native-mesh001 terminal
 PASS5.587206999771297s/113.53125MiB individual peak;1906inputpins/1929
 acceptedclosurepins. All327680native/Python indices match across released32,

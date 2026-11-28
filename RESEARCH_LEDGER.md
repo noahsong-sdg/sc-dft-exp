@@ -5977,3 +5977,15 @@ or fullnativeSCTKreader. Next same-grid derivative/momentum reproduction before
 finerstencils on originalgap/DOS/quadrature. Physicalgoal remainsincomplete.
 
 Native derivative source trace: documented exact periodic indexing, second/fourth velocity factors, mixed curvature and fractional-to-Cartesian momentum conversion in research/NESTED_BAND_MESH.md. Evidence: retained pinned SCTK calc_d_xi_q, generated fourth-order routine, stdin lines212–213. No numerical job, code change or budget expansion; source preparation continues.
+
+Lazy derivative fixture milestone: new nested_band_derivatives.py implements
+native fractional-q second/fourth velocity and unchanged mixed curvature through
+periodic lookup. No old pinned source changed. Independent discrete Fourier
+symbols check all512points for both orders/mixed direction; wrapping, q scaling,
+zero direction, unchanged curvature and stale grid/map controls PASS.
+Focused3testsPASS0.044s. Final390testsPASS76.206s (native fixtures included),
+374Python compilePASS, moment_refinement exit0, diffcheckPASS. No configured
+separate typecheck. No material run or budget expansion;25120.95978612624s
+charged/25200 unchanged. Analytic qualification does not prove native material
+agreement, derivative convergence or physical response. Next native same-grid
+comparison before finer derivative data on fixed gap/DOS/quadrature.
