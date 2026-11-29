@@ -6119,3 +6119,16 @@ not physicalcause/errorprobabilities. Source1c1a3d0 CI46205365605PASS;
 Charge25227.124823917486s/26100 leaves872.8751760825144s. No nextrun/expansion.
 Nexttraceangular gap/operator microscopicinput requirements andexactreuse before
 refinement; response-onlyMOMENT_GRID doesnotqualify newequilibriumoperator.
+
+### Angular input feasibility trace001 (read-only)
+
+All26 releasedelph headers8^3/bands6–7/3modes; exact source identities recorded
+in research/angular_input_trace001.json. Owning equilibrium/native slab path
+ties angular gapstate and interaction grid. Response-only refinement doesnot
+refine that operator; upstream _f interpolation is in another branch and not
+a qualified two-sided equilibrium solver. Distinguish quadrature of a declared
+interpolated8-grid model from microscopic input-grid convergence. Neither
+newsolve nor upstream regeneration admitted. Next audit shifted/unshifted
+interaction geometry/symmetry. No nativejob or densearrays; nativecharge
+unchanged25227.124823917486s/26100. Workflow audit time unmetered and excluded
+fromguardednativeledger. Sources unchanged; prior407test gate retained.

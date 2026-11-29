@@ -1,0 +1,523 @@
+{
+  "scope": "read-only source and released electron-phonon header audit; no native run or physical convergence certification",
+  "electron_phonon_headers": [
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_1/pwscf.elph1",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06250000000000001,
+        0.0625,
+        0.06250000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_10/pwscf.elph10",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.0625,
+        0.3125000000000001,
+        -0.3125000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_11/pwscf.elph11",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.0625,
+        0.3125000000000001,
+        -0.1875000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_12/pwscf.elph12",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06250000000000001,
+        0.4375000000000001,
+        -0.4375000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_13/pwscf.elph13",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06250000000000001,
+        0.4375000000000001,
+        -0.3125000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_14/pwscf.elph14",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06250000000000003,
+        -0.4375000000000001,
+        -0.4375000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_15/pwscf.elph15",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06250000000000003,
+        -0.4375000000000001,
+        -0.3125000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_16/pwscf.elph16",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.1875,
+        0.1875,
+        0.1875
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_17/pwscf.elph17",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.1875000000000001,
+        0.1875,
+        0.3125000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_18/pwscf.elph18",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.1875,
+        0.1875,
+        -0.1875
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_19/pwscf.elph19",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.1875000000000001,
+        0.3125,
+        -0.3125000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_2/pwscf.elph2",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06250000000000001,
+        0.0625,
+        0.1875000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_20/pwscf.elph20",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.1875,
+        0.4375000000000001,
+        -0.4375000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_21/pwscf.elph21",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.1875,
+        0.4375000000000001,
+        -0.3125000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_22/pwscf.elph22",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.1875,
+        -0.4375000000000001,
+        -0.4375000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_23/pwscf.elph23",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.3125000000000001,
+        0.3125000000000001,
+        -0.3125000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_24/pwscf.elph24",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.3125000000000001,
+        0.4375000000000001,
+        -0.4375000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_25/pwscf.elph25",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.3125000000000001,
+        -0.4375000000000001,
+        -0.4375000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_26/pwscf.elph26",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.4375000000000001,
+        0.4375000000000001,
+        -0.4375000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_3/pwscf.elph3",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06249999999999999,
+        0.06250000000000001,
+        0.3125000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_4/pwscf.elph4",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06250000000000003,
+        0.06249999999999998,
+        0.4375000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_5/pwscf.elph5",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06250000000000001,
+        0.06250000000000001,
+        -0.06250000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_6/pwscf.elph6",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.06250000000000001,
+        0.1875,
+        0.1875
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_7/pwscf.elph7",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.0625,
+        0.1875,
+        0.3125000000000001
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_8/pwscf.elph8",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.0625,
+        0.1875,
+        -0.1875
+      ],
+      "modes": 3
+    },
+    {
+      "path": "research/raw/public-response-inputs-001/_ph0/pwscf.q_9/pwscf.elph9",
+      "grid": [
+        8,
+        8,
+        8
+      ],
+      "bands": [
+        6,
+        7
+      ],
+      "q": [
+        0.0625,
+        0.3125000000000001,
+        0.3125000000000001
+      ],
+      "modes": 3
+    }
+  ],
+  "all_headers_grid_8": true,
+  "all_headers_bands_6_7": true,
+  "all_headers_modes_3": true,
+  "source_identities": [
+    {
+      "path": "research/raw/public-capacity-build-001/build/qe/SCTK/src/sctk_main.f90",
+      "bytes": 13248,
+      "sha256": "ce90290b968bc56ed32cc586e98de053b6c90ca7f067c645c95bf0402aeccf3a"
+    },
+    {
+      "path": "research/raw/public-capacity-build-001/build/qe/SCTK/src/sctk_read_file.f90",
+      "bytes": 11323,
+      "sha256": "a0f75aa36570d7df2e8619f6455e822045f30055576ae9e3a3c2216de6602e96"
+    },
+    {
+      "path": "research/raw/public-capacity-build-001/build/qe/SCTK/src/sctk_ini_delta.f90",
+      "bytes": 27349,
+      "sha256": "db9b4472bc0e1452cb58db009544a6ae77299b2e1ae3b5c4dc2f898503c706fe"
+    },
+    {
+      "path": "research/raw/public-capacity-build-001/build/qe/SCTK/src/sctk_rotate_kernel.f90",
+      "bytes": 23488,
+      "sha256": "3ea76c7d08028cd65a57195edecbddd5573b4d1e6d93a7e61eceb9815041dfb5"
+    },
+    {
+      "path": "research/raw/public-capacity-build-001/build/qe/SCTK/src/sctk_gapeq_rhs.f90",
+      "bytes": 16959,
+      "sha256": "8dfda215251e24804d1944587b9d07d8e20bf9a5c9056bc97ad4f30033efd885"
+    },
+    {
+      "path": "research/portable_gap/slab_operator.f90",
+      "bytes": 2607,
+      "sha256": "ebf038d85a48e6034476bad18be7a95748f4e6f75b9537a61779c63a050ea3f8"
+    },
+    {
+      "path": "research/portable_gap/tiled_operator.f90",
+      "bytes": 6437,
+      "sha256": "02df9cd10583e10e7141f20a1378e5a284f1576e9dc87d273bc647de2a4d3489"
+    },
+    {
+      "path": "research/portable_gap/native_state_io.f90",
+      "bytes": 8253,
+      "sha256": "1d3c2e0651b78aa9caa665506798c98da062edb4bd4a4516784eb25c479825b4"
+    },
+    {
+      "path": "research/velocity_moment_probe.f90",
+      "bytes": 6990,
+      "sha256": "4c6e761324eefeb1c7212144a130d0bde804412dd643e20c394a028ac34a2e15"
+    }
+  ]
+}

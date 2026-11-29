@@ -1,0 +1,79 @@
+# Angular gap-grid feasibility: owning-source trace001
+
+Status: read-only investigation, not an admitted numerical experiment. The
+scientific goal remains open. Exact source identities and all26 released elph
+headers are recorded in angular_input_trace001.json. No solver code changed.
+
+## Verified execution path
+
+* SCTK/src/sctk_main.f90:175–199 reads electron–phonon and Coulomb inputs,
+  builds the energy grid and initial delta, then calls expand_g_v, make_Z and
+  make_effint for the equilibrium scdft branch.
+* sctk_read_file.f90:48–117 reads nq1/nq2/nq3 from elph1, sets
+  nqbz=product(nq), allocates gg0 on that grid and checks every input header
+  against it. All26 released elph headers inspected here specify8x8x8,
+  bands6–7 and3 modes. This header audit does not revalidate payload values.
+  read_Coulomb:177–204 also allocates Vc0 using nqbz and requires matching grid.
+* sctk_ini_delta.f90:518–567 constructs band/cell/energy states using this
+  angular grid. Resolved states receive DOS*dx0 weights; the other branch uses
+  interpolated electronic energy and weight1/nqbz. Thus changing angular grid
+  changes the state space, weights and discrete problem, not just output size.
+* sctk_rotate_kernel.f90:16–159 expands compact interactions by symmetry on
+  the same grid. make_effint in sctk_gapeq_rhs.f90:16–89 indexes these arrays
+  through each state's kindx/bindx. The portable solver's slab_operator
+  preserves that native expansion one slab at a time; tiled_operator uses the
+  same cell indices. It does not introduce a refined interaction grid.
+* velocity_moment_probe.f90:54–63 changes optional SCTK_MOMENT_GRID only
+  AFTER read_elph. That diagnostic never constructs a finer equilibrium kernel.
+  Reusing its finer response cache with the old gap does not solve this problem.
+* expand_g_v_f/interpol_g_v exists upstream, but sctk_main:297–319 invokes
+  it in the lambda_mu_k/qpdos/deltaf/ultrasonic branch; the latter cases read an
+  existing gap. Its allocations retain an nqbz partner axis while evaluating
+  electronic-grid points. Its presence is not evidence of a drop-in refined
+  two-sided equilibrium SCDFT solver or a controlled microscopic interpolation.
+
+## Consequence and bounded next decision
+
+A finer32/64 electronic a2Fsave does not supply finer electron–phonon or
+screened Coulomb matrix elements. The currently qualified equilibrium path
+cannot obtain a genuinely finer angular interaction grid merely by changing a
+namelist or response-grid environment variable. This is a limitation of the
+verified path and these released inputs, not a proof that regeneration is the
+only possible scientific method or that laptop studies are impossible.
+
+Two scientifically different questions must remain explicit:
+
+1. Refine quadrature of a DECLARED interpolated8-grid interaction model. This
+   can potentially reuse the inputs, but first needs an explicit two-sided
+   periodic interaction interpolation, coarse-node reproduction, native
+   symmetry/shift controls, corresponding Z and new state construction. A
+   new gap solve and residual certification are required. It tests discretization
+   of that interpolated model; it cannot bound missing microscopic angular
+   information. No implementation or solve is admitted by this trace.
+2. Test microscopic interaction-grid convergence. This requires independent
+   finer matrix elements or a separately validated reconstruction and comparison.
+   New electronic bands alone are insufficient. Required production inputs,
+   upstream generation recipe and measured pilot cost remain to be established.
+   No full regeneration is admitted, and no runtime scaling is asserted here.
+
+The observed2.8415% paired response spread is localized to gap-dependent
+coefficient weighting. That does not prove finer angular inputs will remove it.
+Before spending on either route, audit the existing shifted/unshifted kernel
+geometry and native symmetry controls: establish whether the two sides sample
+one declared periodic interaction model consistently. This is cheaper and more
+specific than launching another gap solve. Then choose a controlled quadrature
+experiment or upstream input pilot with a measured cost and explicit acceptance
+criterion. Energy-grid refinement is independently possible but would not alone
+certify angular convergence.
+
+## Resource and verification record
+
+No native solver, watcher or caffeinate was launched. Read only source text and
+four header lines per elph file; no dense interaction array was materialized.
+The guarded native ledger remains25227.124823917486s/26100s, with
+872.8751760825144s remaining. This read-only audit's workflow time is outside
+that guarded native ledger and is unmetered; it is not zero end-to-end cost.
+Verification: all26 header dimensions/band ranges/mode counts agree; owning
+source paths and SHA256 identities recorded; git diff whitespace check. Prior
+407-test source gate remains applicable because executable sources are unchanged.
+No physical normalization, conditioning, temperature or1% gate closes here.

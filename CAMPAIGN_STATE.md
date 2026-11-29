@@ -22,11 +22,14 @@ causalerrorprobability or convergencedsolution. Pairedspreadstill2.8415%.
 Source1c1a3d0 CI46205365605PASS;407tests86.811s/391Pythoncompile/moment/
 diffcheckPASS/nativefixtures. No source changes aftergate. Charge25227.124823917486s/
 26100 leaves872.8751760825144s; no next numericalrun or expansion admitted.
-Next inspect owning native angular gap-grid/microscopicinput path (read_elph,
-coarse qmesh/kernel/gapstate construction) to establish whether angulargrid
-refinement is supported by releasedinputs and what exactreuse/compute it needs.
-Do not equate moment-only SCTK_MOMENT_GRID with a refinedequilibriumoperator.
-No further densebandDFT indicated bycurrentnear-Fermi thermal localization.
+Owning-source trace now verifies released26elph headers all8^3/bands6–7/3modes;
+equilibrium read_elph→state construction→symmetry expansion→tiled kernel is tied
+to that grid. Upstream interpol_g_v belongs to a separate postprocessing branch,
+not a qualified finer two-sided equilibrium solver. See
+[angular input feasibility](research/ANGULAR_INPUT_FEASIBILITY.md) and source hashes.
+No new numericalrun. Next audit shifted/unshifted kernelgeometry and symmetry
+against one declared periodic interaction model before admitting interpolation
+or upstream regeneration. Neither route is yet qualified or costed.
 Conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
 [Coefficient/moment split evidence](research/NESTED_BAND_MESH.md).
 
