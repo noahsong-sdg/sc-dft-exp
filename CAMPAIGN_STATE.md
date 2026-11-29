@@ -1898,3 +1898,11 @@ Exact source ba442e9 CI46292064357 PASS. Fresh3454-pin manifest staged in
 20.73082720907405s/35700736B additional. One90s saved-tile comparison admitted
 by research/TEMPERATURE_BLOCKED_PROJECTION_ADMISSION001.md; quiet120/3GiB.
 Native35801.910440623615s/cap36500 unchanged. No owned job yet; goal incomplete.
+
+## Blocked projection quiet watcher live
+
+Launcher session59745, guard PID92865 observed waiting at normal pressure1.
+Public admission8353670 precedes launch. Quiet120 then one90s comparison;
+follow same handle, no duplicate or retry. Before35801.910440623615s/cap36500.
+Acceptance helper /tmp/sc-dft-accept-blocked-projection001.py remains pending.
+No physical response or full-space norm accepted; scientific goal incomplete.
