@@ -10,6 +10,13 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank54 screen003 exact2709pin manifest staged for public launch.**
+Sourcea9c3e32 CI46247541274 PASS; candidate003 accepted public9e8da8e. Before
+31079.12497775009s/cap31700; onehard180s qualification-only screen. No cap
+increase/full-action admission. Next public push then quiet120normal-pressure
+gate. No watcher/native process yet. Scientific goal incomplete; earlier entries
+historical. Manifest `research/temperature_occupation_screen003_manifest.json`.
+
 **Rank54 candidate003 ACCEPTED as a reduced root only.**
 [Result](research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT003.md):53.972217500s,
 260.50MiB sampled group,2701pins; independent ancestry/saved arrays PASS.

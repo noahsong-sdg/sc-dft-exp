@@ -7838,3 +7838,12 @@ has started. A screen may reject; non-rejection is inconclusive. Full residual,
 conditioning/error transport, grids,2/4/8.05K response, physical current/units/
 vertex assumptions, matched isotropic reference,1% numerical qualification and
 public cold start remain open. Campaign objective is not achieved.
+
+## Rank54 screen003 prospective manifest
+
+**Rank54 screen003 exact2709pin manifest staged for public launch.**
+Sourcea9c3e32 CI46247541274 PASS; candidate003 accepted public9e8da8e. Before
+31079.12497775009s/cap31700; onehard180s qualification-only screen. No cap
+increase/full-action admission. Next public push then quiet120normal-pressure
+gate. No watcher/native process yet. Scientific goal incomplete; earlier entries
+historical. Manifest `research/temperature_occupation_screen003_manifest.json`.
