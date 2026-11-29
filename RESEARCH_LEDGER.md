@@ -8647,3 +8647,14 @@ research/TEMPERATURE_OCCUPATION_PREPARATION007.md. Preparation98.6484s/101MiB,
 replay3.5802s/54.73MiB additional Python work,native0. Processes terminal;
 no owned heavy job. Native34055.1763510833s/cap34500 unchanged. Next separately
 qualify parent/trial/screen; no native admission/cap extension. Goal incomplete.
+
+## Rank58 trial/helper/screen007 source locally qualified
+
+15focused PASS0.047s;769tests PASS100.725s;565Python compile/moment/diff PASS.
+Actual preparation007 ancestry/replay3063pins PASS102.803104708s/106.22MiB.
+New owners bind rank58/generation7 and complete rejected validation parent;
+frozen native method/tolerances unchanged. Conditional admissions007 require
+exact public passed CI and public fresh manifests;trial120s,screen180s with
+actual accepted trial charge. Cap34500/native34055.1763510833s unchanged;
+worst combined300s leaves144.8236489167s. No owned heavy job/native launch.
+Exact public CI next; goal incomplete.
