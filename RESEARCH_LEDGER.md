@@ -9036,3 +9036,17 @@ No material run, retry, cap increase or full second pass admitted here.
 New material-owner source8d6d447 CI46276204730 pending; require PASS before
 separate material admission. Goal incomplete; no owned native job/watcher yet.
 
+
+## Sole matched defect build001 watcher live
+
+Exact3182-pin manifest and one60s build admission public e20392f before launch.
+Watcher27168/launcher session81461 authoritatively live, waiting at pressure1;
+scoped caffeinate27488. Fresh raw/temperature-compact-defect-build-001;
+require120continuous normal seconds. Follow this same owner; no duplicate/retry.
+Native before35726.027377416234s/cap36500; charge whole terminal guard even on
+failure. Expected post-reader /tmp/sc-dft-accept-temperature-defect-build001.py
+is prepared but not run; require terminal PASS first. No material run admitted.
+Build source81674cc/CI46270102573PASS; new matched owner8d6d447
+CI46276204730 currently running, required before a later material admission.
+Only this quiet watcher; Brave/Docker/OrbStack untouched. Goal incomplete.
+
