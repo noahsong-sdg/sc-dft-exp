@@ -9958,3 +9958,25 @@ watcher, cap increase or unrelated process changes. Existing source CI green;
 no library source changes. Actual3712interval/3597pin/9control checks PASS.
 Next M/L/Y and derivative/kernel error plus completecoverage value review;
 physical-current/4K/grid/reference/publiccoldstart gates remain open.
+
+
+### Conditional stored small-system / visited corrected cross bounds
+
+CORRECTED_CROSS_PARTIAL_RESULT001.md, stored_m_right001_result.json and
+corrected_cross_partial001_result.json published. RIGHT M all3364intervals,
+maxerror3.941069360075715e-09; exact storedW residual infinity upper
+2.2474903388163394e-07<1. Recorded refBLAS NN source/build traced; historical
+runtime rounding mode NOT observed, so native arithmetic premises conditional.
+StoredD all134807values exactly match current pilot; same C/U/counts/rank.
+No true derivative/kernel/input uncertainty enclosure.
+Corrected RIGHT-output/first64LEFT-input square interval
+[.011300981771512742,.011301043161263034], Frobenius upper.10630636463195905;
+imperfect I-WM included. Only4348160pairs; NOT fullnorm/root/physical response.
+3597/3600input identities checked;9CD exact controls/8addition corners/3364M
+interval-order/3712L shapes/prior point inclusion/exactsqrt checks PASS.
+15.713890499901026s/46972928B and20.93686579214409s/51544064B analysis,
+serialization/publication/checks additional. No native calls; total/cap/headroom
+35965.964857998624/36500/534.0351420013758s unchanged. H result CI46325536507
+SUCCESS; library source unchanged. No new study/watcher or unrelated actions.
+Next projected remainder/completecoverage value review and derivative/kernel,
+current-functional/4K/grids/reference/coldstart. Goal remains incomplete.
