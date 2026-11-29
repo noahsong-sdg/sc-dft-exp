@@ -8322,3 +8322,12 @@ first128LEFT/weights bitwise preserved. Guard570.682836833s/1015.22MiB sampled
 group; watcher96116/session52046 terminal. Native32453.649346125163s/cap33100,
 646.350653874837s remain. Next streamed preparation005/replay only; no native
 followup admitted. Goal incomplete; earlier entries historical.
+
+## Rank56 preparation005 accepted for trial
+
+**Rank56 preparation005 prepared and independently replayed.**
+[Result](research/TEMPERATURE_OCCUPATION_PREPARATION005.md):67.849s/86.75MiB,
+replay3.395s; oldQ/U bytes preserved; occupation/image reconstruction <3e-18
+versus2e-13. No new candidate or native admission. Native32453.649346125163s/
+cap33100 unchanged. Rank56 trial/helper source has7focused tests PASS0.016s;
+full final gate pending. No owned heavy job. Goal incomplete; earlier entries historical.
