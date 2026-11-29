@@ -10,6 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Exact matched2K P pilot001 staged; not launched
+
+Source432ff99905f3b308065ad42ef841dba29e11101e/CI46271210531 PASS.
+Exact3238-pin manifest binds fresh raw/temperature-compact-P-pilot-001, v3build002/
+inverse001, matched2K state/input/control/reference closure. Staging10.930337875s/
+36995072B parentpeak additional. See research/TEMPERATURE_COMPACT_P_PILOT_ADMISSION001.md.
+After publication admit exactlyone hard90s action,quiet120s/3GiB/one-thread/
+scoped caffeinate,64continuous+32/32replay,21coefficient readback. Nativebefore
+34981.54446162455s/cap35300;318.45553837544867s remain. No retry/resume/extension;
+full pass not admitted. No owned job/watcher yet. Conditioning/response open.
+
 ## Matched2K P material pilot owner source qualified
 
 New temperature_compact_p_material.py binds accepted v3 build002/inverse001,
