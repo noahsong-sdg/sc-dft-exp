@@ -10,6 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank57 trial006 accepted reduced root
+
+Independent ancestry/replay/readback PASS,2986 closure pins. Both starts five
+Newton iterations; coefficient residuals<2.56e-16, cross-start3.1431e-14.
+See research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT006.md. Guard98.580648666s,
+sampled group272.875MiB; post-guard91.438005s/100.03MiB additional. Watcher14044 /
+session33951 terminal. Native33334.662821583304s/cap33800;465.337178416696s
+remain. No owned heavy job. Next separately stage/publicly bind screen006;
+no full action admitted. Reduced root only; scientific goal incomplete.
+
 ## Sole rank57 trial006 watcher
 
 Manifest public ac80bbd before launch. Guard watcher PID14044 / exec session33951
