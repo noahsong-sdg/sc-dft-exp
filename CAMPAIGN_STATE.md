@@ -2061,3 +2061,11 @@ Sourceb8f4f66 CI46311730750 PASS875tests112.804s+moment. Fresh3503-pin manifest
 staged23.118683625012636s/34177024B additional. See
 research/ORIGINAL_U_GRAM_ADMISSION001.md; quiet120/3GiB/one60s, no cap increase.
 Native35859.99018979058s/cap36500 unchanged. No owned watcher/job yet.
+
+## Original-U Gram watcher owned
+
+Public admission543b74f preceded launch. Guard PID70937 owns the single quiet120
+watcher for raw/original-u-gram-001, label gram,60s deadline/3GiB. Observed
+pressure2 initially, then1 with normal timer reset; no material child yet.
+Launcher handle68627; no duplicate/resume or cap change. Native total unchanged
+until terminal receipt; Brave and unrelated processes untouched.
