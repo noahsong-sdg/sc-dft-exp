@@ -7161,3 +7161,22 @@ Charged29004.66281458441s/cap30000;remaining995.337185415589s.
 Measured maxrowrate projects946.573s rows +82.102s conservative guard overhead
 =1028.676s;15%row margin1170.662s. Unsampled row mix unknown; hard stop needed.
 No full pass admitted by pilot result. Records-only diff gate; no live job.
+
+## Complete2K residual001 value/cap decision and prospective admission
+
+Pilot002 qualified material arithmetic/occupations/ordered checkpoint and
+sub1GiB group memory; two positive2K reduced roots plus8.05K anchor yield a
+credible numerical equilibrium path. Full residual is the next decisive test;
+coefficient or selected rows cannot substitute. Physical interpretation and
+conditioning/grids remain separate. Forecast maxpilotrowrate1028.676s with all
+nonrow overhead;15%row margin1170.662s. Unsampled row variability not bounded.
+Explicit +300s ceiling change30000->30300 under conditional16h campaign
+authority, for one initial complete action only. Hard1200s/3GiB;quiet120.
+Before29004.66281458441s;worst30204.66281458441<=30300;historical11357.646588s
+separate, even cap+history11.57h<16h. No use of full16h budget implied.
+Source78b804e CI46235601631PASS;557test/source gates reused unchanged;2395pin
+exact manifest/admission must be public BEFORE launch. Ordered8192row internal
+checkpoints; no automatic retry/resume, deadline/tolerance change or second pass.
+Original Rinf1e-10Ry/RMSratio1e-5, complete action/pass distinct. Next expensive
+response allocation must revisit functional/conditioning/grids. Records-only
+diff gate. No physical1%/response/scientific-goal completion claim.

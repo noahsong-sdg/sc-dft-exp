@@ -37,7 +37,7 @@ Fresh2K mode computation ACCEPTED, seed route REJECTED;
 selected_index=0; no qualified conventional mode and no gap solve launched.
 Result research/TEMPERATURE_MODE_RESULT001.md; root raw/temperature-mode-2k-001.
 Latest charged guarded campaign total29004.66281458441s (includes failed8.555s and68.967s);
-current admitted ceiling30000s;remaining995.337185415589s. Historical11357.646588s
+current admitted ceiling30300s;remaining1295.337185415589s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -273,3 +273,20 @@ recomputed occupations4.235e-22error;2391closurepinsPASS. Rows times1.798163/
 forecast. Separate explicit conditional-budget decision needed before a full
 pass; no automatic deadline/cap widening. Full residual/conditioning/response
 remain open. Result research/TEMPERATURE_RESIDUAL_QUALIFICATION_RESULT002.md.
+
+## Complete2K nonlinear residual001 prospective decision
+
+Explicit conditional-budget decision changes ceiling30000->30300s (+300s)
+for ONE full action, under TWO_WEEK_GOAL_PROMPT.md conditional16h authority.
+Measured credible pilot forecasts1028.676s;15%row margin1170.662s; original
+995.337s remainder insufficient. Hard1200s requires this modest recorded
+extension; not a failed full-job deadline extension or automatic retry.
+Before29004.66281458441s;worst30204.66281458441<=30300. Historical11357.646588s
+separate; cap+history11.57h<16h. Native mathematical equilibrium prerequisite
+only; current/conditioning/grids/1%response gates remain open.
+Source78b804e CI46235601631PASS;2395pin exact prospective manifest prepared
+for public publication before launch. Fresh root raw/temperature-residual-2k-full-001;
+all66867rows, rank1, original2K candidate/Z,64row tiles, checkpoints8192..66867,
+uncached both-orientation controls. Hard1200s/3GiB;quiet120;single-thread;
+no retry/resume/threshold change. See research/TEMPERATURE_RESIDUAL_FULL_ADMISSION001.md
+and research/temperature_residual_full001_manifest.json. No full result yet.
