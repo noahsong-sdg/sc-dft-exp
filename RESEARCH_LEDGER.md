@@ -9586,3 +9586,16 @@ typecheck configured. See research/CROSS_PROJECTION_BUILD_OWNER001.md.
 No real cross build/study/admission yet. Native35872.96136987381s/cap36500
 unchanged; tests/prep additional. ExactsourceCI then prospective one60s build
 admission required. Full response goal remains incomplete.
+
+## Real native cross source build accepted
+
+Source7d336f65 CI46317271954 PASS900tests160.573s+moment. Fresh build guard
+PASS12.417403583880514s/133185536B individual/93683712B group,19custom objects
+and902cache controls. Independent persisted3227pins/plan/console/output/parent/
+receipt checks PASS; actual executablearm64/noAccelerate. Postrecheck
+8.937303083017468s/35078144B additional. No extra native cache replay.
+See research/CROSS_PROJECTION_BUILD_RESULT001.md and build001manifest/result.
+New native35885.37877345769s/cap36500/headroom614.6212265423092s; historical11357.646588s
+separate, combined47243.025361457694s. No owned study/watcher or pilot/full-pass
+admission. Real source-build prerequisite closed; material runtime,formation
+enclosures/fullnorm/root/physical response remain open. Goal incomplete.
