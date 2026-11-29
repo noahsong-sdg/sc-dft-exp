@@ -1,0 +1,151 @@
+{
+  "temperature_kelvin": 2,
+  "context_sha256": "544c531434730c9516cd384e441c2a45882c65d6136eb8092c2803633e63d102",
+  "phase": "segment",
+  "cases": [
+    {
+      "rows": [
+        65537,
+        66867
+      ],
+      "completed": 66867,
+      "rows_wall_s": 24.516135,
+      "uncached_error": 3.526367566009103e-17,
+      "uncached_bound": 2.3146278329045787e-13,
+      "gram_error": 3.597122599785507e-14,
+      "saved_control_error": 0.0,
+      "prior_left_bytes_unchanged": true,
+      "full_images_complete": true,
+      "unnormalized": true,
+      "new_gap_solved": false,
+      "physical_response_verified": false,
+      "native_setup_and_rows_wall_s": 82.0959597080946
+    }
+  ],
+  "direct_split_bitwise_equal": false,
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "b41e2b24faf67fa1314f5bc37d8d9e08149cbf158efb1dd46198202fed8a948a",
+  "source_build_wall_s": 5.439736500382423,
+  "fresh_custom_compile_count": 17,
+  "old_operator_images_imported": false,
+  "full_basis_built": false,
+  "new_gap_solved": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-009/build.log",
+      "bytes": 45665,
+      "sha256": "84b3916c9140caac7a4dd1f79dd4ea870041417f0a443922b61309a5e69121bd"
+    },
+    "temperature-image.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-009/temperature-image.x",
+      "bytes": 7816464,
+      "sha256": "45f1160c44aaae8e78e11bc939ba1b7c30883fff62dced51cd96326dcfc579de"
+    },
+    "segment/native.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-009/segment/native.log",
+      "bytes": 5434,
+      "sha256": "f9230a5a9adc0df08e846df605a83196b3cc718ee6ca5b8dd4a2c18699092afe"
+    },
+    "segment/linear-image-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-009/segment/linear-image-checkpoint.meta",
+      "bytes": 215,
+      "sha256": "d8cfa7fa0c2ca58bbe2a2dadfc13f7968efebf2258822af1a879009c39d09608"
+    },
+    "segment/linear-image-checkpoint.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-009/segment/linear-image-checkpoint.bin",
+      "bytes": 55439040,
+      "sha256": "fb2cf336615ed189255d1caa21267ecd04d638a547df397b263df152a2a86ba9"
+    },
+    "segment/temperature-image-diagnostics.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-009/segment/temperature-image-diagnostics.meta",
+      "bytes": 285,
+      "sha256": "eade5207e49b45ca0a14601cc1dc9344f926e0ffaceac1be14741576ffa91e02"
+    },
+    "segment/temperature-image-controls.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-009/segment/temperature-image-controls.bin",
+      "bytes": 4896,
+      "sha256": "91587fe4bc1ee69f80376c64872119cc784130852cd2699515dcf48ff06adda2"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_image_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-009",
+    "wall_s": 108.63128300011158,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 1145520128,
+    "sampled_peak_group_rss_bytes": 1175322624,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 300.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "684cf8b994ff6062b36805a76cda5684a2899b66a3b8b2515a28d8b6ed3bea28",
+  "source_gate": {
+    "tests": {
+      "count": 482,
+      "wall_s": 134.924,
+      "result": "PASS",
+      "command": "python3.13 -m unittest discover -s research -p 'test_*.py'"
+    },
+    "narrow_tests": {
+      "count": 8,
+      "wall_s": 2.273,
+      "result": "PASS"
+    },
+    "python_compile": {
+      "count": 451,
+      "result": "PASS"
+    },
+    "moment_refinement": {
+      "exit": 0
+    },
+    "native_build": {
+      "command": [
+        "/usr/bin/make",
+        "-f",
+        "/Users/noahs/Developer/sc-dft-exp/research/temperature_image.mk",
+        "RESEARCH=/Users/noahs/Developer/sc-dft-exp/research",
+        "QE_ROOT=/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-004/qe",
+        "temperature-image.x"
+      ],
+      "wall_s": 5.467574708163738,
+      "objects": [
+        "block_linear_operator.o",
+        "cached_kel.o",
+        "cached_phonon.o",
+        "hash_pipe.o",
+        "hash_stream.o",
+        "linear_image_checkpoint.o",
+        "native_coefficients.o",
+        "native_rotation.o",
+        "native_state_io.o",
+        "saved_coulomb.o",
+        "slab_operator.o",
+        "streamed_coulomb.o",
+        "tc_native_oracle.o",
+        "temperature_image_control.o",
+        "temperature_image_driver.o",
+        "temperature_trial_q.o",
+        "tiled_operator.o"
+      ],
+      "material_run": false
+    },
+    "diff_check": "PASS",
+    "separate_typecheck": "not configured",
+    "review": "Traced Q-only load, exact2K weights/Z, unnormalized both-orientation accumulation, 64-row continuation boundaries, unchanged checkpoint reader, serialized controls and streamed prior-left/support validation. Historical sources unchanged.",
+    "runtime_qualification": false
+  },
+  "source_ci": {
+    "run": 46224994148,
+    "conclusion": "success"
+  },
+  "prospective_admission": "TEMPERATURE_IMAGE_ADMISSION001.md",
+  "independent_streamed_readback": true
+}
