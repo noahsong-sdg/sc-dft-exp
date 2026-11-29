@@ -10,6 +10,24 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Saved measured-field cross probes accepted; full norm still open
+
+Two cross-probes from ONE independently measured phi/Aphi give unit2norm
+ratios0.00035254487246592057/0.00046111613298032805;every-state identity controls
+PASS. Below1 is not an upper bound or conditioning certificate. No inherited
+U=AQ assumed;D division changes input direction/normalization substantially.
+Readback10.530629750341177s/53329920B (~50.86MiB) additional;no nativekernel.
+Public result research/temperature_block_cross_probe001_result.json;sourcee375e8b,
+CI46281646618PASS834tests110.808s+moment.605Pythoncompiled/localfocused2PASS.
+No ownedjob/watcher;normalpressure. Nativeunchanged35790.71774099892s/cap36500;
+709.282259001076s remain;historical11357.646588s separate. Goal incomplete.
+Next: derive exact transformed cross operator/missing contractions and a
+measured-cost pilot decision before newkernelwork;currentheadroom<oldcompleteP
+713.84s,notautomaticextension. Physicalcurrent/reference/coldstart remain open.
+See research/TEMPERATURE_BLOCK_CROSS_PROBE_RESULT001.md. Do not count more
+near-identical probes as a fullnorm. Brave/Docker/OrbStack untouched.
+
+
 ## Saved block correction feasibility accepted; cross-side error remains open
 
 Sole resolvent001 guard PASS9.426924916449934s/90;peak193740800B (~184.77MiB).

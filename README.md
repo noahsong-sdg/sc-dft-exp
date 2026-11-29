@@ -20,8 +20,8 @@ identities pass independent controls. Its saved-data diagnostic took9.43s with
 184.77MiB peak process RSS. It evaluates no new kernels and adopts no inverse;
 transformed cross-side error remains unqualified. The
 [next saved-field probe](research/TEMPERATURE_BLOCK_CROSS_PROBE_OWNER.md) avoids
-assuming unverified inherited basis actions. Source tests are public; real probe
-results are pending exact source CI.
+assuming unverified inherited basis actions. The [real probe result](research/TEMPERATURE_BLOCK_CROSS_PROBE_RESULT001.md)
+passes controls at50.86MiB peak but cannot establish a full norm upper bound.
 
 Current guarded native total is35790.71774099892s under the36500s ceiling;
 historical11357.646588s is separate. Preparation, tests, readbacks, model,

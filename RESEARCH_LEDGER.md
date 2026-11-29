@@ -9270,3 +9270,15 @@ nonsymmetric controls; no fullnorm or inverse adoption. Focused2PASS0.035s;
 full833PASS131.882s beforelastownertest,finalCI834;605Pythoncompile/moment/diffPASS.
 No new nativecost; total35790.71774099892s/cap36500. SourceCI before real
 saved-data readback. See TEMPERATURE_BLOCK_CROSS_PROBE_OWNER.md.
+
+## Saved measured-field cross probes accepted, inconclusive for full norm
+
+Ratios0.00035254487246592057/0.00046111613298032805;every-state controlsPASS.
+Two side-supported directions fromONEfield;not a normupperbound or adopted
+inverse. Readback10.530629750341177s/53329920B additional,no newnativekernel.
+Nativeunchanged35790.71774099892s/cap36500;709.282259001076s remain.
+Sourcee375e8b/CI46281646618PASS834tests110.808s+moment;localfocused2PASS0.035s,
+605Pythoncompile/moment/diffPASS. No ownedjob/watcher;normalpressure.
+Next derive transformedoperator/missingcontractions/value/cost before any
+newnativepilot;noautomaticcapincrease. Physical gates remain open;goal incomplete.
+See research/TEMPERATURE_BLOCK_CROSS_PROBE_RESULT001.md and result001.json.
