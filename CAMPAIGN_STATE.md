@@ -10,6 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank57 trial/helper/screen006 source locally qualified; exact public CI pending.**
+[Trial](research/TEMPERATURE_OCCUPATION_CANDIDATE_SOURCE006.md) and
+[screen](research/TEMPERATURE_OCCUPATION_SCREEN_SOURCE006.md):14focused PASS0.043s;
+740tests PASS101.773s;553Python compile/moment/diff PASS. Actual preparation006
+validation2966pins/replay PASS90.473s/97.62MiB. Admissions006 condition one fresh
+120s reduced solve and separately180s screen on exact passed source CI/public
+manifest and actual prior acceptance/charge. Cap33800/native33236.08217291706s
+unchanged. No owned heavy study job or native launch. Goal incomplete;
+earlier entries historical.
+
 **Rank57 preparation006 prepared and independently replayed.**
 [Result](research/TEMPERATURE_OCCUPATION_PREPARATION006.md):82.373s/95.14MiB,
 replay3.473s; oldQ/U bytes preserved; occupation/image errors<3.1e-18 vs2e-13.

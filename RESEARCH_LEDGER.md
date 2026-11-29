@@ -8500,3 +8500,15 @@ New123922560B basis reproduces one measured action,not equilibrium/response.
 Native33236.08217291706s/cap33800 unchanged. Trial/helper/screen local versions
 14focused PASS0.043s; real preparation validation/full gate pending. No native
 trial admitted or owned heavy study job. Goal incomplete; earlier entries historical.
+
+## Rank57 trial and conditional screen006 source qualification
+
+**Rank57 trial/helper/screen006 source locally qualified; exact public CI pending.**
+[Trial](research/TEMPERATURE_OCCUPATION_CANDIDATE_SOURCE006.md) and
+[screen](research/TEMPERATURE_OCCUPATION_SCREEN_SOURCE006.md):14focused PASS0.043s;
+740tests PASS101.773s;553Python compile/moment/diff PASS. Actual preparation006
+validation2966pins/replay PASS90.473s/97.62MiB. Admissions006 condition one fresh
+120s reduced solve and separately180s screen on exact passed source CI/public
+manifest and actual prior acceptance/charge. Cap33800/native33236.08217291706s
+unchanged. No owned heavy study job or native launch. Goal incomplete;
+earlier entries historical.
