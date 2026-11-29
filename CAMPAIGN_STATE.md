@@ -10,6 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank58 screen007 accepted arithmetic; sampled non-rejection only
+
+3113pins/readback/direct-split PASS; no rejection in nine observations/six
+complete LEFT rows. Max lower bound4.420335208974624e-12Ry<1e-10; NOT a full
+norm/convergence claim. See research/TEMPERATURE_OCCUPATION_SCREEN_RESULT007.md.
+Guard144.827344125s/~1031.13MiB sampled group; readback0.04597s and witness
+5.38705s additional. Watcher22555/session35015 terminal; no owned heavy job.
+Native34314.2761229997s/cap34500;185.7238770003s remain. Next qualify separate
+rank58 full-residual validation/admission; frozen rank57 owner inapplicable.
+No further native run/cap extension admitted. Goal incomplete.
+
 ## Sole rank58 screen007 watcher
 
 Exact manifest public4d97cfa before launch. GuardPID22555 / exec session35015

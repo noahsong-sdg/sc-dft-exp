@@ -1,0 +1,153 @@
+{
+  "temperature_kelvin": 2,
+  "context_sha256": "945fa824564803ae31551bfa4aaa2d4624b291706a430810bcccea4ed3e102a9",
+  "accepted_closure_pin_count": 3113,
+  "witnesses": [
+    {
+      "left_index": 1,
+      "residual_ry": 8.095525795949812e-13,
+      "comparison_allowance_ry": 1.947577825735598e-13,
+      "infinity_norm_lower_bound_ry": 6.147947970214215e-13,
+      "threshold_ry": 1e-10,
+      "rejected": false,
+      "case": "direct",
+      "uncached_action_ry": 0.00010974454254947277,
+      "tiled_action_ry": 0.00010974454254947277,
+      "gap_ry": -0.00010675065846549375,
+      "z": 0.028045587345990174
+    },
+    {
+      "left_index": 64,
+      "residual_ry": 4.365498502240887e-12,
+      "comparison_allowance_ry": 1.3023640749701335e-13,
+      "infinity_norm_lower_bound_ry": 4.235262094743873e-12,
+      "threshold_ry": 1e-10,
+      "rejected": false,
+      "case": "direct",
+      "uncached_action_ry": 7.426914655095765e-05,
+      "tiled_action_ry": 7.426914655095765e-05,
+      "gap_ry": -4.8309657596675485e-05,
+      "z": 0.5373562338681316
+    },
+    {
+      "left_index": 128,
+      "residual_ry": 4.437610415036156e-12,
+      "comparison_allowance_ry": 1.3284653169435109e-13,
+      "infinity_norm_lower_bound_ry": 4.304763883341805e-12,
+      "threshold_ry": 1e-10,
+      "rejected": false,
+      "case": "direct",
+      "uncached_action_ry": 8.667960226459627e-05,
+      "tiled_action_ry": 8.667960226459627e-05,
+      "gap_ry": -5.7512222011201125e-05,
+      "z": 0.50715110495755
+    },
+    {
+      "left_index": 1,
+      "residual_ry": 8.095525795949812e-13,
+      "comparison_allowance_ry": 1.952460147217849e-13,
+      "infinity_norm_lower_bound_ry": 6.143065648731963e-13,
+      "threshold_ry": 1e-10,
+      "rejected": false,
+      "case": "head",
+      "uncached_action_ry": 0.00010974454254947277,
+      "tiled_action_ry": 0.00010974454254947277,
+      "gap_ry": -0.00010675065846549375,
+      "z": 0.028045587345990174
+    },
+    {
+      "left_index": 32,
+      "residual_ry": 2.5536478720456987e-12,
+      "comparison_allowance_ry": 5.09510358525397e-14,
+      "infinity_norm_lower_bound_ry": 2.502696836193159e-12,
+      "threshold_ry": 1e-10,
+      "rejected": false,
+      "case": "head",
+      "uncached_action_ry": -0.000360706995341112,
+      "tiled_action_ry": -0.000360706995341112,
+      "gap_ry": 9.156111866385018e-05,
+      "z": 2.9395213879510473
+    },
+    {
+      "left_index": 64,
+      "residual_ry": 4.365498502240887e-12,
+      "comparison_allowance_ry": 1.3056289324867314e-13,
+      "infinity_norm_lower_bound_ry": 4.234935608992214e-12,
+      "threshold_ry": 1e-10,
+      "rejected": false,
+      "case": "head",
+      "uncached_action_ry": 7.426914655095765e-05,
+      "tiled_action_ry": 7.426914655095765e-05,
+      "gap_ry": -4.8309657596675485e-05,
+      "z": 0.5373562338681316
+    },
+    {
+      "left_index": 65,
+      "residual_ry": 4.553450546034964e-12,
+      "comparison_allowance_ry": 1.331153370603398e-13,
+      "infinity_norm_lower_bound_ry": 4.420335208974624e-12,
+      "threshold_ry": 1e-10,
+      "rejected": false,
+      "case": "tail",
+      "uncached_action_ry": 8.716243946098364e-05,
+      "tiled_action_ry": 8.716243946098364e-05,
+      "gap_ry": -5.77743062886368e-05,
+      "z": 0.5086714480860466
+    },
+    {
+      "left_index": 96,
+      "residual_ry": 1.8557418107615145e-12,
+      "comparison_allowance_ry": 4.605964213916446e-14,
+      "infinity_norm_lower_bound_ry": 1.80968216862235e-12,
+      "threshold_ry": 1e-10,
+      "rejected": false,
+      "case": "tail",
+      "uncached_action_ry": -0.00041349933104093875,
+      "tiled_action_ry": -0.00041349933104093875,
+      "gap_ry": 9.483531422273133e-05,
+      "z": 3.3601829797117087
+    },
+    {
+      "left_index": 128,
+      "residual_ry": 4.437610415036156e-12,
+      "comparison_allowance_ry": 1.332496164115932e-13,
+      "infinity_norm_lower_bound_ry": 4.304360798624563e-12,
+      "threshold_ry": 1e-10,
+      "rejected": false,
+      "case": "tail",
+      "uncached_action_ry": 8.667960226459627e-05,
+      "tiled_action_ry": 8.667960226459627e-05,
+      "gap_ry": -5.7512222011201125e-05,
+      "z": 0.50715110495755
+    }
+  ],
+  "candidate_rejected": false,
+  "infinity_norm_lower_bound_ry": 4.420335208974624e-12,
+  "full_native_action_computed": false,
+  "full_native_residual_verified": false,
+  "full_rms_ratio_measured": false,
+  "physical_response_verified": false,
+  "interpretation": "Complete-row rejection under qualified sampled arithmetic; no acceptance or physical uncertainty claim",
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_screen007_manifest.json",
+      "bytes": 718528,
+      "sha256": "63757f961d1ed417272f7915775cb3831fb5506f9c4f3a872d9ebf9bc2861dba"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_screen007_result.json",
+      "bytes": 13970,
+      "sha256": "db9748d7d0a5e991d968d21a976fd0f25e4a0583ff331ffb017576d9a31811a1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_witness.py",
+      "bytes": 4067,
+      "sha256": "e8c890bd18e4cf698195e6935f8c4f1bc2d9c016302d16eba9451dab5f8ef9b1"
+    }
+  ],
+  "evaluation_cost": {
+    "wall_s": 5.387049667071551,
+    "process_peak_rss_bytes": 59359232,
+    "excluded_from_guarded_native_total": true
+  }
+}
