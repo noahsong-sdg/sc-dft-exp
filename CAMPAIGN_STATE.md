@@ -1750,3 +1750,15 @@ Source05d43ee/CI46280348412PASS;3404-pin fresh manifest staged53.231503709219396
 quiet120/3GiB, native before35781.29081608247s/cap36500. No cap increase/kernel
 or inverse adoption; independent full matrix replay required after guard.
 See research/TEMPERATURE_BLOCK_RESOLVENT_ADMISSION001.md. No owned watcher yet.
+
+## Sole block-resolvent001 watcher live
+
+Manifest/admission public7671cba before launch. Watcher2445/session17710,
+scopedcaffeinate2760 observed waiting atpressure1;quiet120. Fresh
+raw/temperature-block-resolvent-001;source05d43ee/CI46280348412PASS.
+One90s saved-factor diagnostic;no newkernels/cap increase/inverse adoption.
+Follow samehandle only. Terminal helper /tmp/sc-dft-accept-block-resolvent001.py
+prepared butnotrun: requiresPASS then parent/RHS replay, rawsampled equality,
+separateall-entry fullM replay, inverse/everystate identity controls and
+architecture/library/output validation. Nativebefore35781.29081608247s;
+charge fullguard evenfailure. No otherownednativejob/watcher. Goal incomplete.
