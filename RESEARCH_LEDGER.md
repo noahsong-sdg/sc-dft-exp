@@ -8678,3 +8678,14 @@ On terminal PASS run /tmp/sc-dft-accept-occupation-candidate007.py once;
 independently replay/read back, publish actual charge/result before staging
 screen007. On failure preserve/charge; no deadline extension. No full action
 admitted. Scientific goal incomplete; no other owned heavy job.
+
+## Rank58 reduced trial007 accepted
+
+Independent ancestry/replay/readback PASS,3083pins. Both starts five iterations;
+cross-start7.274626371237124e-14,coefficient residuals<3.23e-16. Reduced root
+only; full residual/conditioning/response unverified. See
+research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT007.md. Guard114.272427791s,
+sampled group292.77MiB; post-guard106.962672083s/107.59MiB additional.
+Watcher13588/session27902 terminal; no owned heavy job.
+Native34169.44877887456s/cap34500;330.55122112544s remain. Next separately
+stage/publicly bind screen007; no full validation admitted. Goal incomplete.
