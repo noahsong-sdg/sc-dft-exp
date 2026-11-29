@@ -10,6 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank57 preparation006 prepared and independently replayed.**
+[Result](research/TEMPERATURE_OCCUPATION_PREPARATION006.md):82.373s/95.14MiB,
+replay3.473s; oldQ/U bytes preserved; occupation/image errors<3.1e-18 vs2e-13.
+New123922560B basis reproduces one measured action,not equilibrium/response.
+Native33236.08217291706s/cap33800 unchanged. Trial/helper/screen local versions
+14focused PASS0.043s; real preparation validation/full gate pending. No native
+trial admitted or owned heavy study job. Goal incomplete; earlier entries historical.
+
 **Rank56 full-action005 arithmetic ACCEPTED; gap REJECTED.**
 [Result](research/TEMPERATURE_OCCUPATION_ACTION_RESULT005.md):full infinity
 5.400323742604362e-10Ry>1e-10 (5.40x); RMS9.133430764339632e-7<1e-5.2960pins,

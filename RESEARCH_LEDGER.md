@@ -8490,3 +8490,13 @@ Infinity improved5.8373x/RMS3.9535x vsrank55,not response bound. Guard585.425075
 1030.77MiB sampled group; watcher77073/session97007 terminal. Native
 33236.08217291706s/cap33800;563.91782708294s remain. Next preparation006/replay
 only; no native followup admitted. Goal incomplete; earlier entries historical.
+
+## Rank57 preparation006 accepted for trial
+
+**Rank57 preparation006 prepared and independently replayed.**
+[Result](research/TEMPERATURE_OCCUPATION_PREPARATION006.md):82.373s/95.14MiB,
+replay3.473s; oldQ/U bytes preserved; occupation/image errors<3.1e-18 vs2e-13.
+New123922560B basis reproduces one measured action,not equilibrium/response.
+Native33236.08217291706s/cap33800 unchanged. Trial/helper/screen local versions
+14focused PASS0.043s; real preparation validation/full gate pending. No native
+trial admitted or owned heavy study job. Goal incomplete; earlier entries historical.
