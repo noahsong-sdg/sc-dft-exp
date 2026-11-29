@@ -2189,3 +2189,11 @@ native build fixtures included;641Pythoncompiled, moment_refinement.py/diffPASS.
 No separate typecheck configured. See research/CONTRACTION_SUMMARY_ENCLOSURE001.md.
 No study run/admission or cap change: native35872.96136987381s/cap36500.
 Tests/preparation additional; physical response goal incomplete.
+
+## Contraction summary exact-source CI passed
+
+Source90c9619445171f31c76c02e474ae5c92395534b7 CI46315404622 PASS890tests
+130.555s plus moment replay, including both compiled native cores and exact
+summary controls. Local890PASS167.921s/641Pythoncompile/moment/diffPASS.
+No native study run/admission;35872.96136987381s/cap36500 unchanged.
+Need complete producer/formation-error accounting; actual physical goal open.
