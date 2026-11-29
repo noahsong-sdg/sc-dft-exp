@@ -2444,3 +2444,11 @@ QE/reference archives reused, not a new upstream build. No material run or
 fullnorm/root/physical response admitted. Goal incomplete. Brave/Docker/OrbStack
 and unrelated jobs untouched. A later material owner must bind native weights
 and independent weight intervals before reporting their error.
+
+## Sole native cross v2 build watcher owned
+
+Publicb91ae38 admission preceded launch. Guard40749/scopedcaffeinate41061
+verified live, launcher92789. Fresh native-cross-build-v2-001, one60s build,
+quiet120normal/3GiB, pressure1 waitingtimer0. Follow same handle, no duplicate/
+retry/resume/extension. Nativebefore35917.76106216558s/cap36500 until receipt.
+No material run/adoption; goal incomplete.
