@@ -9282,3 +9282,13 @@ Sourcee375e8b/CI46281646618PASS834tests110.808s+moment;localfocused2PASS0.035s,
 Next derive transformedoperator/missingcontractions/value/cost before any
 newnativepilot;noautomaticcapincrease. Physical gates remain open;goal incomplete.
 See research/TEMPERATURE_BLOCK_CROSS_PROBE_RESULT001.md and result001.json.
+
+## Exact missing transformed contraction established
+
+H_st=C_sD_sA_st is required before Enew_st=(A_st+U_s M_s^-1(H_st+C_t))D_t.
+OldP/U/C cannotidentifyH; exact rational4×4 counterexample passes withsame
+Q/U/P/C/M butdifferentH. Separate kernelplanes prohibit assuming reciprocity.
+New mathematical examplePASS;606Pythoncompile/moment/diffPASS. No production
+executionpath changed or newnativecost. Next fixtures/saved-real-tile reference
+contraction benchmark beforeprospectivepilot;no newadmission/cap increase.
+See research/TEMPERATURE_TRANSFORMED_CROSS_OPERATOR001.md. Goal incomplete.

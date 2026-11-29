@@ -1808,3 +1808,17 @@ fixture and sampled/singular-parent rejection PASS2tests0.035s; full833tests
 PASS131.882s preceded last owner test;605Python compiled/moment/diffPASS.
 FinalCI willrun834tests. No material readback yet;nativeunchanged35790.71774099892s.
 See research/TEMPERATURE_BLOCK_CROSS_PROBE_OWNER.md. Goal incomplete.
+
+## Exact transformed cross-operator preparation
+
+Derived H_st=C_s D_s A_st (missing),L_st=M_s^-1(H_st+C_t),
+Enew_st=(A_st+U_sL_st)D_t; diagonalblocks cancel onlyexactly. Owning native
+accumulate_p uses two different kernelplanes; no reciprocity assumed. Exact
+Fraction counterexample proves identicalQ/U/P/C/M neednotidentifyH,evenU=AQ.
+See research/TEMPERATURE_TRANSFORMED_CROSS_OPERATOR001.md and runnable
+block_cross_algebra_example.py. ExamplePASS;606Pythoncompile/moment/diffPASS.
+No newnativework/owner/admission/cap increase. Next reviewablesplit: fixture
+algebra + saved-kernel contraction benchmark againstreference BEFORE any new
+materialpilot. Oldfullprojection713.84s exceeds709.28s headroom; kernel443s and
+contraction242s cumulativecounters identify actualcost. No hiddenfullpass.
+Physicalcurrent/reference/coldstart work remains independently necessary.
