@@ -1891,3 +1891,10 @@ Parentpreflight3449pins15.342077750246972s/35389440B additional. SourceCI then
 one90s prospectivemanifest/admission;no newnativework/capincrease. Before
 35801.910440623615s/cap36500. See research/TEMPERATURE_BLOCKED_PROJECTION_OWNER.md
 and VALUE_DECISION001.md. Goal incomplete;Brave/Docker/OrbStack untouched.
+
+## Blocked projection admitted; not launched
+
+Exact source ba442e9 CI46292064357 PASS. Fresh3454-pin manifest staged in
+20.73082720907405s/35700736B additional. One90s saved-tile comparison admitted
+by research/TEMPERATURE_BLOCKED_PROJECTION_ADMISSION001.md; quiet120/3GiB.
+Native35801.910440623615s/cap36500 unchanged. No owned job yet; goal incomplete.
