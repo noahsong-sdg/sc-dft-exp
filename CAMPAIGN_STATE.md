@@ -1822,3 +1822,16 @@ algebra + saved-kernel contraction benchmark againstreference BEFORE any new
 materialpilot. Oldfullprojection713.84s exceeds709.28s headroom; kernel443s and
 contraction242s cumulativecounters identify actualcost. No hiddenfullpass.
 Physicalcurrent/reference/coldstart work remains independently necessary.
+
+## Rank-major cross-projection source ready; real benchmark not launched
+
+New standalone saved-tile benchmark compares same referenceBLAS TT/TN versus
+rank-major NT/NN for arbitrary C D A. No vendorlibrary/physics/tolerance change.
+ExactFraction fixture unequal35/39,signedweights/C,zeroderivatives,distinctplanes,
+shortfinaltile passes allcoefficientsbitwise. Stalecontrol/coverage/corruption
+and isolatedparent/owner/freshness controlsPASS. Full838tests PASS132.152s;
+finalfocused4PASS0.767s;610Pythoncompile/moment/diffPASS. Final3427-pin parent
+preflight3.15461662504822s/37814272B additional. SourceCI then separate90s
+prospectivemanifest/admission required. No ownedjob/watcher/nativework/cap
+increase. Total35790.71774099892s/cap36500. See
+research/TEMPERATURE_CROSS_PROJECTION_OWNER.md and VALUE_DECISION001.md.

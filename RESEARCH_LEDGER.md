@@ -9292,3 +9292,15 @@ New mathematical examplePASS;606Pythoncompile/moment/diffPASS. No production
 executionpath changed or newnativecost. Next fixtures/saved-real-tile reference
 contraction benchmark beforeprospectivepilot;no newadmission/cap increase.
 See research/TEMPERATURE_TRANSFORMED_CROSS_OPERATOR001.md. Goal incomplete.
+
+## Rank-major C D A layout source gate
+
+Measured oldcontraction242s motivates testing layout with identical reference
+BLAS and saved realkernels before newHwork. Core/benchmark/independentreadback/
+matchedowneradded; no historicaledits. ExactFraction bothorientations allvalues
+PASS, owner/stale/corruptioncontrolsPASS. Full838PASS132.152s;finalfocused4PASS
+0.767s;610Pythoncompile/moment/diffPASS. Parentpreflight3.7456984161399305s/
+31801344B thenfinalcontextrefinement3.15461662504822s/37814272B, bothadditional.
+No material benchmark/no newnativecost yet. Native35790.71774099892s/cap36500.
+ExactsourceCI/publicprospectiveadmission beforeone90s saved-kernelbenchmark.
+See research/TEMPERATURE_CROSS_PROJECTION_OWNER.md. Goal incomplete.
