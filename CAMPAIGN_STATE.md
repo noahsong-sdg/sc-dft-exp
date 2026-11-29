@@ -134,6 +134,15 @@ Next trace a separately registered nonlinear-temperature-continuation candidate
 using the old gap only as an initial iterate, compare with enrichment costs,
 then decide source/protocol/admission. No new runtime is admitted yet.
 
+New separate temperature_candidate driver/make/owner/readback prepare the
+registered nonlinear warm-start route with exactly1and2meV initial scales.
+Old gap is an initial shape only;2K occupations/current U/Q used; no old
+certificate imported. Eleven controlsPASS1.726s;full504testsPASS154.067s;
+459Pythoncompile/momentPASS;fresh2objectbuildPASS1.215492750s. Public source
+CI and a separate exact runtime admission/manifest still required. Forecast
+<60s/<512MiBindividual;proposed hard90s within unchanged30000s, quiet120/3GiB.
+See research/TEMPERATURE_CANDIDATE_PROTOCOL001.md. No material candidate yet.
+
 Current-functional identifiability inventory and randomized-conditioning
 feasibility audit published at9971da5. Zero-Q gap qualification does not identify
 an unrestricted current functional; randomized spectral-norm bounds cannot

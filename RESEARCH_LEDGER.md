@@ -6968,3 +6968,25 @@ validation with enrichment before any source/protocol/resource admission.
 No old certificate may transfer; full native residual/conditioning still needed.
 All response/4K/1%/comparison/cold-start gates remain open. Records-only staged
 diffcheck required; unchanged493test/build source gate reused.
+
+## Separate nonlinear2K warm-start source checkpoint
+
+Traced correct rejection in the existing reduced solver: it requires an
+accepted same-context linear seed, absent in fresh mode001. New separate
+candidate path uses old8.05K gap shape only as an initial iterate, fixed1/2meV
+starting scales and current2K phi/U/Q. One current reduced-map action sets
+coefficients; unchanged reduced Newton core solves both cases. Require the
+same1e-13coefficient threshold, definite positive nonzero Fermi branch and
+cross-start gap agreement<=1e-8; no retries/extra amplitudes/tolerance changes.
+Independent streamed readback reconstructs both starting projections, final
+nonlinear coefficients, Uc, Fermi metrics and agreement. No full native residual
+or conditioning/physical acceptance follows. No old mode certificate imported.
+
+New native/readback/owner controls11PASS1.726s;full offline504testsPASS154.067s;
+459maintained PythoncompilePASS;moment_refinement exit0;fresh source-only
+two-object buildPASS1.215492750s. No separate configured typecheck. Staged diff
+and public source CI required before a separate runtime admission. Frozen old
+drivers/core/source records unchanged. Preparation costs outside guarded total.
+Candidate forecast<60s/<512MiBindividual/hard90s/3GiB/quiet120/onejob, versus
+2015.69s for another51column image production sweep. No material candidate or
+new runtime yet; guarded total28813.11802012505s/cap30000 unchanged.
