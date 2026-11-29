@@ -1971,3 +1971,10 @@ full860PASS256.983s,623Pythoncompile/moment/diffPASS. Parentpreflight3471pins
 research/TEMPERATURE_COMBINED_PROJECTION_OWNER.md. Native35827.97162920688s
 unchanged. New sourceCI then separate public manifest/admission required.
 No owned material job/watcher; actual combined speed/RSS unknown; goal incomplete.
+
+## Combined saved-tile comparison admitted; not launched
+
+Source dcb8be6 CI46296001037 PASS860tests128.296s+moment. Fresh3477-pin
+manifest staged24.91002683341503s/38207488B additional. One90s admission in
+research/TEMPERATURE_COMBINED_PROJECTION_ADMISSION001.md; quiet120/3GiB.
+Native35827.97162920688s/cap36500 unchanged. No owned watcher/job yet.
