@@ -1916,3 +1916,14 @@ memory reduction versus preceding test. Native35827.97162920688s/cap36500,
 headroom672.028370793123s. Postreadback27.97978933295235s/244662272B additional.
 See research/TEMPERATURE_BLOCKED_PROJECTION_RESULT001.md for exact checks/cost.
 Full H/norm/root/physical response unqualified. Goal incomplete; unrelated jobs untouched.
+
+## One-pass norm algebra checked; material bound not qualified
+
+New exact Fraction rank2 unequal3+4 nonsymmetric oracle verifies H/G/Gram
+Frobenius expansion and FULL imperfect-small-inverse residual V C D correction.
+Negative-cross/exact-cancellation and zero-weight fixtures pass. No U=AQ or
+reciprocity assumption. Focused4PASS0.007s/full847PASS264.474s;616Pythoncompiled,
+moment/diffPASS. See research/TEMPERATURE_ONE_PASS_BOUND_ALGEBRA001.md.
+No native kernels or admission; native35827.97162920688s/cap36500 unchanged.
+Rounding enclosures, combined H/G cost forecast, full norm/root and physical
+response remain open. No owned material job/watcher live; goal incomplete.

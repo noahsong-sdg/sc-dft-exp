@@ -9341,3 +9341,13 @@ memory reduction versus preceding test. Native35827.97162920688s/cap36500,
 headroom672.028370793123s. Postreadback27.97978933295235s/244662272B additional.
 See research/TEMPERATURE_BLOCKED_PROJECTION_RESULT001.md for exact checks/cost.
 Full H/norm/root/physical response unqualified. Goal incomplete; unrelated jobs untouched.
+
+## Exact one-pass Frobenius algebra
+
+Arbitrary U/C rank2 unequal-side exact dense reconstruction verifies both
+ideal and deliberately imperfect block inverses; V C D cannot be omitted.
+Signed cancellation and zero input weights covered. Focused4PASS0.007s,
+full847PASS264.474s,616Pythoncompile/moment/diffPASS (additional cost).
+No new native study cost:35827.97162920688s/cap36500. See
+research/TEMPERATURE_ONE_PASS_BOUND_ALGEBRA001.md. Not an outward enclosure,
+material result, new full-pass admission or completion of the campaign.
