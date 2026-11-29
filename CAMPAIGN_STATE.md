@@ -10,25 +10,25 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job/watcher/owncaffeinate. Samegridvelocitycontrol32_001
-terminalPASS43.812401708215475s/132661248B individualpeak(~126.52MiB).
-2521inputpins/2535acceptedclosurepins. ALL raw/averaged cachefields bitwiseequal
-baseline (including first/second moments); ALL assignmentarrays exactlyequal;
-symmetry/nativeconsistency/directreferenceconservationPASS. Velocity-only shared
-input path therefore reproduces baseline; finer64velocity test noweligible.
-Priorprepare32_001PASS8.031893291510642s/49872896B, all851968velocities/6.5MiB.
-Source468976d CI46202906056PASS;401tests105.884s/387Pythoncompile/moment/
-diffcheckPASS; protocol57e6e94 CI46203172164PASS. No source changes aftergate.
-Recordedvalue/resource decision expands cap25200->26100s(7h15m), conditionally
-onlyone32control andone64velocitycomparison pluspayload/readback. Currentcharge
-25180.178918501213s/26100 leaves919.821081498787s; no otherstudy/expansion.
-Next samecodeprepare64payload(order4at32nodes/all26bands), then fresh32cache
-with originalgap/DOS/curvature/supportheldfixed, strict unchangedfieldchecks and
-rank51contraction. No finerpayload/cache yetstaged or running. Measuredcost
-suggests payload<15s andcache~44s; registered30s/90s ceilings/3GiB/quiet120.
-Samegapstencilresponse9.15–9.28%, pairedgridspread2.8551% remainunresolved;
+No live material job/watcher/owncaffeinate. Isolatedfiner64velocity test complete:
+prepare64PASS6.883621791377664s/96321536B; cachePASS36.38840987533331s/
+207536128B(~197.92MiB),2548input/2562acceptedclosurepins; rank51replayPASS
+1.0280572911724448s/182665216B(~174.20MiB),2562pins. Same frozenrank51gap,
+original32nodes/DOS/curvature/energy/quadrature/assignment support unchanged.
+Finer64velocities only change response-0.5005873/-0.4870629% vs32fourth:
+[0.00011102736416628257,0.00010791669906579992]. Pairedgridspread2.8415158%
+still>1%target; no convergencederrorbound or physicalresponse acceptance.
+Comparedoriginal32second, responses+8.7293/+8.6156%; do not treat old9%stencil
+change as a certified error bar. Computedaveragingbounds~1.60/1.78ppm, conditional.
+Samegridcontrol precedingtest matchedALLcachefieldsbitwise/assignmentexactly.
+Sourceunchanged after401tests105.884s/387Pythoncompile/moment/diffcheckPASS;
+CI46202906056PASS, finerprotocolCI46203847449PASS,replayCI46204134154PASS.
+Currentcharge25224.479007459096s/26100(7h15m) leaves875.5209925409035s.
+Recordedconditional32/64experiment complete; no further numericalrun admitted.
+Next diagnose pairedquadrature2.84% difference by commonenergy/band and thermal/
+curvature contributions with identicalfrozengap; no newDFT/gridtransfer. Full
 conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
-[Velocity-only controls and cost decision](research/NESTED_BAND_MESH.md).
+[Velocity isolation results](research/NESTED_BAND_MESH.md).
 
 ## Active owner and next action
 

@@ -6076,3 +6076,16 @@ Conditionalfiner64velocity preparation admitted after samegridbitwisePASS.2535pi
 prepare64_001 terminalPASS6.883621791377664s/96321536B,2535input/2543acceptedpins; all851968finite order4velocities at original32nodes. Charge25187.06254029259s/26100. Refine64cache2548pins staged.027628s;90s/quiet120/3GiB, forecast<60s/160MiB fromsamegrid43.812s/126.52MiB. Onlyvelocitychanges; requireDOS/curvature/energy/assignment supportexact+nativecontrols. Separate34ishfile(singlecache)inputmanifest for existingrank51reader, boundinfullguardmanifest; no sourcechange. Publishbeforelaunch.
 
 Finer64velocity fixed32cache terminalPASS36.38840987533331s/207536128B individual,2548input/2562acceptedclosurepins. ExactunchangedDOS/curvature/xi/dx/weights/indices/symmetry, intendedvelocitychanges; nativeconsistency/directreferencecontrolsPASS. Charge25223.450950167924s/26100. Separate35filecachemanifest bound byfullmanifest. Stageexistingrank51reader20s/quiet120/3GiB, prior1.985s/173.47MiB, immutablegap303b.../originalsupport; publishbeforelaunch. No codechanged or1%accuracy acceptance.
+
+Frozenrank51/finer64velocity replay terminalPASS1.0280572911724448s/
+182665216B,2562pins. Strictsamegap/support/DOS/curvature/energy/quadrature/
+assignment controlsPASS; no sourcechange after401testgate. Responses
+[.00011102736416628257,.00010791669906579992], changesvs32fourth
+[-.005005873205925382,-.004870629451537267]. Pairedgridspread.028415158233227107
+stillfails1%target; computedaveragingbounds~1.60/1.78ppm conditional only.
+No derivativeconvergence/physicalacceptance. ProtocolCI46203847449/replay
+CI46204134154PASS. Charge25224.479007459096s/26100 leaves875.5209925409035s.
+Finerchaincost6.883622+36.388410+1.028057s, plus separateworkflowcosts nothidden.
+Conditional32/64experiment complete, no further numericalrun/expansion.
+Next reconcilepairedresponse by commonenergy/band andthermal/curvatureterms,
+includingnative singlestates, before another materialconvergence admission.

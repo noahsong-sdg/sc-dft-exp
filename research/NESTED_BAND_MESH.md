@@ -468,3 +468,60 @@ Require unchanged DOS,coarsecurvature,energy/assignment support exactly; velocit
 changes are the intended experimental variable. Replay the unchangedrank51gap
 only after strictsupport checks. The9%stencil discrepancy/1%physical goal remain
 unresolved until refinement results and justified error analysis are available.
+
+## Isolated finer64 velocity result on the frozen rank51 gap
+
+The preparation/runtime/replay chain is terminal and passed. No new source was
+written for these runs; previous401testsPASS105.884s/387Pythoncompile/moment/
+diffcheckPASS remains the source gate. ProtocolCI46203847449 and replay
+CI46204134154PASS; earlier sourceCI46202906056PASS.
+
+| Stage | Guarded time | Individual peak RSS | Input/accepted closure pins |
+| --- | ---: | ---: | ---: |
+| 64band velocity preparation | 6.883621791s | 96321536B | 2535/2543 |
+| Fixed32support cache | 36.388409875s | 207536128B | 2548/2562 |
+| Same rank51gap replay | 1.028057291s | 182665216B | 2562verified |
+
+All original DOS,curvature,xi0,dx0,assignedxi,dk,kindx,bindx and symmetry stayed
+exactly unchanged. Only first/secondvelocitymoments and assigneddxq changed.
+Native consistency and secondmoment/direct fine-reference conservation passed.
+The separate **35file** scientific-cache manifest is pinned within fullprovenance;
+it ensures the existing reader selects exactly this cache's executable. Strict
+gap/cache assignment, resolvedlabels/weights and orbitclosure passed. The native
+single-state branch also uses the refinedall26band velocity; it was not frozen
+artificially to its previous numbers. The gap file itself stayed unchanged.
+
+| Conditional response | Paired quadrature0 | Paired quadrature1 |
+| --- | ---: | ---: |
+| Original32 second-order velocity | 0.000102113562535 | 0.000099356508636 |
+| Original32 fourth-order velocity | 0.000111585949280 | 0.000108444893960 |
+| Finer64 fourth-order velocity at32nodes | 0.000111027364166 | 0.000107916699066 |
+| 64fourth vs32fourth | -0.500587321% | -0.487062945% |
+| 64fourth vs32second | +8.729302367% | +8.615631273% |
+
+Thus halving the fourth-order velocity spacing changes these fixed-support
+responses by about0.5%, much less than the previous~9%second-to-fourth stencil
+change. This is evidence about velocity sensitivity, **not** an upper bound on
+remaining derivative error or a demonstration of fourth-order asymptotic scaling.
+No fittedoffset, massfactor, gaptransport or response normalization was applied.
+The values are conditional discrete response diagnostics, not certified physical
+stiffnesses/penetration depths. Shared-input refinement is not independent
+experimental agreement.
+
+The two native pairedquadratures still differ by2.841515823% of theirmean,
+versus2.855104560% before. Computed averaging-bound fractions are
+1.599509207e-6/1.776485328e-6 (~1.60/1.78ppm), conditional on the frozen computed
+gap/coefficients and not intervalcertificates. These smaller diagnostics do not
+explain the2.84%pairedspread or meet the registered1%uncertainty requirement.
+Do not average the pair and call it converged, extrapolate from two spacings,
+or continue costly finerDFT solely because the oldersecond-order result differed.
+
+Current guarded/nativecharge25224.479007459096s/26100 leaves875.5209925409035s.
+Preparation/pinvalidation/readback/staging/quietwait/sourcechecks have additional
+workflow costs; this ledger is not end-to-end accepted physical-result cost.
+The conditional32/64velocity experiment is now complete. No further numerical
+run or cap expansion is admitted. Next source-only diagnostic should reconcile
+the paired-grid discrepancy into commonenergy/band, thermalvelocity-squared and
+curvature contributions, including the native single-state branch, and reproduce
+both existing totals. That decomposition can locate what a further convergence
+control would need to resolve before admitting another material calculation.
