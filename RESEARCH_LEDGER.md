@@ -8746,3 +8746,16 @@ separate; combined proposed cap12.9605h<16h. No automatic further extension.
 Quiet120continuous normal-pressure seconds/3GiB/single-thread/one owner OR watcher.
 Frozen native calculation/readback/thresholds; no result yet. Full residual,
 conditioning and response unaccepted; no other owned heavy job. Goal incomplete.
+
+## Sole full rank58 validation002 watcher
+
+Exact3122pin manifest and one-job budget public5704e4c before launch.
+GuardPID48059 / exec session40910 confirmed waiting for120continuous normal
+pressure seconds (observed1). Follow same handle only; fresh
+raw/temperature-occupation-validation-2k-002,hard900s/3GiB,cap35300;
+before34314.2761229997s. No other owned heavy job,no duplicate/retry/resume.
+On terminal PASS run /tmp/sc-dft-accept-occupation-validation002.py once;
+independent full readback/prefix/weights and actual charge then publish. Accepter
+permits either scientific pass or failure; both original residual thresholds
+remain required. On failure/timeout preserve/charge; no automatic extension.
+Full conditioned equilibrium/response gates remain open; goal incomplete.
