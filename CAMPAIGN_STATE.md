@@ -2082,3 +2082,18 @@ staging/verification remain additional costs. No retry/admission or cap increase
 See research/original_u_gram001_failure.json and ORIGINAL_U_GRAM_FAILURE001.md.
 All scientific gates remain open; goal incomplete. Continue low-memory source
 analysis; Brave/Docker/unrelated jobs untouched.
+
+## Projected Gram enclosure source verified
+
+Added exact-endpoint S^T K S contraction with symmetric-interval intersection
+and outward Gershgorin eigenvalue bounds. No full Gram inverse, material IO or
+assumed SVD orthogonality. Nonpositive lower bounds reject inverse-based use;
+omitted directions remain in the original full Frobenius remainder.
+Independent exact transformed-factor/PSD2x2, uncertain-full/selected-subspace,
+underflow/JSON and malformed-input controls: focused4PASS0.000s. Full
+python3.13 research/macos_research_checks_v2.py PASS879tests164.960s (including
+native build fixtures);636researchPythoncompiled, moment_refinement.py and
+git diff --check PASS. No separate typecheck configured. Tests/preparation
+additional; no new native study cost. Native35859.993869165744s/cap36500.
+See research/PROJECTED_GRAM_ENCLOSURE001.md. No material certificate, accepted
+root or response; actual Gram intervals still absent. Goal incomplete.
