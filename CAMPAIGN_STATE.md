@@ -2104,3 +2104,11 @@ Sourcebda6abee3786a8ba168c6988a368bcceea47e14d public CI46313187849 PASS:
 879tests134.410s plus moment replay. Local879tests164.960s and exact controls
 recorded above. No native study launched or further admission; current
 35859.993869165744s/cap36500 unchanged. All physical gates remain open.
+
+## Fresh original-factor Gram admission002 staged
+
+Prior001 pressure failure preserved. Fresh3503-pin root002/check25.78563225036487s
+34619392B; sourcebda6abee CI46313187849 PASS879134.410s+moment, current research
+tree identical. See research/ORIGINAL_U_GRAM_ADMISSION002.md. One60s attempt
+after public admission, quiet120/3GiB; no cap change/retry. Before
+35859.993869165744s/cap36500. No owned watcher/child yet. Goal incomplete.
