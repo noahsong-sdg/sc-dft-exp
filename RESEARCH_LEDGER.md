@@ -7069,3 +7069,18 @@ Charged28849.999364458807s/cap30000; remaining1150.000635541193s.
 Source516tests/462compile/moment/fresh build and CI reused unchanged.
 Records-only diff check. No live owned job. Next new2K full residual path
 needs source gates and separate admission. See research/TEMPERATURE_CANDIDATE_RESULT002.md.
+
+## Full2K residual handoff source slice1
+
+Traced old full-map beta fixed8.05K and unnecessary four-vector derivative path.
+Added separate104line candidate payload/finite-T occupation module; saved gaps
+only, no Q/U. Reader rejects stale temperature/context/counts/summary/trailer,
+nonfinite/truncated payloads, nonzero padding, changed Fermi metrics/starts.
+Actual Fortran candidate writer feeds reader fixture; exponential and linear-
+ratio occupation identities include zero energy/negative gaps/unequal sides.
+Preserved frozen sources. No full-native residual claim or runtime admission.
+Python3.13 focused11PASS5.229s;full527PASS194.194s;463PythoncompilePASS;
+moment replay exit0;fresh module compile against pinned publicQE PASS1.145920375s;
+no configured separate typecheck; git diff --check required. Native ledger
+unchanged28849.999364458807s/cap30000. Next rank1 tiled checkpoint pass/owner
+with separate measured resource decision. Source gate/trace stored in research.

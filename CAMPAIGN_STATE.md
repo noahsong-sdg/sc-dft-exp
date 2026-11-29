@@ -176,3 +176,18 @@ feasibility audit published at9971da5. Zero-Q gap qualification does not identif
 an unrestricted current functional; randomized spectral-norm bounds cannot
 silently replace the registered infinity-norm proof. Neither audit closes a
 physical/numerical gate or authorizes another material run.
+
+## Full2K residual source slice1
+
+New temperature_residual_candidate.f90 reads the accepted two-start payload,
+selects first prescribed gap, enforces temperature/context/counts/support/padding,
+and forms exact finite-T nonlinear occupations without Q/U loading. It does not
+apply a native kernel or certify equilibrium. Existing8.05K map is frozen and
+hardcodes old beta, hence separate path. Trace/readable split:
+research/TEMPERATURE_FULL_RESIDUAL_TRACE001.md.
+Eleven focused testsPASS5.229s;full527PASS194.194s;463Pythoncompile/momentPASS;
+fresh single module against pinned QE constants/kindsPASS1.145920375s. No separate
+configured typecheck. Source gate research/temperature_residual_candidate_source_gate001.json.
+Next implement rank1 tiled native pass, internal ordered checkpoints, independent
+uncached controls/owner/readback, then source gates and separate resource decision.
+No new runtime allocation; no live material job; charged total unchanged.

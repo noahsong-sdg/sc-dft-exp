@@ -1,0 +1,46 @@
+{
+  "scope": "2K candidate handoff/occupation source slice only; no full residual execution",
+  "focused_tests": {
+    "count": 11,
+    "wall_s": 5.229,
+    "pass": true
+  },
+  "full_suite": {
+    "count": 527,
+    "wall_s": 194.194,
+    "pass": true
+  },
+  "python_compile_count": 463,
+  "moment_replay_exit_code": 0,
+  "fresh_qe_module_compile_wall_s": 1.1459203748963773,
+  "fresh_custom_objects": 1,
+  "separate_configured_typecheck": false,
+  "sources": {
+    "temperature_residual_candidate.f90": {
+      "sha256": "cef1d080908fb133dfda26bf6cfce56ccb2c577d5e7571e3d96b6b88f7fc4abf",
+      "bytes": 5378
+    },
+    "test_temperature_residual_candidate.py": {
+      "sha256": "52a8801d4bf77569636ab4c3c363b0ae6f177609f3bb0a1e20ad889de2a446df",
+      "bytes": 6200
+    }
+  },
+  "build_outputs": {
+    "temperature_residual_candidate.o": {
+      "sha256": "4615145949fbd4691d61c442550a82977cc655b8773f93b4dc771b653216b5f1",
+      "bytes": 23224
+    },
+    "temperature_residual_candidate.mod": {
+      "sha256": "e112b12b2a9952e7b8ef4f1ad6b4e3bbccffbeab17ec032f35aa2558a0466afa",
+      "bytes": 2329
+    },
+    "build.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  },
+  "guarded_native_total_s": 28849.999364458807,
+  "guarded_native_cap_s": 30000,
+  "full_native_residual_verified": false,
+  "runtime_admitted": false
+}
