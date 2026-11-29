@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank52 occupation candidate001 watcher LIVE.** Owned watcher3418 was verified
+in `ps`, waiting at normal pressure. Launcher exec59465; root
+`research/raw/temperature-occupation-candidate-2k-001`. Exact2496pin manifest
+edfc01a public before launch; source2efc486 CI46240441026 PASS;603 localtests PASS.
+Quiet120 then hard120s/3GiB; no retry or deadline extension. Before
+29773.706035334002s of30300s; terminal charge pending. Do not duplicate the run.
+Read its live owner and terminal receipt before any next work. Earlier status
+paragraphs below are historical. No new candidate result is accepted yet.
+
 **52rank occupation preparation001 QUALIFIED for a new trial, not a new root.**
 [Preparation](research/TEMPERATURE_OCCUPATION_PREPARATION001.md):49.02MiB/14.90s;
 oldQ/U bytes preserved; independent pointwise image replay1.87e-18Ry.597localtests
