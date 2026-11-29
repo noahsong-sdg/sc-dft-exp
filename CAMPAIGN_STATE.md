@@ -10,6 +10,12 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Segment008 watcher/job observed live: research/raw/temperature-z-2k-segment-008;
+owner16064, phasewaiting, manifest881831f public before launch.
+Rows57601:65792; quiet120/hard240s/cap27900s; source8876026
+unchanged. Inspect live owner/terminal receipt before continuing; no duplicate
+or retry. No008 result accepted yet. Prior accepted totals below.
+
 Segment007 ACCEPTED: completion57600/66867; prior49408left doubles
 unchanged byte-for-byte; exact2K context/beta/finite/padding/guard and
 closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT007.md).
