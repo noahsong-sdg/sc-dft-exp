@@ -7748,3 +7748,21 @@ then rejection screen before allocating any full acceptance action. Conditioning
 error transport, grids,2/4/8.05K response, physical current/units/vertex assumptions,
 matched isotropic reference,1% numerical qualification and public cold start
 remain open. The full campaign objective is not achieved.
+
+## Rank54 trial source qualification003
+
+**Rank54 trial source locally qualified; exact source CI pending.**
+[Source](research/TEMPERATURE_OCCUPATION_CANDIDATE_SOURCE003.md):655tests/
+518compile/moment PASS; actual generation3 preparation validation2681pins,
+46.656s/76.02MiB, native0s. Preparatione4199e7 CI46247080576 PASS.
+[Admission003](research/TEMPERATURE_OCCUPATION_CANDIDATE_ADMISSION003.md) is one
+hard120s two-start trial only after exact source CI and public manifest.
+No native launch. Native31025.152760250345s/cap31700;674.847239749655s remain.
+No cap increase. Scientific goal incomplete; earlier entries historical.
+
+Versioned generation3 validator/owner preserves native arithmetic, two-start
+solve, tolerances and readback. Old schema/rank fail before pin replay. Seven
+focused tests PASS.014s; full655tests PASS95.967s. Real2681pin ancestry validation
+PASS46.656309875s/79708160B, additional Python cost. Conditional120s admission
+follows measured preparation and cheap saved-array solve; no cap increase or
+automatic screen. Exact source CI/manifest still required before launch.

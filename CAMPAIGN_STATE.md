@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank54 trial source locally qualified; exact source CI pending.**
+[Source](research/TEMPERATURE_OCCUPATION_CANDIDATE_SOURCE003.md):655tests/
+518compile/moment PASS; actual generation3 preparation validation2681pins,
+46.656s/76.02MiB, native0s. Preparatione4199e7 CI46247080576 PASS.
+[Admission003](research/TEMPERATURE_OCCUPATION_CANDIDATE_ADMISSION003.md) is one
+hard120s two-start trial only after exact source CI and public manifest.
+No native launch. Native31025.152760250345s/cap31700;674.847239749655s remain.
+No cap increase. Scientific goal incomplete; earlier entries historical.
+
 **Rank54 matched basis PREPARED and independently REPLAYED.**
 [Preparation](research/TEMPERATURE_OCCUPATION_PREPARATION003.md): oldQ/U bitwise
 preserved; pointwise occupation/image errors2.98e-18/1.90e-18 vs2e-13.2676pins,
