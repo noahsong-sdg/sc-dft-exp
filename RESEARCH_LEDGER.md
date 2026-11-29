@@ -6143,3 +6143,18 @@ Forecast<30s/256MiB, hard60s/3GiB/120squiet. Within existing26100s cap;
 no gap/interactionvalue/kernel/response run, no further expansion. Source/test
 verification workflow cost separate from charged guarded native run. See
 research/ANGULAR_INPUT_FEASIBILITY.md for preregistered scope and stopping rule.
+
+### Cross-grid geometry001 terminalPASS
+
+6.314735375344753s/68665344B(65.48MiB);425pins/441acceptedclosure.
+BothTRsettings:all nativecounts/indices EXACT vs doubledintegerreference;
+638976/1277952assignments,262144pairs covered, multiplicity1–8/2–16;
+actualcell coordinateerror1.11e-16; portable/nativebody exact. Nointeraction
+values/gap/kernel/response evaluated. Tested origin/sign/index mismatch ruledout.
+410tests75.772s/394Pythoncompile/moment/diffcheckPASS. Source4da07ae
+CI46206447001PASS;protocol8a4f0fa CI46206470400PASS. Source unchangedaftergate.
+Charge25233.43955929283s/26100 leaves866.5604407071696s. Workflow outside
+nativeguard ledger remains separate/unmetered. No nextrun/expansion admitted.
+Next trace nativeinterpolation exactcoarsenodevalues before an off-grid
+energydependent gap-equation extension pilot. Stockdeltaf zeroenergy/output
+and frequencyinterpolation semantics are not a finer equilibrium certificate.

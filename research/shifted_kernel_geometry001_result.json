@@ -1,0 +1,110 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "4a21f753b39da48227bec9ed782cc3c736f436166a0ab32dc55a4276b027cd59",
+  "cases": [
+    {
+      "native_indices_exact": true,
+      "assignments": 638976,
+      "pairs": 262144,
+      "uncovered_pairs": 0,
+      "multiplicity_min": 1,
+      "multiplicity_max": 8,
+      "time_reversal": false
+    },
+    {
+      "native_indices_exact": true,
+      "assignments": 1277952,
+      "pairs": 262144,
+      "uncovered_pairs": 0,
+      "multiplicity_min": 2,
+      "multiplicity_max": 16,
+      "time_reversal": true
+    }
+  ],
+  "fractional_cartesian_roundtrip_max_error": 1.1102230246251565e-16,
+  "portable_native_routine_exact": true,
+  "gap_solved": false,
+  "interaction_values_validated": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "geometry.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/geometry.f90",
+      "bytes": 3948,
+      "sha256": "fe10e6192bd7ef3827c06d29851aacc2e2cbba89f7ef6905810067dca3d78ac7"
+    },
+    "geometry.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/geometry.x",
+      "bytes": 35656,
+      "sha256": "184af96788b6f2d39bd9d3bb8d2d6611d97027e9231b1574c4d9cd51a1b392ab"
+    },
+    "build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/build-command.json",
+      "bytes": 287,
+      "sha256": "d2e035f492849f8ed452e9d3480909f3351df2285e19677d25191f4639977aab"
+    },
+    "build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "without-tr/console.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/without-tr/console.log",
+      "bytes": 69,
+      "sha256": "97fd6a472b21f3eec086367a6a45ddd56a0eb01c087e1629124e9d004dbc0702"
+    },
+    "without-tr/geometry.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/without-tr/geometry.bin",
+      "bytes": 10276864,
+      "sha256": "361413bace730dc253d12dd6e5086bba9ad5ff816484dfdbc692815784660014"
+    },
+    "without-tr/geometry.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/without-tr/geometry.in",
+      "bytes": 2528,
+      "sha256": "9ae97fc62366d72ef08b7ec884b3af68ae93720a0d20d8baab6f0d35e45d6842"
+    },
+    "with-tr/console.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/with-tr/console.log",
+      "bytes": 69,
+      "sha256": "97fd6a472b21f3eec086367a6a45ddd56a0eb01c087e1629124e9d004dbc0702"
+    },
+    "with-tr/geometry.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/with-tr/geometry.bin",
+      "bytes": 10276864,
+      "sha256": "d87436d7b7af568b6375d1e14cf356d31efa22aecf804c8c47b0990212700153"
+    },
+    "with-tr/geometry.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/with-tr/geometry.in",
+      "bytes": 2528,
+      "sha256": "4f46d34767402a80f63655e871c5e0e8a2c175e8bb80fb9da9107152a762546a"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/shifted_kernel_geometry_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001",
+    "wall_s": 6.314735375344753,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 68665344,
+    "sampled_peak_group_rss_bytes": 68665344,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 60.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "c0658003d744781392d25386992f1293ae75a4f0510ac9ccfb95e24f5cb0c502",
+  "source_gate": {
+    "commit": "4da07ae",
+    "tests": 410,
+    "test_seconds": 75.772,
+    "python_sources_compiled": 394,
+    "moment_refinement": "PASS",
+    "diff_check": "PASS",
+    "github_ci_run": 46206447001,
+    "github_ci": "PASS"
+  }
+}

@@ -114,3 +114,52 @@ not establish interaction values, microscopic-grid convergence, reciprocity,
 conditioning, response normalization or the source of the2.8415% spread. If it
 passes, move to a precisely specified interpolation/quadrature or independent
 input pilot, rather than spending on another copy of this geometry test.
+
+## Cross-grid geometry001 result: PASS
+
+Guarded replay6.314735375344753s; peak individual and sampled group RSS both
+68665344B (65.484375MiB). All425 input identities unchanged; accepted closure441.
+With time reversal false:638976 assignments, all262144pairs covered,
+positive multiplicity1–8. With true:1277952assignments, same full coverage,
+multiplicity2–16. EVERY stored count and index, including zero padding,
+agrees exactly with the independent integer reference. Actual crystal
+fractional/Cartesian roundtrip maximum error1.1102230246251565e-16.
+Portable/native extracted geometry bodies are byte-identical. Build uses
+-O2 -ffp-contract=off -fcheck=all with the pinned gfortran executable;
+generated source independently reproduced at acceptance. Watch/receipt/build
+command/log/output identities checked. See shifted_kernel_geometry001_result.json
+and its manifest. This rules out the tested cross-grid origin/sign/index mismatch;
+it does not validate interaction values or prove the cause of response spread.
+
+Source4da07ae:410 tests PASS75.772s,394 Python sources compile PASS,
+committed moment_refinement PASS, git diff --check PASS. Independent Linux
+CI46206447001 PASS; pinned protocol8a4f0fa CI46206470400 PASS. No executable
+source edits after this gate. Guarded native total25233.43955929283s/26100,
+remaining866.5604407071696s. Source/test/staging/quiet wait/acceptance are separate
+workflow costs, not included in that guarded ledger. No further run admitted.
+
+## More specific next route after the geometry pass
+
+Source inspection also identifies an existing off-grid extension mechanism:
+main:316–349 reads a solved gap, computes make_Z_f and gapeq_rhs_f, and writes
+deltaf. This evaluates the gap equation at new angular points against saved
+coarse partner states; it does not solve a new finer-grid equilibrium equation.
+This distinction offers a potentially cheaper response-quadrature control before
+regenerating microscopic inputs. It is an investigation target, not qualification.
+
+Do not run stock deltaf as a response certificate: gapeq_rhs_f:361–488 fixes
+the target energy to zero, has optional high-energy extrapolation, returns meV,
+and uses only the second coarse side as input. Our response requires explicit
+energy dependence and an independently checked partner-side convention.
+Moreover expand_g_v_f interpolates gg, Vc AND phonon frequencies separately,
+then applies nonlinear thermal kernels. Interpolating final kernel rows or the
+gap vector is a different model and is not automatically equivalent.
+
+Next trace whether the existing interpolation reproduces the original expanded
+interactions at exact coarse nodes, including multiplicity normalization and
+both side conventions. A future bounded pilot must preregister node reproduction
+of interaction values and Z/nonlinear map against qualified saved states before
+any off-grid response interpretation. Specify target energy and interpolation
+of frequencies explicitly. A successful extension would test response quadrature
+for a declared coarse-input model; independent finer microscopic inputs and
+full conditioning/normalization still remain necessary for a1% claim.

@@ -10,28 +10,31 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No livejob/watcher/owncaffeinate. DOScenteredcoefficient/moments001 terminalPASS
-1.4157124585472047s/181583872B(~173.17MiB),2572pins,330energy/band/term rows.
-BOTH materialresponse totals reproducedEXACTLY; allproduct identities/components
-reconcile. Signedpaired difference attribution under declaredDOScentering:
-centeredcoefficient-momentproduct73.69166%, meanthermal/curvaturecoeff26.30653%,
-momentmarginals0.0031337%, native-single-0.0013190%, unmatched0.
-Band7thermal momentmarginal~zero; mean coefficient22.866% andcentered83.355%
-ofnetdifference, partiallyoffsetband6. This is algebraic localization, not
-causalerrorprobability or convergencedsolution. Pairedspreadstill2.8415%.
-Source1c1a3d0 CI46205365605PASS;407tests86.811s/391Pythoncompile/moment/
-diffcheckPASS/nativefixtures. No source changes aftergate. Charge25227.124823917486s/
-26100 leaves872.8751760825144s; no next numericalrun or expansion admitted.
-Owning-source trace now verifies released26elph headers all8^3/bands6–7/3modes;
-equilibrium read_elph→state construction→symmetry expansion→tiled kernel is tied
-to that grid. Upstream interpol_g_v belongs to a separate postprocessing branch,
-not a qualified finer two-sided equilibrium solver. See
-[angular input feasibility](research/ANGULAR_INPUT_FEASIBILITY.md) and source hashes.
-No new numericalrun. Next audit shifted/unshifted kernelgeometry and symmetry
-against one declared periodic interaction model before admitting interpolation
-or upstream regeneration. Neither route is yet qualified or costed.
+No livejob/watcher/owncaffeinate. Cross-gridgeometry001 terminalPASS
+6.314735375344753s/68665344B (~65.48MiB);425inputpins/441acceptedclosure.
+Actualcell +26qheaders +48rotations, both time-reversal settings: all native
+counts/indices EXACT vs independent doubledintegers. 638976/1277952assignments;
+ALL262144pairs covered; multiplicity1–8/2–16; coordinateerror1.11e-16.
+Portable/native geometrybody exact. Rules out tested origin/sign/index mismatch,
+not interactionvalues, physicalresponse orcause of2.8415%pairedspread.
+Source4da07ae CI46206447001PASS;410tests75.772s/394Pythoncompile/moment/
+diffcheckPASS, no executableeditsaftergate; protocol8a4f0fa CI46206470400PASS.
+Nativecharge25233.43955929283s/26100 leaves866.5604407071696s.
+No nextrun/expansion admitted. Source/test/staging/wait/acceptance workflow
+cost separate from guardednativeledger.
+
+Prior coefficient/moment analysis reproduces BOTH response totals exactly;
+DOScentered paired difference73.69%centeredproduct,26.31%meancoefficient,
+.00313%momentmarginal. Algebraiclocalization, not causalerrorprobability.
+Owning equilibrium grid tied to released8^3microscopic inputs. Next trace
+upstream interpol_g_v coarse-node interactionvalue reproduction and off-grid
+gap-equation extension against savedcoarsegap. Stockdeltaf fixes targetenergy0,
+interpolates frequencies separately and doesnot solve finerequilibrium; qualify
+nodevalues/Z/map/side and explicitenergy before any response use. This could
+provide cheaper responsequadrature control of declaredcoarseinputmodel, not
+microscopicgridconvergence. No silent gapinterpolation/newsolve/regeneration.
 Conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
-[Coefficient/moment split evidence](research/NESTED_BAND_MESH.md).
+[angular input feasibility](research/ANGULAR_INPUT_FEASIBILITY.md).
 
 ## Active owner and next action
 
