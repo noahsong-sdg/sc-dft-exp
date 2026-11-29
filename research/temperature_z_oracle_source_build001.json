@@ -1,0 +1,68 @@
+{
+  "build_command": [
+    "/usr/bin/make",
+    "-f",
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle.mk",
+    "RESEARCH=/Users/noahs/Developer/sc-dft-exp/research",
+    "QE_ROOT=/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-004/qe",
+    "temperature-z-oracle.x"
+  ],
+  "wall_s": 1.8861562912352383,
+  "fresh_objects": [
+    "hash_pipe.o",
+    "hash_stream.o",
+    "native_coefficients.o",
+    "native_oracle_z.o",
+    "native_rotation.o",
+    "native_state_io.o",
+    "slab_operator.o",
+    "temperature_z_oracle_control.o",
+    "temperature_z_oracle_driver.o",
+    "z_checkpoint.o"
+  ],
+  "executable_built": true,
+  "material_oracle_executed": false,
+  "guarded_campaign_wall_includes_this_build": false,
+  "local_test_gate": {
+    "narrow_tests": 2,
+    "narrow_wall_s": 0.662,
+    "full_tests": 464,
+    "full_wall_s": 77.637,
+    "python_compile_sources": 442,
+    "moment_refinement": "PASS",
+    "diff_check": "PASS",
+    "separate_configured_typecheck": false
+  },
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle_driver.f90",
+      "bytes": 3966,
+      "sha256": "22d646e5fbde25d18754b723d68ded2b1e44661cefde09758f61ca23688ec21d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle_control.f90",
+      "bytes": 1014,
+      "sha256": "e9f0824918db8a3def83abb1ae072e20ba41c066b3a689b05f61b36098404b78"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle.mk",
+      "bytes": 841,
+      "sha256": "de94a47a45836b6860ab965d111475fe7e8b717594245152bf3260198e1bdfcc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_temperature_z_oracle_control.py",
+      "bytes": 2121,
+      "sha256": "31ab0c338ab1349f0f2186b7089a84c5e0b6875f00a334a671c6ea7b8e0aaf9a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_gap/native_oracle_z.f90",
+      "bytes": 3267,
+      "sha256": "3a49f12e179226caf809bccd40a4a67fa726ad7d418f37ce205ec78d31b8bb27"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-oracle-build-001/build.log",
+      "bytes": 25409,
+      "sha256": "3be29026e06f74e158f274ae26b612d10a7f1907fc56c4fcf727f17d6fa72c22"
+    }
+  ]
+}

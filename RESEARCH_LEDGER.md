@@ -6539,3 +6539,28 @@ manifestb5efa35 public before launch. Result research/TEMPERATURE_Z_SEGMENT_RESU
 No full Z/gap/response qualification. Next bounded continuation under existing
 admission; final oracle dependency traced separately without changing frozen
 8.05K files. Docs/results-only diffcheckPASS; no redundant source tests.
+
+## 2 K Z segment004 accepted
+
+Completion33024/66867;8192new rows24833:33024; first24832left bytes
+unchanged. Exact beta/context/finite/padding/guard/closurepinsPASS.
+Wall108.05131129175425s;individual1613758464B/group1629339648B.
+Cumulative25850.915561458878s/cap27900;remaining2049.084438541122s;no livejob/watcher.
+Frozen source/local gates/CI reused unchanged; no source edits. Prospective
+manifest503052c public before launch. Result research/TEMPERATURE_Z_SEGMENT_RESULT004.md.
+No full Z/gap/response qualification. Next bounded continuation under existing
+admission; final oracle dependency traced separately without changing frozen
+8.05K files. Docs/results-only diffcheckPASS; no redundant source tests.
+
+## Separate 2 K oracle native source prepared, not run
+
+Traced old hardcoded8.05K beta and old receipt-schema incompatibility. New
+explicit2K control/driver preserve pinned oldfiles and uncached native sums.
+Complete checkpoint context/beta and full-array bit comparison added before
+six-sum oracle; existing native Fermi-average readback retained. Source review
+checks serial/two-channel/restore invariants. Narrow2tests0.662sPASS; full464tests
+77.637sPASS;442PythoncompilePASS;momentPASS;diffcheckPASS;fresh10objectnative
+build1.8861562912352383sPASS. No configured separate typecheck. Build/testprep
+outside guarded wall ledger; no material runtime/qualification. Python owner,
+sample readback/pins/terminal receipt and prospective admission remain open.
+See research/TEMPERATURE_Z_ORACLE_SOURCE001.md and source_build001.json.

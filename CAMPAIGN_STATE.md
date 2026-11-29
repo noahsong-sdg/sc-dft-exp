@@ -10,13 +10,20 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Segment003 ACCEPTED: completion24832/66867; prior16640left doubles
+Separate2K uncached oracle native source prepared and fresh10objectbuildPASS;
+[Trace/verification](research/TEMPERATURE_Z_ORACLE_SOURCE001.md).
+464tests77.637s/442Pythoncompile/moment/diffcheckPASS; no separate typecheck.
+Not executed on material; Python owner/pin/sample-readback/receipt checks still
+required before a separate prospective runtime admission. Sweep source8876026
+remains unchanged; no new full Z/gap/response certificate.
+
+Segment004 ACCEPTED: completion33024/66867; prior24832left doubles
 unchanged byte-for-byte; exact2K context/beta/finite/padding/guard and
-closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT003.md).
-Guard106.8577795829624s;sampled group1708523520B
-(1.591187GiB). Latest guarded total25742.864250167124s/
-cap27900;remaining2157.135749832876s. No livejob/watcher.
-Next bounded interval24833:33024 under existing remaining2K Z
+closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT004.md).
+Guard108.05131129175425s;sampled group1629339648B
+(1.517441GiB). Latest guarded total25850.915561458878s/
+cap27900;remaining2049.084438541122s. No livejob/watcher.
+Next bounded interval33025:41216 under existing remaining2K Z
 admission, unchanged source8876026. No full Z/new gap/response qualified.
 [Traced final-Z verification dependency](research/TEMPERATURE_Z_ORACLE_PLAN001.md).
 Entries below are historical and superseded by this latest state.
