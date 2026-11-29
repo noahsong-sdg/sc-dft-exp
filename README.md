@@ -29,7 +29,12 @@ and independent coefficient controls passing. That is not a whole-workflow
 speedup: kernel construction remains a measured separate cost. Complete H and
 full error transport are still unqualified.
 
-Current guarded native total is35801.910440623615s under the36500s ceiling;
+The [four-column saved projection](research/TEMPERATURE_BLOCKED_PROJECTION_RESULT001.md)
+measured2.15× versus its reference with all controls passing, at about361MiB
+sampled group RSS. This is not a whole-workflow speedup or a demonstrated
+peak-memory reduction.
+
+Current guarded native total is35827.97162920688s under the36500s ceiling;
 historical11357.646588s is separate. Preparation, tests, readbacks, model,
 publication and quiet waits are additional. No accepted whole-response cost
 or physical prediction is available.4K, conditioning/error transport, physical

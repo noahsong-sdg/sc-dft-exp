@@ -9331,3 +9331,13 @@ was an invalidpremise(SDKAccelerate); replacedoracle,not tolerance. Focused5PASS
 15.342077750246972s/35389440B additional. No realbenchmark/newnativecost yet;
 35801.910440623615s/cap36500. ExactsourceCI/prospectiveadmission beforeone90s
 savedtile test. See TEMPERATURE_BLOCKED_PROJECTION_OWNER.md. Goal incomplete.
+
+## Blocked projection accepted; no owned job live
+
+All7818806 coefficients and18 independent controls PASS;8 bitwise repeats each.
+Saved contraction2.1522819239705107× in this run, not whole-path speedup.
+Guard26.061188583262265s, group378519552B (~361MiB); no demonstrated peak
+memory reduction versus preceding test. Native35827.97162920688s/cap36500,
+headroom672.028370793123s. Postreadback27.97978933295235s/244662272B additional.
+See research/TEMPERATURE_BLOCKED_PROJECTION_RESULT001.md for exact checks/cost.
+Full H/norm/root/physical response unqualified. Goal incomplete; unrelated jobs untouched.
