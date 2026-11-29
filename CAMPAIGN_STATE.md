@@ -2349,3 +2349,13 @@ Native35917.76106216558s/cap36500 unchanged; tests/preparation additional.
 No owned study/watcher, no new admission/cap change. Goal incomplete.
 Next actual saved-input H/G/raw and CD/A/M formation enclosures; cannot pass
 point values as error-free intervals or extrapolate64columns to full space.
+
+## Actual stored G contraction rounding intervals computed
+
+All3712 RIGHT-output/first64LEFT-input rank58 G entries enclosed using accepted
+full-RIGHT U maxima and native pilot A column maxima; largest radius upper
+1.5405869294546778e-10. Exact storedbinary64 U/native-rounded A target only;
+mathematical kernel/normalization formation errors remain open. 3592pins checked.
+Saveddata15.085903292056173s/34439168B (~32.84MiB), no new native kernels.
+See research/STORED_G_CONTRACTION_ENCLOSURE001.md recipe and resultJSON.
+No full norm/root/physical response certified, no cap change. Goal incomplete.
