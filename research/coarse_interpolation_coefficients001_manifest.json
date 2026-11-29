@@ -1,0 +1,2252 @@
+{
+  "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001",
+  "command": [
+    "/opt/homebrew/opt/python@3.13/bin/python3.13",
+    "/Users/noahs/Developer/sc-dft-exp/research/coarse_interpolation_run.py"
+  ],
+  "parent_manifest": "/Users/noahs/Developer/sc-dft-exp/research/shifted_kernel_geometry001_manifest.json",
+  "parent_result": "/Users/noahs/Developer/sc-dft-exp/research/shifted_kernel_geometry001_result.json",
+  "tetra_source": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-capacity-build-001/build/qe/SCTK/src/sctk_tetra.f90",
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/anisotropic_moment_analysis.py",
+      "bytes": 14673,
+      "sha256": "39a1667baa84b63a1b09ae1f873eb08bb72f0624fd1049203abca483569f6833"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/anisotropic_moment_analysis_v2.py",
+      "bytes": 7728,
+      "sha256": "8c008247c390d05f567ccfc7a2ee1836bf6d97c001083fb459c3817fe754d070"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/anisotropic_velocity_reference.py",
+      "bytes": 1242,
+      "sha256": "0f61894dc57459c87957e791c27ea23a0fa29b4b7846ae68bb3377f0811349b4"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/archived_current_probe.py",
+      "bytes": 6413,
+      "sha256": "1b4c9183c116434c1f47626de3b8c4a97c6da7f6f1f79c984bdfd04d6e0d0f93"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/archived_finite_q_gap.py",
+      "bytes": 2620,
+      "sha256": "23174194eeb949aa1908351fb07df7ab30c610db389ac4464e484dfcb1f4d46c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_mode_continuity.py",
+      "bytes": 4881,
+      "sha256": "8e68e23a067d607a0c942f6411f6bb70fa7ee97ff301bcbe5f3e7913566062d0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_partial_analysis.py",
+      "bytes": 4180,
+      "sha256": "de939fc1d3d38deea06f4b81de44db9b8b4fa6a27a4d0f1a856ec5072b3dea26"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_split_analysis.py",
+      "bytes": 3967,
+      "sha256": "6ec06a124740b38d36a9274a99c8d11da92c1ca0ac6e2b992bef579418a135bb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/both_grid_spectrum_readback.py",
+      "bytes": 7800,
+      "sha256": "038159c6d1c4d5d381bb438e7bd7ee49e359569e920f1c1b8150acb2789d0c20"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/both_grid_spectrum_run.py",
+      "bytes": 10254,
+      "sha256": "52e3e4ff4c97cd9d4028b02da823a315270d292bdbc7e0c4a3f3ffaa13d88496"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/build_dos_support_response.py",
+      "bytes": 3222,
+      "sha256": "83eb043fd88070d90f3517631b537a8bc2473245f76d3c7e27e2437772994a9a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/build_fourth_order_response.py",
+      "bytes": 3288,
+      "sha256": "e580c3ecaa56ff82b7be9784b7399a6b6ed2366686e29ab11d539f88f7ff81b3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/build_indexed_mesh_response.py",
+      "bytes": 4588,
+      "sha256": "318f229f6400789061b403b12ccef8f4f8fa101deea7a3fda58d4837ba2be91e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/build_nested_velocity_response.py",
+      "bytes": 2953,
+      "sha256": "947e0f6727e9ace713e6109395a6b1fb4eb062d7ed6f36597c9cafcea224a4ee"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/build_public_response.py",
+      "bytes": 10534,
+      "sha256": "0940afe06602ef737bf604fb286f1a4a7c1b2933acd1256b41e9f098926cde74"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/cell_moment_cache.py",
+      "bytes": 2219,
+      "sha256": "0f1b10c2f44ec7bb04850375987b0dd18ae3e1079f50a29dd289dcc65a4067e7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/coarse_interpolation_control.f90",
+      "bytes": 3073,
+      "sha256": "0aca8749f65425445701297d56cce5325acdc4cdd63fc57337644d7968d50028"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/coarse_interpolation_probe.py",
+      "bytes": 2286,
+      "sha256": "0985f6b44f0b35b17d958e51ca4bb81c39a9e39644d5d302e063a0f1690aee42"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/coarse_interpolation_run.py",
+      "bytes": 4004,
+      "sha256": "f3eeaa8ebb175d713bccd1dcd156fa9077909d431cdfa9d3399e7e636c476010"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_defect_build.py",
+      "bytes": 5371,
+      "sha256": "385166c4a046bdae9bb58d16cbd29cbbd3c0169d69c6df6322bfc6aa51018ebe"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_defect_material.py",
+      "bytes": 9397,
+      "sha256": "cee4286fb5a2987a7713d77c2dc7ff4db328942839e807f0edfff95b04b0cde4"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_defect_readback.py",
+      "bytes": 6164,
+      "sha256": "35b8b5fbf299f9fe3d996297c8ca8c7af4ba34f6d57c419fa3491629d9cf7a5a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_defect_state.py",
+      "bytes": 5089,
+      "sha256": "826c2899372ac10b5c14e72502c5c337ceac1f3144e22a51786be8d42e478e09"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_p_action_readback.py",
+      "bytes": 3853,
+      "sha256": "147e9cb2117de6ae3019be127ca6bbbbe1ea570f6b3d0e2667a68aafe48c2316"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_p_actions.py",
+      "bytes": 2753,
+      "sha256": "ab184a6c7e1ba2753823d704f0a720052ab2ce4bde16aeb5f7e7ef86e66edf27"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_p_build.py",
+      "bytes": 5346,
+      "sha256": "48482aed6cece6075f6d910248205f003d0271fd060c4e2b69549fc20a6795e5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_p_context.py",
+      "bytes": 1635,
+      "sha256": "e9ec956bfdadae1b25c6b1c09d26964fcf43e35894a797114ce515bd40e9abd2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_p_material.py",
+      "bytes": 9188,
+      "sha256": "a1b901277baa49c62bad937b7d416e27abc9f12cddc7160834834202ab40bd26"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_p_readback.py",
+      "bytes": 4146,
+      "sha256": "696ebe2ccd2233b2d8862a096b37dd97856bebc28f716e760b84e075c7d821fc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_p_segment.py",
+      "bytes": 7974,
+      "sha256": "e67bd61dfb0ae8cae6887cf47a074f19cae80b433d46d882639086234ac0ee43"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_tile_build.py",
+      "bytes": 5322,
+      "sha256": "cc8057107a4524c495f1c8bbcd9ea2b0cd830176e68cc244c0dac5412b6b1875"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_tile_material.py",
+      "bytes": 6495,
+      "sha256": "11f84718c27cf14f47f0a6183f7f416167b3f8f292450230d6809d0260b9a4dc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_tile_readback.py",
+      "bytes": 7812,
+      "sha256": "56ec99dcd088d79b6f6ff7717e324076c5688b5cfbb13430948e8d872b63e436"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compare_finite_q_geometry.py",
+      "bytes": 2576,
+      "sha256": "de8ab45c0601af86a1cc9681757e97538b9e75a8929079e50a1085e0c442c397"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compare_legacy_gap.py",
+      "bytes": 4321,
+      "sha256": "e56de2f0c9164921952ab214e69c8d7f948154745d53df12ad2f682b108f4f98"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/constant_moment_components.py",
+      "bytes": 2821,
+      "sha256": "4d743556e5d40e8b74c88c7e850956f435134e895779216c79756eb036eb7d15"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/correction_direction_artifact.py",
+      "bytes": 6302,
+      "sha256": "1bac5bd4698b5dc949c568e70d01183700bcfcb714e65dbdb74a3f74ed43bd33"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/correction_image_readback.py",
+      "bytes": 2873,
+      "sha256": "24684603c8f2eb581c9f8f0a1bac398b9e1c7621501d679ca1d8f4f09d71aee2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/correction_inverse_run.py",
+      "bytes": 7342,
+      "sha256": "7ae9f2d73384dd366ad4ee73d4cdcd6f1d3a0154e396559a107d6b9ed6b6e8ba"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/critical_mode_projection_audit.py",
+      "bytes": 2769,
+      "sha256": "56df768619ef6378fd628a88637856633227076251e658f1078156efbc181ffa"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/current_identity.py",
+      "bytes": 979,
+      "sha256": "265196ff00cb0a527c3da51219391c042c568c74a344718e569c32984852379e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/current_moment_geometry.py",
+      "bytes": 4377,
+      "sha256": "e81cc201475335ccef6120915f3c612d38705c70c43eab00f7a282f2639934fb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/defect_spectrum_readback.py",
+      "bytes": 6160,
+      "sha256": "eb73d42cdc171ee0c5016710476b27a68c8544e8ec6cf3345d3c74c2ca3566dc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/defect_spectrum_run.py",
+      "bytes": 5796,
+      "sha256": "c664e68fc49f60b96347d7e493d2e120484ca45a56a8f0aeb39295bd67028cf5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/derivative_symmetry_probe.py",
+      "bytes": 2526,
+      "sha256": "62bef467b466aac9475cd464212761fa83c762d5392e38a32f77b4dc63d7836f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/dos_support_optimization.py",
+      "bytes": 1165,
+      "sha256": "64c2fc6a9aa9a2d1db6a2608e98b8cba1120a10431e015116a96ed9f493eb91f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/enlarged_basis_analysis.py",
+      "bytes": 3865,
+      "sha256": "e6f7b7732d9328347f434b62269f52d0c8c0c97bc927e95ae1e10f16a5219af5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/enriched_inverse_readback.py",
+      "bytes": 6227,
+      "sha256": "ff9a68e645c2e320a2c45daf2057cda3cd1d57498a62521df602745817f2fab8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/enriched_inverse_run.py",
+      "bytes": 5305,
+      "sha256": "310f4a371c9af3c54ac1f131451dc989655c9ccb29443b8ef94472388d8c659c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/enrichment_action_build.py",
+      "bytes": 5358,
+      "sha256": "ede4b61646b24c1e2bad8810292a0471c6c4c84abf64f869b93af68bd47e5d2c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/enrichment_action_complete.py",
+      "bytes": 4053,
+      "sha256": "ef7eda8fdac133f7d0b3c0164ee90e9ed9c4af7d5d4447258d5ec7ee2b94acc9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/enrichment_action_material.py",
+      "bytes": 4801,
+      "sha256": "912adad6dffa889d1ac01072f81e040b96fb6feb99d32e279e9fb6b781107e44"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/enrichment_action_readback.py",
+      "bytes": 4634,
+      "sha256": "ebe7e62b3623294b4654e0651efd5e0402b7b6dd7f8c8efc416ad63962f4f391"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/failed_inverse_diagnosis.py",
+      "bytes": 3829,
+      "sha256": "a564fc995301c83f39866930533fbefc1662cde05d72012815e793dee35496b0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/fetch_public_response_inputs.py",
+      "bytes": 4379,
+      "sha256": "ef6c29a14ca6c58abe7be79f3b6ee36f404a69d31e41df8baac651cf9ac1bd53"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/finite_window_controls.py",
+      "bytes": 5031,
+      "sha256": "8e0c4be3a8601ccd497da324d6b0ee27d80839c0a2bce8f1b442c8fc44ec63dd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/free_electron_response_probe.py",
+      "bytes": 3754,
+      "sha256": "d53732fab1e41e5ec590fcbce4e580d54950ae75780087c13cdc5349c80dd790"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/fresh_gap_initialization.py",
+      "bytes": 3019,
+      "sha256": "a57b065bbe03276cbaee3f3ff451fec9f32f01592589095e7dc711cbd46799d3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_current_probe.py",
+      "bytes": 7216,
+      "sha256": "db3303917f08c4e1fbc1a7da4a5e47b618466717e829c52670aa48eebd3c94c4"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_map_segment_analysis.py",
+      "bytes": 11009,
+      "sha256": "46d64427013b4acb7bad8eadf7934ba726328dff728fd254c9bd38333a9e37a9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_map_segments.py",
+      "bytes": 9194,
+      "sha256": "32f3833487409a0299c1affc85c7dc7fac756b2060690d05a2370e20b547a27e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_nonlinear_analysis.py",
+      "bytes": 3619,
+      "sha256": "6ac45a9b2b3bed193b30f1645be846158b97945bdaf98b8d59cb17a397cc041b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_rhs_probe.py",
+      "bytes": 7078,
+      "sha256": "b4d9a17d2f54d8065c6ecd7ef61d7092838dcdc1fb2c52e0f0b5aceed356a193"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_step_segment_analysis.py",
+      "bytes": 6597,
+      "sha256": "be0422c7215135c584705b24830178af97ec2f90edf8cd3ad01840b95cc1f612"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_step_segments.py",
+      "bytes": 9660,
+      "sha256": "b38f0eecbfa2048010f1c8af792dcb43d8aeb733132d8f3594e60a3f6ae28a85"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_step_summary_analysis.py",
+      "bytes": 4137,
+      "sha256": "fd4e395f6c7d547e55cdaefe6fd7ed46541463efff9cd2635f9e090590d89414"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/gap_response_mapping_audit.py",
+      "bytes": 2009,
+      "sha256": "6956ae75bd7ef338f38920bbc25c306eb769feb91d6a464a028cc63d0349db00"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/gap_symmetry_audit.py",
+      "bytes": 6816,
+      "sha256": "ae6639a42b7c1b214835be9544e3f4c108e118d05c6a406ebfa505b74032070a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/gauss_decimal_reference.py",
+      "bytes": 2471,
+      "sha256": "4fc773e5af98a540f4b9be17944e9c085d3a372b75c4ca26708e22d67ac70f31"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/guard_hash_memory001_method.py",
+      "bytes": 651,
+      "sha256": "c454e4c04ec192eaa9b2f04872c5eb47b1d4b3bceff83848dc873f456a1b6a1c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/initial_basis_analysis.py",
+      "bytes": 4447,
+      "sha256": "f20278c2f3df6ac4cad2da9a358f06a9464e98d0dcb23a39efa72201a336017a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_material_run.py",
+      "bytes": 6589,
+      "sha256": "ca637b38af8bd962adb5f4f6f22a85e2af0d4b762222eea62ab24fa1b196abe2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterated_action_build.py",
+      "bytes": 5350,
+      "sha256": "41894ca83da5f33b3a3dbe2724ffc241f08176c83967e8bab6354144015ace6a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterated_action_complete.py",
+      "bytes": 4064,
+      "sha256": "e0d2e5c8cd88ebec6ea818e8957923a7c5fb91f61415d0cb4212496831be0651"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterated_action_material.py",
+      "bytes": 4926,
+      "sha256": "a9b304ee234e165a760f1826b87a63aadc31352142c11c0ba6776f7a70d0a8b5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterated_action_readback.py",
+      "bytes": 4660,
+      "sha256": "eb8a55d69185d9ef39410cf4fd57d6232e5e4658f2ce75407156eca3a41d4989"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterated_inverse_readback.py",
+      "bytes": 6363,
+      "sha256": "7bd6e4b6cbe41e07698c656dd277c9183e9f8c054ba26eaf5c2c04f9ef4a2634"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterated_inverse_run.py",
+      "bytes": 5723,
+      "sha256": "6c3dee5594d6bcc08616217d763361dcc7cc79a18bbac34072281d7bb51c369a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterated_native_context.py",
+      "bytes": 7492,
+      "sha256": "cc53a0bb64a414dff52fa9e30b86b88026709850b62539569feedb98e5bbd53c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterated_spectrum_run.py",
+      "bytes": 6332,
+      "sha256": "158d94f0331062b715045b1512645d0d9ed91b2d5676f352a6bbb3776bb421e0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterative_action_build.py",
+      "bytes": 5354,
+      "sha256": "8b04d961471e82c398b9cf5bdc3f600e8401e80747823c706d7c2d5ef8a2d3bb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterative_action_complete.py",
+      "bytes": 4069,
+      "sha256": "a929dda67ffc0302f28a17edb24f928a32464f811279b7102aca63a3d5634d06"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterative_action_material.py",
+      "bytes": 4930,
+      "sha256": "215e2f73ed8b8c5798ae1ec165dc525e16417aeaaa2815b220e042d92ef95700"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterative_action_readback.py",
+      "bytes": 4654,
+      "sha256": "baf703e284815331a752a40b145a0de3ce27c25e3535a144bc961e3400ca01fa"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterative_inverse_readback.py",
+      "bytes": 6239,
+      "sha256": "454c2d5bcfc2f1666969685df2a76ddeef64bd0cf5b5e1883d5e0a36e9705971"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/iterative_inverse_run.py",
+      "bytes": 5688,
+      "sha256": "10a447a83cb035b592cbc9707cecbbbaabeaf4ad494726a21d297c65164e23a2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/kernel_orientation_probe.py",
+      "bytes": 5213,
+      "sha256": "512edae1fcb9ff7055daf132170c57d8e6ef00d1cd4cacc326336968365ba5d4"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/linear_response.py",
+      "bytes": 1183,
+      "sha256": "3329783e2668d0118da635e52aed6cd2f9111c73965364820b89eae557e6ccee"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/linear_response_probe.py",
+      "bytes": 3009,
+      "sha256": "495206967aee9f558ac3620d80387ffb026fc1bb4d458907ae9de304309903f1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/low_rank_inverse_analysis.py",
+      "bytes": 9058,
+      "sha256": "2ebf048db725a1fb8271448fbb19a4dd35a914efccee66b4c640e7deab9d28e1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/macos_native_guard.py",
+      "bytes": 8195,
+      "sha256": "2740874650a93797646622838dc00ccb1226538a45feb32dc5c301c2d9f0127b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py",
+      "bytes": 8403,
+      "sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/material_current_probe.py",
+      "bytes": 4846,
+      "sha256": "e4e87bb25db2e4f9928ea1ad6f6910719ba26454453311da7ea4b7668ba4cde6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/mesh_equivalence_patch.py",
+      "bytes": 2005,
+      "sha256": "42b4468ef53622f72a7018f1655c0801893a33a2f58c861bde4c17cf9cc99b0b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/mode_amplitude_analysis.py",
+      "bytes": 4121,
+      "sha256": "3fd766317113517b2ce4f0c6ed69f4cda0e77061f34fc751c50937da033e37db"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/mode_orbit_control.py",
+      "bytes": 3800,
+      "sha256": "0ab8aef00f431d7643ebc408c3bbae1487755215e2bcb28b1581bf161160a8df"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/moment_analysis.py",
+      "bytes": 2675,
+      "sha256": "abe4dfcece50f374e187f1f4cbca1b673cb10e0a9b825df88229c732092ce8bc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/moment_refinement.py",
+      "bytes": 3348,
+      "sha256": "37945ec8e4382e1dd1ab414d237cdb04f45295a06e0c3fc83dd7e200fb33e72d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_band_derivative_run.py",
+      "bytes": 4350,
+      "sha256": "da72e3761cc8c1c37b5f513a16b4fa338fb6bcce5f21d49a60b6e2b785e55dd7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_dense_band_mesh.py",
+      "bytes": 1182,
+      "sha256": "673440bd4750f2ed715002f309e4746c1bf7ad74bb3778250383219a014bd8f5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_derivative_bridge.py",
+      "bytes": 2392,
+      "sha256": "0738cc1af927d58eaabea7884b4ad1c8305080d0dd984ba9d942c968c547ba83"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_derivative_fixture.py",
+      "bytes": 2928,
+      "sha256": "5c246d6792964d4c1068f5414bdb04e6d617eb45bbe181e48f2fbf791a2f76d1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nested_band_derivatives.py",
+      "bytes": 1512,
+      "sha256": "5da5e3e9b3da5e3b5d7c58fe4388828b38e37060f83ed6ac18aa148a046cc665"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nested_band_mesh.py",
+      "bytes": 6495,
+      "sha256": "f0e12eb38da606b1ea118fa41a961acd02aff0f9257ec96891111896dbbd098c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nested_mesh_native_run.py",
+      "bytes": 5709,
+      "sha256": "f859e5bf30ff644d47ed970226a92c9e8da81ff3414d4bc1e182a68bdced206d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nested_mesh_run.py",
+      "bytes": 4829,
+      "sha256": "b6ad5bd9a65a08d985566577cd1be8ffef7513f1fc616dfa3d89fae6200efeda"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nested_velocity_geometry.py",
+      "bytes": 1068,
+      "sha256": "6039e43599b0688621cb2aae95ace3b78a76c4012c1fe12e8a125be8abbcff25"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nested_velocity_payload.py",
+      "bytes": 1844,
+      "sha256": "b4f8502ee20f1e27aa89ab6e176e234291b7b88eee4c7d3eb12899d006a319f1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nonlinear_map_analysis.py",
+      "bytes": 2498,
+      "sha256": "b3351f58fee7801113b6d756168099a64764a121b6195426fe241a6053b0c8c2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nonlinear_weight_probe.py",
+      "bytes": 2439,
+      "sha256": "6997824988132605d64a8aa3c5ad4ebbded0136eb1c1b3566ccdc2af23d66a1f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/occupation_enrichment.py",
+      "bytes": 2218,
+      "sha256": "61b3eaccd5e9406bf4c1ad9787ecf589391cc3632a484129e0b43cc1702bb901"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/occupation_prepare_readback.py",
+      "bytes": 6651,
+      "sha256": "72b83ab444f3814aaef40c2a27efa29b5b85d02a59b8877cfdd0cce51637823c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/occupation_prepare_readback001.py",
+      "bytes": 5762,
+      "sha256": "0a7b74f825f98855fc33827f02de9f9e2fd4604d9770b82e371ebce6e63c55ea"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/package_thermal_patch.py",
+      "bytes": 2204,
+      "sha256": "92a9ac6bf4e179da5218e07b32fbd3ab4d367f0b6a13a8a74339df8c4e8e9cb4"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/paired_coefficient_moments.py",
+      "bytes": 5690,
+      "sha256": "b3c3950e1c7ddef06338d2c988b100bb52daa5b453903f3f6155981d87bf8d03"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/paired_response_decomposition.py",
+      "bytes": 4727,
+      "sha256": "0ed81426c81604fca27a788d80c5601d4ff7f47c7760a26c7c1a686d01214892"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/plot_anisotropic_response.py",
+      "bytes": 1648,
+      "sha256": "751255cb39b20e6cd761584cd7fc92b7171634362146eaa5bae73351f57d5a8b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/plot_gap_validation.py",
+      "bytes": 2969,
+      "sha256": "e0739fb6bfdfcfb8e7738a52b0c0417c004df55bd4b87f90b9f197f4552a72e2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/plot_grid_stencil.py",
+      "bytes": 2342,
+      "sha256": "bb323de1b519bfc965067af6473d0f8149b10d98bcd4b9217d56965e9337b896"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/plot_response.py",
+      "bytes": 2205,
+      "sha256": "e163c8a34c839535d2f639aebc1e8928ba9aa98197c30cf5e001536f71960da4"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/plot_third_grid.py",
+      "bytes": 2323,
+      "sha256": "c3c222808d0d3fdca3913d3035cf10337f2327d732cd0ebf4aa34392ef25943d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_basis_enrichment.py",
+      "bytes": 9485,
+      "sha256": "5b7d9042977b0836485123f797a9c77cc75326410bc3ea41fd2238c33652e785"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_basis_partial.py",
+      "bytes": 4933,
+      "sha256": "3c42802ba421fdd5060410399d1157092a7b69a22ec689d0f23f8fc2acf9894e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_basis_production.py",
+      "bytes": 8144,
+      "sha256": "66b14241c1d276e433616f7268927a5cb472eaf7819fefa574ac0b91cf070943"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_basis_restart.py",
+      "bytes": 9292,
+      "sha256": "34986bef0c6b03057732e36bc47acaa6204fed82a454acc7d0e44b5a903f7e9c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_basis_split.py",
+      "bytes": 3598,
+      "sha256": "8bb34560d6496048850604be276f5471b2a1a7106253e77bdbfcac150ab7b2df"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_full_checkpoint_build.py",
+      "bytes": 4503,
+      "sha256": "cf6dfede9f8165771020e81716d549dd022dedd5607a32c165cebceb28a9cbf9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_full_direction_build.py",
+      "bytes": 5142,
+      "sha256": "f1ef9b4dcdaedadae8a52f7dd25f3c07e579fedb263926b41e599d8c701e68e6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_full_step_build.py",
+      "bytes": 5123,
+      "sha256": "35335f45efddb45c533fae0a72d375feb2445b666a783d1cf30195f712f9bb20"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_gap/native_rotation.f90",
+      "bytes": 8338,
+      "sha256": "a34f6485025505c0dfe8b5497f8f8f98e45b87d48dc0d871de168a6843438c3e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_gap_cache.py",
+      "bytes": 5393,
+      "sha256": "264f30b923526baebf7df00372ccd0c3480225a88f57bcd09ef06c5b477cdc48"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_grid_probe.py",
+      "bytes": 3238,
+      "sha256": "297aed5881158d77d6ee0248ee4221f8c90c3fb87f2ca466bb9e65d787bb6033"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_restart_sweep.py",
+      "bytes": 3099,
+      "sha256": "0185a5b43208b30fbd0760886d8d09c82bcc2f4e8ad8ee837b25cc2391370531"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_z_build.py",
+      "bytes": 2289,
+      "sha256": "4693ff28fbe7e28fae3799abeb42a3e4a3265ab5b26813c2a39ce032d6c331c0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_z_oracle.py",
+      "bytes": 8469,
+      "sha256": "9c885d412779fa10911775eab3e81ac0a31b0003f7354d521290d27aa92f5193"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_z_partial.py",
+      "bytes": 4556,
+      "sha256": "23df3ba72d050b4e9c5446bdd7c61cb69cd08723e9157153da9e18f67f3884c2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_z_sweep.py",
+      "bytes": 10971,
+      "sha256": "6ae8e8064da6a767ca8fb269f9ea117f2e0b65788afb1d8fe39699314f062ada"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/precision_probe.py",
+      "bytes": 1615,
+      "sha256": "dfba092e3bb23cbc8ceef9e752e01bbf85fd23a3c05ca61935c49406f0cad3f2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/preparation_analysis.py",
+      "bytes": 3203,
+      "sha256": "8c72162d90dc757207e090b70e9e2739e34896466c25f0726fc2f6b6a8aa2a67"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/prepare_compact_defect.py",
+      "bytes": 7524,
+      "sha256": "b2004225c6764bf6ded0166305cb24fc97e53f05d8c3e5dd6a8cad5855cdc152"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/prepare_correction_direction.py",
+      "bytes": 10116,
+      "sha256": "1b0e6d6587ba728fcf8db7f9011560e6ee85474a328af246467546ab7b9954ba"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/prepare_critical_mode_enrichment.py",
+      "bytes": 5606,
+      "sha256": "93a99d0d88b9b5e742134fe69d4c10ca30d428ce65e01bf2238495f66dcd5508"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/prepare_nested_velocity.py",
+      "bytes": 2352,
+      "sha256": "a5e77f8c7a44e736f7f33434b8cbe0130cd5c677cd1a6996f8fdcb5377fd801d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/prepare_occupation_enrichment.py",
+      "bytes": 5239,
+      "sha256": "8329ca9d53b82abb42571dfa5ad8171e9a0d4cab72094fb3b89a9c760c65664d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/prepare_segmented_occupation.py",
+      "bytes": 5980,
+      "sha256": "377109b03c0ad04f81355e7abe5cd0c416aa6742471c4765f5c7e510c7ac2eab"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/public_band_grid_analysis.py",
+      "bytes": 4404,
+      "sha256": "7df5a7d4b57848564bb96aa037aabb9d858c9940201189f1cf4e9b5552725073"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/public_band_pilot_analysis.py",
+      "bytes": 3789,
+      "sha256": "d966cf1434e6390a0aa79cace3bdc62962f93e051faac1b89bffe758cbbfbcbc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/public_dense_band_analysis.py",
+      "bytes": 666,
+      "sha256": "49e7b7c3c9bd661d98135cb20c530fa5ce62a3c4ad83661935fdd7bd5e8b5ac6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/quadrature_compare.py",
+      "bytes": 2644,
+      "sha256": "aeefd3f265c4cc4f8f59bb957398905e85dbfbe4d1c505f96eb7b9ddd60fa2f9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/qualified_band_artifact.py",
+      "bytes": 2522,
+      "sha256": "2e71800e6f6234a9289264405c5f49eebd152268b3b5ea648da84e7e8d98e67c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-capacity-build-001/build/qe/SCTK/src/sctk_rotate_kernel.f90",
+      "bytes": 23488,
+      "sha256": "3ea76c7d08028cd65a57195edecbddd5573b4d1e6d93a7e61eceb9815041dfb5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-capacity-build-001/build/qe/SCTK/src/sctk_tetra.f90",
+      "bytes": 36675,
+      "sha256": "3268aa8bd3a182b4cede3cf345845557e1f9e0c71fe2372cfb0a73246398946b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/response-symmetry.txt",
+      "bytes": 5388,
+      "sha256": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_1/pwscf.elph1",
+      "bytes": 309401,
+      "sha256": "b2ebc49e6d4a59858acb3da6c0b5db81018bcda9ba947f7d7360b9fd5bfdb8f3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_10/pwscf.elph10",
+      "bytes": 309396,
+      "sha256": "ee5d6ee4f94b5e964b0e84f19857633f73c62c93f7dac44509bd28f33e262373"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_11/pwscf.elph11",
+      "bytes": 309396,
+      "sha256": "60d27e6600d37f1b0cd08bde11ad8d65723c15fb095f207dd8866f9dcb641231"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_12/pwscf.elph12",
+      "bytes": 309396,
+      "sha256": "233460cffe84d40bf6d5d7d57ca332a1ba18eae6ce2a41a9c73ce4803062a6c5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_13/pwscf.elph13",
+      "bytes": 309396,
+      "sha256": "372f4f2b92ab3a240df4b0c98bf36d4ae6281e96b2f0533797078124911c09d0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_14/pwscf.elph14",
+      "bytes": 309397,
+      "sha256": "75a4ae06e50dc4f1cb04358285e0de359a1d9a3a1540a02a42a8203262fddb1c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_15/pwscf.elph15",
+      "bytes": 309397,
+      "sha256": "e5b46c4b7b8045699c30e6d06c07eeb48e6a6535d9b969bbf3b7950a2cd7b6a7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_16/pwscf.elph16",
+      "bytes": 309392,
+      "sha256": "2e7e693357872d506e90decc6cd0218879977b19e2b9e59ad0f7aa7c86c9a506"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_17/pwscf.elph17",
+      "bytes": 309392,
+      "sha256": "3e0ad20c8949b42fe17d65d0f7d8c17218211c5de765ae53631362151dc82b52"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_18/pwscf.elph18",
+      "bytes": 309393,
+      "sha256": "ff819c74b3ad38be50fa1613b1860dc37ac2ee54de59a666d2692b5d70e5322b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_19/pwscf.elph19",
+      "bytes": 309393,
+      "sha256": "0badf95c0b6a3756fa13865214fe0f05ff89ee0d849ee2d3740e10df38a9a130"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_2/pwscf.elph2",
+      "bytes": 309398,
+      "sha256": "651be4c47ca04faefae2ae4c359e13773ea649d2a0d9694777a9d060c4ec9eff"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_20/pwscf.elph20",
+      "bytes": 309393,
+      "sha256": "966e4c679bdfc5a19b0cfd87e067df3ad201bc07ab03175c35636dc921e3d9c0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_21/pwscf.elph21",
+      "bytes": 309393,
+      "sha256": "16ea3f48522f2ebb4f59cc60a3922390d45d9c3a81c9b2c7e80d2bae3b461c5f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_22/pwscf.elph22",
+      "bytes": 309394,
+      "sha256": "8ee1f3d572edc0ee84fe193195e46df6e4ff33d92f1a991caeda564aa4ca8172"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_23/pwscf.elph23",
+      "bytes": 309393,
+      "sha256": "c06353cf1faeef35411cc5228f9137b35fcb70d52f1c2b4e7e6986ded5821741"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_24/pwscf.elph24",
+      "bytes": 309393,
+      "sha256": "003dde86fbe3729404be24458bd9266e44c95897ce0ec38e8987547a7b1ba4bb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_25/pwscf.elph25",
+      "bytes": 309394,
+      "sha256": "0114779d7cb8af2fba6f7c232285ce0a87d86acefba3d08655a5b7a2c4d15945"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_26/pwscf.elph26",
+      "bytes": 309393,
+      "sha256": "5fbbbebd31f7892a84d272687381d88f4442b8172a2b4174b885bc7fe565434d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_3/pwscf.elph3",
+      "bytes": 309398,
+      "sha256": "84b9fa395d98433fb7ebbe32227c32a5ede4a41da7296575adf05c4cf2cd4a93"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_4/pwscf.elph4",
+      "bytes": 309398,
+      "sha256": "d7edfb4c077f9e62c3e628a1bb0201b8a901296235160dbc6429b64e865090eb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_5/pwscf.elph5",
+      "bytes": 309402,
+      "sha256": "3ee343dc21068376555e15b382cb19cbd0aac9de94175660e06ce8dc960f9960"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_6/pwscf.elph6",
+      "bytes": 309395,
+      "sha256": "bf52bdb5946b48d03a233d3b0a37c4dd6bec226acc35cae8276f19885f29ae3e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_7/pwscf.elph7",
+      "bytes": 309395,
+      "sha256": "ddaf6703383fbf93f9aa12af9938e94c6f78bee7f8b3abb76585c6b9f6875909"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_8/pwscf.elph8",
+      "bytes": 309396,
+      "sha256": "272ef0b964af9e33b4152825387a4268469aef95a248a6ed3b806ff22ba24e64"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/_ph0/pwscf.q_9/pwscf.elph9",
+      "bytes": 309395,
+      "sha256": "86cb70f379d0ac6f46c394ce2c97c85814a16cf0a592dc3a99fd3ea1e5f5ea22"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-inputs-001/pwscf.save/data-file-schema.xml",
+      "bytes": 1922580,
+      "sha256": "8576d6aae7a680916ab64bd21fed3ed0f4354f420f4ac2ea681fd3595e540bac"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/build-command.json",
+      "bytes": 287,
+      "sha256": "d2e035f492849f8ed452e9d3480909f3351df2285e19677d25191f4639977aab"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/campaign_launch_watch.json",
+      "bytes": 37,
+      "sha256": "0b2a0ae8ef21b3acaf8e7a755d83f1019ae596f535661d5a1649bf548b9e54e1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/geometry-readback.json",
+      "bytes": 3324,
+      "sha256": "c0658003d744781392d25386992f1293ae75a4f0510ac9ccfb95e24f5cb0c502"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/geometry.f90",
+      "bytes": 3948,
+      "sha256": "fe10e6192bd7ef3827c06d29851aacc2e2cbba89f7ef6905810067dca3d78ac7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/geometry.x",
+      "bytes": 35656,
+      "sha256": "184af96788b6f2d39bd9d3bb8d2d6611d97027e9231b1574c4d9cd51a1b392ab"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/results/geometry/receipt.json",
+      "bytes": 610,
+      "sha256": "0222e78d4388572c8f0485deaf76462110e9b08496cd65433770eaeab1d2d01a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/run-manifest.json",
+      "bytes": 92494,
+      "sha256": "4a21f753b39da48227bec9ed782cc3c736f436166a0ab32dc55a4276b027cd59"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/with-tr/console.log",
+      "bytes": 69,
+      "sha256": "97fd6a472b21f3eec086367a6a45ddd56a0eb01c087e1629124e9d004dbc0702"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/with-tr/geometry.bin",
+      "bytes": 10276864,
+      "sha256": "d87436d7b7af568b6375d1e14cf356d31efa22aecf804c8c47b0990212700153"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/with-tr/geometry.in",
+      "bytes": 2528,
+      "sha256": "4f46d34767402a80f63655e871c5e0e8a2c175e8bb80fb9da9107152a762546a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/without-tr/console.log",
+      "bytes": 69,
+      "sha256": "97fd6a472b21f3eec086367a6a45ddd56a0eb01c087e1629124e9d004dbc0702"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/without-tr/geometry.bin",
+      "bytes": 10276864,
+      "sha256": "361413bace730dc253d12dd6e5086bba9ad5ff816484dfdbc692815784660014"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/without-tr/geometry.in",
+      "bytes": 2528,
+      "sha256": "9ae97fc62366d72ef08b7ec884b3af68ae93720a0d20d8baab6f0d35e45d6842"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/reduced_nonlinear_analysis.py",
+      "bytes": 4429,
+      "sha256": "38a7d6ed455e8dd118452bb50dec19c2487ad372777e3c25af3c544c7aade65c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/regenerated32_analysis.py",
+      "bytes": 3433,
+      "sha256": "d94bb0e4d332e2cf5918bf2cc6b9fa12b5bfef7e065c2e2608dd70a5f1b4a9f2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/resolved_action_build.py",
+      "bytes": 5350,
+      "sha256": "1eda6582f786b173b52c8d5c3121fb2700c5ac567e03775dbf30c71ca1b6cf3b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/resolved_action_complete.py",
+      "bytes": 4075,
+      "sha256": "e911135933edf7cb0d70522529e53da21ddf2ce6f8d32b0272731ee91d3fdf6a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/resolved_action_material.py",
+      "bytes": 4945,
+      "sha256": "79c001408c21d28ce05f9fc1cf5f7e223ee7b9bc7e45011ba2aa67cd1dac1050"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/resolved_action_readback.py",
+      "bytes": 4651,
+      "sha256": "5b42a52f8911269809717e61483da5234e0df7f129dfc8e7c3ebd99f2dec4040"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/resolved_inverse_readback.py",
+      "bytes": 6260,
+      "sha256": "5fc4ae29ca1aae5ece6ce77f7351524a7a3337e88abe9727cae6835b3b078b68"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/resolved_inverse_run.py",
+      "bytes": 5308,
+      "sha256": "2d941ab17184711eefd4fab5ca5e593a49218deb225d3dbbaea77a298300c89b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/resolved_sensitivity_prepare.py",
+      "bytes": 6090,
+      "sha256": "2c9c6bab9da040192952b2e9d4fcb58c227e59768cf85e5ffe84bef67bc19c00"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/resource_accounting.py",
+      "bytes": 2325,
+      "sha256": "52145924cb7ea5a27ac49ad9090a942becc9bcedcf23c579118723ae110b5853"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/response_analysis.py",
+      "bytes": 3867,
+      "sha256": "94fbb3b49a4832c74dfcdf43397c294b881bccc437e35462285de8a8cf2ee4f5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/response_assignment_analysis.py",
+      "bytes": 6329,
+      "sha256": "5de6b02adc8a0e8df8a947f2e6aa3aa727383ebb2bc106769dad7a1860537a48"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/response_gap_transport.py",
+      "bytes": 1063,
+      "sha256": "888846cd91e699adcc147f1327ce043d78cccecc38b64ac57761ea61f20c054f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/response_ratio_bounds.py",
+      "bytes": 1764,
+      "sha256": "418f78faf3131686f3c3feb9cba47d6cf55f5ec09a26bc68acf2c17d32102663"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/response_units.py",
+      "bytes": 985,
+      "sha256": "7964ff417b1c62b9a7622cf82be507bdff7ae7649630efe93815048c6a51d707"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/restart_mode_analysis.py",
+      "bytes": 4429,
+      "sha256": "5ab968383dfeaed721c51b36a3044f28f97cf6014f2f0740e125097a914f20e3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/rhs_thermal_probe.py",
+      "bytes": 3028,
+      "sha256": "7d3557efdf1bce37781ea709e43c61fbd2e0a0cda215af6c3fc6502803a78b9c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/rhs_zero_energy_probe.py",
+      "bytes": 3423,
+      "sha256": "28c38084b4698eb6d61351885d7e04b1cfa2968e17c4ecec40e00167da1921d9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/saved_mode_audit.py",
+      "bytes": 4630,
+      "sha256": "90ac2dc70891262fc7b9bc3d5e491b4e34e4d544a93b2f1311e744f0f76e2e58"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/secant_inverse_action.py",
+      "bytes": 1695,
+      "sha256": "7e9c1e423d576bbe1d83a27a20d2459ba9b1cacb20c214551c6594699004292b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/secant_inverse_run.py",
+      "bytes": 7876,
+      "sha256": "352eb9e0f089ebd05671dc51c4b279f53dc5b232a659714af7082dcd5c913fcc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/sensitivity_enrichment.py",
+      "bytes": 4758,
+      "sha256": "b5bc5b78e4e6a76f950dc7b966eed4407932f28fbc3472846c0d8a01492b8430"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/shifted_kernel_geometry.py",
+      "bytes": 4655,
+      "sha256": "b14378df2da6612471fd15dac564b3406a254bf85a241640e49b78df5b17ffb5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/shifted_kernel_geometry001_manifest.json",
+      "bytes": 92494,
+      "sha256": "4a21f753b39da48227bec9ed782cc3c736f436166a0ab32dc55a4276b027cd59"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/shifted_kernel_geometry001_result.json",
+      "bytes": 4316,
+      "sha256": "9338b7dffd4dc352f115b95a456e472a73f1aed09fe741c5ab9f2204482c5c45"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/shifted_kernel_geometry_run.py",
+      "bytes": 5258,
+      "sha256": "602418ef60a9948d1439cdbe43fa05ee2ba70c22a14405b39902d7585a65ced1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_band_serialization.py",
+      "bytes": 3583,
+      "sha256": "868479e7d708a23efe20943a945ac921bf16ccd588abf46956f8848396551cbb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_full_map_qualification.py",
+      "bytes": 5509,
+      "sha256": "945c228c2e6dbef53a12c8dd5aab173543da056bd8aaebcfffe4a8f0d3dfe776"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_full_step_qualification.py",
+      "bytes": 8188,
+      "sha256": "d38bf164e76b8f15ff78fbeba5f04b923dffcf1c4caef77b69a7f72efa47f4cb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_portable_gap_check.py",
+      "bytes": 5649,
+      "sha256": "e4b946c2623c5db41d864563c53791a82e74af942aa12bc308a03a6af3abfe94"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_public_band_grid.py",
+      "bytes": 2897,
+      "sha256": "6d5e77da4c218098a959d45a8b95a98ff430705dd2bf2043046e1d5ca5994ed9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_public_band_pilot.py",
+      "bytes": 6383,
+      "sha256": "06f6f840be23ef992dff0a0fc6f4a21ada9288eb74f4d6f9751124a32ca1014c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_public_dense_bands.py",
+      "bytes": 3094,
+      "sha256": "08c33a21f6677f80c2f4483f3a721f1dd639c5ed6c53f876cec9ef4f874624a3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_public_response.py",
+      "bytes": 2612,
+      "sha256": "6353661c8bb0a50bb50d8e995b6c88bddc7b565b737448761ecd5c6eba5f33c0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_refined_response.py",
+      "bytes": 6320,
+      "sha256": "1fde05cba50bf9f0c1212730e4822322868e4a0ae6de5203b04ca88d732621cd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stage_segmented_occupation.py",
+      "bytes": 3527,
+      "sha256": "a09bf52e137f505d2c34c2be06badc30641997653a09d2404efc6530eabfef54"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/state_format.py",
+      "bytes": 721,
+      "sha256": "178dde3cf54bb4d7946d2864fb875e9223c71217ce85d114a3fc4fd732961b90"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stencil_control_analysis.py",
+      "bytes": 3287,
+      "sha256": "4b0c09d50a4c8303261168410436333b985a53ea57688a0a9fa783117dbe9e32"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/step_checkpoint_analysis.py",
+      "bytes": 5842,
+      "sha256": "2a21cba18dd741c750176e539c1fa8b2b4b2a3bdbf9ef490a55232a735dc3b08"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stream_inverse_action.py",
+      "bytes": 4398,
+      "sha256": "66ba786d3a44dc5d139824bd2a95059ced34cdcbaed81cbffd6135c8bb88d5d6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/symmetry_scale_probe.py",
+      "bytes": 4154,
+      "sha256": "aa0a8bcce0e885f1b30a3791a50be6e2383e5e4020c72de2c61dd9d09c2e1604"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_anisotropic_moment_analysis.py",
+      "bytes": 4226,
+      "sha256": "f3292f0dea0c4e910da92b16cbf82a6a621345bbe7a1aca4bd55cb537e902148"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_anisotropic_moment_files.py",
+      "bytes": 4811,
+      "sha256": "12d91cc203a0904134172cb2bba6421bd691bc53fc304e06f04a5c5e5e71980b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_anisotropic_moment_response_files.py",
+      "bytes": 5678,
+      "sha256": "59e5842874083ba8fbd60c0aeb873aba9a417a64c52ef50d6bbdc4fc619b574f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_anisotropic_velocity_reference.py",
+      "bytes": 2204,
+      "sha256": "eb44c9c718c9f046d30bb4756e16b0e9e4ffb320d241647e0eb17fedd792ebc5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_archived_finite_q_gap.py",
+      "bytes": 1218,
+      "sha256": "13794a81fa6dab3f8fb9465602f5709148c51cf2212cf1d8400870c1a23db2be"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_band_serialization.py",
+      "bytes": 4501,
+      "sha256": "b4b04021f8c7ee4ad9eba126fd5a371db9e4a3aa7a24373c19d6e37211a1dcd1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_basis_mode_continuity.py",
+      "bytes": 1448,
+      "sha256": "a86634b00c99442cb66e2909c37ec77317658a60a4bebf604d130dec889a47f8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_basis_partial_analysis.py",
+      "bytes": 1133,
+      "sha256": "353ae7e19a66f4d0cef4fad10df6a8a8eb56c3f52155838a0a69e5033ef9a9d6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_basis_split_analysis.py",
+      "bytes": 1635,
+      "sha256": "14921ace8b8d18a760bfe81babb736e46b061ec88077426a01b767fe798cfbe1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_block_linear_operator.py",
+      "bytes": 3612,
+      "sha256": "c80b267e1dadc8b557dc41fe007420988d06431d3dd6cc514438de03fc5f2a78"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_both_grid_spectrum.py",
+      "bytes": 4908,
+      "sha256": "d0e4d911c366c4e72b13c00f72d7bb1117421a7225c045835e0213e8eadb34ab"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_both_grid_spectrum_run.py",
+      "bytes": 6020,
+      "sha256": "3f70d0d8b74580c55cbb126bb6f4c372347b486842ed543e6d1ef6852b5878c3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_build_dos_support_response.py",
+      "bytes": 1595,
+      "sha256": "14d74e26b1da81482247add78e2ddca363e621e3a8d22eac261b98f4a7dd1eda"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_build_fourth_order_response.py",
+      "bytes": 1447,
+      "sha256": "19546c8d6d04137d3756a39fcff7a5f99c1d5d15d7a36b45d828c7b3c2ee7dbd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_build_indexed_mesh_response.py",
+      "bytes": 5220,
+      "sha256": "cbd98a5b47333fa6ebb615dbb685bd51c87412a69f6e5eed139ee2f7b64c8b2f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_build_nested_velocity_response.py",
+      "bytes": 2702,
+      "sha256": "8bd5e2d1b2590cfe8c94e3f159f1622da45101045b41b93bffe1b728e070b219"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_build_public_response.py",
+      "bytes": 10675,
+      "sha256": "9443484669044729171eff357feb66c5e30b3206c4f0c10a358aeaa8f233a1d1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_cell_moment_cache.py",
+      "bytes": 1818,
+      "sha256": "a63a727cf45e0677220fbcb5c3ef74e6bc43ed9e4c063f37bc28cc9e54ee4558"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_coarse_interpolation_probe.py",
+      "bytes": 1535,
+      "sha256": "7618c9f937ca4a4df055a473603a59cc3563156bb1d58e902311c64a39c9c135"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_defect_build.py",
+      "bytes": 3557,
+      "sha256": "43d2ff231d08eb37447cb6d117308cfd464b2eb258642f0f7a5eef9c7bfe5f0b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_defect_material.py",
+      "bytes": 4355,
+      "sha256": "ae2a803c5c7c7cbfac2954cdd3f6710c1b6d87e40e3a72bd6edfa7258d525059"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_defect_native_pass.py",
+      "bytes": 6172,
+      "sha256": "f44e10e49406dd7aa9c0fc40cfae37924c925b97d108437b4720112a6fa4ab1d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_defect_state.py",
+      "bytes": 6558,
+      "sha256": "30181f04f776c986fface7bc834db7e384cb2bfc252d3dea179f7d839eecfa0b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_native_tile_probe.py",
+      "bytes": 7889,
+      "sha256": "6c48e07a4576c7e6fba7ecd49649b407336f0247fcfab7246ee47f549a1a35e0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_p_action_readback.py",
+      "bytes": 996,
+      "sha256": "ed9f05310c8ceeefabd70a484132e8eed75f795582296ea2945793df28768640"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_p_actions.py",
+      "bytes": 2272,
+      "sha256": "a936ceb581fd8234cf109993e6a66dbd8ce47a62429df38793c519ba341b4b6f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_p_build.py",
+      "bytes": 3537,
+      "sha256": "d63e8ee01e26f84fde898954a3966848450644d9e2aa458733da8b79dd185b6d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_p_checkpoint.py",
+      "bytes": 4212,
+      "sha256": "8de516cbe71ecec4e78cdb6453f3a977143216d75698b27315c48adf39c0fc6a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_p_context.py",
+      "bytes": 2088,
+      "sha256": "ff4b3e5f5ef771ad19c43dbc298dbb2b8e819c45c190f84aa67f301d298fe179"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_p_material.py",
+      "bytes": 6266,
+      "sha256": "1505d681f6e1080551159015fc1fd294e319724e651fb8469cb8fe0d4c31ebec"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_p_native_pass.py",
+      "bytes": 5478,
+      "sha256": "9abe282c84ef551f75898f71b12f8698d90fb8bed182a3429bc1591b2b26f0ea"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_p_readback.py",
+      "bytes": 3076,
+      "sha256": "f8e7a41953c2b630d11781bf9ce1c6b6a26192e74b9589750c3e04c0f5c0ccde"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_p_segment.py",
+      "bytes": 5079,
+      "sha256": "f82f11e0ce3ca257c05c4f8d418caa4e57d504d3daccc4ab8a0522b6b48855f2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_tile_build.py",
+      "bytes": 4141,
+      "sha256": "aab91731846835d8e364c5ac4dd35fc96163cd25a4e3da4608f76462e895b719"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_tile_material.py",
+      "bytes": 5624,
+      "sha256": "e77949150f8c06870f0bcd90975868cb1a8f9a149bb12e1547ebab70115a5d2d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compact_tile_readback.py",
+      "bytes": 5453,
+      "sha256": "5a068755eb814b0e0aaefba4110daa6ee90e0a4e5872282fcd8bd9405a77bc2f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compare_finite_q_geometry.py",
+      "bytes": 1419,
+      "sha256": "9af796468660b52753e18be00a77081f4836724eb13bac3f925bf4f07ce6f486"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_compare_legacy_gap.py",
+      "bytes": 1258,
+      "sha256": "90b89ce1575aed3031861820edb1cc6eeb88dbd05d5f3e9b8b52dcadd5c00b38"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_constant_moment_components.py",
+      "bytes": 1008,
+      "sha256": "15c01baaf17fed2f960d353450e105e1f4241bd8168347de6589f221ace674e7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_correction_direction_artifact.py",
+      "bytes": 6863,
+      "sha256": "5bca25056fe2bcc309d03071a1cb776c099a1dacb4272117d0344e08e2162381"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_correction_inverse_run.py",
+      "bytes": 5739,
+      "sha256": "227c7519f90c509cdd5adb56fd6559503090e4e024ef1a9651cd6c705096b9d5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_critical_mode_projection_audit.py",
+      "bytes": 1554,
+      "sha256": "fdf62e522ddaa807d2f35ca0bee38f0b53411bf436262fd283e11188bdc3f31f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_current_identity.py",
+      "bytes": 1194,
+      "sha256": "4c8fc315bacbfcea5014c4f0f1313338ed88ee1c79a332a4181c59e6b64a2b9d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_declared_full_direction.py",
+      "bytes": 8380,
+      "sha256": "be70ad73ecd81c56238058034d1eab99773038b3763a6e27178fa0a45ef52fee"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_defect_row_spectrum.py",
+      "bytes": 4170,
+      "sha256": "e33d082edf51a1e9ad71192ee736eb99b4316843bd69ce0f608733fb73f04864"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_defect_spectrum_run.py",
+      "bytes": 4379,
+      "sha256": "7d78c8877a2dde3c6402adc9a539e7fbe532637d81d9a07470c1d9390b16549f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_derivative_symmetry_probe.py",
+      "bytes": 564,
+      "sha256": "b9b934a840d036d27ef2335c72c779c804c1b620878f64cd28cd48238f90cd16"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_dos_support_optimization.py",
+      "bytes": 2700,
+      "sha256": "df40ee839d341fe3d56b570f60ecdfb5649cf95669a7c933f0e95f9a68998fe0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_enlarged_basis_analysis.py",
+      "bytes": 954,
+      "sha256": "f63353e561415ff1050925ef27b74e68266a2ca47e02ef31d47a4f69f5903842"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_enriched_inverse_rows.py",
+      "bytes": 5948,
+      "sha256": "4d797bdf5ac40bd0e550d3a796d26de96f34f3a2ce63b844faa5ee98690784c8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_enriched_inverse_run.py",
+      "bytes": 2394,
+      "sha256": "f42f32a1b4a7886861ecaa249d2fafd8aed8b91155a4ae339ceb24247f960a35"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_enrichment_action_build.py",
+      "bytes": 3573,
+      "sha256": "a22e1e0c72bfa79ae4d2013e8b0aa2535c19a0044d14108111b34bf916841049"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_enrichment_action_complete.py",
+      "bytes": 2083,
+      "sha256": "563618404c12d9e6eb4eb5723340a630376bdd6fe64ee8a59afc12ed6261e9fd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_enrichment_action_material.py",
+      "bytes": 2108,
+      "sha256": "65c62592f0995be96aa74251208819ecf259f5c86aecbba300c9336ecb64d442"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_enrichment_action_native.py",
+      "bytes": 5142,
+      "sha256": "51f940f28b8d1fb77ebdfe8d4df8aab49655be895490d30d3de1a99b845b0bce"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_failed_inverse_diagnosis.py",
+      "bytes": 3720,
+      "sha256": "7a79bf8328f436e61c998a58d9a70f3daf27a3f178bc569a067159c1e9ac9987"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_fetch_public_response_inputs.py",
+      "bytes": 2920,
+      "sha256": "5129ce6283a1e941b6b344894df1388cac8ab5eb4ff611f3434cb72723c61c95"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_finite_window_controls.py",
+      "bytes": 2749,
+      "sha256": "5113b2ac6bfb5c206dff3ea41937d5557023ca24432a4e3c369ea9c88fbc5f7e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_fortran_probe.py",
+      "bytes": 1212,
+      "sha256": "d8872ca6e3b4b3ce9f750299b25e4eba10498a16273bf0d815b108e166f04106"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_free_electron_response.py",
+      "bytes": 978,
+      "sha256": "3b56d6f70bc810270be9bdc2aad1faf8cd58339c30d7c4225781358da7fc34f3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_fresh_gap_initialization.py",
+      "bytes": 1755,
+      "sha256": "5c9285cd27f8307db2318893bc5b5092ce0daf9ab37eb3fed4de17dfc8b283f8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_full_map_checkpoint.py",
+      "bytes": 8823,
+      "sha256": "3987025f2493e25d81ed6ebf3ef5ac203462ebaddc7b3ec55be60f07326b56c1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_full_map_segment_analysis.py",
+      "bytes": 9459,
+      "sha256": "b0b190d6a18bb4c5d03c8dc9e834b84e6eab0f699ef6cea529fb42cd9feab7c0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_full_map_segments.py",
+      "bytes": 4892,
+      "sha256": "2a9a147f003e763dee39e6fbc53193347923e9c95432f3c9f569e50d4c4474aa"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_full_nonlinear_analysis.py",
+      "bytes": 1648,
+      "sha256": "68a43ce43fcdc225c11c251b5d93a77c630978091611fd01064c7ec463e754d8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_full_nonlinear_probe.py",
+      "bytes": 3094,
+      "sha256": "db0dd0296bb4880fa7832205b4e63aaad2a4b1d263dea478188a0cf686fe5027"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_full_rhs_probe.py",
+      "bytes": 1052,
+      "sha256": "e85df764a0c6c1925f2b3fa9345f05b6e3d85a606e6810b03b7f1e3bdec34095"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_full_step_probe.py",
+      "bytes": 9998,
+      "sha256": "a146edf5fe11d445a0d49567f2e12df580f2bbf03be22135fe6e52ec804023ca"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_full_step_segment_analysis.py",
+      "bytes": 9694,
+      "sha256": "e4f6c95a969cc1d58faa5536e93c22aeee38dd39ed350c34d7693d76c36c9ef1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_full_step_segments.py",
+      "bytes": 5193,
+      "sha256": "763695d67c8a4eb577c29d185d5c1aedca7824dc2a905ca99e8898333d6bfa89"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_gap_seed_io.py",
+      "bytes": 3017,
+      "sha256": "c5817b47019a1f75409d236ddd34e0a8662f29d0eba985ccb7f0d25caa87e174"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_gap_symmetry_audit.py",
+      "bytes": 4189,
+      "sha256": "bbe8c08de386367507cc3f6309f459895d6476dc5b5b0fe5d14c63fa2cd39107"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_gauss_decimal_reference.py",
+      "bytes": 944,
+      "sha256": "64fd711863ccfd09993133f3810e2eeaa10ddc071a6fc66c422b367a96678ea6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_initial_basis_analysis.py",
+      "bytes": 1076,
+      "sha256": "5dac7c61c04f39712fb001e63ec868be691d2943cb32d8304dd5adcaa1d41494"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_inverse_material_run.py",
+      "bytes": 3601,
+      "sha256": "aeaecf48a1f8657871e1cf3a8d118f6c249890c4714a9de180a0d4ef323339ba"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterated_action_build.py",
+      "bytes": 3565,
+      "sha256": "73f1d80d11656bbc67e840ead956fdd3405d3049aa49f038effd0f636fc5629f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterated_action_complete.py",
+      "bytes": 2084,
+      "sha256": "6d6e515885fe27cb4bfe1b3f53aecaffab4e5e84ec4a8087e078020dd2a9768e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterated_action_material.py",
+      "bytes": 2109,
+      "sha256": "8cf559aa481292325c88c0df6edbcd191e4b515e60f636a61fc9d60d09bb0b8d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterated_action_native.py",
+      "bytes": 5136,
+      "sha256": "e79afcd777c951a41dead1be639c5d8dd59a03bc8ae5fad2bff687dafb5063b7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterated_inverse_rows.py",
+      "bytes": 8594,
+      "sha256": "5a018397b2095da8c350afa7a9622f7073c78610a688fada5052f6f26cb71b40"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterated_inverse_run.py",
+      "bytes": 5228,
+      "sha256": "58df39dd0151a5f41a0ac6496e3e893243411539a12d507a8519687d76022cf8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterated_native_context.py",
+      "bytes": 7240,
+      "sha256": "012ef301f291eabe41dab281097c75924b49a519a34833f63694c4f8bf2e0fd6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterated_spectrum_run.py",
+      "bytes": 4974,
+      "sha256": "9f3a216d508dc9d221e16522f9507590ac8522089ba7902c3c90a1dfa9f94b26"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterative_action_build.py",
+      "bytes": 3569,
+      "sha256": "05894410aab30040562c36ed84455c5fb61cc779bc5f84d5c95e274ec596f4cf"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterative_action_complete.py",
+      "bytes": 2087,
+      "sha256": "b6fc7a815649ff117d1ebed61638aa18e187d137d1fa937485a610a819edf84d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterative_action_material.py",
+      "bytes": 2112,
+      "sha256": "e0e5d6ae492ee2adadd652dc8760bee8a2d0873dc1c67898c262f8512362588b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterative_action_native.py",
+      "bytes": 5139,
+      "sha256": "3bbb49449a60d257bbeb90f224fd18e090879e779a8059df929b7c47b447bef3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterative_inverse_rows.py",
+      "bytes": 6078,
+      "sha256": "a27d93135ac08a9245067b4ce0f12481b8f74bdba459bd52ab1ebbd30754c715"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_iterative_inverse_run.py",
+      "bytes": 2575,
+      "sha256": "fc0804b2a928de1ff72f111f9e418e04b17b4cb9b8566c83c24d3a66c6f4ecdf"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_kernel_orientation_probe.py",
+      "bytes": 1737,
+      "sha256": "d6924886c663b91584313ca927513c1b874424cbc020e2b9ee89d66ece5b7c02"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_linear_image_checkpoint.py",
+      "bytes": 4152,
+      "sha256": "9be34c1939f0a7ba155d8141d6240687492f0b85abb4cff8292bd12597dd89e3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_linear_response.py",
+      "bytes": 931,
+      "sha256": "672de8d67d547bcbba153a4248c13fc191692874f213e0051c9e5cfb99b27477"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_low_rank_inverse.py",
+      "bytes": 4581,
+      "sha256": "d97222dda4ca2dd8427cd170258d3c4d5d0901d5f6ecb0decd9a31792449b07c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_low_rank_inverse_driver.py",
+      "bytes": 10807,
+      "sha256": "d814c4d827b6f9b1c8b9bb102e4efad9fe25b369592c5209018db38d7e7c29fd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_macos_native_guard.py",
+      "bytes": 4360,
+      "sha256": "027dcb8b4ea9e789b10367f27ee6e74f10a6471debdc0f30ac7f2fbd8309ff8e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_macos_native_guard_v2.py",
+      "bytes": 3052,
+      "sha256": "e63811bf25a5e6666f926416db476855e33cc3a10bd9a499e8b6bfdc54aa2ea5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_mesh_equivalence.py",
+      "bytes": 1415,
+      "sha256": "dc9a3156698c843aa4bba09ae79fb96c57cc9630ee441c8f2ae7a015c3c8231c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_mode_amplitude_analysis.py",
+      "bytes": 2460,
+      "sha256": "0189193ef07979dfe9e48237a9d027ed2c1391a58eec96079568c6020d246321"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_mode_amplitude_probe.py",
+      "bytes": 3663,
+      "sha256": "d2d8506ad3d4c960871b694f7b307cb7198a0ba962dcaeb336360ff6f9c7be8f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_mode_orbit_control.py",
+      "bytes": 4144,
+      "sha256": "d3bce1ac3fd4d8b5ea1d11df2ec30f9d1286f0a5df8b2858501c15852dd1f411"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_moment_analysis.py",
+      "bytes": 1549,
+      "sha256": "de204bc8f25cddcc381ea3a4e2aec04ba55ef436f2cd13d64248c740d2a8ec3b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_native_band_derivative_run.py",
+      "bytes": 1588,
+      "sha256": "3410de74ae3d5c7d6c51fa3b70998c6a934efaf679f150aa326f97bef05154d7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_native_dense_band_mesh.py",
+      "bytes": 1717,
+      "sha256": "0ca920090cd40f9e2dc815bcaf6558a5686a18c981f1177015e0895b1832aa57"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_native_derivative_bridge.py",
+      "bytes": 1249,
+      "sha256": "473aa77eeaf5f48855f3cd75b43f364c5c529ca7547ec17f4b9a25d5b3616c8f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_nested_band_derivatives.py",
+      "bytes": 3072,
+      "sha256": "56e47333ca78c03303e3271d645b7706c7e222d3acc0d5d5b06befd17f89af27"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_nested_band_mesh.py",
+      "bytes": 6424,
+      "sha256": "9d1389c7a1e1354675f91e4fa0d2e096354ffeeba5705ebe55812ece8a98ab5b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_nested_mesh_native_run.py",
+      "bytes": 2221,
+      "sha256": "0138cbe451b957ca5084693a85b9c947d3241bb2cb280f21418831cef0f5e781"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_nested_mesh_run.py",
+      "bytes": 2209,
+      "sha256": "17c9d08d9efa4e63bfc06c0ce28072b6e353349dfee08201b7ecdcb7d7d68a31"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_nested_velocity_input.py",
+      "bytes": 3308,
+      "sha256": "3f01cf62134a9ca05be27e44f0ffea2ba2a04f113d4c25058bacbaf83110b460"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_nested_velocity_payload.py",
+      "bytes": 2446,
+      "sha256": "9cc309f4161e3d0dd8b6a31f6a822d43f5fb927ed5bf3414257774b320c8c4ed"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_nonlinear_map_analysis.py",
+      "bytes": 1325,
+      "sha256": "e94ef178bc25878f63fdc84045d83f3b9266167156c50ba08cb26355dd22da32"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_nonlinear_tile_apply.py",
+      "bytes": 1764,
+      "sha256": "f911e3efe0e44c86473d1fe8a419c6bb63df1eeabc811e51e8aa5c59d34de4e0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_nonlinear_weight_probe.py",
+      "bytes": 413,
+      "sha256": "ab84b8655935b4602548bf1c17f79e803768be06e4877c9c949ca06ee2513747"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_occupation_enrichment.py",
+      "bytes": 1463,
+      "sha256": "71eeb5762c3cf9ab5472e6e6f11f1b45d78509d1b390ab03e78ece56abf262f0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_occupation_prepare_readback.py",
+      "bytes": 6207,
+      "sha256": "4207e2445cecc8b33b40884e6870244c029bd8818f2dcbef456b3111b62d4e2c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_paired_coefficient_moments.py",
+      "bytes": 2678,
+      "sha256": "4e0b74088a6ede85ccd4fc6e8c904308c162ca84663f8bcb61d37b4486f511a2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_paired_response_decomposition.py",
+      "bytes": 2313,
+      "sha256": "a0cc9ec97e5f18636e4d6620cd8862b572caf94cc394de6449e671af3ab719e2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_parabolic_current_normalization.py",
+      "bytes": 2268,
+      "sha256": "1fb405c9ec5163206afe5be77392e80a370425966c88856e26f23aca5a359fe8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_patch_boundary.py",
+      "bytes": 756,
+      "sha256": "7691e685146a4f6f0927ab57a36a725b7cacb4630fce98c07f43816bde033da9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_basis_enrichment.py",
+      "bytes": 2196,
+      "sha256": "117e4a7dcc0273319883418aca18943c5db802aef123ffbee5e5fe05a5dee67c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_basis_production.py",
+      "bytes": 4702,
+      "sha256": "38bd46d20257b85dbeee069288d0da6e85be1771882bb3d8e1053b8ef687235d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_basis_restart.py",
+      "bytes": 4711,
+      "sha256": "585f6fcc10d65f666a6b9b7db09490b366c782ec1e67035ddba179209aa95290"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_basis_split.py",
+      "bytes": 1724,
+      "sha256": "079495bf4d56f6cb80758fd9f152bac53c87f3530356f7a06a4a1834b19b3d53"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_full_checkpoint_build.py",
+      "bytes": 3060,
+      "sha256": "f0f7156bace042e95fc30d9b98e04354b2cb52d5ddcd44a928bc367c9281efad"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_full_direction_build.py",
+      "bytes": 4001,
+      "sha256": "f979a11d39694f81fcc3b3fd8b8be321df08a0a367aa33b628fe682eb654b4f3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_full_step_build.py",
+      "bytes": 3982,
+      "sha256": "dd4972f654dc4f8277498deda094a1286715fa0d2059814cbc3199c74ad926e6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_gap_cache.py",
+      "bytes": 4608,
+      "sha256": "39dc0ee77dff0baaf6209b06eb935fc1b33b4cbcd1a0a16b60c3a3b0f80ce64a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_grid_probe.py",
+      "bytes": 1415,
+      "sha256": "43429eb438bb384cd22a98eebfd542c24a496b610910df08ce5e74e20212e2e6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_z_build.py",
+      "bytes": 1349,
+      "sha256": "ed41cbf0259bc9bf10437c4cb9e76210030d7f7e70644a4e5b2c51d8f82c58e2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_z_oracle.py",
+      "bytes": 6255,
+      "sha256": "d778f3db6020f643b2b2931db5c29fb2db344483e3a2314980d7466096637f78"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_z_partial.py",
+      "bytes": 1023,
+      "sha256": "f7a6e63f16eedd8f24c29027259bac313ec8a45e6502f2891edaeadc4fe65ba4"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_portable_z_sweep.py",
+      "bytes": 4985,
+      "sha256": "592b1ab62c9a330675d96d32518e80194a329d40c9f579de28fc11b21fb23191"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_precision_probe.py",
+      "bytes": 430,
+      "sha256": "d5aceb61d33e0d7503a46020b7b8813dd4326228453058ea1a636be564d53832"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_preparation_analysis.py",
+      "bytes": 1241,
+      "sha256": "e0b929809e7e42737fec3029e9eb4863af5c2d28915fd9bb42d949dd17cfc4dc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_preparation_wrapper.py",
+      "bytes": 2841,
+      "sha256": "c94773e53e4ce1dca954b2055704d6137baa57337eede47d06189863317a7222"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_prepare_compact_defect.py",
+      "bytes": 5479,
+      "sha256": "614208ddc4e0dc6422d905d3b842c33a6de15a8b91006dba909ea41378e2c281"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_prepare_correction_direction.py",
+      "bytes": 5530,
+      "sha256": "98d92d110f750a0a644b7558088a0bc22c2eb0b5c15ce8cc6961e4bf8109783f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_prepare_critical_mode_enrichment.py",
+      "bytes": 3496,
+      "sha256": "bca68e51b731d9f2f23054d3e5983ff90bcd61f6ce7fefe193de34cf5f64b9af"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_prepare_nested_velocity.py",
+      "bytes": 1534,
+      "sha256": "a86f36b64485ffde7545a8296fa0a05860bdf5cb877044c7e0c866fec8bde27f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_prepare_occupation_enrichment.py",
+      "bytes": 3737,
+      "sha256": "82ad03de147134f94cdc3b8c37c75c32c6b8697dc8515eb3638e740699e852d7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_prepare_segmented_occupation.py",
+      "bytes": 6777,
+      "sha256": "a0e63d3dbf12c435192ac503a311e4666677a04deac8a76e29af93422f2a3ab7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_public_band_grid_analysis.py",
+      "bytes": 4264,
+      "sha256": "84aefaf2f2c63776a0d7e0857bb286e5cd8a170da864962bb65b7ec97f15f6cd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_public_band_pilot_analysis.py",
+      "bytes": 3611,
+      "sha256": "80c6419750e9fc80dbb2a81a62ef1825fee71d0cf0fbdb089193b182aec3ccec"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_public_dense_bands.py",
+      "bytes": 4373,
+      "sha256": "bc1da2db79794607c9af5811084ff0a6ad8d96dc4433e94cf62034e8178e5ba7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_q0_gap_continuation.py",
+      "bytes": 2844,
+      "sha256": "bb52e0d84b34af0583c33aaecefc9eadcf8d4f7dab79b192611a7f9e70f5943d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_quadrature_compare.py",
+      "bytes": 1600,
+      "sha256": "a9821cc65ac971c6e0b5459bd5b910b664f182b319cd534972d60330cb59b4b1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_qualified_band_artifact.py",
+      "bytes": 2855,
+      "sha256": "00e935d189c36e3ee45dc0351c3b89a9f4e943152bf4ae1b2dd3805a39246cf0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_reduced_nonlinear_core.py",
+      "bytes": 2267,
+      "sha256": "e5565e5b1d0bc208e4180ebfdad60e89ca4e34d07fbbc3f3cfa5d1cd199da826"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_reduced_nonlinear_driver.py",
+      "bytes": 4163,
+      "sha256": "e3fa1f19b61bd99ef92ad841bd910574ad236bcb5e9085c5c5d6e86927fbfde8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_regenerated32_analysis.py",
+      "bytes": 2516,
+      "sha256": "2b2ece7b4e16777ace8e09f85adc25d702f8dda534a3f068c7d8318e3550a992"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_resolved_action_build.py",
+      "bytes": 3565,
+      "sha256": "b4a15f936380ab9659b37751423934586c59009cb7d50abd78737319ab91b932"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_resolved_action_complete.py",
+      "bytes": 2084,
+      "sha256": "b41ad3b76fb993abf32244ce63bfefdcc9f1382242d2a832fc646f0eaecbb0c5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_resolved_action_material.py",
+      "bytes": 2109,
+      "sha256": "95cb72daba77e4fb00b902f0057c0d53f06e8bea4ebf3ce89b2d30078c9490ff"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_resolved_action_native.py",
+      "bytes": 5137,
+      "sha256": "52430af54a9f1cbf4a4518f211f372345455648b9469115d08f2a331227b9d37"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_resolved_inverse_rows.py",
+      "bytes": 6266,
+      "sha256": "05b08552e0ea99d352d9f91ac278c68185e9f36471b2b5e5b6763ba2edddcef7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_resolved_inverse_run.py",
+      "bytes": 2394,
+      "sha256": "d14886240010694e1c283ff75937ffa508be7a336e86f25bac9c9bcb43d09a86"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_resolved_sensitivity_prepare.py",
+      "bytes": 3584,
+      "sha256": "4a3309b4d3e4cb421a4b1c8622f744edc9ecee0ec9c087985c25887db09acbb7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_resource_accounting.py",
+      "bytes": 2607,
+      "sha256": "d8b04941ad6798c109e57e22d23b2605b73e5e313d1e76e82e2fa1b822220de2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_response_analysis.py",
+      "bytes": 2157,
+      "sha256": "b6ecad26db1afe6ee01c7679e855ef96051f58e00c3b93def523b4b3d86e0a33"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_response_assignment_analysis.py",
+      "bytes": 2956,
+      "sha256": "8efed3a86309a2cfc728443bf82ccba97f4bb7cecfe355dd3168aadbfae645cd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_response_gap_transport.py",
+      "bytes": 2742,
+      "sha256": "3c17070fe8964d1cd4f214981a15bd1b6abe3883e28217ba20a36015f8cd0a00"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_response_ratio_bounds.py",
+      "bytes": 2404,
+      "sha256": "c303a0ce2960155504866cb18c998e3f3ce96802db9ee6e37dbe47693c7c67d1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_response_symmetry_dump.py",
+      "bytes": 2963,
+      "sha256": "bf8fecc961e0fe29a4a6d9012217be7c39331550c0fb3352628aafb92ab81713"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_restart_mode_analysis.py",
+      "bytes": 1284,
+      "sha256": "b3f4b9581824ff79aecdbb503289a7047521456f2ccdc035e4c9ce025aef28c0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_rhs_thermal_probe.py",
+      "bytes": 481,
+      "sha256": "68cb7eba52ea1d1515133fbca195b37a8978ca87b51cdd7d23343739af3b1c8e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_saved_mode_audit.py",
+      "bytes": 2398,
+      "sha256": "6d32d44fcf8231b0f725c4c42c22ad1fb58778aaeaf649304efa06fec4348054"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_secant_inverse_action.py",
+      "bytes": 2562,
+      "sha256": "14616a1145fe88492740c2409bc1501f5d07bed1bf66177c759b843ee7a2f320"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_secant_inverse_run.py",
+      "bytes": 6462,
+      "sha256": "2097fddef6be670d892b15a87ab9325bab83a50152e4ca8f3e7975619822870c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_sensitivity_enrichment.py",
+      "bytes": 1929,
+      "sha256": "9d6644ecd399e7698c2f6fbe4557e688b36ae110aeada5922d1b132b9ec08c67"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_shifted_kernel_geometry.py",
+      "bytes": 2003,
+      "sha256": "8126ffbdb1370a101d481635b369d12a02956b23f153fd3e744d64f5b6a7e436"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_stage_portable_gap_check.py",
+      "bytes": 1944,
+      "sha256": "4da69d4a36965d2d728375034b7ea80cc6e7100c7d5de327f4df3ea4a39541f0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_stage_public_band_grid.py",
+      "bytes": 4021,
+      "sha256": "55932beb4adf00d683425bd50bcd45d75b449a305998fd1a5ac4b66158bf0e69"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_stage_public_band_pilot.py",
+      "bytes": 4254,
+      "sha256": "a7e8381921660d383bbd46f2957a869270107ee82777133cf7af6c34d414a8fd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_stage_public_response.py",
+      "bytes": 1878,
+      "sha256": "cfc9e2e0f905338d3113d8e522ea16a1b9eacfeb214427b8969d96a6b27e3982"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_stage_refined_response.py",
+      "bytes": 7490,
+      "sha256": "b376865b4a81fe24ecabaaa4af400de5683d85ba381ee93cb970409608d5cfb8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_stage_segmented_occupation.py",
+      "bytes": 3668,
+      "sha256": "32aaf30e22cdede0b9c22d69bc9e8b72f2f0bcc1aa2e06cb49baec28866b9e0a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_state_format.py",
+      "bytes": 741,
+      "sha256": "41c7f06587014e40963c343fb7d922205ed2481488ac539df3deb59bb864b386"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_stencil_control_analysis.py",
+      "bytes": 3505,
+      "sha256": "b7ea67a6c3abd8cba444d74a0e54c03b2557a583a7cae5bc4662d71a619e933d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_stream_inverse_action.py",
+      "bytes": 4064,
+      "sha256": "ef733f0ee7539743b080c0d3e83e4bfe959d24e626512408015c94dce1ffad6c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_streamed_defect_core.py",
+      "bytes": 4747,
+      "sha256": "926faec2d1795e06a2931b0657fd9036ae5ad817655b5a6aa8f92053504b6311"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_symmetry_scale_probe.py",
+      "bytes": 936,
+      "sha256": "e7b820fc5e03210673cd65aa0554b98b141b7a11942be85bdb5e8ece46d42693"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_third_grid_comparison.py",
+      "bytes": 3461,
+      "sha256": "f89b9774c620aefe0c77c892e0e607571c11a2fe90b03c69194844dae2b2968c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_tile_blas_probe.py",
+      "bytes": 5432,
+      "sha256": "a651bc6a9423de08e1a810c1da68023fee61e0d76aed831e92d7722c699dc329"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_tile_blas_run.py",
+      "bytes": 5189,
+      "sha256": "4293b742cc8a5663eb8b173366fe5ae5658e506bd978d42b7bc4630cbae78f4e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_uniform_gap_reference.py",
+      "bytes": 1177,
+      "sha256": "7d29c441bbdc60b1ee8bb57e152076e204ec05e4b47d4588c721aaf3e94ec147"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_updated_native_context.py",
+      "bytes": 6192,
+      "sha256": "87be0d4a5be3827ed8dd861ee5eb34c14a279e691b09b2fc9a8e09991df4be9d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_updated_spectrum_run.py",
+      "bytes": 4974,
+      "sha256": "c6244a38484e856c2fa933d18875ac71a924c5a6fc94b2f017e4108c90f14697"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_verify_gap_candidate.py",
+      "bytes": 2818,
+      "sha256": "3890c1f2eec157b28ba62d2e9141658621b5eb43faf370226d89dd8147f3f795"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_verify_gap_candidate_v2.py",
+      "bytes": 4240,
+      "sha256": "68bbe339f90c619c71489cb822cc56159154b92cc7b4e8c3e7374dfb9381728e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_verify_refined_response.py",
+      "bytes": 4147,
+      "sha256": "8a5bed37e843d6e7be0b7a8da520792830704dff5387daf2fdb19507063f28d6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_verify_response_equivalence.py",
+      "bytes": 2259,
+      "sha256": "953bad5eeb9f717211d90fdbd1fdc10486a0b3972221ac00e6ce4927e14310b7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_workflow_costs.py",
+      "bytes": 440,
+      "sha256": "cec081ce94f82334df480cf627f9d5994eee43d67d03da3f057fffa9d56c53b8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_z_checkpoint.py",
+      "bytes": 3835,
+      "sha256": "fb7d666ee0572280a56dbe67615a51176cb0053bd84322a2b37c4923b9705d10"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_zero_energy.py",
+      "bytes": 786,
+      "sha256": "cc381d1e9e14baeaa35ce1d725e0d95e4c43c79f47e5b288914e3cfc2e385540"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/third_grid_comparison.py",
+      "bytes": 3804,
+      "sha256": "c06260d7cdf9fe1f82e0abe3f49f53d606c1a38746ea483968a6b36deefe4f73"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/threshold_probe.py",
+      "bytes": 3488,
+      "sha256": "dbf2e490fc6d731bdea39c96b594e24d0ffc9e356e500a1cf16047a61c69adeb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/tile_blas_analysis.py",
+      "bytes": 4545,
+      "sha256": "5aa9e1ee416fa195a7dee316550ef59ff9e752f99163be0dd61a4d3c188cada4"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/tile_blas_run.py",
+      "bytes": 6085,
+      "sha256": "f4acade5af095e39cbe70cbc1ce5ae0999da64c93a037791b83d3a8123415f5b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/uniform_gap_reference.py",
+      "bytes": 1222,
+      "sha256": "99b8ac23d4dea0a21c89267a5a60b61299b50799d487bebdc48b176c0b425030"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/updated_native_context.py",
+      "bytes": 7490,
+      "sha256": "af772db910db9859dfdb5df4ce01b400db69f545d1c6a208025d1fe6d42f1581"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/updated_spectrum_readback.py",
+      "bytes": 6830,
+      "sha256": "ffc0a26ed71261561ee25d3bdd3904f2997a6aebe58b769cf44fad097095be4a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/updated_spectrum_run.py",
+      "bytes": 6122,
+      "sha256": "63d4cac3d495bc56b8686adaa950c1da6e412e3ae8d80b26de062d3b0ee972d0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/verify_band_serialization.py",
+      "bytes": 4278,
+      "sha256": "100bf4c02953d6f5e6e97c1d242e0c6999b27f3bfa9452ff2c8daea1971a981b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/verify_gap_candidate.py",
+      "bytes": 3654,
+      "sha256": "9e3ed995d56041969f19e1be5f4d804c2c7572273ed9ab470ac014941f61fa1d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/verify_gap_candidate_step.py",
+      "bytes": 3741,
+      "sha256": "7808feaac0e16b4268eac126336b51c6e9b471809dab344b429d4ec9734891ad"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/verify_gap_candidate_v2.py",
+      "bytes": 3848,
+      "sha256": "6cf88b61f33aef218724f2aeb53d7fa9fc80c65f0cfdb10032825310308823e1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/verify_refined_response.py",
+      "bytes": 2882,
+      "sha256": "8208624ae5f013d23c71479f6ce63032a1f9ab8c49d7745ebc3bc7b1d394d62d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/verify_response_equivalence.py",
+      "bytes": 2275,
+      "sha256": "83b5c84823d62c6b897fabfb403167a314e7608b0714ab62ea7119cb967162aa"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/workflow_costs.py",
+      "bytes": 1586,
+      "sha256": "f1dfd973a5382383ee5edae94b1a81cb027ca12843d655b2f0a07ae6ab1a1fea"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/zero_energy_probe.py",
+      "bytes": 2019,
+      "sha256": "2f96d26316433c999b1b09a98a69d74a20c58edeb50af9cbdf9c8bc3cecdd02b"
+    },
+    {
+      "path": "/opt/homebrew/bin/gfortran",
+      "bytes": 3039240,
+      "sha256": "3adab458e780ec0c1d831e84a50214dd52ba0e8c2a9b805e0e40a1f2b0f6ca39"
+    }
+  ],
+  "guard_seconds": 180,
+  "launch_normal_seconds": 120,
+  "group_rss_cap_bytes": 3221225472,
+  "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+  "new_native_total_before_s": 25233.43955929283,
+  "admitted_native_cap_s": 26100,
+  "source_commit": "845f059",
+  "source_gate": "412tests75.581sPASS;397PythoncompilePASS;moment_refinementPASS;gitdiffcheckPASS;freshstandaloneFortranbuildPASS",
+  "forecast": "<120s/256MiB hard180s/3GiB",
+  "acceptance": "Both explicitTRsettings all512coarsenodes/512partners/13312compactsourcecoefficient slots perpair: all int64normalizedcrossproductsEXACTzero;positive normalizers;weights0/1;originalassignment totals638976/1277952"
+}
