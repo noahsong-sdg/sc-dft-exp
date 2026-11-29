@@ -10,26 +10,13 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Segment006 watcher/job active: research/raw/temperature-z-2k-segment-006;
-owner98091, manifest288f25e public before launch, unchanged sweep source8876026.
-Rows41217:49408; quiet120/hard240s/cap27900s. Inspect live owner/receipt
-before resuming; no duplicate/retry. No006 result accepted yet.
-
-New2K oracle Python owner/readback source ready, not material run.
-[Trace/gate](research/TEMPERATURE_Z_ORACLE_OWNER001.md):467tests78.147sPASS,
-444Pythoncompile/moment/diffcheck/fresh10objectnativebuildPASS; no typecheck.
-Real six-sample geometry layout exactly reproduced; no old Z certificate reused.
-[Conditional protocol](research/TEMPERATURE_Z_ORACLE_PROTOCOL001.md) requires
-completed accepted2K sweep and public source CI before prospective manifest.
-Earlier native-source CI46220883928 on918be6dPASS.
-
-Segment005 ACCEPTED: completion41216/66867; prior33024left doubles
+Segment006 ACCEPTED: completion49408/66867; prior41216left doubles
 unchanged byte-for-byte; exact2K context/beta/finite/padding/guard and
-closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT005.md).
-Guard104.90529087465256s;sampled group1708818432B
-(1.591461GiB). Latest guarded total25955.82085233353s/
-cap27900;remaining1944.1791476664694s. No livejob/watcher.
-Next bounded interval41217:49408 under existing remaining2K Z
+closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT006.md).
+Guard104.54869562480599s;sampled group1682931712B
+(1.567352GiB). Latest guarded total26060.369547958337s/
+cap27900;remaining1839.6304520416634s. No livejob/watcher.
+Next bounded interval49409:57600 under existing remaining2K Z
 admission, unchanged source8876026. No full Z/new gap/response qualified.
 [Traced final-Z verification dependency](research/TEMPERATURE_Z_ORACLE_PLAN001.md).
 Entries below are historical and superseded by this latest state.

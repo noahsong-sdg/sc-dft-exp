@@ -6591,3 +6591,15 @@ Conditional protocol registered after observing old native oracle receipt
 Do not launch until full accepted sweep and public new-source CI. Source tests/
 build prep excluded from guarded native ledger, not claimed total workflow cost.
 See research/TEMPERATURE_Z_ORACLE_OWNER001.md and owner_gate001.json.
+
+## 2 K Z segment006 accepted
+
+Completion49408/66867;8192new rows41217:49408; first41216left bytes
+unchanged. Exact beta/context/finite/padding/guard/closurepinsPASS.
+Wall104.54869562480599s;individual1659289600B/group1682931712B.
+Cumulative26060.369547958337s/cap27900;remaining1839.6304520416634s;no livejob/watcher.
+Frozen source/local gates/CI reused unchanged; no source edits. Prospective
+manifest288f25e public before launch. Result research/TEMPERATURE_Z_SEGMENT_RESULT006.md.
+No full Z/gap/response qualification. Next bounded continuation under existing
+admission; final oracle dependency traced separately without changing frozen
+8.05K files. Docs/results-only diffcheckPASS; no redundant source tests.
