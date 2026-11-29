@@ -25,8 +25,12 @@ Full array: research/raw/temperature-z-2k-segment-009/full-z.bin and full-z.meta
 Do not edit old sweep raw flags or frozen source files.
 
 No live job/watcher. Latest guarded campaign total26519.830144876s;
-current admitted ceiling27900s;remaining1380.1698551240006s. Historical11357.646588s
-separate. Remaining-Z admission does not admit2Kgap/4Kproduction. Before a
+current admitted ceiling30000s;remaining3480.1698551240006s.
+[New admission](research/TEMPERATURE_IMAGE_ADMISSION001.md) permits a300s
+direct/split qualification then at most9orderedimage segments, <=8192rows/300s
+each, and a separately pinned <=180s fresh mode check within30000.
+No2Kgap/4Kproduction admitted. Historical11357.646588s
+separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
 post-failure acceptance/deadline widening. One heavy owned job OR quiet watcher;
@@ -57,8 +61,11 @@ uncached controls/independent stream readback/1985closurepinsPASS.
 [Result](research/TEMPERATURE_TRIAL_IMAGE_RESULT001.md). Four64row times
 1.288219–1.525886s project1345.9–1594.2s row-only for full sweep, before
 setup/checkpoints/validation/variability. Current1380.17sremaining is inadequate
-for that forecast plus overhead. New checkpointed source path and conditional
-resource admission needed before complete images; no full-sweep launch yet.
+for that forecast plus overhead. New checkpointed source path and measured conditional admission prepared;
+482tests134.924sPASS;451PythoncompilePASS;moment exit0;fresh17objectbuildPASS.
+No runtime qualification/full-sweep launch yet. Public source CI and qualification
+manifest must precede launch; require direct128 versus64+64 checkpoint bitwise.
+Pilot cost statements above precede this new source-only gate.
 Old images avoided:55439040B; no measured global RAM reduction claim.
 
 ## Frozen 8.05 K anchor and open scientific gates

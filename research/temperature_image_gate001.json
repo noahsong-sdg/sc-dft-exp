@@ -1,0 +1,55 @@
+{
+  "tests": {
+    "count": 482,
+    "wall_s": 134.924,
+    "result": "PASS",
+    "command": "python3.13 -m unittest discover -s research -p 'test_*.py'"
+  },
+  "narrow_tests": {
+    "count": 8,
+    "wall_s": 2.273,
+    "result": "PASS"
+  },
+  "python_compile": {
+    "count": 451,
+    "result": "PASS"
+  },
+  "moment_refinement": {
+    "exit": 0
+  },
+  "native_build": {
+    "command": [
+      "/usr/bin/make",
+      "-f",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_image.mk",
+      "RESEARCH=/Users/noahs/Developer/sc-dft-exp/research",
+      "QE_ROOT=/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-004/qe",
+      "temperature-image.x"
+    ],
+    "wall_s": 5.467574708163738,
+    "objects": [
+      "block_linear_operator.o",
+      "cached_kel.o",
+      "cached_phonon.o",
+      "hash_pipe.o",
+      "hash_stream.o",
+      "linear_image_checkpoint.o",
+      "native_coefficients.o",
+      "native_rotation.o",
+      "native_state_io.o",
+      "saved_coulomb.o",
+      "slab_operator.o",
+      "streamed_coulomb.o",
+      "tc_native_oracle.o",
+      "temperature_image_control.o",
+      "temperature_image_driver.o",
+      "temperature_trial_q.o",
+      "tiled_operator.o"
+    ],
+    "material_run": false
+  },
+  "diff_check": "PASS",
+  "separate_typecheck": "not configured",
+  "review": "Traced Q-only load, exact2K weights/Z, unnormalized both-orientation accumulation, 64-row continuation boundaries, unchanged checkpoint reader, serialized controls and streamed prior-left/support validation. Historical sources unchanged.",
+  "runtime_qualification": false
+}

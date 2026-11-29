@@ -6699,3 +6699,24 @@ a full sweep without new checkpointed source/prospective resource decision.
 Q-only avoids~53MiBobsoleteAQ, not measured global RAM reduction.
 Result research/TEMPERATURE_TRIAL_IMAGE_RESULT001.md. Docs/results-only
 diffcheckPASS; prior source tests/build/CI unchanged, no redundant fullsuite.
+
+## Ordered2K image source and prospective admission
+
+Old production path fixes8.05K/16columns. New separate driver preserves
+51Q-only2K weights,64row tiles and ordered unnormalized checkpoint arithmetic.
+All51column selected complete left/right-increment uncached controls and
+streamed old-left byte/support/control readback added; old sources unchanged.
+Direct128 versus64+64 native qualification required before production.
+Eight narrow tests2.273sPASS;482tests134.924sPASS;451PythoncompilePASS;
+moment_refinement exit0;fresh17objectnativebuild5.467574708sPASS;diffcheckPASS;
+no configured separate typecheck. Reviewed both orientations, normalization
+boundary, checkpoint parent/temperature/context and persisted control ordering.
+
+Measured row-only projection1345.9–1594.2s exceeds oldremaining allowance
+after overhead. TEMPERATURE_IMAGE_ADMISSION001.md records useful next dependency,
+no cheaper valid images, risks/stops and conditional policy. Localcap27900→30000s;
+actual26519.830144876s unchanged;remaining3480.169855124s. Admit one300s
+qualification then at most9x300s contiguous <=8192row segments, reforecast after
+first; separately pinned <=180s fresh mode within cap. No new gap/residual/4K
+production or basis enrichment admitted. No job/watcher live; public source CI
+and exact input publication precede launch. All stages costed separately.
