@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank52 occupation candidate001 accepted as a REDUCED root only.**
+[Result](research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT001.md): guardPASS27.7954s,
+238.67MiB group; two starts agree1.39e-14, independent saved-array and fresh
+preparation replay PASS,2508pins. Fermi means1.42238/1.41571meV. Watcher3418
+completed and missing from `ps`; no owned scientific job remains. Native total
+29801.501461209114s of30300; remaining498.498538790886s. Next separately qualify
+complete-row native rejection screening; no new job/full action admitted.
+All earlier live/no-live paragraphs below are historical; full goal incomplete.
+
 **Rank52 occupation candidate001 watcher LIVE.** Owned watcher3418 was verified
 in `ps`, waiting at normal pressure. Launcher exec59465; root
 `research/raw/temperature-occupation-candidate-2k-001`. Exact2496pin manifest
