@@ -6943,3 +6943,28 @@ change. Final staged diff and source CI required before runtime. Existing
 <=180s mode reservation,3GiB/quiet120/onejob/no retry unchanged; no new gap,
 full residual,4K or enrichment admission. Preparation costs excluded from
 guarded total, not represented as free work.
+
+## Fresh2K Ritz result: accepted computation, rejected seed route
+
+Exact manifest8b4655d public before launch; source701a9e5 CI46230202010PASS.
+Mode001 guard83.39377904171124sPASS, individual1212940288B/group1240219648B;
+quiet120/hard180/3GiB respected, no retry. FullQ bytes and once-normalized
+complete2K images independently checked; no old AQ/eigenvalues/certificate.
+Post-guard recheck2.0611392501741648s/40075264B separate;2194closurepinsPASS.
+New guarded total28813.11802012505s/30000;remaining1186.88197987495s.
+All owners terminal. Result research/TEMPERATURE_MODE_RESULT001.md.
+
+Selected index0: no qualified conventional mode. The native projected spectrum
+includes a3.056555 mode with opposite-sign averages/residual0.0168162; a1.536423
+mode has same-sign averages but residual0.07263682/ambiguous channel. These
+are projected diagnostics, not independently recomputed all-mode residuals or
+physical eigenvalue certificates. Computation acceptance does not supply the
+required lambda>1/residual<=1e-9/definite-channel seed. No gap solve launched.
+
+Reject automatic promotion/relaxation/enrichment. Next trace nonlinear
+temperature continuation as a distinct candidate generator from the saved8.05K
+stationary gap, with current2K occupations/operator; compare its cost and
+validation with enrichment before any source/protocol/resource admission.
+No old certificate may transfer; full native residual/conditioning still needed.
+All response/4K/1%/comparison/cold-start gates remain open. Records-only staged
+diffcheck required; unchanged493test/build source gate reused.

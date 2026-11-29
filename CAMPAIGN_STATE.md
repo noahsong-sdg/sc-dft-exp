@@ -24,8 +24,11 @@ not exhaustive independent all-entry recalculation or a physical error bound.
 Full array: research/raw/temperature-z-2k-segment-009/full-z.bin and full-z.meta.
 Do not edit old sweep raw flags or frozen source files.
 
-No live job/watcher. Latest guarded campaign total28729.72424108334s;
-current admitted ceiling30000s;remaining1270.2757589166613s. Historical11357.646588s
+No live job/watcher. Fresh2K mode computation ACCEPTED, seed route REJECTED;
+selected_index=0; no qualified conventional mode and no gap solve launched.
+Result research/TEMPERATURE_MODE_RESULT001.md; root raw/temperature-mode-2k-001.
+Latest accepted guarded campaign total28813.11802012505s;
+current admitted ceiling30000s;remaining1186.88197987495s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -41,8 +44,9 @@ response cost, CPU time and energy remain unknown. [Goal meter005](research/camp
 6,715,942goal tokens/98,808elapsed seconds at2026-11-29 04:02:02UTC;
 not a billable-token breakdown, laptop CPU time, dollar or energy estimate.
 
-Next scientific dependency: complete fresh2K images, fresh mode/candidate,
-then complete native nonlinear residual only if separately admitted. Q-only
+Fresh2K images complete; fresh rank51Ritz yields no qualified seed. Next assess
+a distinct nonlinear continuation candidate, then complete native nonlinear
+residual only if separately admitted. Q-only
 cross-temperature trial directions retain8.05K provenance; images/occupations/
 operator context/Jacobian must be rebuilt. Never transfer old AQ/eigenvalues or
 mode certificates. [Trace](research/TEMPERATURE_TRIAL_IMAGE_TRACE001.md).
@@ -114,15 +118,21 @@ RESEARCH_LEDGER.md and immutable public commits. Do not edit pinned historical
 source/input/readback/result files. Relevant public progress publication is
 authorized; raw third-party data redistribution still needs rights evidence.
 
-## Fresh mode preparation (not runtime-qualified)
+## Fresh mode result: computation accepted, no usable seed
 
 New temperature_mode_driver.f90/make/owner/independent readback prepare a fresh
 complete-image normalization/Ritz path, with no old mode imported. Eleven new
 tests PASS15.099s; full493testsPASS154.473s;455Pythoncompile/momentPASS;
-fresh14objectbuildPASS5.500632666s. Public source CI and exact prospective
-runtime manifest remain required. No mode/gap/response accepted yet; hard180s
-mode reservation within existing30000s cap remains unchanged.
-See research/TEMPERATURE_MODE_PROTOCOL001.md. Do not alter frozen image sources.
+fresh14objectbuildPASS5.500632666s. Source701a9e5 CI46230202010PASS;
+2178pin exact prospective manifest published8b4655d before launch.
+Guard83.39377904171124sPASS;sampled group1240219648B;postread2.061139250s;
+2194accepted closurepinsPASS. No selected conventional mode; one same-sign
+positive mode has native reported residual0.07263682 and ambiguous channel.
+No seed/gap/response accepted. Stop this seed route; retain all thresholds.
+Source/runtime files frozen. See research/TEMPERATURE_MODE_RESULT001.md.
+Next trace a separately registered nonlinear-temperature-continuation candidate
+using the old gap only as an initial iterate, compare with enrichment costs,
+then decide source/protocol/admission. No new runtime is admitted yet.
 
 Current-functional identifiability inventory and randomized-conditioning
 feasibility audit published at9971da5. Zero-Q gap qualification does not identify
