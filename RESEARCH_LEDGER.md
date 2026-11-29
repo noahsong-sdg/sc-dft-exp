@@ -6234,3 +6234,20 @@ Reader002 source finalgate:419tests81.602sPASS;404PythoncompilePASS;
 moment_refinementPASS;diffcheckPASS. Native fixture tests included. Reviewed
 versiondiff: only explicit q-column binding, dependency pin, failure-console
 preservation; no arithmetic/record/hash changes. No source changes aftergate.
+
+### Selected-band reader002 accepted
+
+TerminalPASS4.122381958644837s, individualpeak113,164,288B(107.921875MiB).
+Sparse2s group peak28,180,480B does not bound true grouppeak. Retained both
+channels55,377,920B; independent raw-slice/native/payload SHA all exact
+5b2e8d2f4fdff802e9c6498e0820a5c90e387b24dd98b64d2a8f1b14222a1b0b.
+Whole transformedSHA unchanged7b304e91… PASS. Numeric-ID geometry fix qualified.
+486input pins/accepted full parent closure checked with compact_tile_material.accepted.
+Nativecharge25268.089291625973s/26100; remaining831.910708374027s.
+Source2df461d CI46209312968PASS; protocol411d2e9 CI46209328875PASS.
+419tests/404Python/moment/diffcheckPASS as recorded above. No source edits aftergate.
+Input qualification ONLY; no Z/map/field/physics. No matchedfullreader benchmark,
+so no whole-study RSS/speedup claim. Next smallest scientific step: reproduce
+registered exactcoarsepoint nonzeroenergy Z/map rows with this selectedpayload,
+keeping all67940partnerstates, numeric q IDs and both channels. Separate protocol
+and reference tolerances required before that evaluation; no automatic launch.

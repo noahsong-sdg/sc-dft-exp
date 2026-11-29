@@ -10,16 +10,22 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Reader001 terminalFAIL, no live job/watcher, no accepted payload. Source trace
-and all26 header checks establish a sufficient cause: lexicographic geometry
-q columns were paired with numeric Coulomb IDs. Explicit-ID reorder reduces
-maxheader error to1.11e-16; native stderr was lost, exact failing instruction
-unrecorded. See [failure evidence](research/selected_band_reader001_failure.json).
-New versioned owner+regression preserves frozen sources and q validation.
-Reader002 separate protocol retains60s/3GiB/120squiet and exact hashes;
-no field/Z/solve admitted. Guard charge25263.966909667328s/26100;
-remaining836.033090332672s. Goal remains unachieved; paired response spread
-2.8415%, conditioning/functional/2K/4K/1%/public coldstart gates open.
+Selected-band reader002 terminalPASS4.122381958644837s; individual peak
+113164288B(107.92MiB). Both channels/all partner bands retained55,377,920B;
+full transformed reference hash and independent selected-payload hash exact.
+[Accepted reader](research/selected_band_reader002_result.json).
+Reader001 failed because geometry used lexicographic q columns against numeric
+Coulomb IDs; preserved failure charged and explicit-ID correction regression
+passed. Native stderr originally lost; source/header diagnosis was sufficient.
+Source2df461d and protocol411d2e9 GitHub CI PASS. Final gate419tests81.602s,
+404Pythoncompile, moment_refinement, diffcheck PASS. No code edits aftergate.
+No live job/watcher. Guard total25268.089291625973s/26100;
+remaining831.910708374027s. Input qualification only, not whole-study savings.
+Next implement native exact-coarsepoint Z/map reproduction at registered four
+nonzeroenergy rows before offgrid interpretation. Both channels/all partners
+and numeric q IDs required for Coulomb, gg and omega. Separate predeclared
+protocol required before material evaluation. Objective NOT achieved; paired
+response spread2.8415%, conditioning/functional/2K/4K/1%/coldstart gates open.
 
 ## Active owner and next action
 

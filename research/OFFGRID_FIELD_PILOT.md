@@ -190,3 +190,12 @@ Separate reader002 protocol: after final source checks, admit ONE fresh build
 and read with this owner, same60s/3GiB/120squiet and same exact SHA/payload
 acceptance. No threshold changes or budget expansion. This follows diagnosed
 failure and explicit protocol revision, not automatic retry. No field/Z/solve.
+
+Reader002 accepted:4.122381958644837s; individualpeak113164288B;
+55377920B payload SHA5b2e8d2f4fdff802e9c6498e0820a5c90e387b24dd98b64d2a8f1b14222a1b0b.
+Native fullSHA7b304e91… unchanged; independent raw selectedSHA exact.
+Receipt/watch/486pins/outputidentities/parentclosure accepted. Source and
+protocol CI46209312968/46209328875PASS. No Z/map/field/solve or whole-study
+memory-savings claim. Next four registered rowcontrols must preserve numeric
+q ordering for gg/omega AND selected Coulomb, not reuse geometry001 column
+order without explicit ID mapping. Guard total25268.089291625973s/26100.
