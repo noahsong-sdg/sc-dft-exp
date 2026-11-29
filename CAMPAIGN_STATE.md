@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank55 screen004 arithmetic ACCEPTED; gap REJECTED.**
+[Result](research/TEMPERATURE_OCCUPATION_SCREEN_RESULT004.md): lowerbound
+3.092400743879251e-10Ry vs1e-10 atLEFT96;7of9observations/5of6unique rows reject.
+SameLEFT96 improved11.22x; LEFT1 non-rejecting is not acceptance. No full/RMS or
+response bound. Guard98.977495375s/1013.52MiB sampled group,2826pins; watcher
+58364/group exited. Native31882.966509291753s/cap32400;517.033s remain.
+Rank55 saved-array occupation diagnostic running (Python only). No full action
+or cap increase admitted. Goal incomplete; earlier entries historical.
+
 **Rank55 screen004 watcher LIVE.** Watcher58364 verified in ps,
 normal pressure; launcherexec79866. Exact2804pin manifestd6fbe55 public before
 launch; sourceaee60a1 CI46250490189 PASS; candidate004 acceptedeecfe11.
