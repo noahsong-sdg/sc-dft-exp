@@ -2212,3 +2212,11 @@ See research/NATIVE_CROSS_PROJECTION001.md. Real source build owner, admission,
 pilot readback/formation errors and measured resource forecast still required.
 No real SCTK build/runtime, material norm or memory-saving claim. Native study
 35872.96136987381s/cap36500 unchanged; tests/preparation additional. Goal incomplete.
+
+## Native cross driver exact-source CI passed
+
+Source3cddcc3d64813a407d28471712d6a82c57a83a5e CI46316463661 PASS894tests
+170.205s plus moment replay, including real compiled synthetic driver and
+make-plan controls. Local894PASS156.414s/642Pythoncompile/moment/diffPASS.
+No real source build/material pilot/admission; native35872.96136987381s/cap36500
+unchanged. Build owner/readback/error accounting and scientific response open.
