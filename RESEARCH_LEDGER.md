@@ -6378,3 +6378,30 @@ No gap or weighted response result yet; no materialjob/admission expansion.
 Fine-slice source finalgate:434tests78.458sPASS;416PythoncompilePASS;
 moment_refinement/diffcheckPASS; fresh native sourcebuildPASS with517unchanged
 link/source inputs. No executable edits aftergate. No separate typecheck.
+
+### Fine response weights slice001 material PASS
+
+GuardPASS30.300005541648716s, individualpeak127451136B(121.546875MiB), sampled
+group106758144B(101.8125MiB). Forecast<20s missed; hard60s met. Do not infer
+large runtime reduction merely from eliminating99energy rows; startup/other
+native work was not separately timed. Exact dump sizes786432B/24576B.
+All3projected DOS/velocity-squared/curvature arrays for512cells x2grids match
+saved100energy raw cache row EXACTLY (maxerrors0). Exactenergy/dx/q/volume.
+1139pins/receipt/watch/native marker/outputs/rawreadback/parentclosure accepted.
+Signed fine thermal weight sum5.477608468739705e-8, absolute sum6.03788369175948e-8;
+14430negative weights retained. No probability interpretation or clipping.
+
+Metadata-only support audit: BOTHgrids have512resolved positive-weight gap
+cells atthisexact energy. All26692nonzero-weight finepoints have every active
+interpolation vertex supported; excluded absolute weight0. No gap evaluated or
+missing values filled in this audit. Next weighted comparison can use COMPLETE
+angular support atthisband/energy: compare interpolated thermalcoefficients
+with thermalcoefficients of interpolated gaps, reusing frozen left/right fields
+and actual signed fine weights. Must reproduce original coefficient projection
+first and label this asoneenergy model comparison, not whole response/error bound.
+
+Source6766ac5 CI46211780173PASS; protocol70fff4a CI46211826506PASS.
+434tests78.458s/416Python/moment/diffcheck/freshnativebuildPASS; no sourceedits
+aftergate. Nativecharge25310.625120584703s/26100; remaining789.374879415297s.
+No livejob/watcher. Scientific goal unachieved; conditioning/functional/2K/4K/
+1%/coldstart remainopen. Fine-weight extraction is input qualification only.

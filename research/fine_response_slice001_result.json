@@ -1,0 +1,114 @@
+{
+  "projection_comparisons": {
+    "dos": {
+      "max_error": 0.0,
+      "bound": 1.0856952079615423e-12,
+      "scale": 0.05374736807571186,
+      "reference_absolute_sum": 17.208684688819115
+    },
+    "second": {
+      "max_error": 0.0,
+      "bound": 6.898372513226166e-38,
+      "scale": 5.398031616034523e-27,
+      "reference_absolute_sum": 1.023648173637765e-24
+    },
+    "curvature": {
+      "max_error": 0.0,
+      "bound": 3.4733407852323598e-37,
+      "scale": 2.2266693422502825e-26,
+      "reference_absolute_sum": 5.326926102381275e-24
+    }
+  },
+  "energy_ry": 6.239331689122935e-05,
+  "energy_index": 61,
+  "fine_points": 32768,
+  "weight_signed_sum": 5.477608468739705e-08,
+  "weight_absolute_sum": 6.03788369175948e-08,
+  "negative_weights": 14430,
+  "gap_evaluated": false,
+  "physical_response_verified": false,
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "8aa89ef1435af00f6c5872c48735838cbea033490b103cf8ba230f7190f4a7a3",
+  "support_audit": {
+    "scope": "Metadata-only interpolation-support audit; no gap values evaluated or missing values filled",
+    "rows": [
+      {
+        "side": 0,
+        "resolved_energy_cells": 512,
+        "weighted_points": 26692,
+        "fully_supported_points": 26692,
+        "excluded_points": 0,
+        "missing_cells": 0,
+        "included_absolute_weight": 6.03788369175948e-08,
+        "excluded_absolute_weight": 0.0,
+        "excluded_absolute_fraction": 0.0
+      },
+      {
+        "side": 1,
+        "resolved_energy_cells": 512,
+        "weighted_points": 26692,
+        "fully_supported_points": 26692,
+        "excluded_points": 0,
+        "missing_cells": 0,
+        "included_absolute_weight": 6.03788369175948e-08,
+        "excluded_absolute_weight": 0.0,
+        "excluded_absolute_fraction": 0.0
+      }
+    ]
+  },
+  "outputs": {
+    "fine-slice.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fine-response-slice-001/fine-slice.meta",
+      "bytes": 241,
+      "sha256": "4072425795609b1cd095a5640e08a29cb0d17649e530ebc1f645a6962ea230b3"
+    },
+    "fine-slice.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fine-response-slice-001/fine-slice.bin",
+      "bytes": 786432,
+      "sha256": "91e475c2c9bf352995112d452adfbe312e2513eedb5100c1e272e382041951ab"
+    },
+    "projection.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fine-response-slice-001/projection.bin",
+      "bytes": 24576,
+      "sha256": "f9441b92e050b4fd5afe8a27f2ef52b1cd00c07c9bd8663669df3405f1786aa3"
+    },
+    "support-audit.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fine-response-slice-001/support-audit.json",
+      "bytes": 777,
+      "sha256": "d59106f09f591277c619e98fd130053762d64a6c8fa36c8b1d184820148723bb"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/fine-response-slice-001/build/fine-response-slice.x",
+      "-in",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/fine-response-slice-001/native.in"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/fine-response-slice-001",
+    "wall_s": 30.300005541648716,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 127451136,
+    "sampled_peak_group_rss_bytes": 106758144,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 60.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "2e39cbea8fd38d6bd29db20c2469844c7b20f35cc051edd96ca9f785c708f91c",
+  "source_gate": {
+    "commit": "6766ac5",
+    "tests": 434,
+    "test_seconds": 78.458,
+    "python_sources_compiled": 416,
+    "moment_refinement": "PASS",
+    "diff_check": "PASS",
+    "fresh_native_build": "PASS",
+    "github_ci_run": 46211780173,
+    "github_ci": "PASS"
+  },
+  "protocol_ci_run": 46211826506,
+  "protocol_ci": "PASS"
+}

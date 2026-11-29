@@ -10,22 +10,24 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Offgrid edge001 terminalPASS6.570045083295554s, individualpeak131.609375MiB,
-sampledgroup225.46875MiB. Directed band7 edge412->476 at beta*xi1.2237423:
-quarter/half/threequarter gap1.506/2.870/3.088% above linear endpoints;
-thermal coefficient3.004/5.768/6.220% higher. Endpoints match saved native
-Z/map, periodic interactionbytes and rowvalues EXACT, bothTR agree, all67940
-partner occupations EXACT. Full compact hashes/pins/closure/output controlsPASS.
-[Accepted offgrid evidence](research/offgrid_field_edge001_result.json).
-Selection used prior response outcomes; local effect, NOT global error or
-causal explanation of2.8415% pairedspread. No new equilibrium/microscopic grid.
-Source27f85b5 CI46211113465PASS; protocol2da3203 CI46211145442PASS.
-432tests107.543s/414Python/moment/diffcheck/bothrealbuildsPASS; no sourceedits
-aftergate. No livejob/watcher. Nativecharge25280.325115043055s/26100;
-remaining819.674884956945s. Next controlled WEIGHTED angular reconstruction/
-response comparison against same fixed coarse partners; avoid extrapolating
-from one selected edge. Objective NOT achieved; conditioning/functional/2K/4K/
-1%/publiccoldstart gates open. Prior accepted16coarse rowcontrols preserved.
+Fine response weights slice001 terminalPASS30.300005541648716s,
+individual121.546875MiB/sampledgroup101.8125MiB. Forecast20s missed, hard60s met.
+Native DOS/v^2/curvature projections at band7 xi6.239331689122935e-5Ry reproduce
+ALL512cells x2responsegrids saved raw moments EXACTLY. Signed weights retained.
+[Accepted weights](research/fine_response_slice001_result.json).
+Support metadata:512resolved energy cells eachgrid, all26692weighted finepoints
+have complete active gap stencils; excluded weight0. Next COMPLETE-angular
+single-energy comparison: interpolate thermalcoefficients versus coefficients
+of interpolated gaps using frozen left/right states and signedfineweights;
+first reproduce original coefficient-projection slice. Do not extrapolate to
+fullenergy/band response or replace physical1%gate with this slice.
+Prior offgridedge001 locally gave1.506–3.088%gap/3.004–6.220%coefficient change;
+no global error claim. All16coarse/evaluator controls remainaccepted.
+Source6766ac5 CI46211780173PASS; protocol70fff4a CI46211826506PASS.
+434tests78.458s/416Python/moment/diffcheck/freshnativebuildPASS; no sourceedits
+aftergate. No livejob/watcher. Nativecharge25310.625120584703s/26100;
+remaining789.374879415297s. Goal NOT achieved: conditioning/functional/2K/4K/
+1%/publiccoldstart gates open. No weighted gap response evaluated this step.
 
 ## Active owner and next action
 

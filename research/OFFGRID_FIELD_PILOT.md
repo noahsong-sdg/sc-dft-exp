@@ -367,3 +367,12 @@ remaining819.674884956945s. No budget expansion/automatic retry. Sourcebuild/
 tests/preparation separately unmetered per ledger policy. This extracts and
 qualifies weights only; next actual weighted comparison must retain the complete
 angular support or explicitly measure excluded support without inventing gaps.
+
+Fine weights001 accepted:30.300005541648716s, individual121.546875MiB,
+sampledgroup101.8125MiB. Forecast20s missed/hard60s met. All projectedfields
+EXACT against saved raw row; all input/normalization/shape/guard controlsPASS.
+Metadata audit:512supported cells EACHgrid; all26692weighted finepoints have
+fullactive stencils, no exclusions/fills. Next full-angular single-energy gap
+versus coefficient reconstruction is possible using these signed weights.
+This is not an integrated weightedgap result yet. Source/protocol CI
+46211780173/46211826506PASS. Charge25310.625120584703s/26100.
