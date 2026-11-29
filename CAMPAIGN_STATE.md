@@ -24,11 +24,14 @@ not exhaustive independent all-entry recalculation or a physical error bound.
 Full array: research/raw/temperature-z-2k-segment-009/full-z.bin and full-z.meta.
 Do not edit old sweep raw flags or frozen source files.
 
-No live job/watcher. Fresh2K mode computation ACCEPTED, seed route REJECTED;
+No live material job/watcher. Candidate001 failed before solving on a metadata
+parser bug; raw root research/raw/temperature-candidate-2k-001 preserved.
+Failure record research/TEMPERATURE_CANDIDATE_FAILURE001.md. No automatic retry.
+Fresh2K mode computation ACCEPTED, seed route REJECTED;
 selected_index=0; no qualified conventional mode and no gap solve launched.
 Result research/TEMPERATURE_MODE_RESULT001.md; root raw/temperature-mode-2k-001.
-Latest accepted guarded campaign total28813.11802012505s;
-current admitted ceiling30000s;remaining1186.88197987495s. Historical11357.646588s
+Latest charged guarded campaign total28821.673175791595s (includes failed8.555s);
+current admitted ceiling30000s;remaining1178.326824208405s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -139,11 +142,19 @@ registered nonlinear warm-start route with exactly1and2meV initial scales.
 Old gap is an initial shape only;2K occupations/current U/Q used; no old
 certificate imported. Eleven controlsPASS1.726s;full504testsPASS154.067s;
 459Pythoncompile/momentPASS;fresh2objectbuildPASS1.215492750s. Source2075f72
-CI46231639951PASS;2212pin exact manifest and separate90s admission prepared
-for public publication before launch. Forecast<60s/<512MiBindividual;hard90s
+CI46231639951PASS;2212pin exact manifest and separate90s admission public
+atbbf196b before launch. Forecast<60s/<512MiBindividual;hard90s
 within unchanged30000s, quiet120/3GiB. No material candidate result yet.
 See research/TEMPERATURE_CANDIDATE_PROTOCOL001.md and
 research/TEMPERATURE_CANDIDATE_ADMISSION001.md.
+
+Candidate001 terminalFAIL8.555155667s: real metadata logical line is ' T',
+new Fortran string comparison required exact'T'; Python strips whitespace.
+Fixture omitted writer padding. No candidate output/solve occurred;2212pins
+unchanged. Frozen failed source/artifacts retained. Next add a regression using
+actual Fortran list-directed logical serialization, version the smallest trim
+fix/owner build paths, retain false-flag rejection, source gates/CI and explicit
+fresh-root resource decision before any new run. No corrected run admitted yet.
 
 Current-functional identifiability inventory and randomized-conditioning
 feasibility audit published at9971da5. Zero-Q gap qualification does not identify

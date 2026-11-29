@@ -1,0 +1,62 @@
+{
+  "status": "FAIL",
+  "candidate_accepted": false,
+  "full_native_residual_verified": false,
+  "receipt": {
+    "status": "FAIL",
+    "error": "RuntimeError: Native command exit 1",
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_candidate_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-candidate-2k-001",
+    "wall_s": 8.555155666545033,
+    "exit": 1,
+    "max_individual_descendant_rss_bytes": 113639424,
+    "sampled_peak_group_rss_bytes": 138510336,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 90.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "manifest_sha256": "b797ddbe24b7a2a056c84d791d3d9d4760088142dda271aeeb882149d80dda61",
+  "inputs_unchanged": true,
+  "verified_input_count": 2212,
+  "new_native_total_before_s": 28813.11802012505,
+  "new_native_total_after_s": 28821.673175791595,
+  "failure_stage": "Metadata logical parsing before warm-start solve",
+  "root_cause": "Fortran list-directed writer emits leading-space logical T; new string reader required exact T. Python reader strips whitespace and small fixture omitted the leading space.",
+  "independent_diagnosis": {
+    "actual_geometry_flag_repr": "' T'",
+    "native_error_stop": "Candidate initialization convention",
+    "no_candidate_output_produced": true
+  },
+  "artifacts": {
+    "build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-candidate-2k-001/build.log",
+      "bytes": 1618,
+      "sha256": "8a5a0359c93fa2fa2d476307dd6835c04c4cff1b2b716c404c3037b6f7c10ac6"
+    },
+    "native.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-candidate-2k-001/native.log",
+      "bytes": 158,
+      "sha256": "a2ec10d35e6efcc4afc5c74e239b5a6c30eeb95375f3b0ef1aab0e501d43fe65"
+    },
+    "temperature-candidate.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-candidate-2k-001/temperature-candidate.x",
+      "bytes": 87144,
+      "sha256": "4d67b304e0e42d1a740a5f10d1c0a4a25982a18639ce2125425dfcaee9b2c692"
+    },
+    "campaign_launch_watch.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-candidate-2k-001/campaign_launch_watch.json",
+      "bytes": 34,
+      "sha256": "bdd1272141a634c8cb7ab51c64ab845a1b1e9ff19c831653c38ff8357d9bc53a"
+    },
+    "results/candidate/receipt.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-candidate-2k-001/results/candidate/receipt.json",
+      "bytes": 644,
+      "sha256": "e5a738c5fa69660ea482d39dc7af3e0d00a9bc2536a02fe20c63aeed9af7aa74"
+    }
+  },
+  "next_action": "Preserve failed frozen source and raw root; source-versioned logical-reader fix with real serialized whitespace regression and new source/prospective resource gate. No automatic retry or changed amplitudes/tolerances."
+}

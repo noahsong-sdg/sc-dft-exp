@@ -7006,3 +7006,25 @@ Source/readback/current/old-gap closures verified during staging; no historical
 custom objects used by the fresh two-object build. Records-only diffcheck.
 Goal meter006 records7,216,616tokens/106,075elapsed seconds at06:03:20UTC;
 not billable cost/CPU/energy; guarded native/historical totals separate.
+
+## Candidate001 failed: real logical serialization rejected before Newton
+
+Manifest/admissionbbf196b public before launch; source2075f72 CI PASS.
+TerminalFAIL8.555155666545033s/exit1, individual113639424B/group138510336B;
+watcher failed,2212inputs unchanged, no candidate or readback. Full charge:
+28821.673175791595s/30000;remaining1178.326824208405s;historical separate.
+No live material owner/watcher and no automatic retry. No full-candidate RAM
+claim from this pre-solve peak. Failure record/diagnosis in
+research/TEMPERATURE_CANDIDATE_FAILURE001.md and temperature_candidate001_failure.json.
+
+Verified actual geometry line4=' T' from Fortran list-directed logical output;
+new driver incorrectly compared the raw string with'T'. Error stop occurs
+before old-gap loading/Newton. The fixture manually wrote'T' without padding;
+Python independent reader already strips whitespace. This is a reader bug,
+not evidence against the nonlinear candidate. Preserve failed frozen source.
+Next: writer-reader whitespace regression, new source-versioned trim fix with
+false-flag rejection and matching fresh build owner; adjacent invariants and
+all source/CI gates; new explicit corrected-source resource decision/manifest
+before any runtime. No tolerance/amplitude retuning or kernel allocation.
+Records-only staged diff gate; original504tests describe failed source coverage,
+not proof that the real serialization was accepted. Scientific goal incomplete.
