@@ -2069,3 +2069,16 @@ watcher for raw/original-u-gram-001, label gram,60s deadline/3GiB. Observed
 pressure2 initially, then1 with normal timer reset; no material child yet.
 Launcher handle68627; no duplicate/resume or cap change. Native total unchanged
 until terminal receipt; Brave and unrelated processes untouched.
+
+## Original-U Gram admission001 stopped at final pressure check
+
+The guard returned FAIL before Popen: host memory pressure was not normal.
+Receipt exit=null, child peak=null/group0; no executable or readback exists.
+Watcher terminal failed; no owned study/watcher remains. This is an environmental
+launch rejection, not a numerical Gram failure. Whole guard 0.0036793751642107964s
+charged: new native 35859.993869165744s; cap36500/headroom640.0061308342556s; historical
+11357.646588s separate, combined47217.64045716575s. Quiet waiting and prior
+staging/verification remain additional costs. No retry/admission or cap increase.
+See research/original_u_gram001_failure.json and ORIGINAL_U_GRAM_FAILURE001.md.
+All scientific gates remain open; goal incomplete. Continue low-memory source
+analysis; Brave/Docker/unrelated jobs untouched.

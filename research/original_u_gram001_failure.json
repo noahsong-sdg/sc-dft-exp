@@ -1,0 +1,34 @@
+{
+  "status": "FAIL",
+  "accepted_scientific_result": false,
+  "receipt": {
+    "status": "FAIL",
+    "error": "RuntimeError: Host memory pressure not normal",
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_u_gram.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/original-u-gram-001",
+    "wall_s": 0.0036793751642107964,
+    "exit": null,
+    "max_individual_descendant_rss_bytes": null,
+    "sampled_peak_group_rss_bytes": 0,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 60.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "launch_watch": {
+    "pid": 70937,
+    "phase": "failed"
+  },
+  "manifest_sha256": "a31da7d318509b1e681fb8b37dda612c3019ae55cd5f984629b8e0c88849af89",
+  "native_child_launched": false,
+  "gram_result_produced": false,
+  "guarded_native_total_before_s": 35859.99018979058,
+  "guarded_native_total_after_s": 35859.993869165744,
+  "guarded_native_cap_s": 36500,
+  "guarded_native_headroom_s": 640.0061308342556,
+  "combined_historical_and_new_s": 47217.64045716575,
+  "retry_admitted": false
+}

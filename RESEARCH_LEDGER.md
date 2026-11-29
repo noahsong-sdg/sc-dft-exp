@@ -9437,3 +9437,16 @@ PASS0.343s/2ownerPASS0.005s/full875PASS156.726s,634Pythoncompile/moment/diffPASS
 Parentpreflight15.347714208066463s/39174144B,3499pins additional. No material
 execution, kernel or Gram inverse. Native35859.99018979058s/cap36500 unchanged.
 See research/ORIGINAL_U_GRAM_OWNER001.md. Exact-source CI/admission required.
+
+## Original-U Gram admission001 stopped at final pressure check
+
+The guard returned FAIL before Popen: host memory pressure was not normal.
+Receipt exit=null, child peak=null/group0; no executable or readback exists.
+Watcher terminal failed; no owned study/watcher remains. This is an environmental
+launch rejection, not a numerical Gram failure. Whole guard 0.0036793751642107964s
+charged: new native 35859.993869165744s; cap36500/headroom640.0061308342556s; historical
+11357.646588s separate, combined47217.64045716575s. Quiet waiting and prior
+staging/verification remain additional costs. No retry/admission or cap increase.
+See research/original_u_gram001_failure.json and ORIGINAL_U_GRAM_FAILURE001.md.
+All scientific gates remain open; goal incomplete. Continue low-memory source
+analysis; Brave/Docker/unrelated jobs untouched.
