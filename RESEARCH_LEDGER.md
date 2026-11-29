@@ -6527,3 +6527,15 @@ Cumulative25636.00647058416s/cap27900;remaining2263.9935294158386s;no livejob/wa
 Frozen source/local gates/CI reused unchanged; no source edits. Prospective
 manifestf13266a public before launch. Result research/TEMPERATURE_Z_SEGMENT_RESULT002.md.
 No full Z/gap/response qualification. Next16641:24832 under existing admission.
+
+## 2 K Z segment003 accepted
+
+Completion24832/66867;8192new rows16641:24832; first16640left bytes
+unchanged. Exact beta/context/finite/padding/guard/closurepinsPASS.
+Wall106.8577795829624s;individual1679343616B/group1708523520B.
+Cumulative25742.864250167124s/cap27900;remaining2157.135749832876s;no livejob/watcher.
+Frozen source/local gates/CI reused unchanged; no source edits. Prospective
+manifestb5efa35 public before launch. Result research/TEMPERATURE_Z_SEGMENT_RESULT003.md.
+No full Z/gap/response qualification. Next bounded continuation under existing
+admission; final oracle dependency traced separately without changing frozen
+8.05K files. Docs/results-only diffcheckPASS; no redundant source tests.
