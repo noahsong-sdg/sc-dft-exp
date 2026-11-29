@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank56 candidate005 reduced root ACCEPTED; full residual unqualified.**
+[Result](research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT005.md):2891pins;
+starts1/2meV each5Newton; coefficient residuals<3.5e-16; cross-start1.17e-14.
+Guard83.259841542s/273.66MiB sampled group; independent replay76.233s/93.66MiB.
+Watcher40739/session61376 terminal. Native32536.909187666923s/cap33100;
+563.090812333077s remain. Screen source b8d51b9 CI46254367254 PASS; next exact
+screen manifest with actual ledger, not full action. No owned heavy job. Goal
+incomplete; earlier entries historical.
+
 **Rank56 candidate005 watcher LIVE.** Watcher40739 verified in ps; launcher
 exec61376; exact manifest/admission e6c6033 public before launch. Source f51713c
 CI46254139835 SUCCESS. Root raw/temperature-occupation-candidate-2k-005; quiet120

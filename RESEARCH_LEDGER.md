@@ -8375,3 +8375,14 @@ Native before32453.649346125163s/cap33100; terminal actual charge pending. Poll
 same session61376; no duplicate/retry. Post-guard accepter
 /tmp/sc-dft-accept-occupation-candidate005.py only after terminal PASS.
 No full/response acceptance. Goal incomplete; earlier entries historical.
+
+## Rank56 candidate005 reduced root accepted
+
+**Rank56 candidate005 reduced root ACCEPTED; full residual unqualified.**
+[Result](research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT005.md):2891pins;
+starts1/2meV each5Newton; coefficient residuals<3.5e-16; cross-start1.17e-14.
+Guard83.259841542s/273.66MiB sampled group; independent replay76.233s/93.66MiB.
+Watcher40739/session61376 terminal. Native32536.909187666923s/cap33100;
+563.090812333077s remain. Screen source b8d51b9 CI46254367254 PASS; next exact
+screen manifest with actual ledger, not full action. No owned heavy job. Goal
+incomplete; earlier entries historical.
