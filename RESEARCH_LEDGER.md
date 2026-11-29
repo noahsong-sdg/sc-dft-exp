@@ -6271,3 +6271,23 @@ accepted freq_min=0 and unmodified channel arithmetic. No nativejob or additiona
 ledgercharge. Next implement bounded expansion/material owner with accepted
 reader002 + exact registered right-state/gg/omega/occupation bindings, then
 preregister comparisons before measuring four rows. Scientific goal unachieved.
+
+### Selected-field material001 source and preregistration
+
+Previous goal turn was progress: native contraction source/analytic tests
+published941e7b4; GitHub CI46209842076PASS. New bounded material owner builds
+separate compact-expansion and real-kernel contraction executables. Full
+native gg/omega hashes required before targetband selection. Explicit numeric
+elph paths must equal accepted geometry manifest file set. Accepted reader002
+and regenerated registered exact state bind all used data. Both TR settings,
+two targetcells, direct/interpolated floating payload checks then16total rows.
+No old source changes. Sources348non-testlines plus narrow readback tests.
+Fresh real pinned source builds for BOTH programsPASS. Frozen comparison bounds
+and one hard120s/3GiB/quiet120 protocol in OFFGRID_FIELD_PILOT.md. Native cap
+unchanged; do not launch until finalgate/public pinning. No material result yet.
+
+Material001 final sourcegate:425tests82.570sPASS;409PythoncompilePASS;
+moment_refinementPASS;diffcheckPASS; BOTH real source-only Fortran programs
+freshly linkedPASS. No executable changes aftergate. Readback fixtures cover
+coverage/stale/nonfinite/reference/normalization/bound failures; native analytic
+contraction and prior native interpolation/record fixtures also passed.

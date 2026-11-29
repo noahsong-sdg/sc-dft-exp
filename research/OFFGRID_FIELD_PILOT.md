@@ -240,3 +240,49 @@ Source gate for row implementation:421tests78.551sPASS;406PythoncompilePASS;
 moment_refinement/diffcheckPASS; real pinned native kernel+Gauss+row fresh
 standalone compilePASS. No material evaluation and no executable changes after
 gate. Native total unchanged25268.089291625973s/26100.
+
+## Four-row material reproduction001 preregistration
+
+Admit ONE fresh source build and evaluation after source finalgate and public
+protocol pinning. Existing native cap26100s unchanged; charged25268.089291625973s,
+remaining831.910708374027s. Forecast<60s/<256MiB individual, hard120s/3GiB group,
+120continuous normal-pressure seconds. One owned job/watcher only. Failure is
+charged and published; no automatic retry or tolerance adjustment.
+
+Execution path: accepted reader002 -> numeric geometry + selected BOTH-channel
+payload -> unchanged native k_kplusq_sym/interpol_g_v -> native read_elph
+arithmetic -> selected_field_row -> saved registration/occupation comparisons.
+Original input elph files are required at their pinned numeric-ID paths.
+Complete gg0 and omega0 hashes must equal ba64fb18… and23e776d… before any
+selection. The owner validates reader receipt/closure, regenerates registration
+from the frozen native source, and binds every used file before and after.
+No historical source, gap, geometry, input, solver setting or reference changed.
+
+For each explicit TR setting false/true, expand targetcells1/512 two ways:
+native direct coarse expansion and native interpolation at exactly matching
+coarse coordinates. Compare all floating Vc(20,26,512), gg(3,2,512),
+omega(3,512) entries. Each maxerror bound =2e-13+2e-12*maxabsolutevalue over
+both arms, separately per array. These are fixed tight reproduction bounds,
+using the existing native row-oracle absolute/relative envelope. They are NOT
+physical discretization/error bounds. At exact coarse points nonzero weights
+must equal1; positive normalizers required. Full expanded payload17334272B.
+
+Then evaluate the four frozen nonzeroenergy band7 rows for each method/TR
+(16 row evaluations total) against ALL67940 signed right partner states and
+all26 partner bands. Native nmf=nci10/scdft_kernel2/emin1e-7/beta19613.355577892344,
+finiteT, freq_min0/freq_min_ratio-1, xic<0 fixed. Compare each Z, unnormalized
+map and normalized map to its registered reference with bounds
+2e-13+2e-12*abs(reference). Require exact16-key coverage and independently
+verify -image/(1+Z) normalization (2e-18+2e-13*abs(mapped)). Recomputed right
+occupation must agree with saved checkpoint to maxabsolute1e-14 (prior native
+occupation envelope). Zero/nonzero energies and signed weights preserved.
+
+Acceptance: terminalguardPASS, complete native markers, real compact hashes,
+all floating expansion/16row/occupation bounds satisfied, immutable input/output
+identities and source/guard lineage. Preserve native failure console before
+raising. Readback tests reject missing/duplicate/stale/nonfinite/wrong-reference
+rows, inconsistent normalization and expansion violations. Existing native
+analytic fixtures cover the contraction, but real-material agreement remains
+unproven until this protocol completes. This is evaluator reproduction against
+fixed coarse partners, NOT offgrid accuracy, finer equilibrium convergence,
+conditioning or the final1% physical response gate.
