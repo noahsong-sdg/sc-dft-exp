@@ -8103,3 +8103,14 @@ Sourceaee60a1 CI46250490189 PASS;2784pin prospective manifest
 Next public push then quiet120normal-pressure gate. No watcher/native process
 yet. Screen shares qualified source, but still requires accepted trial result
 and actual terminal charge. Scientific goal incomplete; earlier entries historical.
+
+## Rank55 trial004 live watcher
+
+**Rank55 candidate004 watcher LIVE.** Watcher53463 verified in ps,
+normal pressure; launcherexec85757. Exact2784pin manifest12fb529 public before
+launch; sourceaee60a1 CI46250490189 PASS. Root
+`research/raw/temperature-occupation-candidate-2k-004`; quiet120 then hard120s/3GiB.
+Before31715.531941833757s/cap32400; terminal charge pending. No duplicate/retry
+or automatic followup. Screen source passed CI but still requires accepted trial
+and actual terminal charge. Goal incomplete; inspect existing owner/receipt first.
+Earlier entries historical.
