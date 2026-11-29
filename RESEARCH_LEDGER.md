@@ -8851,3 +8851,17 @@ session93029 terminal, no owned heavy job/watcher. Native34981.54446162455s/cap3
 Next source-qualify matched pilot owner with complete controls/candidate/Z/
 compact-state/library context and independent coefficient+restart readback.
 No material kernel action or full-space norm/physical response accepted.
+
+## Matched2K P material pilot owner source qualified
+
+New temperature_compact_p_material.py binds accepted v3 build002/inverse001,
+exact20-source/reference plan, candidate/Z/compact state and strict2K controls.
+Independent21selected coefficient controls plus native continuous/split replay;
+duplicate-P flag explicitly does not imply independent full-P evaluation.
+Focused2tests PASS2.281s;810suite PASS120.892s;582Python compiled,moment/diff PASS.
+Real read-only parent preflight3229pins PASS8.580796916s/37142528B parent peak,
+additional preparation. See research/TEMPERATURE_COMPACT_P_PILOT_OWNER.md.
+No material job/watcher or kernel action. Native34981.54446162455s/cap35300,
+318.45553837544867s remain unchanged. Next exact public sourceCI, fresh pinned
+manifest and one90s pilot admission; no retry/resume/extension. Full-space
+conditioning/current/response and complete campaign goal remain unverified.
