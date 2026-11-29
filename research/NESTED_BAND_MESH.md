@@ -525,3 +525,27 @@ the paired-grid discrepancy into commonenergy/band, thermalvelocity-squared and
 curvature contributions, including the native single-state branch, and reproduce
 both existing totals. That decomposition can locate what a further convergence
 control would need to resolve before admitting another material calculation.
+
+## Paired-grid decomposition admission
+
+Trace: qualified reader uses thermal*rawsecond + curvaturecoefficient*rawcurvature
+on resolvedstates, plus actual assignedvelocity/curvature/weight for native single
+states. The new decomposition preserves exactly those terms and gaps, grouped by
+side,band,xi label and fixed |beta*xi| windows <=1,(1,10],>10 with energy sign.
+Native single-state rows aggregate by window/band, not an invented common xi.
+Signed quadrature terms remain signed; these are not probabilities/errorbars.
+
+The existing reader first requalifies receipt/state mapping/labels/weights/orbits.
+New output must reconcile both saved combinedrawsecond totals within
+64eps*sumabsolute individualthermal/curvatureterms. It does not fit or alter a gap.
+Synthetic tests exercise resolvednodes, negative single-state weight, asymmetric
+gap, two termtypes and changed/missing support; separate stiffnessstate-sum check.
+Old pinned source stays unchanged. No causal explanation is accepted just because
+a grouped contribution is large: this is localization for the next control.
+
+Value decision admits only this algebraic readback after sourcechecks/publication:
+the2.84%pairedspread remains above1% while velocitystep effect is~0.5% and gapbasis
+change ppm. Cheaper than another DFT/kernel/response run, and saved totals alone
+do not identify energy/band/term localization. Priorbase replay1.028s/174.2MiB;
+forecast<5s/256MiB,hard20s/3GiB/quiet120. Cap26100unchanged,charge25224.479007459096s.
+No other material/convergence run or budgetexpansion admitted. Sourcegate pending.

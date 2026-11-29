@@ -6089,3 +6089,7 @@ Finerchaincost6.883622+36.388410+1.028057s, plus separateworkflowcosts nothidden
 Conditional32/64experiment complete, no further numericalrun/expansion.
 Next reconcilepairedresponse by commonenergy/band andthermal/curvatureterms,
 includingnative singlestates, before another materialconvergence admission.
+
+Paired-grid decomposition source/preparation: exact qualifiedthermal*rawsecond+curvature*rawcurvature, actualsinglebranch, groups byband/energy/sign/|beta*xi|windows.3focusedtestsPASS incl signedweights/independentstiffness/stalesupport. Value: localize2.84%pairedspread before morematerialcompute. Admitonly20sreadback/quiet120/3GiB aftersourcegate/publication;forecast<5s/256MiB from1.028sbasereplay. Cap26100/charge25224.479007459096 unchanged.
+
+Paireddecomposition finalsourcegate404testsPASS74.996s;389PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate typecheck.2570pins staged2.805079s separateworkflow. No source edits aftergate. Publish20sreadback protocol beforelaunch.
