@@ -6132,3 +6132,14 @@ newsolve nor upstream regeneration admitted. Next audit shifted/unshifted
 interaction geometry/symmetry. No nativejob or densearrays; nativecharge
 unchanged25227.124823917486s/26100. Workflow audit time unmetered and excluded
 fromguardednativeledger. Sources unchanged; prior407test gate retained.
+
+### Cross-grid geometry001 admission
+
+Admit fresh compiled unchanged k_kplusq_sym vs exact doubled-integer geometry
+on26releasedq/48rotations/all512cells, both explicit time-reversal settings.
+Actualcell and Cartesian-q transform required; portablebody exactequal upstream.
+All nativecounts/indices exact and all262144crosspairs covered percase orFAIL.
+Forecast<30s/256MiB, hard60s/3GiB/120squiet. Within existing26100s cap;
+no gap/interactionvalue/kernel/response run, no further expansion. Source/test
+verification workflow cost separate from charged guarded native run. See
+research/ANGULAR_INPUT_FEASIBILITY.md for preregistered scope and stopping rule.

@@ -77,3 +77,40 @@ Verification: all26 header dimensions/band ranges/mode counts agree; owning
 source paths and SHA256 identities recorded; git diff whitespace check. Prior
 407-test source gate remains applicable because executable sources are unchanged.
 No physical normalization, conditioning, temperature or1% gate closes here.
+
+## Preregistered cross-grid geometry control001
+
+Admit one geometry-only native replay within the remaining872.8751760825144s
+budget; no expansion. Forecast <30s and <256MiB, hard60s/3GiB, existing120s
+normal-pressure prerequisite. No gap, Z, thermal kernels or interaction payload
+values are evaluated. One fresh compiled executable; both time-reversal settings
+are tested explicitly, rather than inferred from magnetic metadata.
+
+Owning cause to check: native k_kplusq_sym rotates an unshifted source k and
+k+q, then subtracts half a cell from the latter before integer indexing. An
+origin, sign, cell transform or partner-axis error here would contaminate the
+two-sided model before any nonlinear solve. No such error is established.
+The portable routine is byte-identical to this upstream routine; source hashes
+and full extracted-body equality are required in the replay.
+
+Independent reference uses doubled integer cell coordinates: left endpoints
+even, right endpoints odd; q from each of26 released headers must be odd on
+that doubled8-grid. It rotates both endpoints, rejects operations off the
+shifted grid, and records source/target partner indices with native loop order.
+The compiled unmodified native routine receives the actual crystal cell and
+Cartesian-transformed q vectors, not an identity-cell surrogate. Coordinate
+roundtrip <=1e-12 is required. Every count and stored index, including unused
+zero slots, must equal the independent integer arrays. Every8^3-by-8^3 pair
+must have positive coverage in both settings. Native mismatches or uncovered
+pairs reject the geometry control; no tolerance relaxation or rerun allowed.
+
+Unit controls: literal2^3 identity/inversion partner assignments, periodic q
+translations, time-reversal multiplicity doubling, a rotation off the shifted
+grid, invalid parity/context, changed source, truncated payload and wrong
+partner. These do not replace the material compiled comparison.
+
+Passing establishes index/coverage consistency for these inputs only. It does
+not establish interaction values, microscopic-grid convergence, reciprocity,
+conditioning, response normalization or the source of the2.8415% spread. If it
+passes, move to a precisely specified interpolation/quadrature or independent
+input pilot, rather than spending on another copy of this geometry test.
