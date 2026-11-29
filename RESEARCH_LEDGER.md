@@ -6336,3 +6336,30 @@ Offgrid source finalgate:432tests107.543sPASS;414PythoncompilePASS;
 moment_refinement/diffcheckPASS; BOTH fresh real Fortran programs compilePASS.
 All10 recorded coefficient-diagnostic input hashes and exact field seed gap SHA
 match; pin these identities in the launch manifest. No source edits aftergate.
+
+### Offgrid edge001 material PASS: local interpolation effect
+
+GuardPASS6.570045083295554s; individualpeak138002432B(131.609375MiB), sampled
+group236421120B(225.46875MiB).571inputpins/receipt/watch/rawreadback/outputs/
+qualifiedparentclosure accepted; independent raw text and periodicbytes replayPASS.
+All16rows and normalized positive expansion controlsPASS. Both compact hashes
+exact. Saved endpoint maxZerror1.7763568394002505e-15; periodic interaction
+bytes EXACT and periodic rowvalues EXACT; TRmaxZdifference6.217248937900877e-15.
+All67940 partner occupations match saved native checkpoint EXACTLY.
+
+At directed diagnostic edge412->476, band7,beta*xi1.2237423098717977:
+fractions.25/.5/.75 fieldgap exceeds straight endpoint-gap interpolation by
+1.5059836869083918% /2.869855527054331% /3.0884637668751034%; corresponding
+thermalcoefficient increases3.003921103525572% /5.76797232008424% /
+6.220357869596237%. BothTRsettings agree within frozenbounds. This is local
+model-reconstruction evidence, selected using priorresponse outcomes; it is NOT
+an independent/global error estimate and does not prove the cause or resolution
+of2.8415% pairedspread. Supports next controlled weighted angular reconstruction
+comparison against same coarse partner quadrature, rather than assuming endpoint
+gap interpolation is adequate. No new equilibrium/microscopic convergence.
+
+Source27f85b5 CI46211113465PASS; protocol2da3203 CI46211145442PASS.
+432tests107.543s/414Python/moment/diffcheck/bothrealbuildsPASS; no sourceedits
+aftergate. Charge25280.325115043055s/26100; remaining819.674884956945s.
+No livejob/watcher. Both individual and sampledgroup peaks reported; no matched
+whole-study RAM/speedup claim. Conditioning/functional/2K/4K/1%/coldstart open.

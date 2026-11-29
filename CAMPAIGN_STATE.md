@@ -10,24 +10,22 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Selected native field rows001 terminalPASS5.665778333786875s, individual peak
-138199040B(131.796875MiB). Full gg/omega hashes match native references;
-direct/interpolated floating expansions at cells1/512 pass. All16 registered
-nonzeroenergy row comparisons (four rows,bothmethods,bothTR) meet fixed bounds.
-Direct maxZ/map errors7.99e-15/6.10e-20Ry; interpolated2.75e-12/6.81e-18Ry.
-All67940 partner occupations exactly match frozen checkpoint. All partner bands
-and both channels preserved. [Accepted result](research/selected_field_rows001_result.json).
-525pins/receipt/watch/outputidentities/parentclosure accepted; independent raw
-text replayPASS. Source639a5f3 CI46210275236PASS; protocolbac7479
-CI46210317173PASS. Finalgate425tests82.570s/409Pythoncompile/moment/diffcheck/
-bothrealnativebuildsPASS. No executable changes aftergate.
-No livejob/watcher. Nativecharge25273.75506995976s/26100;
-remaining826.24493004024s. Prior reader002 and failedreader001 preserved.
-Coarse-row evaluator reproduction qualified; no general offgrid accuracy,
-new equilibrium solution or physicalresponse certificate. Next targeted
-energy-dependent offgrid field protocol against fixed coarse partners, tied
-to angular coefficient mismatch. Objective NOT achieved; paired response
-spread2.8415%, conditioning/functional/2K/4K/1%/publiccoldstart gates open.
+Offgrid edge001 terminalPASS6.570045083295554s, individualpeak131.609375MiB,
+sampledgroup225.46875MiB. Directed band7 edge412->476 at beta*xi1.2237423:
+quarter/half/threequarter gap1.506/2.870/3.088% above linear endpoints;
+thermal coefficient3.004/5.768/6.220% higher. Endpoints match saved native
+Z/map, periodic interactionbytes and rowvalues EXACT, bothTR agree, all67940
+partner occupations EXACT. Full compact hashes/pins/closure/output controlsPASS.
+[Accepted offgrid evidence](research/offgrid_field_edge001_result.json).
+Selection used prior response outcomes; local effect, NOT global error or
+causal explanation of2.8415% pairedspread. No new equilibrium/microscopic grid.
+Source27f85b5 CI46211113465PASS; protocol2da3203 CI46211145442PASS.
+432tests107.543s/414Python/moment/diffcheck/bothrealbuildsPASS; no sourceedits
+aftergate. No livejob/watcher. Nativecharge25280.325115043055s/26100;
+remaining819.674884956945s. Next controlled WEIGHTED angular reconstruction/
+response comparison against same fixed coarse partners; avoid extrapolating
+from one selected edge. Objective NOT achieved; conditioning/functional/2K/4K/
+1%/publiccoldstart gates open. Prior accepted16coarse rowcontrols preserved.
 
 ## Active owner and next action
 

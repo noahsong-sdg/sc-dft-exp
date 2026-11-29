@@ -328,3 +328,14 @@ on this unknown diagnostic; it is NOT an integrated/global response-error bound.
 One fresh sourcebuild+run after final sourcegate/public manifest: forecast<60s/
 256MiB individual, hard120s/3GiB/120snormal, no budget expansion or automatic
 retry. Currentcharge25273.75506995976s/26100 leaves826.24493004024s.
+
+Edge001 terminalPASS6.570045083295554s; individual131.609375MiB,
+sampledgroup225.46875MiB. Fixed endpoint/periodic/TR/occupation/convexity checks
+PASS; periodic interactionbytes and rowvalues EXACT, right occupation EXACT.
+At.25/.5/.75, fieldgap above linear endpoints1.506/2.870/3.088%; thermal
+coefficients3.004/5.768/6.220% higher. Directed local diagnostic only: no weighted
+response integration/global bound/causal proof or microscopic convergence.
+Source/protocol CI46211113465/46211145442PASS; accepted result
+ offgrid_field_edge001_result.json. Nativecharge25280.325115043055s/26100.
+Next controlled weighted response comparison must decide how to reconstruct
+angular gap field consistently; single-edge variation is not final acceptance.
