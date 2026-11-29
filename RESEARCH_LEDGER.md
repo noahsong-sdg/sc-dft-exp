@@ -9210,3 +9210,33 @@ source/output/receipt/architecture/library validation. Onlythisquietwatcher.
 No newkernel/nofullspaceconditionederror/currentaccepted;goal incomplete.
 Brave/Docker/OrbStack/unrelated workloads untouched.
 
+
+## Complete saved same-side block spectra accepted; three fixed2norm criteria fail
+
+Sole spectrum001 guard PASS13.951102333609015s/hard90, no SCTK kernels.
+Individual peak256376832B (~244.50MiB), sampledgroup281657344B (~268.61MiB).
+Every saved row used in bothsame-side blocks. Unit largestsingulars
+1.7113453026549736/1.841111818268593;gapthermal2.5665049267093267/
+2.6175143137109447;quadratureD1238.38439637879/3846.7743391170634.
+Independent original-factor witnesses reproduce norms; allfactorGram,
+orthogonality/inputnorm/everystateaction controls PASS. Maxaction error/bound
+0.00010751515084636779. Complete acceptedclosure3395pins. No outwardcertificate.
+Postguardparent/derivedD/h/SVD/output recheck56.52189795766026s/95682560B additional.
+Native35767.339713748865 ->35781.29081608247s/cap36500;718.7091839175264s remain.
+Historical11357.646588s separate;combined47138.93740408248s. No ownedjob/watcher;
+pressure1. Sourceac3323d CI46278619639PASS;828localtests PASS130.117s,
+598Python compiled,moment/diffPASS. Public temperature_block_spectrum001_result.json
+and TEMPERATURE_BLOCK_SPECTRUM_RESULT001.md own evidence. Goal incomplete.
+
+CurrentB fails all three tested2norm criteria alreadyon same-side blocks;
+fullkernel sweep of these failing norms is unjustified. This is not physical
+nonexistence or exclusionofall inverses/norms. Next reviewable split: (1) compute
+small M_s=I-C_s D_s U_s fromsavedfactors, test invertibility/conditioning;
+(2) onlyifqualified, assess candidate block correction
+T_s=(I-U_s C_s D_s)^-1=I+U_s M_s^-1 C_s D_s and Bnew=diag(T_s) B;
+(3) independently test exact same-side cancellation and transformed residual;
+(4) newcross-block full-action/norm qualification remains required. OldP/C
+cannot simply be relabeled as newcrossdefect. See source resultdocument.
+This is a proposed algebraic route, not an adopted inverse or newnativeadmission.
+No cap increase/retry/full sweep. Physical current/4K/grids/1%/coldstart gates open.
+
