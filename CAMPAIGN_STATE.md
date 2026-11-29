@@ -10,6 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank57 residual screen006 prospective launch
+
+Accepted candidate006 public08396b4; exact source6e74da7 / CI46257911873 PASS.
+Fresh research/temperature_occupation_screen006_manifest.json binds2994pins.
+Native before33334.662821583304s/cap33800; hard180s leaves285.337178416696s
+in the worst case. Quiet120s,3GiB,single-thread, one owner, fresh root
+raw/temperature-occupation-screen-2k-006. Manifest published before launch.
+Arithmetic qualification and rejection-only witnesses; no full convergence
+or full action admission. Goal incomplete; previous entries historical.
+
 ## Rank57 trial006 accepted reduced root
 
 Independent ancestry/replay/readback PASS,2986 closure pins. Both starts five
