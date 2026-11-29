@@ -10,13 +10,18 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-2K Z continuation segment001 source8876026 CI46218832202PASS; inputsb3626ce
-CI46218835802PASS.462tests77.108s/441Pythoncompile/moment/diffcheck/
-fresh11objectnativebuildPASS.1060pins; rows257:8448; exact pilot context.
-One guarded watcher active at `raw/temperature-z-2k-segment-001`, hard240s.
-Inspect process/watch/receipt before resuming; do not duplicate/retry.
-[Protocol](research/TEMPERATURE_Z_SEGMENT_PROTOCOL001.md).
-No new checkpoint accepted yet; completed ledger25423.384434667732s.
+2K Z segment001 ACCEPTED:8192new rows, completion8448/66867;
+first256left doubles unchanged byte-for-byte; exact2K context/beta,
+finite/padding/terminal guard/1071closurepinsPASS.
+[Result](research/TEMPERATURE_Z_SEGMENT_RESULT001.md).
+Guard106.35187833337113s; individual1.547974GiB/group1.570084GiB.
+No live job/watcher. Latest guarded total25529.736313001104s.
+[Remaining2K Z admission](research/TEMPERATURE_Z_REMAINING_ADMISSION001.md)
+raises local cap to27900s within authorized conditional16h policy;
+remaining2370.2636869988964s. No2Kgap/4Kproduction admitted.
+Source8876026 CI46218832202PASS; inputsb3626ce CI46218835802PASS.
+462tests77.108s/441Pythoncompile/moment/diffcheck/fresh11objectbuildPASS.
+Historical entries below retain their then-current ledger/caps.
 
 Fresh2K native Z pilot001 ACCEPTED: first256left rows/all67940right partners;
 entire partial Z cached/direct and split checkpoint comparisons BITWISE equal.

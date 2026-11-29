@@ -6503,3 +6503,17 @@ source8c4d841 CI46217950759/manifest339173e CI46217965676PASS.
 No source edits aftergate. Next bounded exact-context contiguous2K continuation
 then production/resource decision, no automatic retry or tranche expansion.
 Conditioning/physicalresponse/2K4Kgaps/isotropic/1%/publiccoldstart stayopen.
+
+## 2 K Z segment001 accepted; remaining sweep admission
+
+8192new left rows257:8448 accepted,1071closurepinsPASS; first256left
+bytes unchanged. Exact2K beta/context and finite/padding readbackPASS.
+Guard106.35187833337113s, peak individual1.547974GiB/samplegroup1.570084GiB.
+Latest cumulative25529.736313001104s; no livejob. Full Z/gap/response
+not accepted. Source462tests77.108sPASS/441Pythoncompile/moment/diff/
+fresh11objectbuildPASS; source/inputCIs46218832202/46218835802PASS.
+Docs/results only since source freeze; source tests not repeated.
+Prospective remaining2K Z admission raises cap26100→27900s under user's
+conditional16h policy, +1800s only for Z and necessary qualification.
+See research/TEMPERATURE_Z_SEGMENT_RESULT001.md and
+research/TEMPERATURE_Z_REMAINING_ADMISSION001.md for evidence and stops.
