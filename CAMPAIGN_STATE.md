@@ -10,6 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank58 preparation007 and independent replay accepted
+
+Sourcef1c52b9 / exactCI46261325138 PASS before execution. New rank58 basis
+126096640B; both old Q/U blocks preserved byte-for-byte. Reconstruction errors
+<3.1e-18 versus2e-13. Unit direction/old-Q overlap2.344e-18; relative occupation
+defect4.7111960079931474e-7,not a solved candidate. See
+research/TEMPERATURE_OCCUPATION_PREPARATION007.md. Preparation98.6484s/101MiB,
+replay3.5802s/54.73MiB additional Python work,native0. Processes terminal;
+no owned heavy job. Native34055.1763510833s/cap34500 unchanged. Next separately
+qualify parent/trial/screen; no native admission/cap extension. Goal incomplete.
+
 ## Rank58 preparation007 source qualified locally
 
 Version7 binds rank57/generation6 and complete rejected validation001 whose
