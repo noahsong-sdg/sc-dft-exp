@@ -1,0 +1,60 @@
+{
+  "schema": "temperature-2K-streamed-occupation-source-gate-v4",
+  "full_tests": {
+    "count": 674,
+    "wall_s": 99.486,
+    "status": "PASS"
+  },
+  "focused_tests": {
+    "count": 4,
+    "wall_s": 0.248,
+    "status": "PASS"
+  },
+  "python_compile_files": 525,
+  "moment_replay_exit": 0,
+  "separate_typecheck": "not configured",
+  "native_source_changed": false,
+  "new_native_job_admitted": false,
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/prepare_temperature_occupation_v4.py",
+      "bytes": 5960,
+      "sha256": "593e5bcc238ae4aa86cbf4851cc463c1b19dd1e9d9744aaf20b36eea446c0bd5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_prepare_temperature_occupation_v4.py",
+      "bytes": 5926,
+      "sha256": "4eac148020dbae1adc87c8e8b712fa46d19cfccb646dc55a1cc7f684bb823a90"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stream_occupation_enrichment.py",
+      "bytes": 2720,
+      "sha256": "84d80dfddaf4b08257dc8f1ca4dc9f558b15fe4a579423c441b8fa954dad6eba"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_parent.py",
+      "bytes": 4166,
+      "sha256": "fee58e07299f5cc7116b92e8c02c38353146a1cb04e7c8a95e93aa9fc6e49ca9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_parent_v2.py",
+      "bytes": 4761,
+      "sha256": "e845770d0f993d4642f6b05cfa56fa34e1861b5c2598e386557037b8eeb8b901"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_parent_v3.py",
+      "bytes": 4762,
+      "sha256": "60e0eab7c4a254a06cbc0e874a139e4c65882a55b4eb18d58bf0ad1aa696bf2f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/replay_temperature_occupation.py",
+      "bytes": 4383,
+      "sha256": "bd6adfa601f50d696860778d61d06839d652ca34a4c91f6fb5a7b44b31fb086d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/TEMPERATURE_OCCUPATION_PREPARATION004.md",
+      "bytes": 2876,
+      "sha256": "ed2f153a43d98fb55c72e587100abbb84624a2765bd01c6de53847cadfe0d566"
+    }
+  ]
+}
