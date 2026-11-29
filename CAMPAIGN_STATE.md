@@ -10,6 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank55 trial/screen source locally qualified; exact public CI pending.**
+[Trial](research/TEMPERATURE_OCCUPATION_CANDIDATE_SOURCE004.md) and
+[screen](research/TEMPERATURE_OCCUPATION_SCREEN_SOURCE004.md):688tests/531compile/
+moment PASS; actual generation4 validation2776pins,61.461s/83.25MiB, native0s.
+Preparation6c41b3c CI46250165549 PASS. Separate conditional admissions004 require
+exact source CI/public manifest; screen additionally requires accepted candidate
+and actual terminal charge. No runtime launched. Native31715.531941833757s/
+cap32400;684.468s remain. No cap increase/full-action admission. Scientific goal
+incomplete; earlier entries historical.
+
 **Rank55 matched basis PREPARED and independently REPLAYED.**
 [Preparation](research/TEMPERATURE_OCCUPATION_PREPARATION004.md): oldQ/U bitwise
 preserved, occupation/image errors2.98e-18/1.98e-18 vs2e-13.2771pins,119574400B.

@@ -8074,3 +8074,22 @@ rejection screen before allocating any full acceptance action. Full gaps,
 conditioning/error transport, grids,2/4/8.05K response, physical current/units/
 vertex assumptions, matched reference,1% numerical qualification and public
 cold start remain open. Scientific objective not achieved.
+
+## Rank55 trial and rejection-screen source qualification004
+
+**Rank55 trial/screen source locally qualified; exact public CI pending.**
+[Trial](research/TEMPERATURE_OCCUPATION_CANDIDATE_SOURCE004.md) and
+[screen](research/TEMPERATURE_OCCUPATION_SCREEN_SOURCE004.md):688tests/531compile/
+moment PASS; actual generation4 validation2776pins,61.461s/83.25MiB, native0s.
+Preparation6c41b3c CI46250165549 PASS. Separate conditional admissions004 require
+exact source CI/public manifest; screen additionally requires accepted candidate
+and actual terminal charge. No runtime launched. Native31715.531941833757s/
+cap32400;684.468s remain. No cap increase/full-action admission. Scientific goal
+incomplete; earlier entries historical.
+
+Versioned generation4 validator/owners preserve native driver/kernel/solver/
+readback and thresholds. Trace and stale-generation/rank/lifecycle controls in
+source documents. Trial focused7PASS.016s, screen7PASS.030s; full688PASS97.454s,
+531compile/moment/diff PASS. Real2776pin validation61.460732875s/87293952B is
+additional Python cost, not a native action. Trial120s/screen180s separately
+conditional; exact CI and public manifest still required. No automatic launch.
