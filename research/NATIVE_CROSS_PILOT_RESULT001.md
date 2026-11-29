@@ -35,7 +35,7 @@ loading both kernel tiles and full factors together. Exact bitwise reference
 controls protect behavior; memory is reduced by storage lifetime and streaming,
 not by truncating ranks or changing precision. No code changed in this result.
 
-A naive constant per-row CPU proxy is801.987539625004s for66867rows, before
+A naive constant per-row CPU proxy is801.9881708437538s for66867rows, before
 startup/checkpoint/readback; this is an extrapolation from first64rows, NOT a
 qualified full-wall forecast. It exceeds current582.2389378344225s headroom.
 The earlier mixed benchmark forecast648.17s is superseded as the planning proxy,
