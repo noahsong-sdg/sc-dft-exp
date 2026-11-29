@@ -10,6 +10,21 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Explicit2K compact startup source qualified; material build next
+
+Old compact linker would select nonlinear_map_probe.f90 with hardcoded8.05K.
+New temperature_compact_driver.f90 follows frozen2K residual initialization,
+loads matchedZ/candidate and calls requested stable compact pass. New
+temperature_compact.mk selects only P/defect v2 with reference QE libraries;
+old launcher/seed/Accelerate excluded. Native fixture verifies initialization
+order/2K handoff and rejects nonzeroQ/stale controls/contexts/wrongZ root.
+Final795testsPASS111.744s;575Python compiled,moment/diff PASS; latest focused
+source-override check3testsPASS0.854s. Prior derivative source8c78f14 public
+CI46268171447PASS. No actual2K material build/pilot yet; owner must pin inverse001
+closure, fresh compile plan and controls before admission. See
+research/TEMPERATURE_COMPACT_START.md. Native34958.936757374875s/cap35300
+unchanged,341.063242625125s remain. No owned heavy job/watcher; goal incomplete.
+
 ## Native derivative cancellation reproduced; versioned passes fixed
 
 Synthetic actual-native regression demonstrates old P and defect drivers reject
