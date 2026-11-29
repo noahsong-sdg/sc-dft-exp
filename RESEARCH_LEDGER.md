@@ -8419,3 +8419,15 @@ uncached/occupations PASS. Guard113.747909542s/1025.36MiB sampled group;
 watcher46098/session16305 terminal. Native32650.65709720863s/cap33100;
 449.34290279137s remain. Next saved occupation diagnostic; no full action/cap
 increase admitted. No owned heavy job. Goal incomplete; earlier entries historical.
+
+## Rank56 diagnosis006 and conditional full-action005 source qualification
+
+**Rank56 diagnosis006 PASS; full-action005 source qualified, exact CI pending.**
+[Diagnosis](research/TEMPERATURE_OCCUPATION_DIAGNOSIS006.md): relative occupation
+2.613479505865043e-6 (0.00026134795%),6.324x improvement;80.736s/95.36MiB,
+native0s; not response bound. [Source](research/TEMPERATURE_OCCUPATION_ACTION_SOURCE005.md):
+8focused/full722tests PASS99.313s;545Python compile/moment/diff PASS. Actual
+rejection replay2922pins PASS. [Admission005](research/TEMPERATURE_OCCUPATION_ACTION_ADMISSION005.md)
+proposes one900s full action for matched enrichment and cap33100->33800 ONLY
+after exact passed CI/public manifest. Current cap33100/native32650.65709720863s
+unchanged. No watcher/native job launched. Goal incomplete; earlier entries historical.

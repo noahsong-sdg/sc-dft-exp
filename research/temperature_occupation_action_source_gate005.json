@@ -1,0 +1,121 @@
+{
+  "full_tests": {
+    "count": 722,
+    "wall_s": 99.313,
+    "status": "PASS"
+  },
+  "python_compile_files": 545,
+  "moment_replay_exit": 0,
+  "separate_typecheck": "not configured",
+  "native_source_changed": false,
+  "new_native_job_admitted": false,
+  "schema": "temperature-2K-rank56-occupation-enrichment-action-source-gate-v1",
+  "focused_tests": {
+    "count": 8,
+    "wall_s": 0.054,
+    "status": "PASS"
+  },
+  "actual_rejection_preflight": {
+    "rejection_replayed": true,
+    "screen_pins": 2922,
+    "wall_s": 10.31573583278805,
+    "process_peak_rss_bytes": 62046208
+  },
+  "actual_preparation_replay_diagnostic": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_diagnostic006_result.json",
+    "bytes": 663333,
+    "sha256": "976eb8ff326ca3c4be658b666d092cde2dd15dbbf111ddf5dda9b3b5c75ea9b8"
+  },
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_action_v5_run.py",
+      "bytes": 7721,
+      "sha256": "89c555e0cdb9e344089e32f88c0400b3c2f42db7487a8cf1f3ec8045684be766"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_temperature_occupation_action_v5_run.py",
+      "bytes": 8315,
+      "sha256": "c632bd70161620243bfb7e5582624782ea8a1095bc56458fec73f0ad7811b616"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_action_inputs.py",
+      "bytes": 1733,
+      "sha256": "63139eb53d5574b8243b3b26247b81e4dc9b58abf2239666405e8854146c6fb3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_parent.py",
+      "bytes": 4166,
+      "sha256": "fee58e07299f5cc7116b92e8c02c38353146a1cb04e7c8a95e93aa9fc6e49ca9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_parent_v2.py",
+      "bytes": 4761,
+      "sha256": "e845770d0f993d4642f6b05cfa56fa34e1861b5c2598e386557037b8eeb8b901"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_parent_v3.py",
+      "bytes": 4762,
+      "sha256": "60e0eab7c4a254a06cbc0e874a139e4c65882a55b4eb18d58bf0ad1aa696bf2f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_parent_v4.py",
+      "bytes": 4764,
+      "sha256": "63d9b6e3c2c8ba37d79a44c78e06925e706092ea26e9fd4f03d2e57049ee25ae"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/replay_temperature_occupation.py",
+      "bytes": 4383,
+      "sha256": "bd6adfa601f50d696860778d61d06839d652ca34a4c91f6fb5a7b44b31fb086d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_readback.py",
+      "bytes": 6612,
+      "sha256": "b15c87b00f6fb46d0a5e30f6ad7c2e62c6cb00aac7f676431f74a9ff15c3e521"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_witness.py",
+      "bytes": 4067,
+      "sha256": "e8c890bd18e4cf698195e6935f8c4f1bc2d9c016302d16eba9451dab5f8ef9b1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_driver_v2.f90",
+      "bytes": 3842,
+      "sha256": "022d767587585183bf41f64c1b66bf355ad36ac86195d758528708b97378b949"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_candidate.f90",
+      "bytes": 5378,
+      "sha256": "cef1d080908fb133dfda26bf6cfce56ccb2c577d5e7571e3d96b6b88f7fc4abf"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_apply.f90",
+      "bytes": 3831,
+      "sha256": "47a8aff524098cffd2324fd0f6e589a83c7dcda7a905857efb035ddb35ce131e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_v2.mk",
+      "bytes": 1145,
+      "sha256": "fed68c1e1781dbc0d0141a117c4a7d5a8952a4123301b1e869dbf178012275c5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/TEMPERATURE_OCCUPATION_ACTION_SOURCE005.md",
+      "bytes": 1905,
+      "sha256": "2687ff5d1519d088a2e66cda649bdb0d0e80ae243178877fa0ea3674f3207d57"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/TEMPERATURE_OCCUPATION_ACTION_ADMISSION005.md",
+      "bytes": 2383,
+      "sha256": "c88a9e27ea39bf9fa4c33c87e808981f4caf28a51c9ebf8f0b15126dc68a3849"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/macos_research_checks_v2.py",
+      "bytes": 1695,
+      "sha256": "e7abe7f861bec599f9b783ceedcbd640bfd49713cad1b07eb8acf0af00c88267"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_parent_v5.py",
+      "bytes": 4762,
+      "sha256": "62ef5071a03faa9b4975ae8f4e8763a25bc3301bb4b8c27a06d64e3e7010206e"
+    }
+  ]
+}
