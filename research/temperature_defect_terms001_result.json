@@ -1,0 +1,101 @@
+{
+  "accepted_defect_manifest_sha256": "cb43eefbbb5d4cc53363ab9cdf271dcc589c82743815f3698fcf50cc10e77609",
+  "accepted_defect_result_sha256": "04da945e4945bdf79a3e4b274345ee2312d46c66539c27ed974c1c3565259951",
+  "bindings": {
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_compact_defect_material001_manifest.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_compact_defect_material001_manifest.json",
+      "bytes": 769876,
+      "sha256": "cb43eefbbb5d4cc53363ab9cdf271dcc589c82743815f3698fcf50cc10e77609"
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_compact_defect_material001_result.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_compact_defect_material001_result.json",
+      "bytes": 4736,
+      "sha256": "04da945e4945bdf79a3e4b274345ee2312d46c66539c27ed974c1c3565259951"
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.meta",
+      "bytes": 297,
+      "sha256": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223"
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+      "bytes": 5392280,
+      "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-u.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-u.bin",
+      "bytes": 62550448,
+      "sha256": "e2abf78cee51b1f39eb054e3c15c23be339093aff1afbe2cf0d03d8f3947692e"
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/compact-c.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/compact-c.bin",
+      "bytes": 62550448,
+      "sha256": "938299af48a8b2b19f7cdbd6e318b293e7b2cb99f41acef3dbb2ab2f47ed0927"
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/defect-kernel-left.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/defect-kernel-left.bin",
+      "bytes": 1630560,
+      "sha256": "5ba38b1b5ac21d6d61d5090c39936535026bb1426126e68220226b70dd23102f"
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/compact_defect_terms.py": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_defect_terms.py",
+      "bytes": 6836,
+      "sha256": "0a02826c8ee68bec52c0bfc079098c59799b4d756b459566a2ec0fb46843d32d"
+    }
+  },
+  "rows": [
+    {
+      "same_UCD": 1.8325484571778876,
+      "cross_UCD": 6.105259432988069,
+      "cross_AD": 5.348987178986588,
+      "cross_ED": 1.8269764252999519,
+      "signed_ED": -0.04076576709727211,
+      "row_index_1based": 1,
+      "unweighted_sum": 3.6595248824778395,
+      "weighted_sums": {
+        "gap_thermal": 2.9590334664090467
+      }
+    },
+    {
+      "same_UCD": 1.0874997114213236,
+      "cross_UCD": 1.5659894815185156,
+      "cross_AD": 1.1256451072142553,
+      "cross_ED": 1.5936319466480273,
+      "signed_ED": 0.039553132776978736,
+      "row_index_1based": 32,
+      "unweighted_sum": 2.6811316580693507,
+      "weighted_sums": {
+        "gap_thermal": 2.697979664018644
+      }
+    },
+    {
+      "same_UCD": 1.6001647149686653,
+      "cross_UCD": 3.9217266265045088,
+      "cross_AD": 3.114765854084474,
+      "cross_ED": 2.2417510822192033,
+      "signed_ED": -0.04076446616846684,
+      "row_index_1based": 64,
+      "unweighted_sum": 3.841915797187869,
+      "weighted_sums": {
+        "gap_thermal": 6.1390690717808845
+      }
+    }
+  ],
+  "row_reconstruction_errors": [
+    0.0,
+    4.440892098500626e-16,
+    4.440892098500626e-16
+  ],
+  "temperature_kelvin": 2,
+  "weighted_norm_definition": "h_i=hypot(gap_i,2/beta); sum_j abs(E_ij)*h_j/h_i",
+  "weighting_fitted_to_defect": false,
+  "full_space_norm_measured": false,
+  "outward_certified": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "postprocessing_cost": {
+    "wall_s": 46.331935834139585,
+    "process_peak_rss_bytes": 90406912,
+    "excluded_from_guarded_native_total": true
+  }
+}

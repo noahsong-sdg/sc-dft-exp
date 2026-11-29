@@ -10,6 +10,34 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Saved defect terms explain failure; fixed gap-scaled infinity norm also fails
+
+New compact_defect_terms.py independently replays accepted matched defect001,
+streams saved C/U/state/three completeLEFTkernels, separates same/cross absolute
+terms and rechecks parent row sums/identities. Same-side abs(UCD) alone:
+1.8325484571778876/1.0874997114213236/1.6001647149686653 forrows1/32/64;
+cross-side abs((A+UC)D):1.8269764252999519/1.5936319466480273/2.2417510822192033.
+Each total reproduces accepted independent row. Signed E*1 ~-/+0.04 reflects
+one-direction cancellation, NOT a norm. Same-side term is legitimate B/J algebra;
+do not delete it or assume a kernel sign flip can cancel disjoint absolute sums.
+Fixed h_i=hypot(gap_i,2/beta), not fitted toE, weighted infinity sums
+2.9590334664090467/2.697979664018644/6.1390690717808845: this criterion also fails.
+See research/TEMPERATURE_DEFECT_TERMS001.md/temperature_defect_terms001_result.json.
+Readback46.331935834139585s/90406912B and initial exploratory1.6117273750714958s/
+34914304B additional. Native35767.339713748865s/cap36500 unchanged;remaining
+732.6602862511354s;historical11357.646588s separate. Pressure1; no ownednativejob.
+Focused2PASS0.004s; full824tests PASS129.974s,594Python compiled,moment/diff PASS.
+Source/public result publishing together; new source CI pending.
+
+Next lowest-cost discriminant: same-side block 2-norm from ALLsaved U/C/D via
+thinQR/SVD/smallGram (rank<=58), fixed positive scaling, with rank-deficient/
+nonsymmetric/exact fixture and independent eigenpair/product checks. This can
+exclude the corresponding2-norm criterion without any new kernel or full denseE;
+a small block norm cannot certify cross blocks/fullspace/nonlinear radius.
+No native admission/cap increase from this note. Do not repeat full sweep of
+either failing infinity criterion. Physical current,4K/grids/1% response and public
+cold start remain open; goal incomplete.
+
 ## Matched 2 K selected defect diagnostic accepted; unweighted norm route fails
 
 One admitted64/64 run PASS29.93012133287266s/hard90, individual peak1240875008B
