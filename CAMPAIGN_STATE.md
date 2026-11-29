@@ -30,6 +30,11 @@ Goal NOT achieved. Whole-response2.8415% discrepancy and conditioning/functional
 2K/4K/1%/publiccoldstart gates open. Next physical-functional/angular-field
 source/literature/cost audit before numerical admission; no more isolated
 interpolation-order or selected-edge probes as the proposed remedy.
+Physical-functional source audit now records a concrete independent periodic
+lattice control:2*Hartree current slope versus uniform-gap conventional BCS
+stiffness, plus the explicit varying-gap gradient term. Numerical control is
+NOT executed/qualified yet; no vertex/mass factor inferred or fitted.
+[Bridge audit and next check](research/FUNCTIONAL_BRIDGE_AUDIT001.md).
 
 ## Active owner and next action
 

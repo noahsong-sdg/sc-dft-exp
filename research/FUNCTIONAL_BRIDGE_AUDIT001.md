@@ -2,8 +2,7 @@
 
 The current gate remains OPEN. This audit identifies a testable equivalence and
 an approximation boundary; it does not certify the Nb penetration depth or
-admit another native calculation. Previous turn: progress (new accepted complete
-band7 thermal evidence), not a wait or no-progress repetition.
+admit another native calculation.
 
 ## Primary sources checked now
 
