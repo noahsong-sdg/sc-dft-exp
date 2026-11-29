@@ -290,3 +290,10 @@ all66867rows, rank1, original2K candidate/Z,64row tiles, checkpoints8192..66867,
 uncached both-orientation controls. Hard1200s/3GiB;quiet120;single-thread;
 no retry/resume/threshold change. See research/TEMPERATURE_RESIDUAL_FULL_ADMISSION001.md
 and research/temperature_residual_full001_manifest.json. No full result yet.
+
+Live complete2K action launcher exec78937, watch91731 (running after quiet120); manifest/admission public
+2784f49 before launch. Root research/raw/temperature-residual-2k-full-001.
+One quiet watcher/current owned job only; hard1200s;30300cap; no retry.
+Poll same handle plus checkpoint/receipt. Expected post-reader prepared at
+/tmp/sc-dft-accept-temperature-residual-full001.py; do not invoke before terminal
+PASS. Source78b804e and all runtime files now frozen in full001 manifest.
