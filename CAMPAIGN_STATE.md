@@ -10,6 +10,14 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+2K Z continuation segment001 source8876026 CI46218832202PASS; inputsb3626ce
+CI46218835802PASS.462tests77.108s/441Pythoncompile/moment/diffcheck/
+fresh11objectnativebuildPASS.1060pins; rows257:8448; exact pilot context.
+One guarded watcher active at `raw/temperature-z-2k-segment-001`, hard240s.
+Inspect process/watch/receipt before resuming; do not duplicate/retry.
+[Protocol](research/TEMPERATURE_Z_SEGMENT_PROTOCOL001.md).
+No new checkpoint accepted yet; completed ledger25423.384434667732s.
+
 Fresh2K native Z pilot001 ACCEPTED: first256left rows/all67940right partners;
 entire partial Z cached/direct and split checkpoint comparisons BITWISE equal.
 Independent beta78943.75620101669/context/completion/padding/readbackPASS;
