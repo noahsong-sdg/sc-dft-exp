@@ -9360,3 +9360,14 @@ moment/diffPASS. Costs additional; native35827.97162920688s/cap36500 unchanged.
 Correct headroom672.02837079312s; preceding algebra doc's632.02837079312s wrong.
 No projected input-formation/old C/kernel errors supplied by this oracle. No
 new native pass/adoption. See research/TEMPERATURE_PROJECTED_BOUND_ENCLOSURE001.md.
+
+## Prospective shared-tile combined projection core
+
+Two independent kernel orientations preserved; H/G reductions keep ascending
+order, one scratch tile, no doubled factor pack or dense A. Both scalar sums
+use input-side D. Exact Fraction all-coefficient/square controls and nondyadic
+bitwise comparison against two accepted calls PASS. Focused3PASS2.271s/full856
+PASS258.312s;619Pythoncompiled/moment/diffPASS. Costs additional. No material
+kernel or combined saved-tile timing generated; native35827.97162920688s unchanged.
+See research/TEMPERATURE_COMBINED_PROJECTION_CORE001.md for remaining cost,
+rounding and ownership gates. Scientific goal incomplete.

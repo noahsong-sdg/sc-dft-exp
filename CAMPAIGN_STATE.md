@@ -1942,3 +1942,16 @@ Illustrative combined CPU667.7146086612546s is NOT a qualified forecast and
 leaves inadequate overhead margin; no full pass admitted. Need measured combined
 saved-tile cost and upstream formation enclosures. No owned material job/watcher.
 Physical response/conditioning/cold start remain unqualified; goal incomplete.
+
+## Combined H/G/raw shared-tile source gate
+
+New versioned cross_projection_combined core reuses each normalized tile for
+paired rank-major projections and input-D square sums. Exact every-coefficient
+and scalar controls PASS unequal33/37,34/38,35/39 with all final-tile tails;
+nondyadic H/G bitwise equal two frozen-core calls. Malformed-state boundaries
+fail before output. Focused3PASS2.271s/full856PASS258.312s,619Pythoncompile,
+moment/diffPASS. Preceding enclosure CI46294442528 PASS; new source CI required.
+See research/TEMPERATURE_COMBINED_PROJECTION_CORE001.md. No real saved-tile
+combined benchmark yet; no new native admission or measured memory/speed claim.
+Native35827.97162920688s/cap36500 unchanged,672.02837079312s headroom.
+No owned material job/watcher; full bound/conditioned root/physical response open.
