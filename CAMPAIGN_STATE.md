@@ -10,6 +10,23 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Exact matched saved-block spectrum001 staged; not launched
+
+Sourceac3323d5eefce1c02adea1cfe9dd059d8fceac8c/CI46278619639PASS.
+3357-pin manifest binds fresh raw/temperature-block-spectrum-001, accepted
+matched defect001/C/U/D, exact derived unit/gapthermal/quadratureD h arrays,
+reference compiler/archives, source/control/test identities. No new kernels.
+Staging47.12352020898834s/92241920B additional. Local828tests PASS130.117s,
+598Python compiled,moment/diff PASS. After exact public admission permit one
+hard90s compile/run/readback of both full same-side blocks/all3fixedscalings;
+quiet120/3GiB/one-thread/scopedcaffeinate. Nativebefore35767.339713748865s/cap36500,
+remaining732.6602862511354s;worstafter35857.339713748865s. No cap increase/retry/
+full kernel pass. Entire guard counts as native even though no kernels.
+Require source/output/parent replay, matching receipt and independent original
+factor Gram/action/witness checks. No fullspace/crossblock/radius/current accepted.
+No owned native job/watcher yet; goal incomplete. See
+research/TEMPERATURE_BLOCK_SPECTRUM_ADMISSION001.md and prospective manifest.
+
 ## Saved same-side block spectrum source locally qualified; no native run
 
 New block_factor_spectrum.f90 computes singular norms of F G for every saved
