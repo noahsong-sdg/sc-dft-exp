@@ -1844,3 +1844,14 @@ One90s savedtile reference-vs-rankmajor benchmark afterpublicadmission;
 quiet120/3GiB,8repeatseach,sameBLAS,no newkernels/cap increase/inverse adoption.
 Nativebefore35790.71774099892s/cap36500. No watcher yet. See
 research/TEMPERATURE_CROSS_PROJECTION_ADMISSION001.md; goal incomplete.
+
+## Sole saved cross-projection001 watcher live
+
+Exact3432-pin manifest/admission public28a1da6 before launch. Watcher53624,
+launcher session80590,scopedcaffeinate53936 observedwaiting pressure1;
+quiet120 thenone90s benchmark. Source533f391/CI46283075964PASS. Follow samehandle;
+no duplicate/retry/resume/extension/cap increase/newkernel. Nativebefore
+35790.71774099892s/cap36500. Terminalhelper /tmp/sc-dft-accept-cross-projection001.py
+prepared butnotrun; requiresPASS thenclosure/control replay,everycoefficient
+comparison,18independentcoefficientcontrols,timings/output/library validation.
+No otherownedstudyjob/watcher. Goal incomplete;Brave/Docker/OrbStack untouched.
