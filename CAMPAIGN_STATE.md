@@ -10,33 +10,16 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No livejob/watcher/owncaffeinate. Field rowregistration001 now freezes left
-indices90/100/111(cell1) and66810(cell512), band7, nonzero energies and
-positive resolvedweights. Ranking uses metadata only; saved references are
-reproduction controls, NOT held-outconditioning. Recordedmanifest, savedoutput
-hashes, exactfullstatefields and selectedmapnormalization checked; no new
-native/stationarity/offgrid evaluation. See
-[registration](research/offgrid_row_reproduction001_registration.json).
-
-Owning channeltrace: gap-only saved_coulomb retains pairing nci, while Z needs
-BOTH2*nci transformedchannels for spinfluctuations. Next narrow reader must
-retain both atselectedtargetband7 and ALLpartnerbands1–26, preserve rawrecord/
-q/grid checks, arithmeticorder and WHOLEtransformedinputSHA7b304e91….
-Projected selectedpayload55,377,920B(52.8125MiB) vs fullZ1,439,825,920B;
-oneqworkspace55,377,920B extra. This is layout arithmetic, NOT measuredRSS.
-No existingreader changed. Next implement selectedbandreader+nativefieldrow
-control against theseexactcoarsepoints/energies/Z/map, with native record/hash
-and stale/truncated/channel fixtures. No offgridinterpretation beforepass.
-See [field pilot](research/OFFGRID_FIELD_PILOT.md).
-
-Source0669352 CI46208020938PASS.
-415tests74.175s/399Pythoncompile/moment/diffcheckPASS. No executablechanges
-aftergate. No numericalrun/expansion admitted. Nativechargeunchanged
-25261.83227583425s/26100 leaves838.167724165749s. Registration/test/readback
-workflow separate/unmetered. Priorcoarseinterpolation6979321856 exactinteger
-coefficientidentities PASS; no floatingpayload/Z/map/offgrid qualification yet.
-Pairedresponse spreadstill2.8415%; conditioning/functional/2K/4K/1%/
-publiccoldstart remainopen.
+Reader001 terminalFAIL, no live job/watcher, no accepted payload. Source trace
+and all26 header checks establish a sufficient cause: lexicographic geometry
+q columns were paired with numeric Coulomb IDs. Explicit-ID reorder reduces
+maxheader error to1.11e-16; native stderr was lost, exact failing instruction
+unrecorded. See [failure evidence](research/selected_band_reader001_failure.json).
+New versioned owner+regression preserves frozen sources and q validation.
+Reader002 separate protocol retains60s/3GiB/120squiet and exact hashes;
+no field/Z/solve admitted. Guard charge25263.966909667328s/26100;
+remaining836.033090332672s. Goal remains unachieved; paired response spread
+2.8415%, conditioning/functional/2K/4K/1%/public coldstart gates open.
 
 ## Active owner and next action
 

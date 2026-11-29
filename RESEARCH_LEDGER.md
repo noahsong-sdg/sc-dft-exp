@@ -6217,3 +6217,20 @@ extra/nonfinite/wronghash/domain. Fixtureoffsets corrected beforematerialrun.
 One fresh sourcebuild+READ, noZ/map/field/solve. Forecast<30s/256MiB,
 hard60s/3GiB/120squiet; withinremaining838.167724165749s, noexpansion.
 No oldreader/source changed. See OFFGRID_FIELD_PILOT.md admission.
+
+### Reader001 failure: file-ID ordering boundary
+
+Failed material read2.134633833076805s charged:25263.966909667328s/26100,
+remaining836.033090332672s. No accepted output. Individual peak60,538,880B;
+sampledgroup not sufficient for savings comparison. Native stderr lost by
+owner; diagnosis from source and all26 headers establishes sufficient q2
+failure: geometry lexicographic vs Coulomb numeric ordering. Header-only
+explicit-ID correction maxerror1.1102230246251565e-16. Public failureJSON.
+New versioned owner+completeunique-ID helper preserves all old sources and
+numerical checks, also saves failure console. See OFFGRID_FIELD_PILOT.md for
+separate reader002 admission after final gate, same60s/quiet120/3GiB.
+
+Reader002 source finalgate:419tests81.602sPASS;404PythoncompilePASS;
+moment_refinementPASS;diffcheckPASS. Native fixture tests included. Reviewed
+versiondiff: only explicit q-column binding, dependency pin, failure-console
+preservation; no arithmetic/record/hash changes. No source changes aftergate.

@@ -157,3 +157,36 @@ stale grid/band/q, corrupt record marker, truncation, trailing bytes, wrong full
 identity and invalid target band. Two initial corruption fixtures edited wrong
 byte offsets; corrected fixture offsets are76(marker) and80(first payload).
 No scientific run failed or was retried during this fixture correction.
+
+## Reader001 failure and reader002 boundary correction
+
+Reader001 terminal FAIL after2.134633833076805s. Receipt peak individual
+60,538,880B; sampled group1,114,112B is a sparse2s sample, not a reliable
+peak or savings estimate. No accepted payload or physics result. Native stderr
+was captured but lost by the owner on nonzero exit; exact native error text is
+unavailable. Public failure/header evidence: selected_band_reader001_failure.json.
+Charge25263.966909667328s/26100; remaining836.033090332672s.
+
+Root cause established by input/source trace: geometry001 manifest enumerates
+elph files lexicographically (1,10,11,...,2,...), whereas selected reader opens
+vel files numerically. q1 agrees; q2 differs by0.4330127018922194 in Cartesian
+coordinates. Header-only check of all26 files after explicit ID reorder gives
+max mismatch1.1102230246251565e-16. This required no second material read.
+The exact failing native instruction was not recorded; the q mismatch is a
+verified sufficient failure cause. Prior geometry/integer coefficient proofs
+remain valid in their own ordering; they never qualified actual payloads.
+
+Small coherent fix: new versioned owner selected_band_material_v2.py reorders
+ONLY geometry q columns by explicit complete unique elph IDs1–26. It preserves
+cell/rotations and all numerical reader checks, byte arithmetic and full SHA.
+A helper rejects missing/duplicate/ambiguous IDs and stale dimensions; regression
+covers persisted lexicographic input and already numeric input. Native stderr
+is saved before checking exit status. Frozen reader001 sources remain unchanged.
+This keeps file/column pairing explicit instead of weakening q validation or
+changing interaction contents. Review adjacent boundary: future gg/omega and
+geometry expansion must also use the same numeric q IDs.
+
+Separate reader002 protocol: after final source checks, admit ONE fresh build
+and read with this owner, same60s/3GiB/120squiet and same exact SHA/payload
+acceptance. No threshold changes or budget expansion. This follows diagnosed
+failure and explicit protocol revision, not automatic retry. No field/Z/solve.

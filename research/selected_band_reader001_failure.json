@@ -1,0 +1,187 @@
+{
+  "status": "FAIL",
+  "accepted": false,
+  "receipt": {
+    "status": "FAIL",
+    "error": "RuntimeError: Native command exit 1",
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/selected_band_material.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/selected-band-reader-001",
+    "wall_s": 2.134633833076805,
+    "exit": 1,
+    "max_individual_descendant_rss_bytes": 60538880,
+    "sampled_peak_group_rss_bytes": 1114112,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 60.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "diagnosis": "Geometry uses lexicographic elph IDs; reader opens numeric vel IDs. Header-only check, not a material rerun.",
+  "native_stderr_saved": false,
+  "first_mismatched_q": 2,
+  "source_commit": "6ef0639",
+  "protocol_commit": "ee2bd6c",
+  "header_checks": [
+    {
+      "native_q_id": 1,
+      "header_sha256": "1e811ce921ba8d6394481c27a8d5e25e4dd24725596c2a76ea2936e369a10b03",
+      "original_error": 0.0,
+      "numeric_order_error": 0.0
+    },
+    {
+      "native_q_id": 2,
+      "header_sha256": "3e65ed21fa68b811f3e2929913be9f0ffaa16810d8c9ce05d34d6927c64a6df3",
+      "original_error": 0.4330127018922194,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 3,
+      "header_sha256": "09a9dcac16cfa691195eb83d4d903f060f00feab1f17bcc5f54ac0d55d5757b1",
+      "original_error": 0.43301270189221935,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 4,
+      "header_sha256": "2b80ec798643c2b20acaf53a3d662b9cf1c650d088577a177ad76caef4e7b7bb",
+      "original_error": 0.7577722283113839,
+      "numeric_order_error": 0.0
+    },
+    {
+      "native_q_id": 5,
+      "header_sha256": "4df8dd44690a0005b23136a6c9a0a0d04e9ed2e7c579f4042bc8d44d5af2be26",
+      "original_error": 0.3247595264191645,
+      "numeric_order_error": 0.0
+    },
+    {
+      "native_q_id": 6,
+      "header_sha256": "33405e739ba82e8557784c0fd27fa4471300b8b5495b7151db33d974d8724692",
+      "original_error": 1.0825317547305484,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 7,
+      "header_sha256": "158f3edafaf6a6aff4c8ccf36ce1085310a5e4a6a223f89e40fff0120396eb14",
+      "original_error": 1.0825317547305482,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 8,
+      "header_sha256": "cd7cd0bfe3d578759c9af606faf5966f02712405bf15025b68b4ae99c71d4aae",
+      "original_error": 0.4330127018922193,
+      "numeric_order_error": 2.7755575615628914e-17
+    },
+    {
+      "native_q_id": 9,
+      "header_sha256": "e97b0399e8feb83506e7f4899377c0acceb81ccbfc197d3c3051a62d08d49f1d",
+      "original_error": 0.10825317547305496,
+      "numeric_order_error": 1.1102230246251565e-16
+    },
+    {
+      "native_q_id": 10,
+      "header_sha256": "ca9f0eb92194eb1a22a302e69005f1d2981da3791f7eb11cb600f38c5df43222",
+      "original_error": 0.21650635094610965,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 11,
+      "header_sha256": "d938c3dcad601aaea020b5baa84d9ae322759dae896400944b368fe6210a1383",
+      "original_error": 0.10825317547305491,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 12,
+      "header_sha256": "e7adb732922529f261bea5e6906d59a8137b77e52da6c5c4992d3e8ca4dd2d8b",
+      "original_error": 0.5412658773652742,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 13,
+      "header_sha256": "e18607a2263a6e7a578cece9ffe2eb1b593fd56170e399fc8a50c3b4319fd637",
+      "original_error": 0.10825317547305491,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 14,
+      "header_sha256": "ad0971ed4a5adf3a2916296c0353f6c738096799032ee55b0a786bb1a62d253b",
+      "original_error": 0.8660254037844388,
+      "numeric_order_error": 0.0
+    },
+    {
+      "native_q_id": 15,
+      "header_sha256": "d492d93d01187585f523c23d98eca58d98bda4b27c14b67b812ccef315e5ab5b",
+      "original_error": 0.10825317547305491,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 16,
+      "header_sha256": "aa08e7f478699400d8313ce45b8ebd8ac21bfa32c8dc11d972340a3de649e1ca",
+      "original_error": 0.3247595264191645,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 17,
+      "header_sha256": "ef8f3da3ce684e956cf28cb2fbaa2935516d01cda302beaceed33f180d212202",
+      "original_error": 0.5412658773652741,
+      "numeric_order_error": 1.1102230246251565e-16
+    },
+    {
+      "native_q_id": 18,
+      "header_sha256": "77449f7908fe267ba84ed09b29906059f6c375ebc1f1b75889298f20e6ddbc5e",
+      "original_error": 0.7577722283113839,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 19,
+      "header_sha256": "99c59fb1f6b2bf57639def44d60ed178955b348de2f4bfb9bee79c3503b20ced",
+      "original_error": 0.3247595264191646,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 20,
+      "header_sha256": "be8df788e6e8c733a0b60a56f36b72d268521727fae9fb8fb780bd575438b12c",
+      "original_error": 0.5412658773652742,
+      "numeric_order_error": 2.7755575615628914e-17
+    },
+    {
+      "native_q_id": 21,
+      "header_sha256": "a952bd971c9c9f269cc09b4b140b8f89ff9c9a531d38c2f2ea1c2321f4a6be3b",
+      "original_error": 0.5412658773652742,
+      "numeric_order_error": 8.326672684688674e-17
+    },
+    {
+      "native_q_id": 22,
+      "header_sha256": "fa06c07b6f6b04165c02ee7d0d1b981b5fd9bbd769882c21a14e24c60f497052",
+      "original_error": 0.7577722283113839,
+      "numeric_order_error": 8.326672684688674e-17
+    },
+    {
+      "native_q_id": 23,
+      "header_sha256": "e74e2eb989c45b669bab06b1b36fc52f8a302f98259f5cd375e4e2514705d659",
+      "original_error": 0.32475952641916445,
+      "numeric_order_error": 1.1102230246251565e-16
+    },
+    {
+      "native_q_id": 24,
+      "header_sha256": "6c79580648a845b79a0769eb7952b3635ddb68716a834a828e7ae5302c9ddedf",
+      "original_error": 0.4330127018922194,
+      "numeric_order_error": 0.0
+    },
+    {
+      "native_q_id": 25,
+      "header_sha256": "e0d5617b9ab70905fad57d611ac9dc77a3ff044f95eb741f2f2f65c6875b67c8",
+      "original_error": 0.7577722283113839,
+      "numeric_order_error": 5.551115123125783e-17
+    },
+    {
+      "native_q_id": 26,
+      "header_sha256": "b2fa3d11ec1b7a5e400341ae7544b010eabd2d4efd83ba0db94e97fcddfa54f1",
+      "original_error": 0.5412658773652742,
+      "numeric_order_error": 1.1102230246251565e-16
+    }
+  ],
+  "charged_total_s": 25263.966909667328,
+  "cap_s": 26100,
+  "physical_response_verified": false
+}
