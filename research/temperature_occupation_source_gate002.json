@@ -1,0 +1,49 @@
+{
+  "schema": "temperature-2K-streamed-occupation-source-gate-v2",
+  "full_tests": {
+    "count": 623,
+    "wall_s": 98.995,
+    "status": "PASS"
+  },
+  "focused_tests": {
+    "count": 4,
+    "wall_s": 0.224,
+    "status": "PASS"
+  },
+  "python_compile_files": 503,
+  "moment_replay_exit": 0,
+  "native_source_changed": false,
+  "new_native_job_admitted": false,
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/prepare_temperature_occupation_v2.py",
+      "bytes": 5799,
+      "sha256": "4e859a3322721ddfa085c5e0cc183fa7d094ab56a4828b1462c7cd0ea21b62c2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_prepare_temperature_occupation_v2.py",
+      "bytes": 5926,
+      "sha256": "a0cc0f9fe131b1c33795b2f05de390e16e6b4d617c05f3aa13f48119cebaf979"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stream_occupation_enrichment.py",
+      "bytes": 2720,
+      "sha256": "84d80dfddaf4b08257dc8f1ca4dc9f558b15fe4a579423c441b8fa954dad6eba"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_parent.py",
+      "bytes": 4166,
+      "sha256": "fee58e07299f5cc7116b92e8c02c38353146a1cb04e7c8a95e93aa9fc6e49ca9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/replay_temperature_occupation.py",
+      "bytes": 4383,
+      "sha256": "bd6adfa601f50d696860778d61d06839d652ca34a4c91f6fb5a7b44b31fb086d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/TEMPERATURE_OCCUPATION_PREPARATION002.md",
+      "bytes": 3114,
+      "sha256": "a54accdba325026e14c2a8072b2483267742b74cdb24cbf090e8cd58863ef44d"
+    }
+  ]
+}
