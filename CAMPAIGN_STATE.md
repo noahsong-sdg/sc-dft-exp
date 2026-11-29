@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank56 screen005 arithmetic ACCEPTED; gap REJECTED.**
+[Result](research/TEMPERATURE_OCCUPATION_SCREEN_RESULT005.md):LEFT96 lowerbound
+1.104160331591266e-10Ry>1e-10;LEFT32 also rejects (2of9observations/2of6unique).
+Same96 improved2.8007x; other non-rejecting rows inconclusive.2921pins/directsplit/
+uncached/occupations PASS. Guard113.747909542s/1025.36MiB sampled group;
+watcher46098/session16305 terminal. Native32650.65709720863s/cap33100;
+449.34290279137s remain. Next saved occupation diagnostic; no full action/cap
+increase admitted. No owned heavy job. Goal incomplete; earlier entries historical.
+
 **Rank56 screen005 watcher LIVE.** Watcher46098 verified in ps; launcher
 exec16305. Exact2899pin manifest2f3fc0b public before launch; source b8d51b9
 CI46254367254 SUCCESS; candidate005 accepted987c6d3. Root
