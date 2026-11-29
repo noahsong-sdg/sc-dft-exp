@@ -24,8 +24,8 @@ not exhaustive independent all-entry recalculation or a physical error bound.
 Full array: research/raw/temperature-z-2k-segment-009/full-z.bin and full-z.meta.
 Do not edit old sweep raw flags or frozen source files.
 
-No live job/watcher. Latest guarded campaign total26947.86554350037s;
-current admitted ceiling30000s;remaining3052.134456499629s. Historical11357.646588s
+No live job/watcher. Latest guarded campaign total27184.59331033364s;
+current admitted ceiling30000s;remaining2815.4066896663608s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -53,18 +53,18 @@ mode certificates. [Trace](research/TEMPERATURE_TRIAL_IMAGE_TRACE001.md).
 [Direct/split qualification](research/TEMPERATURE_IMAGE_QUALIFICATION_RESULT001.md)
 ACCEPTED194.2033952078782s; direct128 versus64+64 checkpoint BITWISE equal;
 all51column uncached controls/streamed finite/support/oldleft checks and2023pinsPASS.
-Source/runtime files now frozen. Latest production segment001 ACCEPTED;
-ordered completion8192/66867. [Result](research/TEMPERATURE_IMAGE_SEGMENT_RESULT001.md).
-Guard233.83200341649354s;row-only151.785189s;sampled group
-1.093063GiB. All51column controls, full streamed finite/support/
+Source/runtime files now frozen. Latest production segment002 ACCEPTED;
+ordered completion16384/66867. [Result](research/TEMPERATURE_IMAGE_SEGMENT_RESULT002.md).
+Guard236.7277668332681s;row-only151.30747s;sampled group
+1.094879GiB. All51column controls, full streamed finite/support/
 old-left byte preservation/context/terminal closurePASS. Check raw root
-research/raw/temperature-image-2k-segment-001 before restarting.
+research/raw/temperature-image-2k-segment-002 before restarting.
 
 [Admission](research/TEMPERATURE_IMAGE_ADMISSION001.md) remains <=9contiguous
 segments, <=8192rows/hard300s/3GiB each, within30000s. No source edits/retries.
-Next contiguous rows8193:16384; same frozen source/context.
-Measured guard233.83200341649354s remains below280s forecast; remaining
-8segments at280s=2240s plus reserved180s mode <=remaining3052.134456499629s.
+Next contiguous rows16385:24576; same frozen source/context.
+Measured guard236.7277668332681s remains below280s forecast; remaining
+7segments at280s=1960s plus reserved180s mode <=remaining2815.4066896663608s.
 First-segment row cost151.785189s/8192, but keep conservative<280s per full
 segment to allow row/cache/closure variability. Hard300s unchanged. Public exact
 next manifest before launch; recheck forecast after each receipt. No automatic
@@ -117,3 +117,13 @@ All chronology/failed attempts and their then-current caps remain in
 RESEARCH_LEDGER.md and immutable public commits. Do not edit pinned historical
 source/input/readback/result files. Relevant public progress publication is
 authorized; raw third-party data redistribution still needs rights evidence.
+
+## In-progress response/mode preparation (not qualified)
+
+Untracked temperature_mode_driver.f90 and temperature_mode.mk prepare a fresh
+complete-image normalization/Ritz path, with no old mode imported. Not built,
+tested, committed or admitted for runtime yet; finish owner/independent readback
+and gates after the image sweep. Do not alter frozen image sources.
+Current-functional identifiability audit and inventory are also untracked;
+primary sources checked, no runtime/threshold change. Publish separately after
+the running orchestration completes; avoid concurrent git mutations.
