@@ -204,8 +204,20 @@ fresh16objectbuildPASS5.279408625s; actual2241pin parent closurePASS6.046804834s
 six actual executable invalid-control rejections before native initialization.
 Fixture arithmetic contraction now matches production; no bound loosened.
 Source gate research/temperature_residual_source_gate001.json; detailed path
-research/TEMPERATURE_FULL_RESIDUAL_SOURCE001.md. Source CI pending publication.
+research/TEMPERATURE_FULL_RESIDUAL_SOURCE001.md. Source0012a69 CI46234627739PASS.
 Next verify exact source CI, stage/publish a separate <=180s qualification
 admission/manifest, then pilot before deciding whether a full pass fits the
 1150.000635541193s remainder. No runtime is admitted yet; no live material job.
 Scientific goal remains incomplete.
+
+## Native2K nonlinear pilot prospective admission
+
+Source0012a69 CI46234627739PASS. Separate qualification admission001 and
+2288pin exact manifest prepared for public publication before launch. Root
+research/raw/temperature-residual-2k-qualification-001; one fresh16objectbuild,
+one native initialization, direct128 vs64+64, original arithmetic/controls.
+Hard180s/3GiB; quiet120;forecast<120s/<1.6GiBindividual; one job/no retry.
+Before28849.999364458807s/cap30000; worst180 leaves970.000635541193s.
+No full pass admitted; inspect terminal receipt before any next native decision.
+See research/TEMPERATURE_RESIDUAL_QUALIFICATION_ADMISSION001.md and
+research/temperature_residual_qualification001_manifest.json.

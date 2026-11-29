@@ -7102,3 +7102,14 @@ failures covered. No configured separate typecheck. git diff --check gate.
 New guarded ledger unchanged28849.999364458807s/cap30000; no material job.
 Sourcegate001/detailedSOURCE001 in research; sourceCI next. Goal meter007
 observed7428174tokens/108343elapsed seconds (not billable/CPU/energy).
+
+## Native2K nonlinear qualification001 prospective decision
+
+Exact source0012a69 publicCI46234627739PASS. Prior549tests/468compile/moment/
+fresh16objectbuild source gate reused unchanged. One pilot, direct128vs64+64
+in one initialization, admitted<=180s/3GiB after quiet120. Forecast<120s/
+<1.6GiBindividual. Reduced candidate alone cannot establish full equilibrium;
+this pilot qualifies nonlinear arithmetic/checkpoints and measures a full-pass
+forecast.2288pin exact manifest/admission must be public before launch.
+Charged before28849.999364458807s/cap30000; no cap increase/full-pass admission.
+Failure charged/no automatic retry. Records-only diff gate.
