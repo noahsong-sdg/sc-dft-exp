@@ -10,24 +10,22 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Fine response weights slice001 terminalPASS30.300005541648716s,
-individual121.546875MiB/sampledgroup101.8125MiB. Forecast20s missed, hard60s met.
-Native DOS/v^2/curvature projections at band7 xi6.239331689122935e-5Ry reproduce
-ALL512cells x2responsegrids saved raw moments EXACTLY. Signed weights retained.
-[Accepted weights](research/fine_response_slice001_result.json).
-Support metadata:512resolved energy cells eachgrid, all26692weighted finepoints
-have complete active gap stencils; excluded weight0. Next COMPLETE-angular
-single-energy comparison: interpolate thermalcoefficients versus coefficients
-of interpolated gaps using frozen left/right states and signedfineweights;
-first reproduce original coefficient-projection slice. Do not extrapolate to
-fullenergy/band response or replace physical1%gate with this slice.
-Prior offgridedge001 locally gave1.506–3.088%gap/3.004–6.220%coefficient change;
-no global error claim. All16coarse/evaluator controls remainaccepted.
-Source6766ac5 CI46211780173PASS; protocol70fff4a CI46211826506PASS.
-434tests78.458s/416Python/moment/diffcheck/freshnativebuildPASS; no sourceedits
-aftergate. No livejob/watcher. Nativecharge25310.625120584703s/26100;
-remaining789.374879415297s. Goal NOT achieved: conditioning/functional/2K/4K/
-1%/publiccoldstart gates open. No weighted gap response evaluated this step.
+Weighted angular slice001 terminalPASS2.564460708759725s/45.75MiB individual.
+All32768 fine nodes and512gap nodes eachside; signed weights retained.
+Original coefficient-first slice reproduced within fixed roundoff bounds;
+independent native coarse contraction exact. Gap-first reconstruction lowers
+left/right slice0.27137%/0.33051%, paired spread rises3.208119%→3.267424%.
+This does not explain or replace the whole-response2.8415% discrepancy.
+No new gap/native offgrid field or physical/global uncertainty bound.
+[Interpretation and next step](research/WEIGHTED_GAP_SLICE_RESULT.md),
+[accepted result](research/weighted_gap_slice001_result.json).
+438tests79.965s/419Python/moment/diffcheck/nativefixturesPASS;
+source d5cb0d2 CI46212569732PASS; protocol9c117f9 CI46212600057PASS.
+All1160 closure pins accepted. No livejob/watcher.
+Guarded total25313.189581293464s/26100;remaining786.810418706536s.
+Goal NOT achieved: conditioning/functional/2K/4K/1%/publiccoldstart gates open.
+Next plan whole-response angular-gap test with explicit support/cost admission,
+not extrapolation from one energy or more isolated edge probes.
 
 ## Active owner and next action
 

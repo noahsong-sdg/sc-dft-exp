@@ -1,0 +1,107 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "02afc00cc1299d222f8887c625b00c1c2c7a9516b83593f0190a08b70f9673ba",
+  "beta": 19613.355577892344,
+  "xi_ry": 6.239331689122935e-05,
+  "operator_sha256": "6efcf2d527d3c81ae9620e3280916bb6b58db4809e6683cf0795256ed9fcce62",
+  "band": 7,
+  "results": [
+    {
+      "coefficient_interpolation": 9.685954449237623e-06,
+      "gap_interpolation": 9.659670008270563e-06,
+      "coefficient_absolute_sum": 1.0699241681874807e-05,
+      "gap_absolute_sum": 1.0670334020630548e-05,
+      "nonzero_weight_points": 26692
+    },
+    {
+      "coefficient_interpolation": 9.380123212989695e-06,
+      "gap_interpolation": 9.349121129076768e-06,
+      "coefficient_absolute_sum": 1.0394043066533627e-05,
+      "gap_absolute_sum": 1.0358769566455869e-05,
+      "nonzero_weight_points": 26692
+    }
+  ],
+  "comparisons": {
+    "coefficient_interpolation": {
+      "totals": [
+        9.685954449237623e-06,
+        9.380123212989695e-06
+      ],
+      "signed_difference": 3.058312362479273e-07,
+      "relative_paired_spread": 0.0320811906534739
+    },
+    "gap_interpolation": {
+      "totals": [
+        9.659670008270563e-06,
+        9.349121129076768e-06
+      ],
+      "signed_difference": 3.10548879193795e-07,
+      "relative_paired_spread": 0.032674237614578994
+    }
+  },
+  "reference_checks": [
+    {
+      "error": 1.6940658945086007e-21,
+      "bound": 3.0409073820791284e-19
+    },
+    {
+      "error": 0.0,
+      "bound": 3.0409073820791284e-19
+    },
+    {
+      "error": 1.6940658945086007e-21,
+      "bound": 2.9541647184412416e-19
+    },
+    {
+      "error": 0.0,
+      "bound": 2.9541647184412416e-19
+    }
+  ],
+  "complete_angular_support": true,
+  "signed_weights_retained": true,
+  "fine_points": 32768,
+  "nodal_gap_count_each_side": 512,
+  "new_gap_solved": false,
+  "native_offgrid_field_evaluated": false,
+  "whole_response_error_bounded": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "weighted-slice.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/weighted-gap-slice-001/weighted-slice.json",
+      "bytes": 1379,
+      "sha256": "de063248af65c0c99dcec9552a54d27b518b9a114e8dfd57e77791d5b5ae953b"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/weighted_gap_slice_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/weighted-gap-slice-001",
+    "wall_s": 2.564460708759725,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 47972352,
+    "sampled_peak_group_rss_bytes": 47808512,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 30.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "1ac4cfa2f7b2c8ac6776015df039fda83a50ac4e8ab8ad321d9bad031aa315f9",
+  "source_gate": {
+    "commit": "d5cb0d2",
+    "tests": 438,
+    "test_seconds": 79.965,
+    "python_sources_compiled": 419,
+    "moment_refinement": "PASS",
+    "diff_check": "PASS",
+    "native_fixtures": "PASS",
+    "github_ci_run": 46212569732,
+    "github_ci": "PASS"
+  },
+  "protocol_ci_run": 46212600057,
+  "protocol_ci": "PASS"
+}
