@@ -10,6 +10,13 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank55 screen004 exact manifest staged for public launch.**
+Sourceaee60a1 CI46250490189 PASS; candidate004 accepted publiceecfe11. Exact
+2804pin manifest `research/temperature_occupation_screen004_manifest.json`;
+before31783.98901391713s/cap32400, onehard180s qualification-only screen. No cap
+increase/full-action admission. Next public push then quiet120normal-pressure
+gate; no watcher yet. Scientific goal incomplete; earlier entries historical.
+
 **Rank55 candidate004 ACCEPTED as a reduced root only.**
 [Result](research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT004.md):68.457072083s,
 267.56MiB sampled group,2796pins; independent ancestry/saved-array replay PASS.

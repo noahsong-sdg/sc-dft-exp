@@ -8149,3 +8149,12 @@ or full action has launched. Screen non-rejection would remain inconclusive.
 Full gaps, conditioning/error transport, grids,2/4/8.05K response, physical
 current/units/vertex assumptions, matched isotropic reference,1% numerical
 qualification and public cold start remain open. Objective not achieved.
+
+## Rank55 screen004 prospective manifest
+
+**Rank55 screen004 exact manifest staged for public launch.**
+Sourceaee60a1 CI46250490189 PASS; candidate004 accepted publiceecfe11. Exact
+2804pin manifest `research/temperature_occupation_screen004_manifest.json`;
+before31783.98901391713s/cap32400, onehard180s qualification-only screen. No cap
+increase/full-action admission. Next public push then quiet120normal-pressure
+gate; no watcher yet. Scientific goal incomplete; earlier entries historical.
