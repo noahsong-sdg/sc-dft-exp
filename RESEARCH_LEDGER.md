@@ -8586,3 +8586,17 @@ Conditional admission proposes one900s validation/cap34500 AFTER exact public
 passed CI and exact public fresh manifest; neither cap increase nor job activated.
 Current33465.21189395836s/cap33800 unchanged; no owned heavy job. Exact source
 public CI next. Full residual/conditioning/physical response unaccepted; goal incomplete.
+
+## Full rank57 validation001 prospective manifest and conditional budget activation
+
+Exact source03bd529a3629f422367d01698036a20a32243780 / CI46259733192 PASS.
+Fresh research/temperature_occupation_validation001_manifest.json binds3027pins;
+one full rank57 residual at2K, no result yet. Activate conditional admission001
+cap33800->34500s for this one hard900s job, only with this exact manifest public
+before launch. Before33465.21189395836s; proposed1034.78810604164s remainder,
+worst134.78810604164s. Historical11357.646588s separate; combined12.7383h<16h.
+Measured previous585.425s full action plus generation6 ancestry/control overhead
+supports900s envelope; current334.788s insufficient. No threshold/deadline change
+or automatic later cap increase. Quiet120s,3GiB,single-thread,fresh root,
+one owned watcher/job. No other owned heavy job. Full residual status unknown;
+physical response/conditioning remain unaccepted. Goal incomplete.
