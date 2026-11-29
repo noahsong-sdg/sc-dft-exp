@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank52 saved-array occupation defect002 measured:2.002681%.**
+[Assessment](research/TEMPERATURE_OCCUPATION_DIAGNOSIS002.md): prior15.606537%;
+coefficient/occupation identity checks PASS;21.94076916668564s/64.30MiB Python,
+native0. Rank52 remains rejected by the native screen. Next prepare a qualified
+full action for one further basis enrichment; current441.4985215409288s is too
+small for a conservative900s envelope. No action/cap increase admitted yet.
+Native29858.50147845907s of30300; no owned heavy scientific job. Response and
+conditioning gates remain open. Earlier status paragraphs below are historical.
+
 **Rank52 screen001 arithmetic ACCEPTED; candidate REJECTED.**
 [Result](research/TEMPERATURE_OCCUPATION_SCREEN_RESULT001.md): complete LEFT1
 residual lower bound1.7302667394468608e-6Ry vs1e-10Ry;9 observations reject.
