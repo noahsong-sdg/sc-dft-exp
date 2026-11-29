@@ -2530,3 +2530,11 @@ physical response accepted, and kernel/D/C/M/input/model/grid uncertainty not
 covered by native weight agreement. Goal incomplete. Next propagate qualified
 weight and native arithmetic through INPUTw_j/OUTPUTZ_i normalization, account
 for other formation errors, then whole-path value/budget review before full work.
+
+## Sole v2 material weight watcher owned
+
+Publica748c34 admission preceded launch. Guard82330/scopedcaffeinate82656
+verified live, launcher4817, quiet120normal/3GiB, pressure1/timer0. Fresh
+native-cross-pilot-v2-001, one60s64LEFT-row run. Follow same handle only; no
+duplicate/retry/resume/extension. Nativebefore35932.134415415436s until terminal
+receipt. Goal incomplete; no material/native-weight result accepted yet.
