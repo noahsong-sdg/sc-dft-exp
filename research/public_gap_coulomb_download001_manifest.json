@@ -1,0 +1,25 @@
+{
+  "schema": "public-gap-coulomb-single-body-acquisition-v1",
+  "scope": "One original Coulomb body acquisition only; not all26availability, redistribution rights or full SCDFT cold start",
+  "source_page": "https://mkawamura.ynu.ac.jp/data/",
+  "files": {
+    "pwscf.vel1": {
+      "bytes": 55378012,
+      "sha256": "90426552853f9e9029a8dea43ceb31a54d401fa2f3c4f1dbcf58d85af571a00a",
+      "url": "https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/nso/Nb1-151406/pwscf.vel1"
+    }
+  },
+  "total_bytes": 55378012,
+  "parent_manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/public_gap_coulomb_inputs.json",
+    "bytes": 6771,
+    "sha256": "f7004314f332b8c4a74b664a06cd1866503446917cd46979a777be3561cb043c"
+  },
+  "fetch_source": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/fetch_public_response_inputs.py",
+    "bytes": 4379,
+    "sha256": "ef6c29a14ca6c58abe7be79f3b6ee36f404a69d31e41df8baac651cf9ac1bd53"
+  },
+  "deadline_s": 300,
+  "destination": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-001"
+}
