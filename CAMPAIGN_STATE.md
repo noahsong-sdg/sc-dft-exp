@@ -10,12 +10,17 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Ordered-Z compact material profile001 source d6554f0 CI46216667733PASS;
-input registration8a170ae CI46216670988PASS.454tests75.905s/434Pythoncompile/
-moment/diffcheck/freshnativebuildPASS. One guarded watcher active at
-`raw/z-path-profile-001`; inspect process/watch/receipt before resuming,
-do not duplicate. [Protocol](research/Z_PATH_PROFILE_PROTOCOL001.md).
-No new timing accepted; ledger remains25372.79639929332s.
+Ordered-Z compact profile001 accepted: unchanged ordered loop/existing Coulomb
+basis reuse; four combined entire67940x2 arrays bitwise equal, left baseline
+exactly replays accepted native rows.606closurepinsPASS. Selected mean timing
+ratio1.16336; Coulomb-only.018103s/phonon-only.024671s. NOT full-Z fractions
+or full-sweep speedup. [Result and next scientific action](research/Z_PATH_PROFILE_RESULT001.md).
+Guard3.7430925415828824s,53.03125MiBindividual/56.6875MiBsampledgroup.
+Latest guarded total25376.5394918349s/26100;remaining723.4605081650989s.
+No livejob/watcher.454tests75.905s/434Pythoncompile/moment/diffcheck/
+freshnativebuildPASS; source d6554f0/input8a170ae CIsPASS.
+Next assess bounded temperature-specific rebuild/solve admission; no more
+cache-table tuning or full-temperature cost extrapolation from selected rows.
 
 Selected native cache benchmark001 accepted: all four16row passes bitwise
 equal and exactly replay accepted parent rows. Cache95.885%hits but only
@@ -23,7 +28,7 @@ equal and exactly replay accepted parent rows. Cache95.885%hits but only
 [Result/limits](research/PHONON_CACHE_ROWS_RESULT001.md).
 No production integration or full-study speed claim.599closurepins accepted.
 Guard6.586027499753982s;51.90625MiBindividual/45.953125MiBsampledgroup.
-Guarded total25372.79639929332s/26100;remaining727.2036007066818s.
+Prior pre-Z-profile guarded total25372.79639929332s; latest total above.
 No livejob/watcher. Source50dab41/protocolc3f905f CIsPASS;
 452tests74.635s/431Pythoncompile/moment/diffcheck/freshnativebuildPASS.
 Next profile actual full-Z cached-Coulomb path before another optimization.

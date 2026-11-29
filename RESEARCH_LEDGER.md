@@ -6435,3 +6435,22 @@ and protocolc3f905f CI46215911574PASS.452tests74.635s/431Pythoncompile/
 moment/diffcheck/freshnativebuildPASS. Next profile actual full-Z path with
 its existing cached Coulomb basis; no more table tuning on these16rows.
 Physical/conditioning/2K/4K/1%/coldstart gates remain open.
+
+
+### Ordered Z path compact material profile001 accepted
+
+Previous goal turn progress: exact row cache result4a661b2, limited1.04829ratio.
+Now unchanged prefix_operator + existing zsf_workspace over4actual band7left
+rows/all67940partners/two saved direct slabs. Both orientations and entire
+left/right arrays checked bitwise across4combined ABBApasses; originalleft
+row bytes exact;606closurepins/independent readback/terminalguardPASS.
+Mean rowtimes.0433365/.037251s ratio1.16336474; phonon94.1096%hits.
+Coulomb-only.018103s/phonon-only.024671s, branch-disabled diagnostics not
+whole-sweep timefractions. No production integration or wholeZspeedclaim.
+Guard3.7430925415828824s,55,607,296Bindividual/59,441,152Bsampledgroup.
+Total25376.5394918349/26100s; remaining723.4605081650989s. No livejob/watcher.
+454tests75.905s/434Pythoncompile/moment/diffcheck/freshnativebuildPASS.
+Source d6554f0 CI46216667733/input8a170ae CI46216670988PASS.
+Stop table tuning; next actual temperature-specific rebuild/solve cost and
+conditional admission decision. Scientific goal not achieved: physical,
+conditioning,2K/4K,isotropic,1%,whole public coldstart gates remain open.

@@ -1,0 +1,188 @@
+{
+  "passes": [
+    {
+      "pass_index": 1,
+      "wall_s": 0.044881,
+      "phonon_hits": 0,
+      "phonon_misses": 0,
+      "coulomb_hits": 263732,
+      "coulomb_misses": 8028,
+      "coulomb_collisions": 5913,
+      "coulomb_storage_bytes": 53215312
+    },
+    {
+      "pass_index": 2,
+      "wall_s": 0.03708,
+      "phonon_hits": 1256973,
+      "phonon_misses": 78675,
+      "coulomb_hits": 263732,
+      "coulomb_misses": 8028,
+      "coulomb_collisions": 5913,
+      "coulomb_storage_bytes": 53215312
+    },
+    {
+      "pass_index": 3,
+      "wall_s": 0.037422,
+      "phonon_hits": 1256973,
+      "phonon_misses": 78675,
+      "coulomb_hits": 263732,
+      "coulomb_misses": 8028,
+      "coulomb_collisions": 5913,
+      "coulomb_storage_bytes": 53215312
+    },
+    {
+      "pass_index": 4,
+      "wall_s": 0.041792,
+      "phonon_hits": 0,
+      "phonon_misses": 0,
+      "coulomb_hits": 263732,
+      "coulomb_misses": 8028,
+      "coulomb_collisions": 5913,
+      "coulomb_storage_bytes": 53215312
+    },
+    {
+      "pass_index": 5,
+      "wall_s": 0.018103,
+      "phonon_hits": 0,
+      "phonon_misses": 0,
+      "coulomb_hits": 263732,
+      "coulomb_misses": 8028,
+      "coulomb_collisions": 5913,
+      "coulomb_storage_bytes": 53215312
+    },
+    {
+      "pass_index": 6,
+      "wall_s": 0.024671,
+      "phonon_hits": 0,
+      "phonon_misses": 0,
+      "coulomb_hits": 0,
+      "coulomb_misses": 0,
+      "coulomb_collisions": 0,
+      "coulomb_storage_bytes": 53215312
+    }
+  ],
+  "mean_baseline_s": 0.0433365,
+  "mean_cache_s": 0.037251,
+  "selected_ordered_Z_speed_ratio": 1.163364741886124,
+  "component_scope": "Separate branch-disabled passes; times need not add to combined time",
+  "full_Z_speedup_proven": false,
+  "new_gap_solved": false,
+  "physical_response_verified": false,
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "bc27557769a6668ef8d15f4bfd699e6c83afba40f7dd0c92dbe4e1a11f092d2d",
+  "all_four_combined_Z_arrays_bitwise_equal": true,
+  "accepted_left_Z_bytes_equal": true,
+  "outputs": {
+    "partners.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/partners.bin",
+      "bytes": 2174080,
+      "sha256": "0d0c8c974d6ffecfa40a255c2ba538051cfd390c6742c13fe171ca6135f44fd9"
+    },
+    "rows.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/rows.in",
+      "bytes": 121,
+      "sha256": "073102c2f46ad03e26a58ad5e8db650fc6de2e4645bc83cd5a8fcab531ce70c9"
+    },
+    "expanded.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/expanded.bin",
+      "bytes": 17334272,
+      "sha256": "f1014126a6d8dff858d03705ab137c660965cffb4d06ca6535269ba3815ee969"
+    },
+    "left-weights.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/left-weights.in",
+      "bytes": 90,
+      "sha256": "e08eadededc234b5ddce3e7143e38daacd4bb34a32a419fe7e64562bb57b0340"
+    },
+    "storage.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/storage.f90",
+      "bytes": 895,
+      "sha256": "6f1b017fa57bdc1cd575fe3014149d54a2e69792fc726531ca91addf6c2fe22c"
+    },
+    "sctk_gauss_legendre.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/sctk_gauss_legendre.f90",
+      "bytes": 1918,
+      "sha256": "cc39a7cdde47cfb633eb518f0464c2bc11e4ddd3df7ecb2bd433198cca2c9f37"
+    },
+    "sctk_kernel_weight.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/sctk_kernel_weight.f90",
+      "bytes": 31781,
+      "sha256": "be65635480e03d9e62c4ebffa7b943e040e5e64476ae3e3e4456e33fe58897be"
+    },
+    "initialize.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/initialize.f90",
+      "bytes": 656,
+      "sha256": "153e50ff0438a4559c1a7a82c0ad374ed90e7258f789021ed343bf811a14d7a4"
+    },
+    "wrapper.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/wrapper.f90",
+      "bytes": 289,
+      "sha256": "c4df31297e227a540f9cdb257037d3f959178e2150e06b647f5aee3c5fa2647b"
+    },
+    "cached_prefix.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/cached_prefix.f90",
+      "bytes": 2510,
+      "sha256": "379feff3d4e03be42abb480b327f053b8987c8cfe1a49fcbe0ffedcc3a3366fd"
+    },
+    "build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/build-command.json",
+      "bytes": 1038,
+      "sha256": "0fcb360970622b3d67b95a675a87dd5ddf182cc54643e15d69693b72775fe7fc"
+    },
+    "build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "profile.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/profile.x",
+      "bytes": 123672,
+      "sha256": "7cd6e1b9be6ae66d64b7bd65e01e40c222c8c8b56f8f5a6431955d581c0f6e69"
+    },
+    "profile.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/profile.log",
+      "bytes": 48,
+      "sha256": "2c5f708731a84630cb6379dcc5a8a52f5a474ecce19680466791057f601ba4d3"
+    },
+    "ordered-z.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/ordered-z.bin",
+      "bytes": 1087040,
+      "sha256": "f1fde33666c3588b2f536a3a2082ed5428338c84c53adb0e8fe7500c44befaf6"
+    },
+    "profile.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/profile.txt",
+      "bytes": 768,
+      "sha256": "a00576382c1dc23911121259e939a9493e4f3de9cdab735e07e5837a93f30017"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/z_path_profile_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001",
+    "wall_s": 3.7430925415828824,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 55607296,
+    "sampled_peak_group_rss_bytes": 59441152,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 90.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "bc5b18e1c277168252910250f9bfcd226c8a0c93e7cde040844a1acff66bda0d",
+  "source_gate": "454tests75.905sPASS;434PythoncompilePASS;moment_refinementPASS;diffcheckPASS;freshNativeBuildPASS",
+  "source_ci": {
+    "commit": "d6554f0",
+    "run": 46216667733,
+    "conclusion": "success"
+  },
+  "protocol_ci": {
+    "commit": "8a170ae",
+    "run": 46216670988,
+    "conclusion": "success"
+  },
+  "independent_profile_and_baseline_binary_readback": true
+}
