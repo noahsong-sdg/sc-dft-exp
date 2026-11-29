@@ -1,0 +1,127 @@
+{
+  "temperature_kelvin": 2,
+  "beta": 78943.75620101669,
+  "context_sha256": "26bf06863ee67d3a94479e16447ae38f892c6b28a4bb4c51a3bcc9969c6eda41",
+  "samples": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      -3.9948492696724163,
+      0.001953125
+    ],
+    [
+      1,
+      2,
+      66867,
+      512,
+      26,
+      3.3488822714176245,
+      0.001953125
+    ],
+    [
+      1,
+      3,
+      38,
+      1,
+      6,
+      0.0,
+      1.49014063348783e-09
+    ],
+    [
+      2,
+      1,
+      1,
+      1,
+      1,
+      -3.991143265401115,
+      0.001953125
+    ],
+    [
+      2,
+      2,
+      67940,
+      512,
+      26,
+      3.606350099946083,
+      0.001953125
+    ],
+    [
+      2,
+      3,
+      43,
+      1,
+      6,
+      0.0,
+      4.106902688195496e-09
+    ]
+  ],
+  "six_uncached_full_sums_bitwise_equal": true,
+  "full_export_checkpoint_bytes_equal": true,
+  "native_Fermi_average_readback_pass": true,
+  "new_gap_solved": false,
+  "physical_response_verified": false,
+  "limitation": "Six complete sampled sums, not independent exhaustive recalculation of all Z entries",
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "a6e62e79f918f89e28e65579645f3806b92a7aa153de5d87ab16cff48a1c1bda",
+  "source_build_wall_s": 6.104140667244792,
+  "native_setup_and_oracle_wall_s": 62.05636254185811,
+  "fresh_custom_compile_count": 10,
+  "historical_custom_objects_used": false,
+  "outputs": {
+    "build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-oracle-001/build.log",
+      "bytes": 25409,
+      "sha256": "3be29026e06f74e158f274ae26b612d10a7f1907fc56c4fcf727f17d6fa72c22"
+    },
+    "native.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-oracle-001/native.log",
+      "bytes": 5553,
+      "sha256": "e8ce33a45420e2dccef24f0dc8264a468ec7dc04873a7253bbd06ff621055927"
+    },
+    "temperature-z-oracle.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-oracle-001/temperature-z-oracle.x",
+      "bytes": 7745880,
+      "sha256": "762411727a9c9d8b9cab0c10a9907bdb36b37d0c980fd5be83ac6076329651c4"
+    },
+    "z-samples.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-oracle-001/z-samples.meta",
+      "bytes": 757,
+      "sha256": "3fecc5d184cd20035c71c328ef0d280603385b40433dbcea83ae689cfcffb4a0"
+    },
+    "z-oracle-samples.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-oracle-001/z-oracle-samples.bin",
+      "bytes": 96,
+      "sha256": "fb1307cc81ec32e3230bfcd5cf7b7908c67ad314182048291e1ba9502465c6da"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-oracle-001",
+    "wall_s": 71.91640133364126,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 1630814208,
+    "sampled_peak_group_rss_bytes": 1652768768,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 240.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "6b05f60d2a51cbac797cf79238cc6f6fee65e8799bfaf9dab6c55b0e4580028d",
+  "source_gate": "467tests78.147sPASS;444PythoncompilePASS;momentPASS;diffcheckPASS;fresh10objectNativeBuildPASS",
+  "source_ci": {
+    "commit": "1835c4432af29cc3a4ef953ec441092bfa66640e",
+    "run": 46221414485,
+    "conclusion": "success"
+  },
+  "prospective_manifest_commit": "4634e49",
+  "independent_checkpoint_and_samples_readback": true
+}

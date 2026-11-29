@@ -6644,3 +6644,22 @@ Final segment009 completes all66867left rows and full-z export; binary equals
 complete checkpoint, exact2K beta/context/metadata. This does not flip the raw
 full_Z_qualified false flag. Next independent oracle under existing protocol;
 no more ordered sweep rows remain. No scientific gap or response acceptance.
+
+## Actual2K full-Z independent native checks accepted
+
+Ordered final009 complete66867/67940, export/checkpoint byte equality and
+exact beta/context. New oracle fresh10objectbuild, six uncached full sums
+BITWISE equal, native Fermi averages and independent sample metadata/payload
+readbackPASS;1209closurepins/terminalguardPASS. Guard71.91640133364126s;
+individual1630814208B/group1652768768B. No retry/source edit. Source1835c44
+CI46221414485PASS;467tests78.147s/444Pythoncompile/moment/diff/nativebuildPASS.
+
+Eleven-job2K sequence guard1052.2826692075469s, quiet lower bound1320s;
+all terminal closures independently rechecked. Total guarded26428.822161042448s/cap27900,
+remaining1471.177838957552s;historical11357.646588s separate. No livejob/watcher.
+No CPU/energy or whole accepted-response cost claim. Source prep/staging/model
+and upstream excluded. Goal meter0056,715,942tokens/98,808s, not billable tokens.
+Compact current restart state replaces historical detail preserved at954da23.
+See research/TEMPERATURE_Z_ORACLE_RESULT001.md and temperature_z_2k_cost001.json.
+No2Kgap/4Kproduction admission or physical1% response acceptance. Next proposed
+fresh2K Q-only trial image pilot needs its own prospective scientific decision.

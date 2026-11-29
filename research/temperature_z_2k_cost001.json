@@ -1,0 +1,282 @@
+{
+  "scope": "Accepted actual2K Z pilot, nine contiguous segments and six-sum oracle only; not a gap/response/cold-start cost",
+  "jobs": [
+    {
+      "name": "pilot001",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_pilot001_manifest.json",
+        "bytes": 196975,
+        "sha256": "46ff1fa9090a85e137b03be6e6156c26d78877687d01985cea356b9e6c7697da"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_pilot001_result.json",
+        "bytes": 3885,
+        "sha256": "1f6fdc58e2253ad6fc01fc4a1f5b06cbbdd9ecec94189c312772c89f963dd20a"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-pilot-001/results/temperature/receipt.json",
+        "bytes": 604,
+        "sha256": "093c5eb0c993b06d080fadccbd142f63d113fe65a714f71bd92bd0f4842e679d"
+      },
+      "guard_wall_s": 46.84494283283129,
+      "max_individual_rss_bytes": 1663467520,
+      "sampled_peak_group_rss_bytes": 1686159360,
+      "accepted_closure_pins": 1054,
+      "retained_run_root_bytes": 10398997
+    },
+    {
+      "name": "segment001",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment001_manifest.json",
+        "bytes": 200899,
+        "sha256": "8723ca22e5f86e05a00b4d34818f9b5f93dd6908ec698bc6dcfa6fd865b6226e"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment001_result.json",
+        "bytes": 3463,
+        "sha256": "05657536c9ed2a4772e9e018e6282bdfa587b3bcc939d45e6c023a9a03c918f3"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-001/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "4e1b1ed725d0534dfe6b6b6f4197ebf529f7e52d89490f690a315f0bdd1edf98"
+      },
+      "guard_wall_s": 106.35187833337113,
+      "max_individual_rss_bytes": 1662124032,
+      "sampled_peak_group_rss_bytes": 1685864448,
+      "accepted_closure_pins": 1071,
+      "retained_run_root_bytes": 9315582
+    },
+    {
+      "name": "segment002",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment002_manifest.json",
+        "bytes": 203829,
+        "sha256": "61cfada6cfbf6a20b99850b0671157efb27f9ef0559883d44dfb8f2a7937b086"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment002_result.json",
+        "bytes": 3435,
+        "sha256": "c1d4adf9cd3a18b89c6069a05332606a877be8f1816bf1e4ef91405787a9fef8"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-002/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "7af3ca32db4884e154ba743f78fe994fc7d523c07ebb238cd7d196423f931357"
+      },
+      "guard_wall_s": 106.27015758305788,
+      "max_individual_rss_bytes": 1659437056,
+      "sampled_peak_group_rss_bytes": 1682702336,
+      "accepted_closure_pins": 1086,
+      "retained_run_root_bytes": 9318519
+    },
+    {
+      "name": "segment003",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment003_manifest.json",
+        "bytes": 206577,
+        "sha256": "3d72f47f0ccb40a59c8e4be3aa7758bf794ffe6a34ec50b0c811e84b78efce47"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment003_result.json",
+        "bytes": 3437,
+        "sha256": "377189578d9dc394a7b073873b54af67e6700882124fb8af2b80a2345ba25298"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-003/results/temperature/receipt.json",
+        "bytes": 610,
+        "sha256": "42672d4a86bdc68f9836ef502f0e0e5854a97a5db128bf02b830f735d10d0694"
+      },
+      "guard_wall_s": 106.8577795829624,
+      "max_individual_rss_bytes": 1679343616,
+      "sampled_peak_group_rss_bytes": 1708523520,
+      "accepted_closure_pins": 1100,
+      "retained_run_root_bytes": 9321270
+    },
+    {
+      "name": "segment004",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment004_manifest.json",
+        "bytes": 209306,
+        "sha256": "c5163893a124f35d88cf9f2f24ca5cb04cf1e08ef710bb16b510eb585fb8d0da"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment004_result.json",
+        "bytes": 3439,
+        "sha256": "8e11bfe0ba4a098656410553b6de984c06968a0ae7d9d53e526bd68f4dffb485"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-004/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "2ca089eb65d9459d98469c3eca95651aaf710db1b5fade7c43292e20631c78b9"
+      },
+      "guard_wall_s": 108.05131129175425,
+      "max_individual_rss_bytes": 1613758464,
+      "sampled_peak_group_rss_bytes": 1629339648,
+      "accepted_closure_pins": 1114,
+      "retained_run_root_bytes": 9324001
+    },
+    {
+      "name": "segment005",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment005_manifest.json",
+        "bytes": 212214,
+        "sha256": "ee24b4e005ff67399012f7817ef13deec0c47b040acda151ac95c32f95ec9ff8"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment005_result.json",
+        "bytes": 3438,
+        "sha256": "aca04f28769141adc33ff490275fc8e07732c0c6eabe7e46298e5557494ac357"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-005/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "8d4b6c8429c2a33f0fc37585b7e74a467d3274781e9292fd9d1ee27d2a67894d"
+      },
+      "guard_wall_s": 104.90529087465256,
+      "max_individual_rss_bytes": 1679458304,
+      "sampled_peak_group_rss_bytes": 1708818432,
+      "accepted_closure_pins": 1129,
+      "retained_run_root_bytes": 9326908
+    },
+    {
+      "name": "segment006",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment006_manifest.json",
+        "bytes": 215288,
+        "sha256": "9524b7c83e53c5ab29812b2a9f86743f99bec9cb064a7bff3a55c7c3ec573415"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment006_result.json",
+        "bytes": 3439,
+        "sha256": "a37ccbc404682fc13ca2c923e2c0dcddfae954ff8d2b2cda59952102c435d3e7"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-006/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "835ee7a9f2b22c866af3e202f2b56e1a1776c83558240bcd83ab34e7388fe491"
+      },
+      "guard_wall_s": 104.54869562480599,
+      "max_individual_rss_bytes": 1659289600,
+      "sampled_peak_group_rss_bytes": 1682931712,
+      "accepted_closure_pins": 1145,
+      "retained_run_root_bytes": 9329983
+    },
+    {
+      "name": "segment007",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment007_manifest.json",
+        "bytes": 218017,
+        "sha256": "b16b85eb44d0eacd0991f8820213331434f7f501e8c023b597370dba8c2e8a03"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment007_result.json",
+        "bytes": 3439,
+        "sha256": "cc81284216e1ac84d61c2f1c7302ea8929d839085800ed892dea41fd03083e34"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-007/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "efd93b8c51fa5f228b780ae0100d911de507ae9868744fa7d2d44dbbad01c88e"
+      },
+      "guard_wall_s": 105.91939345793799,
+      "max_individual_rss_bytes": 1678114816,
+      "sampled_peak_group_rss_bytes": 1704755200,
+      "accepted_closure_pins": 1159,
+      "retained_run_root_bytes": 9332711
+    },
+    {
+      "name": "segment008",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment008_manifest.json",
+        "bytes": 220745,
+        "sha256": "87832f2b168fbe91341367383bad303a4a2f7b863039205e057ec875045323bd"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment008_result.json",
+        "bytes": 3437,
+        "sha256": "ec55f2e14dfff3eb200283e644e6ac3e8bf995a72280b19b01cda11117038b0e"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-008/results/temperature/receipt.json",
+        "bytes": 610,
+        "sha256": "832649226ade41857ba24329efe67fdce667b23b962294d9fc79575692374591"
+      },
+      "guard_wall_s": 125.7594233751297,
+      "max_individual_rss_bytes": 1614479360,
+      "sampled_peak_group_rss_bytes": 1630322688,
+      "accepted_closure_pins": 1173,
+      "retained_run_root_bytes": 9335438
+    },
+    {
+      "name": "segment009",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment009_manifest.json",
+        "bytes": 223472,
+        "sha256": "f94aca77b201ed74070acca39ffa30280676a410c2b7582ced0ea884946eabf4"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment009_result.json",
+        "bytes": 3908,
+        "sha256": "62069c8f288fe9bb4cbe5ba2db4bac435cc7edb1ddb0a0c29590969e4d604032"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-009/results/temperature/receipt.json",
+        "bytes": 610,
+        "sha256": "81c17a74154631d6ef710e82aae6c29c860e7f4c23840ce89eef3f2e33301cc3"
+      },
+      "guard_wall_s": 64.85739491740242,
+      "max_individual_rss_bytes": 1672265728,
+      "sampled_peak_group_rss_bytes": 1695399936,
+      "accepted_closure_pins": 1189,
+      "retained_run_root_bytes": 10425850
+    },
+    {
+      "name": "oracle001",
+      "manifest": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle001_manifest.json",
+        "bytes": 227725,
+        "sha256": "a6e62e79f918f89e28e65579645f3806b92a7aa153de5d87ab16cff48a1c1bda"
+      },
+      "result": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle001_result.json",
+        "bytes": 3752,
+        "sha256": "0d8cfce37cd5c53aa0fe50309bcdcc06766474773d772c565d2c1dcd4028eaef"
+      },
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-oracle-001/results/temperatureoracle/receipt.json",
+        "bytes": 612,
+        "sha256": "8a590b5037ebf4723182a13175d1fe16725a19a7b79b6afb62d07316a2291fbe"
+      },
+      "guard_wall_s": 71.91640133364126,
+      "max_individual_rss_bytes": 1630814208,
+      "sampled_peak_group_rss_bytes": 1652768768,
+      "accepted_closure_pins": 1209,
+      "retained_run_root_bytes": 8224494
+    }
+  ],
+  "accepted_job_count": 11,
+  "selected_sequence_failed_receipts": 0,
+  "guarded_wall_s": 1052.2826692075469,
+  "new_campaign_before_sequence_s": 25376.5394918349,
+  "new_campaign_after_sequence_s": 26428.822161042448,
+  "admitted_native_cap_s": 27900,
+  "remaining_native_s": 1471.177838957552,
+  "historical_native_s_separate": 11357.646588,
+  "quiet_window_lower_bound_s": 1320,
+  "guard_plus_required_quiet_lower_bound_s": 2372.282669207547,
+  "peak_individual_bytes": 1679458304,
+  "peak_sampled_group_bytes": 1708818432,
+  "sample_interval_s": 2,
+  "retained_run_roots_bytes": 103653753,
+  "all_terminal_closures_checked": true,
+  "excluded_costs": [
+    "source development and source-gate tests/builds outside guards",
+    "staging/publication/model time",
+    "upstream microscopic input acquisition and QE/SCTK build",
+    "prior8.05K gap/basis/response studies"
+  ],
+  "cpu_time_s": null,
+  "energy_j": null,
+  "whole_accepted_response_cost_known": false
+}

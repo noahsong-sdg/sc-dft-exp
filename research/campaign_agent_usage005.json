@@ -1,0 +1,14 @@
+{
+  "observed_at_utc": "2026-11-29 04:02:02 UTC",
+  "goal_status": "active",
+  "goal_achieved": false,
+  "goal_meter_tokens_used": 6715942,
+  "goal_meter_elapsed_seconds": 98808,
+  "new_campaign_guarded_native_wall_s": 26428.822161042448,
+  "historical_native_wall_s_separate": 11357.646588,
+  "pending_native_job": null,
+  "scope": "Goal-meter totals are not billable-token breakdown or laptop CPU time. Guarded native ledger excludes source tests/build prep, staging and model time.",
+  "billable_token_breakdown": null,
+  "monetary_cost": null,
+  "energy_j": null
+}
