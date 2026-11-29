@@ -10,11 +10,14 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Segment002 watcher now active at research/raw/temperature-z-2k-segment-002;
-manifestf13266a public before launch, same frozen source8876026.
-Rows8449:16640, hard240s after120normal-pressure seconds; cap27900s.
-Observe campaign_launch_watch.json and results/temperature/receipt.json
-before any continuation; do not duplicate/retry. No002 result accepted yet.
+Segment002 ACCEPTED: completion16640/66867; prior8448left doubles
+unchanged byte-for-byte; exact2K context/beta/finite/padding/guard and
+1086closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT002.md).
+Guard106.27015758305788s; sampled group1682702336B (1.567139GiB).
+Latest guarded total25636.00647058416s/cap27900;remaining2263.9935294158386s.
+No livejob/watcher. Next bounded interval16641:24832; same frozen source
+and remaining2K Z admission. No full Z/new gap/response accepted.
+Entries below are historical totals, superseded by this latest total.
 
 2K Z segment001 ACCEPTED:8192new rows, completion8448/66867;
 first256left doubles unchanged byte-for-byte; exact2K context/beta,

@@ -1,0 +1,95 @@
+{
+  "temperature_kelvin": 2,
+  "beta": 78943.75620101669,
+  "checkpoint": {
+    "context": "26bf06863ee67d3a94479e16447ae38f892c6b28a4bb4c51a3bcc9969c6eda41",
+    "counts": [
+      66867,
+      67940,
+      67940
+    ],
+    "completed": 16640,
+    "beta": 78943.75620101669
+  },
+  "rows": [
+    8449,
+    16640
+  ],
+  "predecessor_checkpoint": {
+    "context": "26bf06863ee67d3a94479e16447ae38f892c6b28a4bb4c51a3bcc9969c6eda41",
+    "counts": [
+      66867,
+      67940,
+      67940
+    ],
+    "completed": 8448,
+    "beta": 78943.75620101669
+  },
+  "previous_left_Z_bytes_unchanged": true,
+  "cached_rows_wall_s": 70.93751,
+  "ordered_sweep_complete": false,
+  "full_export_bytes_equal": false,
+  "full_Z_qualified": false,
+  "new_gap_solved": false,
+  "physical_response_verified": false,
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "61cfada6cfbf6a20b99850b0671157efb27f9ef0559883d44dfb8f2a7937b086",
+  "source_build_wall_s": 2.093705292325467,
+  "native_setup_and_rows_wall_s": 102.07918995805085,
+  "fresh_custom_compile_count": 11,
+  "historical_custom_objects_used": false,
+  "outputs": {
+    "build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-002/build.log",
+      "bytes": 28247,
+      "sha256": "161ac1dace81591a511b73b3b51f4ed18808356f1d65ebf5e93a11db640b4b49"
+    },
+    "native.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-002/native.log",
+      "bytes": 5815,
+      "sha256": "120ce8d251566f57d43133fbf8d9c269e63521ffa114348ce5ad133faf95a44b"
+    },
+    "temperature-z.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-002/temperature-z.x",
+      "bytes": 7763776,
+      "sha256": "21e7ce9f6a94c898bf9f6d44ec3e0b465f41e0f23250adf930f670f694b3345b"
+    },
+    "z-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-002/z-checkpoint.meta",
+      "bytes": 191,
+      "sha256": "3c0727704197afc4cd0c1c35a52c3d4b987aa1129f2e9f199d7a042e30c611b9"
+    },
+    "z-checkpoint.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-002/z-checkpoint.bin",
+      "bytes": 1087040,
+      "sha256": "7a14da1fdc43f3535057994fa5992ddad5bb80cd32f26b9c3a4731c03923fd2e"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_segment.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-002",
+    "wall_s": 106.27015758305788,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 1659437056,
+    "sampled_peak_group_rss_bytes": 1682702336,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 240.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "247bf38f5b40efae462c93184b68860a3bc9c3f4a73403fb50f0f27c0ffd0606",
+  "source_gate": "462tests77.108sPASS;441PythoncompilePASS;moment_refinementPASS;diffcheckPASS;fresh11objectNativeBuildPASS",
+  "source_ci": {
+    "commit": "8876026",
+    "run": 46218832202,
+    "conclusion": "success"
+  },
+  "prospective_admission": "TEMPERATURE_Z_REMAINING_ADMISSION001.md",
+  "independent_checkpoint_readback": true
+}

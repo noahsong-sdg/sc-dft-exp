@@ -6517,3 +6517,13 @@ Prospective remaining2K Z admission raises cap26100→27900s under user's
 conditional16h policy, +1800s only for Z and necessary qualification.
 See research/TEMPERATURE_Z_SEGMENT_RESULT001.md and
 research/TEMPERATURE_Z_REMAINING_ADMISSION001.md for evidence and stops.
+
+## 2 K Z segment002 accepted
+
+Completion16640/66867;8192new rows8449:16640; first8448left bytes
+unchanged. Exact beta/context/finite/padding/guard/1086closurepinsPASS.
+Wall106.27015758305788s;individual1659437056B/group1682702336B.
+Cumulative25636.00647058416s/cap27900;remaining2263.9935294158386s;no livejob/watcher.
+Frozen source/local gates/CI reused unchanged; no source edits. Prospective
+manifestf13266a public before launch. Result research/TEMPERATURE_Z_SEGMENT_RESULT002.md.
+No full Z/gap/response qualification. Next16641:24832 under existing admission.
