@@ -8827,3 +8827,14 @@ additional. Publish before one hard60s build with quiet120s/3GiB/one-thread/
 scoped caffeinate. No material pilot admitted. Native34970.24797341632s/cap35300,
 329.75202658367925s remain. See research/TEMPERATURE_COMPACT_P_BUILD_ADMISSION002.md.
 No owned job/watcher yet; full conditioning and response remain unverified.
+
+## Sole v3 matched2K P build002 watcher live
+
+Exact3184-pin manifest and one60s admission publicafadba8 before launch.
+Watcher13726/launcher session93029 confirmed live, waiting at normal pressure1;
+require120continuous normal seconds. Follow only this handle; no duplicate,
+retry/resume or extension. Fresh raw/temperature-compact-P-build-002; source
+81674cc/CI46270102573 PASS. Nativebefore34970.24797341632s/cap35300,
+329.75202658367925s remain. Charge full terminal guard then independently check
+actual/prospective plan,console,cache and output closure. No material action
+admitted; full conditioning and physical response remain unqualified.
