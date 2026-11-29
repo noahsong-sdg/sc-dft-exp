@@ -7180,3 +7180,24 @@ checkpoints; no automatic retry/resume, deadline/tolerance change or second pass
 Original Rinf1e-10Ry/RMSratio1e-5, complete action/pass distinct. Next expensive
 response allocation must revisit functional/conditioning/grids. Records-only
 diff gate. No physical1%/response/scientific-goal completion claim.
+
+## 2K full-left rejection witness001; full001 intentionally stopped
+
+Candidate002 REJECTED: accepted2391pin qualification002 closure independently
+rechecked; nine complete-left observations (six unique rows) fail original
+1e-10Ry gate. Row1 residual-1.7151667703561575e-5Ry; comparison-allowance-adjusted
+lower bound1.7151667508813806e-5Ry. Full norm/RMS not measured. Prior full admission
+missed the distinction: selected rows cannot ACCEPT, but one can REJECT.
+New saved-data witness check enforces that distinction; original frozen source,
+input/results/admission preserved. No partial-right increment used.
+Full001 deliberate scopedSIGTERM, guardFAIL/exit-15,45artifacts hashed;
+307.53488983307034s charged, sampled group988839936B. Total29312.197704417482s
+of30300s, remaining987.802295582518s; historical11357.646588s separate.
+No full acceptance, retry or new native admission. No owned job remains.
+Validation: offline full suite561testsPASS111.279s; final narrow witness5tests
+PASS0.001s (adds stale/wrong-temperature case after full suite loaded module);
+473maintainedPythonfilescompilePASS; moment_refinement replayexit0;
+gitdiffcheckPASS. Existing native code unchanged, native fixture builds run in
+full suite; no separate typecheck. Source-only rejection check needs no new
+production executable. Full result/source/artifact hashes in
+research/temperature_residual_witness001_result.json. Goal incomplete.

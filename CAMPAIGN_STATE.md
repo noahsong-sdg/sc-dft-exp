@@ -10,6 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Latest:2K candidate002 REJECTED by complete-left-row native witnesses.**
+See [rejection](research/TEMPERATURE_RESIDUAL_WITNESS001.md). Pilot row1 gives
+Rinf lower bound1.7151667508813806e-5Ry versus1e-10Ry. Full001 deliberately
+stopped; no owned job remains. Charged total29312.197704417482s of30300s.
+Remaining987.802295582518s. Do not resume this rejected candidate. Next saved-data
+projection/normalization diagnosis before any new native allocation. Earlier
+append-only live/admission sections below are historical and superseded here.
+
 **Actual2K ordered Z completed and independent native six-sum checks ACCEPTED.**
 66867left/67940right states, exact beta78943.75620101669; context
 26bf06863ee67d3a94479e16447ae38f892c6b28a4bb4c51a3bcc9969c6eda41.
