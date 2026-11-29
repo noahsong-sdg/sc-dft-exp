@@ -7257,3 +7257,18 @@ exec95858 /watch35242; observed waiting normal pressure1, then running after
 quiet120s with owned child37715. Hard900/no extension/no retry; charge terminal
 receipt next. Streaming one-column enrichment implementation is light preparation
 only and has not consumed an unaccepted action or launched a second native job.
+
+## Accepted complete2K action001; candidate still rejected
+
+GuardPASS461.5083309165202s; fresh17objects3.111556083s; native setup/action
+444.577742125s, rowloop390.39472s for50483rows. Sampledgroup1009090560B
+(~962.34MiB). Imported16384LEFT bytes preserved through all7checkpoints;
+complete uncached imported/newLEFT and FULLRIGHT controls error0/bound2.00773e-13;
+newpassincrementerror7.25e-19; independentoccupations4.24e-22; weightsbitwiseold.
+Persisted independent recheck8.8491s/68780032B,2479closurepinsPASS.
+FullRinf2.476625614e-5Ry; RMSratio0.1246299059: originalcandidate002 REJECTED.
+Action accepted for occupation enrichment, not candidate/conditioning/physics.
+Chargednative29773.706035334002s of30300;remaining526.293964665998s.
+Historical11357.646588s separate; interrupted307.534889833s retained, total
+interrupted+completion769.043220750s. No automaticnativefollowup admitted.
+Watcher35242completed;scientificchildgone. No unrelated app/Docker touched.

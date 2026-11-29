@@ -10,6 +10,13 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Completion001 ACCEPTED; oldcandidate002 remains REJECTED.** Guard461.50833s,
+2479pins and independent complete controls PASS. FullRinf2.47663e-5Ry;
+RMSratio0.12463. No live scientific job; earlier live sections are historical.
+Charged29773.706035334002s of30300;remaining526.293964665998s. New52rank
+occupation basis is being independently qualified before a separately admitted
+new candidate solve. [Result](research/TEMPERATURE_COMPLETION_RESULT001.md).
+
 **Live completion001:** public admissiona2b21b8, launcher exec95858, watcher35242.
 Watcher confirmed running after quiet120s; owned child37715. Hard900s; no retry
 or deadline extension. Before29312.197704417482s; charge terminal receipt next.

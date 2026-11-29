@@ -1,0 +1,207 @@
+{
+  "temperature_kelvin": 2,
+  "imported_left_rows": 16384,
+  "complete_partner_control_indices": [
+    1,
+    8192,
+    16384,
+    16385,
+    41626,
+    66867,
+    1,
+    33970,
+    67940
+  ],
+  "complete_partner_control_error": 0.0,
+  "complete_partner_control_bound": 2.0077261869689235e-13,
+  "beta": 78943.75620101669,
+  "context_sha256": "888cd496804e738b690cc1cffb1c21df6827c5340cb7a4db621132d609450443",
+  "phase": "completion",
+  "cases": [
+    {
+      "rows": [
+        16385,
+        66867
+      ],
+      "rows_wall_s": 390.39472,
+      "uncached_error": 7.250602028496811e-19,
+      "uncached_bound": 2.0077261869689235e-13,
+      "internal_checkpoints": [
+        24576,
+        32768,
+        40960,
+        49152,
+        57344,
+        65536,
+        66867
+      ],
+      "completed_left_bytes_preserved": true
+    }
+  ],
+  "nonlinear_occupation_error": 4.235164736271502e-22,
+  "nonlinear_occupation_bound": 5.000129933410666e-15,
+  "imported_prefix_preserved": true,
+  "full_native_action_computed": true,
+  "residual": {
+    "infinity_ry": 2.4766256140223682e-05,
+    "rms_residual_over_rms_gap": 0.1246299058859657,
+    "infinity_limit_ry": 1e-10,
+    "rms_ratio_limit": 1e-05
+  },
+  "full_native_residual_verified": false,
+  "full_space_conditioning_verified": false,
+  "physical_response_verified": false,
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "b66cb6ff359b1ecc1a8bf8e47776ebb036426aa306cf70b4e69bfeef50cdd3fb",
+  "source_build_wall_s": 3.1115560829639435,
+  "native_setup_and_action_wall_s": 444.5777421249077,
+  "fresh_custom_compile_count": 17,
+  "outputs": {
+    "build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/build.log",
+      "bytes": 45738,
+      "sha256": "b783913ca4a1e22532dd8974ad40c10c3d807e3103cf1b4695c5d58e2567f62f"
+    },
+    "native.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/native.log",
+      "bytes": 5350,
+      "sha256": "aeab29b5b76a47fcc98e8999b3a629ac51b6a6bbea98de9df94701636aed593e"
+    },
+    "temperature-completion.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/temperature-completion.x",
+      "bytes": 7832984,
+      "sha256": "87f9e8c7375e41c511af92979305f038c255b4b5caa1ea4d632f0a244b5f5a4d"
+    },
+    "nonlinear-weights.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/nonlinear-weights.bin",
+      "bytes": 1087040,
+      "sha256": "550494f53bde4615fdc60b35d08c359eaf4938d7963c33302e3ca8bf3406c724"
+    },
+    "completion-controls.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/completion-controls.bin",
+      "bytes": 144,
+      "sha256": "4df41e8253513ea10f9cd47b23decaa81d16a03772d9d796d8f77cd9546ead47"
+    },
+    "completion-controls.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/completion-controls.meta",
+      "bytes": 308,
+      "sha256": "87261de6ec8ff5efda8d6dab8f84fa02f489d2d88afa002033f89f94740e3221"
+    },
+    "full/residual-controls.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/residual-controls.bin",
+      "bytes": 96,
+      "sha256": "e83697ac36194238078328f425fb702323c0253218bb36eddb55df902d204674"
+    },
+    "full/residual-diagnostics.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/residual-diagnostics.meta",
+      "bytes": 250,
+      "sha256": "e019611b8405454acfd09604041681b1691d686b5f63f98c7d3cc18c45900a20"
+    },
+    "full/checkpoint-032768/linear-image-checkpoint.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-032768/linear-image-checkpoint.bin",
+      "bytes": 1087040,
+      "sha256": "387d9bc57b9f80062670ff2f1db43c15e30855f7c63ede1fefa49c69302d12ee"
+    },
+    "full/checkpoint-032768/linear-image-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-032768/linear-image-checkpoint.meta",
+      "bytes": 215,
+      "sha256": "fcac13185116425a8be399315ff7ba0231ca2c3c32d4b2a141ae4ee75b6ede6d"
+    },
+    "full/checkpoint-057344/linear-image-checkpoint.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-057344/linear-image-checkpoint.bin",
+      "bytes": 1087040,
+      "sha256": "85a439ca6fdd9d35b34120ce5122002088c1e54138d5d8379ab37ce2bcd0c8b5"
+    },
+    "full/checkpoint-057344/linear-image-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-057344/linear-image-checkpoint.meta",
+      "bytes": 215,
+      "sha256": "e2b42e7ca75a1a6ed390e52828b62570b2b7b9dd369ffe562202b0b5a3df78d5"
+    },
+    "full/checkpoint-049152/linear-image-checkpoint.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-049152/linear-image-checkpoint.bin",
+      "bytes": 1087040,
+      "sha256": "5a815d1db67f3655dc71162b01cccfe5e1fdfaf5ef677e4b949cab5d21f94cd5"
+    },
+    "full/checkpoint-049152/linear-image-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-049152/linear-image-checkpoint.meta",
+      "bytes": 215,
+      "sha256": "d4612a44d9c87430519d688b2146ab6dd09121c0a6b136793de305ec874f67d8"
+    },
+    "full/checkpoint-024576/linear-image-checkpoint.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-024576/linear-image-checkpoint.bin",
+      "bytes": 1087040,
+      "sha256": "9bb6c87644efb87cec0895b5f496b5ec6bf0e6e2abc3761ac36d8ee2f829d8bf"
+    },
+    "full/checkpoint-024576/linear-image-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-024576/linear-image-checkpoint.meta",
+      "bytes": 215,
+      "sha256": "c15de7392df227eb9e5739971cc3f4c564e628ad2ee5f6019431671726131b0f"
+    },
+    "full/checkpoint-066867/linear-image-checkpoint.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-066867/linear-image-checkpoint.bin",
+      "bytes": 1087040,
+      "sha256": "3a5d803708ab6ba5001a198537d2782e0fb243aa6934bf8244687d3c7bb87de0"
+    },
+    "full/checkpoint-066867/linear-image-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-066867/linear-image-checkpoint.meta",
+      "bytes": 215,
+      "sha256": "6f0df09595dca586945a168817891f8d6243de981e168181d2a86603706ff4e5"
+    },
+    "full/checkpoint-040960/linear-image-checkpoint.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-040960/linear-image-checkpoint.bin",
+      "bytes": 1087040,
+      "sha256": "e6da0a0b335bdc51b69bf81fbea6c5d0c476adc4f18da277267fce4fc08a8f83"
+    },
+    "full/checkpoint-040960/linear-image-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-040960/linear-image-checkpoint.meta",
+      "bytes": 215,
+      "sha256": "0ca66ab5fd553c8eec4815a591650ea2c2d0ea506ed9eb8e85f9e08b18b76d2f"
+    },
+    "full/checkpoint-065536/linear-image-checkpoint.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-065536/linear-image-checkpoint.bin",
+      "bytes": 1087040,
+      "sha256": "9a3cc7212c46d017679a785457cada1f36c5f77c39cd57b786032a0a9f54bbe5"
+    },
+    "full/checkpoint-065536/linear-image-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/full/checkpoint-065536/linear-image-checkpoint.meta",
+      "bytes": 215,
+      "sha256": "eb28f0e20183477c13b71406fabc965c62a24890b1a6c41f233c03fe86507ed6"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_completion_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001",
+    "wall_s": 461.5083309165202,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 980271104,
+    "sampled_peak_group_rss_bytes": 1009090560,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 900.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "2868c64ba9b8b2d3b3698d39af66c6897aaad7cc3c6928066669128d395df148",
+  "independent_persisted_recheck": true,
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "aa098edd199a8cdef8ce1c47aab1a6bd692fa932",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46238496799",
+    "run": 46238496799
+  },
+  "guarded_native_total_before_s": 29312.197704417482,
+  "guarded_native_total_after_s": 29773.706035334002,
+  "guarded_native_cap_s": 30300,
+  "purpose": "Complete image for one occupation basis enrichment; candidate remains rejected",
+  "post_guard_recheck_cost": {
+    "wall_s": 8.849134750198573,
+    "process_peak_rss_bytes": 68780032,
+    "excluded_from_guarded_native_total": true
+  }
+}
