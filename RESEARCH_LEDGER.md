@@ -8613,3 +8613,15 @@ it recomputes full readback and permits either scientific pass or failure,
 checks prefix and nonlinear weights, records actual guard charge. Publicly
 report both full infinity/RMS thresholds without inferring conditioning or
 response. On timeout/failure preserve/charge; no automatic extension.
+
+## Complete rank57 validation001 accepted arithmetic; gap rejected narrowly
+
+All66867rows/nine checkpoints/complete uncached controls PASS,3057pins.
+Independent full infinity1.0240011044508092e-10Ry>1e-10 (2.4001% over);
+RMS1.1971150769167947e-7<1e-5. Both required: gap REJECTED,not rounded to pass.
+Infinity improved5.27375x vsrank56. See research/TEMPERATURE_OCCUPATION_VALIDATION_RESULT001.md.
+Guard589.964457125s/~1023.50MiB sampled group; independent full readback2.5199s
+additional. Watcher56659/session96895 terminal; no owned heavy job.
+Native34055.1763510833s/cap34500;444.8236489167s remain. Next qualify one
+streamed direction from this complete rejected validation, preserving historical
+rejection-only sources. No further native run/cap increase admitted. Goal incomplete.
