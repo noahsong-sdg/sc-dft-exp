@@ -6205,3 +6205,15 @@ code or nativejob. No executablechangesaftergate.
 
 IndependentLinuxCI46208020938 forsource0669352 PASS; publiccheckoutclean
 before this documentation receipt. No code or nativeledger changes.
+
+### Selected-band two-channel reader001 admission
+
+New narrow reader preserves oldrecord/hashinterfaces, transforms allbands,
+retains BOTHchannels for targetband7/allpartnerbands. WholetransformedrealSHA
+mustmatch7b304e91…; selected55,377,920B mustmatch independentPythonraw-slice
+SHA andnativeselectedSHA. Nativefixtures testdataandallhashinputbytes; capture
+backendNOTcryptoqualification. Testscoverlzbranches/stale/corrupt/truncated/
+extra/nonfinite/wronghash/domain. Fixtureoffsets corrected beforematerialrun.
+One fresh sourcebuild+READ, noZ/map/field/solve. Forecast<30s/256MiB,
+hard60s/3GiB/120squiet; withinremaining838.167724165749s, noexpansion.
+No oldreader/source changed. See OFFGRID_FIELD_PILOT.md admission.

@@ -122,3 +122,38 @@ is configured for this Python/Fortran research tree. No Fortran code changed
 in this preparation; existing native fixtures ran within the regression suite.
 
 Independent Linux CI for source0669352: [run46208020938](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46208020938) PASS.
+
+## Selected-band reader001 admission
+
+Admit one source-only build and material READ within existing838.167724165749s;
+no expansion. Forecast<30s/<256MiB, hard60s/3GiB/120s quiet. Read and transform
+all26 original two-channel Coulomb files, verify WHOLE transformed CommonCrypto
+SHA256 against the unchanged7b304e91… reference, retain both channels for target
+band7 and all26 partner bands. No field, Z, kernel row or gap solve yet.
+
+Preserve frozen streamed_coulomb and every prior caller. New selected reader
+uses its unchanged header/record/hash interfaces; it enforces a bounded native
+input grid and selected-band boundary. This fixes unnecessary target-band
+residency for this new single-band probe without dropping the second channel.
+The old full-array reader remains the reference and is not modified.
+
+Accept only payload55377920B and exact selected SHA agreement with independent
+Python raw-record seeks, native channel transformations and canonical Fortran
+ordering. The independent read touches only selected slices; whole-file input
+pins and the native whole-transformed hash still cover everything. Its digest
+must also equal the native selected-stream hash printed by real CommonCrypto.
+Source build commands, exact geometry-parent control, receipt/watch and pins
+must bind outputs. No tolerance relaxation or automatic rerun on failure.
+This is input/reader qualification, not field/physics qualification or a measured
+speedup against the full reader.
+
+Native regression fixtures use distinct band/partner/q/channel values and
+capture the exact bytes delivered to both hash streams. Those bytes and selected
+outputs equal independent Python references, for lz true AND false. The fixture
+capture backend deliberately returns a dummy digest: it tests hash INPUTS, not
+cryptography. Material admission requires the real unchanged CommonCrypto C
+backend and real full reference hash. Rejections cover unselected-band NaN,
+stale grid/band/q, corrupt record marker, truncation, trailing bytes, wrong full
+identity and invalid target band. Two initial corruption fixtures edited wrong
+byte offsets; corrected fixture offsets are76(marker) and80(first payload).
+No scientific run failed or was retried during this fixture correction.
