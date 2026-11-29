@@ -10,6 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank57 full-residual validation001 source qualified locally
+
+New validation owner/helper preserve frozen enrichment path; require rank57,
+generation6 and independently replayed sampled non-rejection. Native calculation
+and tolerances unchanged.10focused PASS0.059s;750tests PASS100.396s;557Python
+compile/moment/diff PASS. Real ancestry/witness preflight3017screen/2966prep pins,
+94.333362417s/103.25MiB,native0. See research/TEMPERATURE_OCCUPATION_VALIDATION_SOURCE001.md.
+Conditional admission proposes one900s validation/cap34500 AFTER exact public
+passed CI and exact public fresh manifest; neither cap increase nor job activated.
+Current33465.21189395836s/cap33800 unchanged; no owned heavy job. Exact source
+public CI next. Full residual/conditioning/physical response unaccepted; goal incomplete.
+
 ## Rank57 screen006 arithmetic accepted; sampled witnesses do not reject
 
 3016pins/readback/direct-split PASS; nine observations/six complete LEFT rows
