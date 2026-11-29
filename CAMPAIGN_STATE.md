@@ -2602,3 +2602,21 @@ full sweep or budget increase.
 Post-publication verification: source CI46324981422 and result CI46325064220
 both completed SUCCESS (offline regression suite/native fixtures and committed
 moment refinement). Verified remote runs; local worktree clean before recording.
+
+
+### H normalization/rounded-CD transport checkpoint
+
+Actual normalized_h001_result.json / NORMALIZED_H_RESULT001.md enclose3712H
+entries over67940RIGHT outputs and first64LEFT inputs. Trace: stored C*storedD
+rounded once, then ordered CD*A sums. Streamed accepted C columns, actual CD
+row maxima, conservative multiplication radius plus mandatory normalization
+formation error. All3597parent identities before/after;9selected multiplication
+controls agree with independent exact rational rounding. Max CD formation
+upper4.9297980681721997e-17; diagnostic max H width3.950019800830207e-09.
+Kernel/true derivative/input errors and fullnorm/root/response NOT certified.
+13.076302874833345s/40960000B (~39.06MiB), serialization/publication/checks extra;
+zero native calls. Total35965.964857998624s/cap36500 unchanged. No new study,
+watcher, cap increase or unrelated process changes. Existing source CI green;
+no library source changes. Actual3712interval/3597pin/9control checks PASS.
+Next M/L/Y and derivative/kernel error plus completecoverage value review;
+physical-current/4K/grid/reference/publiccoldstart gates remain open.
