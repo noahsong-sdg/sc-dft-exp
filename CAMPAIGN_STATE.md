@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Sole complete rank57 validation001 watcher
+
+Exact3027pin manifest and budget public00fc110 before launch. WatcherPID56659 /
+exec session96895 confirmed live, waiting for120 continuous normal-pressure
+seconds (observed1). Follow this handle only; fresh root
+research/raw/temperature-occupation-validation-2k-001. Hard900s/3GiB,cap34500,
+before33465.21189395836s. No other owned heavy job; no duplicate/retry/resume.
+On terminal PASS run /tmp/sc-dft-accept-occupation-validation001.py once;
+it recomputes full readback and permits either scientific pass or failure,
+checks prefix and nonlinear weights, records actual guard charge. Publicly
+report both full infinity/RMS thresholds without inferring conditioning or
+response. On timeout/failure preserve/charge; no automatic extension.
+
 ## Full rank57 validation001 prospective manifest and conditional budget activation
 
 Exact source03bd529a3629f422367d01698036a20a32243780 / CI46259733192 PASS.

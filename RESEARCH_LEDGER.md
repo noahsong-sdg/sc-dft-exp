@@ -8600,3 +8600,16 @@ supports900s envelope; current334.788s insufficient. No threshold/deadline chang
 or automatic later cap increase. Quiet120s,3GiB,single-thread,fresh root,
 one owned watcher/job. No other owned heavy job. Full residual status unknown;
 physical response/conditioning remain unaccepted. Goal incomplete.
+
+## Sole complete rank57 validation001 watcher
+
+Exact3027pin manifest and budget public00fc110 before launch. WatcherPID56659 /
+exec session96895 confirmed live, waiting for120 continuous normal-pressure
+seconds (observed1). Follow this handle only; fresh root
+research/raw/temperature-occupation-validation-2k-001. Hard900s/3GiB,cap34500,
+before33465.21189395836s. No other owned heavy job; no duplicate/retry/resume.
+On terminal PASS run /tmp/sc-dft-accept-occupation-validation001.py once;
+it recomputes full readback and permits either scientific pass or failure,
+checks prefix and nonlinear weights, records actual guard charge. Publicly
+report both full infinity/RMS thresholds without inferring conditioning or
+response. On timeout/failure preserve/charge; no automatic extension.
