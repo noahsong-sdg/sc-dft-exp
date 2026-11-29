@@ -2134,3 +2134,17 @@ See research/ORIGINAL_U_GRAM_RESULT002.md and original_u_gram002_result.json.
 Stored U exact only: physical-factor errors/fullnorm/root/current remain open.
 No owned study/watcher. Goal incomplete; nextsmall projectedGram selection
 uses saved scalar matrices only, not another native/kernel run.
+
+## Actual stable projection subspaces established
+
+Original-U intervals + matched saved SVD candidate transforms gave positive
+Gershgorin bounds for widths1,2,4,8,16 on both sides. At16: LEFT
+[0.9999997900336195,1.0000002099663825], RIGHT
+[0.9999997652095893,1.0000002347904218]. No assumed SVD orthogonality/fullGram
+inverse; exact stored transform and original-factor intervals. Full operator
+unchanged: omitted directions remain in full Frobenius remainder. Processing
+1.157012749928981s/34553856B additional, no kernels/native study. Native
+35872.96136987381s/cap36500 unchanged. See research/PROJECTED_GRAM_SELECTION001.md
+for exact recipe and projected_gram_selection001_result.json for all endpoints/
+transforms/identities. Need enclosed Y/total/errors; no fullnorm/root/physical
+response. No owned job or full-pass admission; goal incomplete.
