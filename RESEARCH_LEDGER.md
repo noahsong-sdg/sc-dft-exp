@@ -8802,3 +8802,19 @@ full-space conditioning NOT qualified. Next source-qualified matched2K P pilot
 must bind controls/library/candidate/Z/compact state, independent coefficient
 controls and restart readback before admission. No old8.05K acceptance imported.
 Full conditioning/physical-response goal remains incomplete.
+
+## P qualification control producer source qualified; material v3 build pending
+
+Traced replay-only gap: v2 saves no kernel tiles for independent contraction
+readback. New frozen v3 saves two already-computed tiles plus duplicate partial
+P only during qualification; no additional kernel sweep or full-matrix RAM
+allocation. Native fixtures preserve v2 P bitwise, check21 independent selected
+coefficients and reject corruption; ordinary segments retain existing outputs.
+Versioned reference build owner selects v3, keeps exact20-object/cache gates.
+All808 tests PASS118.082s;580Python compiled,moment/diff PASS. See
+research/TEMPERATURE_COMPACT_P_CONTROLS_V3.md. Actual material v3 build/RSS and
+pilot remain unqualified; no owned job/watcher. Native34970.24797341632s/cap35300
+unchanged,329.75202658367925s remain. Next exact-source CI then fresh prospective
+build admission; no imported8.05K acceptance or tolerance change. Conditioning
+and physical-response goal incomplete.
+
