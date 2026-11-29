@@ -8733,3 +8733,16 @@ one900s job/cap35300 after exact public passed CI and public exact fresh manifes
 current34314.2761229997s/cap34500 unchanged,no owned heavy job/native launch.
 Exact public CI next. No full convergence/conditioning/response acceptance;
 scientific goal incomplete.
+
+## Complete rank58 validation002 exact manifest and conditional budget activation
+
+Source d9e0f658eff20ca3a4a917c00b4eb769fc5bd91b / CI46264021447 PASS.
+Exact research/temperature_occupation_validation002_manifest.json binds3122pins;
+fresh raw/temperature-occupation-validation-2k-002. Public manifest before launch
+activates admission002 cap34500->35300s for ONE hard900s complete validation.
+Before34314.2761229997s;985.7238770003s remain,worst85.7238770003s. Existing
+185.723877s cannot cover previous589.964s full job. Historical11357.646588s
+separate; combined proposed cap12.9605h<16h. No automatic further extension.
+Quiet120continuous normal-pressure seconds/3GiB/single-thread/one owner OR watcher.
+Frozen native calculation/readback/thresholds; no result yet. Full residual,
+conditioning and response unaccepted; no other owned heavy job. Goal incomplete.
