@@ -10,6 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank52 screen001 arithmetic ACCEPTED; candidate REJECTED.**
+[Result](research/TEMPERATURE_OCCUPATION_SCREEN_RESULT001.md): complete LEFT1
+residual lower bound1.7302667394468608e-6Ry vs1e-10Ry;9 observations reject.
+Direct/split/uncached/occupation checks PASS; guard57.00001724995673s,
+992.03MiB group,2539pins. No full image/RMS measured. Watcher35629 and children
+are gone; no owned heavy job remains. Native29858.50147845907s of30300s;
+remaining441.4985215409288s. Next saved-array occupation defect/value assessment;
+no followup native job or cap increase admitted. Earlier live paragraphs below
+are historical; scientific goal remains incomplete.
+
 **Occupation native screen001 watcher LIVE.** Owned watcher35629 confirmed
 in `ps`, waiting at normal pressure; launcher exec32168, root
 `research/raw/temperature-occupation-screen-2k-001`. Exact2517pin manifestab29b0a
