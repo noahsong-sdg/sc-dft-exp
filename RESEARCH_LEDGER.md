@@ -8331,3 +8331,13 @@ replay3.395s; oldQ/U bytes preserved; occupation/image reconstruction <3e-18
 versus2e-13. No new candidate or native admission. Native32453.649346125163s/
 cap33100 unchanged. Rank56 trial/helper source has7focused tests PASS0.016s;
 full final gate pending. No owned heavy job. Goal incomplete; earlier entries historical.
+
+## Rank56 two-start source qualification
+
+**Rank56 trial/helper source qualified; exact public CI pending.**
+[Source](research/TEMPERATURE_OCCUPATION_CANDIDATE_SOURCE005.md):7focused PASS,
+707tests PASS100.214s;540Python compile/moment/diff PASS. Actual preparation005
+ancestry/replay2871pins PASS75.751s/91.31MiB. [Admission005](research/TEMPERATURE_OCCUPATION_CANDIDATE_ADMISSION005.md)
+conditions one fresh120s reduced solve on exact passed CI/public manifest.
+No native job launched; cap33100/native32453.649346125163s unchanged. Goal
+incomplete; earlier entries historical.
