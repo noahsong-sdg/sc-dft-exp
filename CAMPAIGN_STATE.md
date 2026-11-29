@@ -10,20 +10,15 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Segment009 watcher/job observed live: research/raw/temperature-z-2k-segment-009;
-owner46176, phasewaiting, manifest107cd31 public before launch.
-Rows65793:66867; quiet120/hard240s/cap27900s; source8876026
-unchanged. Inspect live owner/terminal receipt before continuing; no duplicate
-or retry. No009 result accepted yet. Prior accepted totals below.
-
-Segment008 ACCEPTED: completion65792/66867; prior57600left doubles
+Segment009 ACCEPTED: completion66867/66867; prior65792left doubles
 unchanged byte-for-byte; exact2K context/beta/finite/padding/guard and
-closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT008.md).
-Guard125.7594233751297s;sampled group1630322688B
-(1.518356GiB). Latest guarded total26292.048364791404s/
-cap27900;remaining1607.9516352085957s. No livejob/watcher.
-Next bounded interval65793:66867 under existing remaining2K Z
-admission, unchanged source8876026. No full Z/new gap/response qualified.
+closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT009.md).
+Guard64.85739491740242s;sampled group1695399936B
+(1.578964GiB). Latest guarded total26356.905759708807s/
+cap27900;remaining1543.0942402911933s. No livejob/watcher.
+Ordered2K sweep and full export complete, unchanged source8876026.
+Next independent native six-sum oracle under TEMPERATURE_Z_ORACLE_PROTOCOL001.md;
+no full-Z oracle/new gap/response qualified yet.
 [Traced final-Z verification dependency](research/TEMPERATURE_Z_ORACLE_PLAN001.md).
 Entries below are historical and superseded by this latest state.
 
