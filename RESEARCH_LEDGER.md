@@ -9021,3 +9021,18 @@ native35726.027377416234s,773.972622583766s remain. No cap increase or full seco
 pass/retry admitted; exact separate public manifests required before launches.
 No owned native job/watcher yet. Goal incomplete; no norm or physical response.
 
+
+## Exact matched 2 K defect build001 staged; not launched
+
+3182-pin manifest binds fresh raw/temperature-compact-defect-build-001,
+matched inverse001, exact20-source reference-library prospective plan,
+explicit2K startup and stable defect_v2 derivative. Frozen build source
+81674cc1c0bbdb97f1d32a375b84eb2482afbfd3/CI46270102573PASS; every selected
+build/make/guard/native source independently byte-compared with that commit.
+Staging8.127228708006442s/33521664B additional. Current local822tests PASS129.929s.
+Permit one hard60s build after this exact public admission, quiet120s/3GiB/
+one-thread/scoped caffeinate. Native35726.027377416234s/cap36500;worst35786.027377416234s.
+No material run, retry, cap increase or full second pass admitted here.
+New material-owner source8d6d447 CI46276204730 pending; require PASS before
+separate material admission. Goal incomplete; no owned native job/watcher yet.
+
