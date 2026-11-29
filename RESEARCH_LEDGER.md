@@ -6104,3 +6104,7 @@ no sourcechangesaftergate. Charge25225.70911145894s/26100, remaining
 874.2908885410616s. No next run/expansion. Next commonenergy/band centered
 coefficient-moment split to distinguish meangapweight/angularcorrelation before
 furthergap/angulargrid work. Physical/conditioning/1%acceptance stillopen.
+
+DOScentered coefficient/moment source diagnostic: positive nativeDOSweightedmean coefficients, signedrawmoments, symmetricpairedproduct identity pluscenteredresidual, unmatchedbins andnative singlesseparate.3focusedtestsPASS incl zero-summoment/layout/staleinvalidweights. Admitonly20sreadback aftergate/publication,forecast<5s/256MiB from1.230s/173.7MiBprior. Cap26100/charge25225.70911145894 unchanged; no newmaterialsolve or errorbound.
+
+Coefficientmoments finalsourcegate407testsPASS86.811s;391PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate typecheck.2572pins staged3.346518s separateworkflow. No source edits aftergate. Publish20sreadback protocol beforelaunch.

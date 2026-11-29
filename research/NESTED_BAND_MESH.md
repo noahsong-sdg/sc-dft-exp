@@ -596,3 +596,31 @@ it still cannot certify a refinedgap solution or physical response.
 Charge25225.70911145894s/26100 leaves874.2908885410616s. No further numerical
 run or budgetexpansion admitted. Wholeworkflowcost includes additionalstaging/
 readback/tests/quietwait beyond guarded ledger. Full scientificgoal remainsopen.
+
+## DOS-centered coefficient/moment split admission
+
+For each resolved energy/band/side, define mu as the coefficient's mean under
+positive native DOS quadrature weights (averagedDOS*dx0). Keep response moments
+M signed: normalized rawsecond for thermal, rawcurvature for curvature. Then
+R=mu*sum(M)+sum((coefficient-mu)*M). No division by sum(M) is used. For a bin
+present on both sides, the paired product difference splits exactly as
+mean(mu)*(sum(M0)-sum(M1)) + mean(sum(M))*(mu0-mu1) + centered0-centered1.
+The first two means are symmetric arithmetic means of the two side quantities.
+Unmatched energy bins retain their full signedresponse separately, with no
+invented zero mean. Native single-state contributions are carried independently.
+
+This centering convention is fixed before reading material outcomes. It measures
+mean THERMAL COEFFICIENT differences, not simply mean gap (coefficient is nonlinear
+in gap). Shares depend on the declared DOS centering; they are not causal error
+probabilities or an isotropic selfconsistent gap. The frozen gap and data stay
+unchanged. Existing reader requalifies mapping and both response totals first.
+New per-bin product identities and overall totals/difference must reconcile.
+
+Three focusedtestsPASS: signed/cancelling moment sums, side reversal, DOSweight
+rescaling, isolatedmean/moment effects, unmatched bins, invalidpositiveweights,
+and actual nativeenergy/band/side layout/singlebranch exclusion. Nextonly20s
+readback/quiet120/3GiB admitted afterfinalsourcegate/publication; priorcomplete
+decomposition1.230s/173.7MiB, forecast<5s/256MiB. This can distinguish marginal
+moment changes from mean gapweight/centeredproduct differences without another
+material solve. Cap26100unchanged,charge25225.70911145894s. No other numerical
+run or expansion admitted; this algebraic diagnostic cannot establish1%accuracy.
