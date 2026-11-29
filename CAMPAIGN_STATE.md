@@ -10,6 +10,13 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Independent2K full-Z oracle watcher/job observed live at
+research/raw/temperature-z-2k-oracle-001; owner75126,phasewaiting.
+Manifest4634e49 public before launch; source1835c44 CI46221414485PASS.
+Fresh10objectbuild + six uncached full sums + native Fermi-average readback;
+quiet120/hard240s/3GiB/cap27900s. Observe receipt labeltemperatureoracle;
+do not duplicate/retry. No oracle result accepted yet.
+
 Segment009 ACCEPTED: completion66867/66867; prior65792left doubles
 unchanged byte-for-byte; exact2K context/beta/finite/padding/guard and
 closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT009.md).
