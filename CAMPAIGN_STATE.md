@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank55 full-action004 watcher LIVE.** Watcher96116 verified in ps;
+launcher exec52046. Exact manifest/admission b416bfd public before launch,
+source ea6588a CI46252077158 SUCCESS. Normal pressure (sysctl1) at inspection.
+Fresh root research/raw/temperature-occupation-action-2k-004; quiet120 then
+hard900s/3GiB; single thread, sole owned watcher. Before31882.966509291753s,
+cap33100; terminal actual charge pending. Poll existing session52046; no duplicate
+or automatic retry. Post-guard accepter /tmp/sc-dft-accept-occupation-action004.py
+only after terminal PASS. Goal incomplete; earlier entries historical.
+
 **Rank55 full-action004 prospectively admitted; not yet launched.**
 Exact source ea6588a271b8e60d886d7920cf2703306f02ece0 public CI
 [46252077158](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46252077158)
