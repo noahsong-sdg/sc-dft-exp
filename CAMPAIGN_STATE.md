@@ -10,30 +10,24 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Selected-band reader002 terminalPASS4.122381958644837s; individual peak
-113164288B(107.92MiB). Both channels/all partner bands retained55,377,920B;
-full transformed reference hash and independent selected-payload hash exact.
-[Accepted reader](research/selected_band_reader002_result.json).
-Reader001 failed because geometry used lexicographic q columns against numeric
-Coulomb IDs; preserved failure charged and explicit-ID correction regression
-passed. Native stderr originally lost; source/header diagnosis was sufficient.
-Source2df461d and protocol411d2e9 GitHub CI PASS. Final gate419tests81.602s,
-404Pythoncompile, moment_refinement, diffcheck PASS. No code edits aftergate.
-No live job/watcher. Guard total25268.089291625973s/26100;
-remaining831.910708374027s. Input qualification only, not whole-study savings.
-Next implement native exact-coarsepoint Z/map reproduction at registered four
-nonzeroenergy rows before offgrid interpretation. Both channels/all partners
-and numeric q IDs required for Coulomb, gg and omega. Separate predeclared
-protocol required before material evaluation. Objective NOT achieved; paired
-response spread2.8415%, conditioning/functional/2K/4K/1%/coldstart gates open.
-
-Current source continuation: selected_field_row.f90 implements the native
-one-target row contraction with all partners; selected_field_kernel_source.py
-requires unchanged hash-pinned kernel/Gauss sources and original quadrature
-initialization. Fresh real-math+row compilePASS; analytic mock fixturesPASS.
-Final gate421tests78.551s/406Pythoncompile/moment/diffcheckPASS. No material
-row or new guarded job. Next expansion/material owner and frozen coarse-row
-comparison protocol; real Z/map agreement remains unproven.
+Selected native field rows001 terminalPASS5.665778333786875s, individual peak
+138199040B(131.796875MiB). Full gg/omega hashes match native references;
+direct/interpolated floating expansions at cells1/512 pass. All16 registered
+nonzeroenergy row comparisons (four rows,bothmethods,bothTR) meet fixed bounds.
+Direct maxZ/map errors7.99e-15/6.10e-20Ry; interpolated2.75e-12/6.81e-18Ry.
+All67940 partner occupations exactly match frozen checkpoint. All partner bands
+and both channels preserved. [Accepted result](research/selected_field_rows001_result.json).
+525pins/receipt/watch/outputidentities/parentclosure accepted; independent raw
+text replayPASS. Source639a5f3 CI46210275236PASS; protocolbac7479
+CI46210317173PASS. Finalgate425tests82.570s/409Pythoncompile/moment/diffcheck/
+bothrealnativebuildsPASS. No executable changes aftergate.
+No livejob/watcher. Nativecharge25273.75506995976s/26100;
+remaining826.24493004024s. Prior reader002 and failedreader001 preserved.
+Coarse-row evaluator reproduction qualified; no general offgrid accuracy,
+new equilibrium solution or physicalresponse certificate. Next targeted
+energy-dependent offgrid field protocol against fixed coarse partners, tied
+to angular coefficient mismatch. Objective NOT achieved; paired response
+spread2.8415%, conditioning/functional/2K/4K/1%/publiccoldstart gates open.
 
 ## Active owner and next action
 

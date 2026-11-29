@@ -6291,3 +6291,28 @@ moment_refinementPASS;diffcheckPASS; BOTH real source-only Fortran programs
 freshly linkedPASS. No executable changes aftergate. Readback fixtures cover
 coverage/stale/nonfinite/reference/normalization/bound failures; native analytic
 contraction and prior native interpolation/record fixtures also passed.
+
+### Selected native field rows001: material reproduction PASS
+
+Guard terminalPASS5.665778333786875s; individualpeak138199040B(131.796875MiB),
+sampledgroup117080064B. Full native compact gg/omega hashes match unchanged
+references. Direct vs native interpolation: maxabsolute Vc7.149836278586008e-14,
+gg4.716279450311944e-18, omega5.637851296924623e-17; all predeclared boundsPASS.
+Both explicit TR settings/cells1and512/4registerednonzeroenergyrows (16results)
+PASS fixed references/bounds. Direct maxerrors Z7.993605777301127e-15,
+image1.6940658945086007e-19, normalizedmap6.098637220230962e-20Ry.
+Interpolated maxerrors Z2.7542412794900883e-12, image1.2468324983583301e-18,
+normalizedmap6.805062698241049e-18Ry. Native right occupation matches saved
+checkpoint EXACTLY for all67940states. Expanded output17334272B exactexpected.
+525pins/receipt/watch/rawreadback/outputidentities/parentclosure accepted;
+independent parsing replayed from raw txt. Source639a5f3 CI46210275236PASS;
+protocolbac7479 CI46210317173PASS. Finalgate425tests82.570s/409Python/
+moment/diffcheck/bothfreshrealbuildsPASS; no executable edits aftergate.
+Nativecharge25273.75506995976s/26100; remaining826.24493004024s.
+No livejob/watcher. Brave/Docker untouched. Whole-study memory reduction and
+matchedfullreader speedup unmeasured. This qualifies four-row coarsepoint
+native evaluator reproduction, NOT general field convergence, offgrid accuracy,
+a new equilibrium solution, conditioning or final1% response certification.
+Next preregister a bounded energy-dependent offgrid field check using this
+qualified evaluator, preserving fixedcoarsepartners; must target the observed
+angular coefficient mismatch, not replace finalresponse acceptance with rows.

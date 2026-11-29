@@ -286,3 +286,14 @@ analytic fixtures cover the contraction, but real-material agreement remains
 unproven until this protocol completes. This is evaluator reproduction against
 fixed coarse partners, NOT offgrid accuracy, finer equilibrium convergence,
 conditioning or the final1% physical response gate.
+
+Material001 terminalPASS5.665778333786875s; individualpeak131.796875MiB.
+Full compact native hashes exact, expansion floatingboundsPASS, all16registered
+row comparisonsPASS, all67940partner occupations byte-value exact. Direct max
+Z/map errors7.993605777301127e-15 /6.098637220230962e-20Ry; interpolated
+2.7542412794900883e-12 /6.805062698241049e-18Ry. Larger interpolated Z rounding
+remains below its fixed bound; no threshold was changed. Source/protocol CI
+46210275236/46210317173PASS. Recorded result selected_field_rows001_result.json
+accepted against immutable rawreadback/receipt/watch/525pins/outputidentities.
+Nativecharge25273.75506995976s/26100. Evaluator reproduction at these coarse
+rows is qualified; general offgrid/response/conditioning gates remainopen.
