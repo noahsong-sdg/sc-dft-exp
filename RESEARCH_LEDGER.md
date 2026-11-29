@@ -9261,3 +9261,12 @@ Native35790.71774099892s/cap36500;709.282259001076s remain. Independentterminal
 recheck100.01644524978474s/99368960B additional. No ownedjob/watcher. See
 research/TEMPERATURE_BLOCK_RESOLVENT_RESULT001.md; next trace saved U=AQ and
 cross-side probes, no fresh kernel/cap increase admitted. Goal incomplete.
+
+## Saved measured-field cross-probe source
+
+Avoid unqualified inherited U=AQ by using independently checked fullnative
+occupation field/image. Two side-supported lower-bound probes with exact
+nonsymmetric controls; no fullnorm or inverse adoption. Focused2PASS0.035s;
+full833PASS131.882s beforelastownertest,finalCI834;605Pythoncompile/moment/diffPASS.
+No new nativecost; total35790.71774099892s/cap36500. SourceCI before real
+saved-data readback. See TEMPERATURE_BLOCK_CROSS_PROBE_OWNER.md.

@@ -1778,3 +1778,15 @@ prepared butnotrun: requiresPASS then parent/RHS replay, rawsampled equality,
 separateall-entry fullM replay, inverse/everystate identity controls and
 architecture/library/output validation. Nativebefore35781.29081608247s;
 charge fullguard evenfailure. No otherownednativejob/watcher. Goal incomplete.
+
+## Measured-field cross-probe source ready
+
+Trace found inherited U=AQ qualification cannot be assumed for all basis
+columns. New cross-probe uses independently measured complete native phi/Aphi,
+not inherited basis actions. Explicitv_t=phi_t/D_t, positive/finite/nonzero;
+checks corrected cross action through original factors at every state. Two
+probes from ONEfield; below1 never certifiesfullnorm. Exact arbitrary-A/U
+fixture and sampled/singular-parent rejection PASS2tests0.035s; full833tests
+PASS131.882s preceded last owner test;605Python compiled/moment/diffPASS.
+FinalCI willrun834tests. No material readback yet;nativeunchanged35790.71774099892s.
+See research/TEMPERATURE_BLOCK_CROSS_PROBE_OWNER.md. Goal incomplete.
