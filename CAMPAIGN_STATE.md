@@ -10,6 +10,14 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Selected native cache benchmark001 source50dab41 CI46215893930PASS;
+protocol/inputsc3f905f CI46215911574PASS.452tests74.635s/431Pythoncompile/
+moment/diffcheck/freshnativebuildPASS.
+Guarded launch watcher active at `raw/phonon-cache-rows-001`; inspect its
+watch JSON and process/receipt before resuming; do not duplicate.
+[Prospective ABBA protocol](research/PHONON_CACHE_ROWS_PROTOCOL001.md).
+No timing result accepted yet; ledger remains25366.210371793564s.
+
 Separate bounded phonon cache helper implemented (2.75MiB array payload),
 mechanism fixtures and21,600 unmodified-native cold/warm bitwise comparisons
 PASS. [Implementation/evidence/limits](research/PHONON_WEIGHT_CACHE001.md).
