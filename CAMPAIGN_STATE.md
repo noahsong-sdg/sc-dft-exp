@@ -2480,3 +2480,20 @@ and original H/G/kernel controls. Compare every native weight to mathematical
 intervals; propagate actual error bounds through inputw/outputZ normalization.
 Only then reassess complete-stream formation/error bounds and measured-value
 budget. No automatic full pass or spending remaining headroom.
+
+## V2 native weight material ownership/readback locally qualified
+
+Versioned owner binds acceptedv2 build, exact matched2K C/U/state/startup and
+combined H/G/kernel controls. Recomputes ALL thermal reference intervals from
+exact state/beta/current evaluator and rejects changed source or wrong payload
+even with updated hash. New v2 controls/fingerprint bind reference payload.
+Reader uses actual native weights, checks all weight-error endpoints and
+reconstructs every maxima/raw control; releases unused state storage.
+Focusedowner4PASS0.014s/compiledreadback3PASS3.647s. Final python3.13
+research/macos_research_checks_v2.py PASS936tests170.543s including native builds;
+661Pythonfilescompiled(doraise=True),moment_refinement.py/diffPASS; no separate
+typecheck. SourceCI pending. See research/NATIVE_CROSS_PILOT_V2_OWNER001.md.
+No actual v2 material run/admission/native-weight error accepted. ExactsourceCI
+then fresh prospectivemanifest and one60s64LEFT-row comparison.
+Native35932.134415415436s/cap36500 unchanged;tests/preparation additional.
+Goal incomplete; kernel/D/CD/fullnorm/root/current/4K/grid/reference/coldstart open.
