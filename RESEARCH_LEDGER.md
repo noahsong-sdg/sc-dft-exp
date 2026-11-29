@@ -8759,3 +8759,16 @@ independent full readback/prefix/weights and actual charge then publish. Accepte
 permits either scientific pass or failure; both original residual thresholds
 remain required. On failure/timeout preserve/charge; no automatic extension.
 Full conditioned equilibrium/response gates remain open; goal incomplete.
+
+## Complete rank58 validation002 passes BOTH original2K residual thresholds
+
+All66867rows/nine checkpoints/complete uncached controls PASS,3152pins.
+Independent infinity2.0806210947925743e-11Ry<1e-10 and RMS3.4245994864914527e-8
+<1e-5. Residual test accepted without relaxation; NOT conditioned equilibrium or
+response acceptance. See research/FRESH_STATIONARITY_2K.md and
+research/TEMPERATURE_OCCUPATION_VALIDATION_RESULT002.md. Guard612.303539708s,
+~1031.94MiB sampled group; post-guard2.57753s additional. Watcher48059/session40910
+terminal. Native34926.579662707954s/cap35300;373.420337292046s remain.
+No owned heavy job or followup native admission. Stop occupation enrichment;
+next conditioning/error transport/current interpretation,with4K/grids/reference/
+1% uncertainty/public cold start still open. Scientific goal incomplete.
