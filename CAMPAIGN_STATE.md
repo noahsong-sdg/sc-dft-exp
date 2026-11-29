@@ -10,6 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Sole rank57 screen006 watcher
+
+Exact manifest public7f63452 before launch. WatcherPID24827 / exec session21867
+confirmed live, waiting for120 continuous normal-pressure seconds (pressure1).
+Follow this handle only; fresh raw/temperature-occupation-screen-2k-006,
+hard180s/3GiB. Before33334.662821583304s/cap33800; no other owned heavy job.
+On terminal PASS run /tmp/sc-dft-accept-occupation-screen006.py once, then
+frozen temperature_residual_witness.py with public screen006 manifest/result;
+publish actual receipt/readback/witness and charge. Failure preserved/charged,
+no automatic retry. Non-rejection cannot establish a full residual; existing
+rejection-only full-action admission cannot be used if this screen does not reject.
+
 ## Rank57 residual screen006 prospective launch
 
 Accepted candidate006 public08396b4; exact source6e74da7 / CI46257911873 PASS.

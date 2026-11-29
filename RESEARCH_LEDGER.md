@@ -8551,3 +8551,15 @@ in the worst case. Quiet120s,3GiB,single-thread, one owner, fresh root
 raw/temperature-occupation-screen-2k-006. Manifest published before launch.
 Arithmetic qualification and rejection-only witnesses; no full convergence
 or full action admission. Goal incomplete; previous entries historical.
+
+## Sole rank57 screen006 watcher
+
+Exact manifest public7f63452 before launch. WatcherPID24827 / exec session21867
+confirmed live, waiting for120 continuous normal-pressure seconds (pressure1).
+Follow this handle only; fresh raw/temperature-occupation-screen-2k-006,
+hard180s/3GiB. Before33334.662821583304s/cap33800; no other owned heavy job.
+On terminal PASS run /tmp/sc-dft-accept-occupation-screen006.py once, then
+frozen temperature_residual_witness.py with public screen006 manifest/result;
+publish actual receipt/readback/witness and charge. Failure preserved/charged,
+no automatic retry. Non-rejection cannot establish a full residual; existing
+rejection-only full-action admission cannot be used if this screen does not reject.
