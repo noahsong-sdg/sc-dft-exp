@@ -10,6 +10,20 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Sole matched defect material001 watcher live
+
+Exact3331-pin manifest/one90s material admission public12b4cc7 before launch.
+Watcher32548/launcher session8787 confirmed live waiting at pressure1;
+scoped caffeinate32862; require120continuous normal seconds. Fresh root
+raw/temperature-compact-defect-material-001. Source8d6d447/CI46276204730PASS.
+Nativebefore35737.40959241599s/cap36500; charge whole terminal guard even iffailed.
+Follow same owner only, no duplicate/retry/resume/extension/full second pass.
+Post-reader /tmp/sc-dft-accept-temperature-defect-material001.py prepared,
+not invoked; require terminal PASS then independently replay current parents,
+state/control/receipts, six row and348C controls, coverage/progress/fingerprint.
+Only this quiet watcher. Brave/Docker/OrbStack/unrelated workloads untouched.
+No full-space norm/conditioned error/current accepted; scientific goal incomplete.
+
 ## Exact matched 2 K selected defect material001 staged; not launched
 
 Source8d6d447964f9135feedc8cba8dcbcd5942e74999/CI46276204730PASS,
