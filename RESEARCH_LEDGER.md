@@ -6184,3 +6184,21 @@ Nativecharge25261.83227583425s/26100 leaves838.167724165749s; outsideguard
 workflowcost separate/unmetered. No nextpilot/expansion admitted. Nextsource
 trace and preregistration for exactcoarsepoint NONZEROenergy interaction/Z/map
 rowcontrol against fixedrank51/8.05K evidence before offgridfield interpretation.
+
+### Energy-dependent field source trace and row registration001
+
+Frozen metadata-only rowselection: left90/100/111 atcell1 and66810 atcell512,
+band7, allnonzeroenergy/positiveweights/resolved. Saved fullmap/sourcecontext
+hashes and exactstate fields checked; selected normalizedmap independently
+reconciles to unnormalizedimage/(1+Z). No new native result/stationarity proof.
+Source trace found real channel boundary: gap-only saved reader retains pairing
+but new Z requiressecond transformedSFchannel. Proposedselectedband BOTHchannels
+55,377,920B vs fullZ1,439,825,920B; arithmeticlayout projection, not measuredRSS.
+Preserve whole-input transformedhash and allpartnerbands. No reader changed yet.
+Next small source-only selectedbandreader/nativefield controls per
+research/OFFGRID_FIELD_PILOT.md; no numericalrun/expansion admitted. Nativecharge
+unchanged25261.83227583425s/26100; preparation/test workflow separate/unmetered.
+
+Rowregistration/sourcepreparation finalgate:415tests74.175s/399Pythoncompile/
+moment_refinement/diffcheckPASS. Existingnativefixtures included; no newFortran
+code or nativejob. No executablechangesaftergate.

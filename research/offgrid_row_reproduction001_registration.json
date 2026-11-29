@@ -1,0 +1,157 @@
+{
+  "schema": "offgrid-row-reproduction-registration-v1",
+  "dimensions": [
+    66867,
+    67940,
+    67940,
+    100,
+    10,
+    50
+  ],
+  "beta": 19613.355577892344,
+  "operator_sha256": "6efcf2d527d3c81ae9620e3280916bb6b58db4809e6683cf0795256ed9fcce62",
+  "rows": [
+    {
+      "label": "beta_xi_near_minus1",
+      "side": 1,
+      "index": 90,
+      "cell": 1,
+      "band": 7,
+      "xi_ry": -6.078019824040091e-05,
+      "beta_xi": -1.1921036401837697,
+      "weight": 1.3852755463684535e-07,
+      "gap_ry": 1.0695373936055694e-05,
+      "Z": 2.9223266557674643,
+      "unnormalized_map": -4.1950727983453375e-05,
+      "normalized_map_ry": 1.0695368250823327e-05,
+      "residual_ry": -5.685232366736052e-12
+    },
+    {
+      "label": "beta_xi_near0",
+      "side": 1,
+      "index": 100,
+      "cell": 1,
+      "band": 7,
+      "xi_ry": -1.774721069962596e-07,
+      "beta_xi": -0.0034808235396753947,
+      "weight": 1.3130064157420338e-09,
+      "gap_ry": 1.0021258768231965e-05,
+      "Z": 3.2410876518689933,
+      "unnormalized_map": -4.250101415183981e-05,
+      "normalized_map_ry": 1.0021253423779194e-05,
+      "residual_ry": -5.344452770354095e-12
+    },
+    {
+      "label": "beta_xi_near_plus1",
+      "side": 1,
+      "index": 111,
+      "cell": 1,
+      "band": 7,
+      "xi_ry": 4.0601167350544893e-05,
+      "beta_xi": 0.7963251321237502,
+      "weight": 9.710762691227656e-08,
+      "gap_ry": 1.033832572686831e-05,
+      "Z": 3.0869709431149084,
+      "unnormalized_map": -4.2252414346969565e-05,
+      "normalized_map_ry": 1.0338320221764691e-05,
+      "residual_ry": -5.505103619192703e-12
+    },
+    {
+      "label": "last_supported_cell",
+      "side": 1,
+      "index": 66810,
+      "cell": 512,
+      "band": 7,
+      "xi_ry": -1.774721069962596e-07,
+      "beta_xi": -0.0034808235396753947,
+      "weight": 5.437907504649198e-10,
+      "gap_ry": 1.206998861026951e-05,
+      "Z": 3.2010833196870494,
+      "unnormalized_map": -5.070703312004696e-05,
+      "normalized_map_ry": 1.2069989871999082e-05,
+      "residual_ry": 1.2617295717335525e-12
+    }
+  ],
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/offgrid_row_registration.py",
+      "bytes": 5139,
+      "sha256": "405ee957a158fa9a6492dfacfc0c17c618d5c29ca772d2d8ff422f50a19aef29"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/portable_full_map_segment016_result.json",
+      "bytes": 4579,
+      "sha256": "a6ff8ef0d15d13d151eb8c8ffaeef4d9b018428b3936b0f9a1435e3d523c362c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/run-manifest.json",
+      "bytes": 334382,
+      "sha256": "2fe44d8c97aaaed8ed801bff13684ad0e0d9be0e4770f652d2ee9a7c990e1d48"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/gap-seed.meta",
+      "bytes": 217,
+      "sha256": "f457b76039026bb337a424ac7194fe03b0ba1478f576166755b098d27a7d872a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/gap-seed.bin",
+      "bytes": 1087040,
+      "sha256": "303b379af5a563e82e1a9c54bec0b36fada9ff94cd4622d7e1a83d6df296f3d7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/native-init.meta",
+      "bytes": 335,
+      "sha256": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/native-init.bin",
+      "bytes": 6523840,
+      "sha256": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/full-z.meta",
+      "bytes": 309,
+      "sha256": "289418f57bb1421baad2320e53e81aba35ee520ed39dd6eccb16b0718284e6da"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/full-z.bin",
+      "bytes": 1087040,
+      "sha256": "4fb37410679421519e6dbae552f800ba197ca4db8c9303ffabf4781cec486426"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/linear-image-checkpoint.meta",
+      "bytes": 215,
+      "sha256": "3d3fa9b0a082e96f6768cb5d0228d9c2dd3e4aa85186456aff5f23cf193ce893"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/linear-image-checkpoint.bin",
+      "bytes": 4348160,
+      "sha256": "d5ec4b4a13b67af1b79dfecd90ede5046e2a56e3d87f1463a320e40dff10af6f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/full-map-checkpoint.meta",
+      "bytes": 140,
+      "sha256": "4e10c134e470e0e2c7e0aba7f69b450b7ac1560c3cd1bb3ba6a0f0d8c31db64e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/full-map-checkpoint-state.bin",
+      "bytes": 8696320,
+      "sha256": "9ddeb01020ae343474f0a8edcdb8efc169acdefbfece110c98ac153c86748709"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/full-map.bin",
+      "bytes": 4348160,
+      "sha256": "4738cd9dee699dcfff928565bece797ceeb613d25fa432570b6a1fe045d72711"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/full-map.txt",
+      "bytes": 447,
+      "sha256": "f8751f3f87764a15a1ad65e91f11ae73cd3a196564883cb2c8955007ae6b9929"
+    }
+  ],
+  "selection_uses_new_outcomes": false,
+  "held_out_conditioning_validation": false,
+  "new_native_evaluation_performed": false,
+  "physical_response_verified": false,
+  "scope": "Existing saved-value reproduction controls only; no new stationarity or off-grid qualification"
+}

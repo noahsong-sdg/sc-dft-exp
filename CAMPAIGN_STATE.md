@@ -10,31 +10,32 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No livejob/watcher/owncaffeinate. Coarseinterpolationcoefficients001 terminalPASS
-28.39271654142067s; native121896960B(116.25MiB), group149389312B(142.47MiB).
-446inputpins/462acceptedclosure. BothTRsettings, all512targets/512partners/
-13312sourcecoeffslots:6979321856 normalizedintegercrossproducts EXACTzero.
-Original/interpolatedassignments638976/30670848 and1277952/122683392;
-allnormalizerspositive, coarseweights0/1. This qualifies mathematical coarse-node
-linearcoefficients for arbitrarycompactinput values, NOT floatingpayload/Z/map,
-off-gridvalues, microscopicgridconvergence orresponse. No payload/gapsolve.
-Source845f059 CI46207164577PASS;412tests75.581s/397Pythoncompile/moment/
-standaloneFortranbuild/diffcheckPASS; protocol1cbc310 CI46207187164PASS.
-Source unchangedaftergate. Nativecharge25261.83227583425s/26100 leaves
-838.167724165749s. Source/test/staging/wait/acceptance costs separate/unmetered.
-No nextrun/expansion admitted.
+No livejob/watcher/owncaffeinate. Field rowregistration001 now freezes left
+indices90/100/111(cell1) and66810(cell512), band7, nonzero energies and
+positive resolvedweights. Ranking uses metadata only; saved references are
+reproduction controls, NOT held-outconditioning. Recordedmanifest, savedoutput
+hashes, exactfullstatefields and selectedmapnormalization checked; no new
+native/stationarity/offgrid evaluation. See
+[registration](research/offgrid_row_reproduction001_registration.json).
 
-Next trace source-only portable state/compactCoulomb/nativepair/prefixZ path;
-preregister a few exactcoarsepoint NONZEROenergy target rows from saved evidence.
-Qualify floatinginteraction, recomputedZ and fullmap against fixedrank51/8.05K
-state before any off-grid energydependent field interpretation. Native _f
-interpolates gg,Vc,phononfrequency separately; stockdeltaf targetenergy0/meV/
-extrapolation/one-side conventions cannot be imported silently. Coarse-input
-model responsequadrature is distinct from new microscopic information.
-Priorgeometry001 exactallindices; priorcoefficientmoment split localizes near-
-Fermi thermalweighting, not causalerrorprobability. Pairedspreadstill2.8415%.
-Conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
-[angular input feasibility](research/ANGULAR_INPUT_FEASIBILITY.md).
+Owning channeltrace: gap-only saved_coulomb retains pairing nci, while Z needs
+BOTH2*nci transformedchannels for spinfluctuations. Next narrow reader must
+retain both atselectedtargetband7 and ALLpartnerbands1–26, preserve rawrecord/
+q/grid checks, arithmeticorder and WHOLEtransformedinputSHA7b304e91….
+Projected selectedpayload55,377,920B(52.8125MiB) vs fullZ1,439,825,920B;
+oneqworkspace55,377,920B extra. This is layout arithmetic, NOT measuredRSS.
+No existingreader changed. Next implement selectedbandreader+nativefieldrow
+control against theseexactcoarsepoints/energies/Z/map, with native record/hash
+and stale/truncated/channel fixtures. No offgridinterpretation beforepass.
+See [field pilot](research/OFFGRID_FIELD_PILOT.md).
+
+415tests74.175s/399Pythoncompile/moment/diffcheckPASS. No executablechanges
+aftergate. No numericalrun/expansion admitted. Nativechargeunchanged
+25261.83227583425s/26100 leaves838.167724165749s. Registration/test/readback
+workflow separate/unmetered. Priorcoarseinterpolation6979321856 exactinteger
+coefficientidentities PASS; no floatingpayload/Z/map/offgrid qualification yet.
+Pairedresponse spreadstill2.8415%; conditioning/functional/2K/4K/1%/
+publiccoldstart remainopen.
 
 ## Active owner and next action
 
