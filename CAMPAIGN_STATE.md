@@ -2164,3 +2164,11 @@ native build fixtures;638Pythoncompiled, moment_refinement.py/diffPASS.
 No separate typecheck configured. Tests/preparation additional. Native
 35872.96136987381s/cap36500 unchanged. Nextactual producer and H/G/Y/raw
 formation errors still required; full root/response goal incomplete.
+
+## Projected covariance exact-source CI passed
+
+Source47f549140b0aa4ad63977f09b61a377bbc718e49 CI46314617168 PASS884tests
+102.917s plus moment replay. Local884PASS150.627s/focused5PASS0.004s and
+638Pythoncompile/moment/diffPASS recorded above. No native study/admission;
+35872.96136987381s/cap36500 unchanged. Need actual contraction/formation-error
+producer, not just small-matrix arithmetic. Goal incomplete; no owned job.
