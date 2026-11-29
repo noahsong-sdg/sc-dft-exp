@@ -9250,3 +9250,14 @@ controls; no kernel or inverse adoption. Focused4PASS0.600s/full832PASS130.616s;
 602Python compile/moment/diffPASS. Preflight52.72381179081276s/95207424B additional.
 Native unchanged35781.29081608247s/cap36500. Separate publication/CI/admission
 before material. See research/TEMPERATURE_BLOCK_RESOLVENT_OWNER.md.
+
+## Saved block correction feasibility accepted
+
+Both small systems invertible;full3364-entry M replay/two-sided inverse/
+every-state original-factor identity controls PASS. Native guard9.426924916449934s,
+peak193740800B;no kernels/no inverse adoption. Corrected B R infinity
+1.8485514741136326e-11 Ry,not a solution bound.3423accepted pins.
+Native35790.71774099892s/cap36500;709.282259001076s remain. Independentterminal
+recheck100.01644524978474s/99368960B additional. No ownedjob/watcher. See
+research/TEMPERATURE_BLOCK_RESOLVENT_RESULT001.md; next trace saved U=AQ and
+cross-side probes, no fresh kernel/cap increase admitted. Goal incomplete.

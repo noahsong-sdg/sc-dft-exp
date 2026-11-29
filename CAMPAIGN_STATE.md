@@ -10,6 +10,22 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Saved block correction feasibility accepted; cross-side error remains open
+
+Sole resolvent001 guard PASS9.426924916449934s/90;peak193740800B (~184.77MiB).
+Both M_s invertible,rcond estimates0.0399953/0.0393847. Full3364-entry matrices,
+both inverse products and every-state original-factor identities independently
+PASS. Corrected B R infinity1.8485514741136326e-11 Ry (old1.6824954557284406e-11),
+not a solution bound or smaller residual.3423accepted pins;no inverse adoption.
+Native35790.71774099892s/cap36500;709.282259001076s remain;historical11357.646588s
+separate. Fullterminalrecheck100.01644524978474s/99368960B additional. No owned
+nativejob/watcher;normalpressure. Public result/sourceCI evidence in
+research/TEMPERATURE_BLOCK_RESOLVENT_RESULT001.md and result001.json.
+Next trace saved U=AQ convention and assess cross-side probes using saved
+native basis actions before new kernels. Proposed only, no new admission/cap
+increase. Current/4K/grids/1%/coldstart gates open;goal incomplete.
+
+
 ## Complete saved same-side block spectra accepted; three fixed2norm criteria fail
 
 Sole spectrum001 guard PASS13.951102333609015s/hard90, no SCTK kernels.
