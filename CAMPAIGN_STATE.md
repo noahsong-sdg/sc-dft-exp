@@ -47,7 +47,12 @@ may be proposed as cross-temperature trial directions. Recompute images,
 occupations, operator context and Jacobian at the new beta/Z; never relabel
 old AQ/eigenvalues or the8.05K mode certificate. Source trace and unresolved
 costs: [trial-image trace](research/TEMPERATURE_TRIAL_IMAGE_TRACE001.md).
-No new image source or production/runtime admission exists yet.
+New Q-only source and a single240s partial pilot are prepared under
+[protocol001](research/TEMPERATURE_TRIAL_IMAGE_PROTOCOL001.md), within27900s.
+No full image sweep,2Kgap or4Kproduction admission. Local474tests87.721sPASS;
+448PythoncompilePASS;moment exit0;fresh15objectbuild8.2563sPASS.
+Public source CI and exact manifest must pass/publicly precede pilot launch.
+Old images avoided:55439040B; no measured global RAM reduction claim.
 
 ## Frozen 8.05 K anchor and open scientific gates
 

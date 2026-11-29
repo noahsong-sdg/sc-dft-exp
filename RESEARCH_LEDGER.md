@@ -6663,3 +6663,22 @@ Compact current restart state replaces historical detail preserved at954da23.
 See research/TEMPERATURE_Z_ORACLE_RESULT001.md and temperature_z_2k_cost001.json.
 No2Kgap/4Kproduction admission or physical1% response acceptance. Next proposed
 fresh2K Q-only trial image pilot needs its own prospective scientific decision.
+
+## Fresh2K Q-only partial image source gate
+
+Root cause: historical image drivers hardcode8.05K/16columns and their basis
+payload combines Q with old AQ. New separate51column partial driver reads only
+Q, retains source temperature/provenance, rebuilds2Kweights/images from accepted
+Z and original identical geometry, and checks every column against uncached
+selected complete left sums/right increments. No historical source changed.
+Q-only streaming avoids55439040B of unused old images; global/peak RAM savings
+unmeasured. Retain pairing-only residency and bounded64row tiles.
+
+Seven narrow regressions PASS; full474tests87.721sPASS;448PythoncompilePASS;
+moment_refinement exit0; final fresh15objectbuild8.256280708sPASS. No separate
+configured typecheck. Reviewed normalization, support/padding, both orientations,
+serialization/control ordering and source/temperature identities. Gate record
+research/temperature_trial_image_gate001.json. Prospective protocol001 admits
+one240s partial pilot within existing27900s cap, not full image/gap production.
+No runtime launch yet; public source CI and input manifest precede launch.
+Guarded total unchanged26428.822161042448s; no live job/watcher.

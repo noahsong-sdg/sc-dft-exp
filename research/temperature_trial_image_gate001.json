@@ -1,0 +1,48 @@
+{
+  "tests": {
+    "command": "python3.13 -m unittest discover -s research -p 'test_*.py'",
+    "count": 474,
+    "wall_s": 87.721,
+    "result": "PASS"
+  },
+  "python_compile": {
+    "count": 448,
+    "result": "PASS"
+  },
+  "moment_refinement": {
+    "exit": 0
+  },
+  "native_build": {
+    "command": [
+      "/usr/bin/make",
+      "-f",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_trial_image.mk",
+      "RESEARCH=/Users/noahs/Developer/sc-dft-exp/research",
+      "QE_ROOT=/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-004/qe",
+      "temperature-trial-image.x"
+    ],
+    "wall_s": 8.256280708126724,
+    "objects": [
+      "block_linear_operator.o",
+      "cached_kel.o",
+      "cached_phonon.o",
+      "hash_pipe.o",
+      "hash_stream.o",
+      "native_coefficients.o",
+      "native_rotation.o",
+      "native_state_io.o",
+      "saved_coulomb.o",
+      "slab_operator.o",
+      "streamed_coulomb.o",
+      "tc_native_oracle.o",
+      "temperature_trial_image_driver.o",
+      "temperature_trial_q.o",
+      "tiled_operator.o"
+    ],
+    "material_run": false,
+    "guarded_ledger_includes_this_build": false
+  },
+  "separate_typecheck": "not configured",
+  "review": "Traced original geometry, Q/AQ serialization, temperature-specific linear weights, pairing-only residency, both tile orientations, normalization, persisted control ordering and terminal closure. No historical source edits.",
+  "runtime_pilot_run": false
+}
