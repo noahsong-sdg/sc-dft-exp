@@ -8886,3 +8886,17 @@ resume/extension. Nativebefore34981.54446162455s/cap35300;318.45553837544867s
 remain. Charge full terminal guard then independent matched controls/parents/
 21coefficient/checkpoint readback. Full pass NOT admitted. Kernel material
 qualification pending; full conditioning and physical response still open.
+
+## Matched2K P pilot001 accepted; full pass not admitted
+
+GuardPASS30.647532667s,peak process/group1107263488B(~1.031GiB); exact2K native
+handoff/parent/control pins,21independent selected coefficients and all-bit
+continuous/split native replay PASS. Max error9.71445e-17,error/bound0.000151156.
+Source432ff99/CI46271210531 PASS. Watcher35951/session95809/postread85673 terminal;
+no owned job. Postread14.510493709s/57819136B additional. Native35012.19199429112s/cap35300,
+287.80800570888096s remain. See research/TEMPERATURE_COMPACT_P_PILOT_RESULT001.md.
+First64 continuous kernelCPU0.457014s+contraction0.224318s; naive full-first-pass
+CPU scaling711.85s exceeds remaining allowance and is not a timing guarantee.
+Next inexpensive saved-complete-LEFT-column defect rejection diagnostic before
+more kernels/cap decision. Partial P is not a full norm; no full pass admitted.
+Conditioning/physical response and full campaign objective remain incomplete.
