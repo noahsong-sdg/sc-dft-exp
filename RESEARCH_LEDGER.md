@@ -8689,3 +8689,12 @@ sampled group292.77MiB; post-guard106.962672083s/107.59MiB additional.
 Watcher13588/session27902 terminal; no owned heavy job.
 Native34169.44877887456s/cap34500;330.55122112544s remain. Next separately
 stage/publicly bind screen007; no full validation admitted. Goal incomplete.
+
+## Rank58 screen007 prospective manifest
+
+Accepted candidate007 publicb80fcef; sourceb057615 / exactCI46262247533 PASS.
+Fresh research/temperature_occupation_screen007_manifest.json binds3091pins;
+raw/temperature-occupation-screen-2k-007. Publish before one qualification screen.
+Hard180s/quiet120/3GiB/single-thread. Actual native before34169.44877887456s,
+cap34500 unchanged; worst leaves150.55122112544s. No full validation admission;
+non-rejection cannot establish full convergence. Goal incomplete.

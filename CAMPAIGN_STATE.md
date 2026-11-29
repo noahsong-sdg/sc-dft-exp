@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank58 screen007 prospective manifest
+
+Accepted candidate007 publicb80fcef; sourceb057615 / exactCI46262247533 PASS.
+Fresh research/temperature_occupation_screen007_manifest.json binds3091pins;
+raw/temperature-occupation-screen-2k-007. Publish before one qualification screen.
+Hard180s/quiet120/3GiB/single-thread. Actual native before34169.44877887456s,
+cap34500 unchanged; worst leaves150.55122112544s. No full validation admission;
+non-rejection cannot establish full convergence. Goal incomplete.
+
 ## Rank58 reduced trial007 accepted
 
 Independent ancestry/replay/readback PASS,3083pins. Both starts five iterations;
