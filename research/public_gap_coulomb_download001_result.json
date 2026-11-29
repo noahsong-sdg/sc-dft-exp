@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "name": "pwscf.vel1",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "90426552853f9e9029a8dea43ceb31a54d401fa2f3c4f1dbcf58d85af571a00a"
+    }
+  ],
+  "wall_s": 6.566845375113189,
+  "manifest_sha256": "951ba56d3658e6a997f79df09b54d36d4f393f9b4041ef67156ba9f14f2c2c4f",
+  "total_bytes": 55378012,
+  "bytes_downloaded": 55378012,
+  "destination": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-001",
+  "scope": "One original-host Coulomb body acquired and independently rehashed; not all26 or end-to-end reproduction; no redistribution claim",
+  "independent_body_rehash": true,
+  "fetch_source": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/fetch_public_response_inputs.py",
+    "bytes": 4379,
+    "sha256": "ef6c29a14ca6c58abe7be79f3b6ee36f404a69d31e41df8baac651cf9ac1bd53"
+  },
+  "source_manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/public_gap_coulomb_download001_manifest.json",
+    "bytes": 1086,
+    "sha256": "951ba56d3658e6a997f79df09b54d36d4f393f9b4041ef67156ba9f14f2c2c4f"
+  },
+  "guarded_native_seconds": 0,
+  "process_peak_rss": "not instrumented"
+}
