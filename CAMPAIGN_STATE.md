@@ -2119,3 +2119,18 @@ Public51004f8 preceded launch. GuardPID26037 verified live; handle79020 owns
 one quiet120 watcher for raw/original-u-gram-002, labelgram60s/3GiB. Observed
 pressure1 and initial normal timer0. No duplicate or cap change. Terminal cost
 not yet known; native35859.993869165744s unchanged. Brave/unrelated jobs untouched.
+
+## Original-factor Gram002 accepted
+
+GuardPASS12.967500708065927s; peak individual150290432B/group82313216B
+(overlapping measures, not summed). Independent persisted replay PASS:3516pins,
+all3364intervals each side,18exact original-factor dot controls and all column
+maxima. Largest radius upperLEFT3.34056114749561e-10/RIGHT3.0743502671547006e-10.
+Binary64-nearest/gradual environment, exact build flags,arm64/noAccelerate and
+JSON identities verified. Postrecheck32.47626662487164s/154861568B additional.
+New native35872.96136987381s/cap36500/headroom627.0386301261897s; historical11357.646588s
+separate, combined47230.60795787381s. Previous failed001 charged/preserved.
+See research/ORIGINAL_U_GRAM_RESULT002.md and original_u_gram002_result.json.
+Stored U exact only: physical-factor errors/fullnorm/root/current remain open.
+No owned study/watcher. Goal incomplete; nextsmall projectedGram selection
+uses saved scalar matrices only, not another native/kernel run.
