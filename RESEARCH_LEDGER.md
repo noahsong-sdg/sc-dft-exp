@@ -7272,3 +7272,20 @@ Chargednative29773.706035334002s of30300;remaining526.293964665998s.
 Historical11357.646588s separate; interrupted307.534889833s retained, total
 interrupted+completion769.043220750s. No automaticnativefollowup admitted.
 Watcher35242completed;scientificchildgone. No unrelated app/Docker touched.
+
+## Streamed rank51->52 occupation preparation001
+
+Accepted completeaction suppliesAphi for one measured nonlinear occupation.
+Streamed three-pass matched direction/action subtraction, then oldQ/newq/oldU/newu
+layout.49.02MiB processpeak /14.896068334s, no native seconds. Defectnorm
+0.003533218858082321 (relative0.15606537235087287), newnorm1, oldQoverlap4.94e-18.
+Independent persisted replay4.350107250s/54.23MiB: oldQ/U bytes preserved,
+phi reconstructed2.52e-18 and completeimage1.87e-18Ry. This is pointwise action
+reproduction, NOT a newly solved root/global norm/response certificate.
+Core3testsPASS0.002s, preparation4PASS0.308s; fullMacrunner597PASS103.150s;
+490Pythoncompile/moment/diffPASS; no changed native source/rebuild needed.
+Public preparation manifest explicitly post-executionPythonprovenance, not a
+native guard receipt. New52rankcandidate must be separately source/admitted.
+Native still29773.706035334002s of30300;remaining526.293964666s; no heavy job.
+Usage009 goalmeter7752089tokens/112418elapsedseconds, not billable/energy/dollars.
+Goal remains incomplete; do not replace response/conditioning gates with this fit.

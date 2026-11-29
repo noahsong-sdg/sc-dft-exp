@@ -10,6 +10,13 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**52rank occupation preparation001 QUALIFIED for a new trial, not a new root.**
+[Preparation](research/TEMPERATURE_OCCUPATION_PREPARATION001.md):49.02MiB/14.90s;
+oldQ/U bytes preserved; independent pointwise image replay1.87e-18Ry.597localtests
+PASS. No live scientific job. Next: new source-qualified52rankcandidate owner and
+prospective reduced solve, then native rejection screen before any full action.
+Native29773.706035334002s of30300;remaining526.293964666s; no automaticfollowup.
+
 **Completion001 ACCEPTED; oldcandidate002 remains REJECTED.** Guard461.50833s,
 2479pins and independent complete controls PASS. FullRinf2.47663e-5Ry;
 RMSratio0.12463. No live scientific job; earlier live sections are historical.

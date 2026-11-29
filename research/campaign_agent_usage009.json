@@ -1,0 +1,15 @@
+{
+  "observed_at_utc": "2026-11-29 07:48:53 UTC",
+  "goal_status": "active",
+  "goal_achieved": false,
+  "goal_meter_tokens_used": 7752089,
+  "goal_meter_elapsed_seconds": 112418,
+  "new_campaign_guarded_native_wall_s": 29773.706035334002,
+  "historical_native_wall_s_separate": 11357.646588,
+  "pending_native_job": null,
+  "pending_source_ci": "Completion sourceaa098ed CI46238496799 PASS; streamed Python preparation publication pending at observation",
+  "scope": "Goal-meter totals are not billable tokens, CPU time or energy. Native ledger excludes source tests/build preparation, quiet watches, model/publication time and Python preparation/replay. Scientific gap/response objective incomplete.",
+  "billable_token_breakdown": null,
+  "monetary_cost": null,
+  "energy_j": null
+}
