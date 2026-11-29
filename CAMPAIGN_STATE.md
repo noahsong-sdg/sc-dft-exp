@@ -10,6 +10,13 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank57 trial006 staged; exact source CI46257911873 PASS.**
+Source6e74da7fad62092fb8bc69a119622dde70fc81e3; fresh prospective
+research/temperature_occupation_candidate006_manifest.json binds2974pins.
+Hard120s, quiet120s, group cap3GiB, single-thread; native before
+33236.08217291706s/cap33800. Manifest published before launch; no result yet.
+No other owned heavy job. Goal incomplete; older entries are historical.
+
 **Rank57 trial/helper/screen006 source locally qualified; exact public CI pending.**
 [Trial](research/TEMPERATURE_OCCUPATION_CANDIDATE_SOURCE006.md) and
 [screen](research/TEMPERATURE_OCCUPATION_SCREEN_SOURCE006.md):14focused PASS0.043s;

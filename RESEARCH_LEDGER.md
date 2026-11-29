@@ -8512,3 +8512,12 @@ validation2966pins/replay PASS90.473s/97.62MiB. Admissions006 condition one fres
 manifest and actual prior acceptance/charge. Cap33800/native33236.08217291706s
 unchanged. No owned heavy study job or native launch. Goal incomplete;
 earlier entries historical.
+
+## Rank57 trial006 prospective launch
+
+**Rank57 trial006 staged; exact source CI46257911873 PASS.**
+Source6e74da7fad62092fb8bc69a119622dde70fc81e3; fresh prospective
+research/temperature_occupation_candidate006_manifest.json binds2974pins.
+Hard120s, quiet120s, group cap3GiB, single-thread; native before
+33236.08217291706s/cap33800. Manifest published before launch; no result yet.
+No other owned heavy job. Goal incomplete; older entries are historical.
