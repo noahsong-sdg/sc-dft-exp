@@ -2359,3 +2359,18 @@ mathematical kernel/normalization formation errors remain open. 3592pins checked
 Saveddata15.085903292056173s/34439168B (~32.84MiB), no new native kernels.
 See research/STORED_G_CONTRACTION_ENCLOSURE001.md recipe and resultJSON.
 No full norm/root/physical response certified, no cap change. Goal incomplete.
+
+## Thermal weight interval source qualified locally
+
+New thermal_weight_enclosure gives outward w and-w/(1+Z) for exact stored
+xi/dk/beta/Z, without assuming native libm tanh correctly rounded. Explicit
+50-digit Decimal exp endpoint/adjacent-value bounds, exact rational arithmetic,
+analytic tiny-argument/large-tail branches. Actual A uses input weight/outputZ;
+no kernel or derivative uncertainty silently removed.4focusedPASS0.001s;full
+python3.13 research/macos_research_checks_v2.py PASS913tests185.281s including
+native build fixtures;652Pythonfiles compiled(doraise=True),moment_refinement.py
+and git diff --check PASS. No separate typecheck configured.
+See research/THERMAL_WEIGHT_ENCLOSURE001.md. No material application yet;sourceCI
+pending. Native35917.76106216558s/cap36500 unchanged;tests/prep additional.
+Goal incomplete; no study/admission/cap change.
+Previous corrected-cross source8912b7b CI46320365472 PASS909tests160.510s+moment.
