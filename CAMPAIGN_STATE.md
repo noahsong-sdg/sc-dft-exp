@@ -1835,3 +1835,12 @@ preflight3.15461662504822s/37814272B additional. SourceCI then separate90s
 prospectivemanifest/admission required. No ownedjob/watcher/nativework/cap
 increase. Total35790.71774099892s/cap36500. See
 research/TEMPERATURE_CROSS_PROJECTION_OWNER.md and VALUE_DECISION001.md.
+
+## Saved cross-projection001 prospective admission
+
+Source533f391/CI46283075964PASS838tests110.523s+moment.3432-pin exactmanifest
+staged6.136998792178929s/37601280B additional;freshraw/temperature-cross-projection-001.
+One90s savedtile reference-vs-rankmajor benchmark afterpublicadmission;
+quiet120/3GiB,8repeatseach,sameBLAS,no newkernels/cap increase/inverse adoption.
+Nativebefore35790.71774099892s/cap36500. No watcher yet. See
+research/TEMPERATURE_CROSS_PROJECTION_ADMISSION001.md; goal incomplete.
