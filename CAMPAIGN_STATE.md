@@ -1978,3 +1978,11 @@ Source dcb8be6 CI46296001037 PASS860tests128.296s+moment. Fresh3477-pin
 manifest staged24.91002683341503s/38207488B additional. One90s admission in
 research/TEMPERATURE_COMBINED_PROJECTION_ADMISSION001.md; quiet120/3GiB.
 Native35827.97162920688s/cap36500 unchanged. No owned watcher/job yet.
+
+## Combined comparison quiet watcher live
+
+Launcher session62808/guardPID32348/scopedcaffeinate32661 observed waiting
+pressure1 after public admissiondad7e40. Quiet120 then one90s benchmark.
+Follow same handle; no duplicate/retry/extension/cap increase/newkernels.
+Before35827.97162920688s/cap36500. Acceptance helper
+/tmp/sc-dft-accept-combined001.py pending terminalPASS. Goal incomplete.
