@@ -49,8 +49,8 @@ Docker and other studies untouched. No paid compute, outreach or subagents.
 1052.2826692075469s guarded; quiet adds at least1320s. Guard+quiet lower bound
 39.54min excludes development/tests/build prep, staging/model/publication and
 upstream input/build. Peak sampled group1.591461GiB;2s sampling. Whole accepted
-response cost, CPU time and energy remain unknown. [Goal meter006](research/campaign_agent_usage006.json):
-7,216,616goal tokens/106,075elapsed seconds at2026-11-29 06:03:20UTC;
+response cost, CPU time and energy remain unknown. [Goal meter007](research/campaign_agent_usage007.json):
+7,428,174goal tokens/108,343elapsed seconds at2026-11-29 06:41:03UTC;
 not a billable-token breakdown, laptop CPU time, dollar or energy estimate.
 
 Fresh2K images and nonlinear reduced candidate complete. Next trace and qualify
@@ -191,3 +191,21 @@ configured typecheck. Source gate research/temperature_residual_candidate_source
 Next implement rank1 tiled native pass, internal ordered checkpoints, independent
 uncached controls/owner/readback, then source gates and separate resource decision.
 No new runtime allocation; no live material job; charged total unchanged.
+
+## Full2K residual source path ready for CI
+
+New temperature_residual_driver/apply/make/owner/readback implement explicit2K
+rank1 exact native action with internal8192row checkpoints, direct128vs64+64
+qualification in one initialization, independent uncached both-orientation sums,
+Python exponential occupations and full residual metrics. No four-vector FD work
+or Q/U allocation. This is source readiness, not a material residual result.
+Focused33PASS8.113s;full549PASS165.069s;468Pythoncompile/momentPASS;
+fresh16objectbuildPASS5.279408625s; actual2241pin parent closurePASS6.046804834s;
+six actual executable invalid-control rejections before native initialization.
+Fixture arithmetic contraction now matches production; no bound loosened.
+Source gate research/temperature_residual_source_gate001.json; detailed path
+research/TEMPERATURE_FULL_RESIDUAL_SOURCE001.md. Source CI pending publication.
+Next verify exact source CI, stage/publish a separate <=180s qualification
+admission/manifest, then pilot before deciding whether a full pass fits the
+1150.000635541193s remainder. No runtime is admitted yet; no live material job.
+Scientific goal remains incomplete.

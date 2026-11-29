@@ -7084,3 +7084,21 @@ moment replay exit0;fresh module compile against pinned publicQE PASS1.145920375
 no configured separate typecheck; git diff --check required. Native ledger
 unchanged28849.999364458807s/cap30000. Next rank1 tiled checkpoint pass/owner
 with separate measured resource decision. Source gate/trace stored in research.
+
+## Explicit2K rank1 full residual source gate
+
+Existing8.05K driver preserved. New native driver/apply/make and Python owner/
+readback implement one temperature-correct nonlinear vector,64row native tiles,
+8192row internal checkpoints and direct128vs64+64 qualification. Both native
+orientations independently summed at selected states; complete residual and
+numerical pass separate from computation completion. No conditioning/response
+claim; unchanged1e-10Ry/1e-5ratio thresholds. No runtime admitted yet.
+Focused33PASS8.113s;full549PASS165.069s;468Pythoncompile/momentPASS;
+fresh16objectbuildPASS5.279408625s; actual executable rejects6stale/malformed
+controls before init;2241parentpinsPASS6.046804834s. Earlier fixture compile
+omitted production -ffp-contract=off, yielding a one-ULP bound discrepancy;
+fixture flags corrected, bound unchanged. Adjacent checkpoint/lineage/terminal
+failures covered. No configured separate typecheck. git diff --check gate.
+New guarded ledger unchanged28849.999364458807s/cap30000; no material job.
+Sourcegate001/detailedSOURCE001 in research; sourceCI next. Goal meter007
+observed7428174tokens/108343elapsed seconds (not billable/CPU/energy).
