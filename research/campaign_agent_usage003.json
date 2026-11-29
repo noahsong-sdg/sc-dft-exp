@@ -1,0 +1,19 @@
+{
+  "observed_utc": "2026-11-29 02:14:44 UTC",
+  "goal_status": "active",
+  "goal_meter_tokens_used": 6207924,
+  "goal_meter_time_used_seconds": 92369,
+  "scope": "Cumulative active-goal meter snapshot, separate from guarded campaign wall and historical research costs.",
+  "limitations": [
+    "No input/output/cached-token breakdown; not billable-token count or dollar cost.",
+    "Goal-meter elapsed time is not laptop CPU time, energy, or accepted scientific-result runtime.",
+    "Goal remains incomplete; these are not costs of a completed scientific result."
+  ],
+  "monetary_cost_measured": false,
+  "energy_measured": false,
+  "latest_terminal_guarded_job": "lattice-current-control-001",
+  "new_guarded_campaign_wall_seconds": 25366.210371793564,
+  "historical_native_wall_seconds": 11357.646588,
+  "pending_native_segment": null,
+  "pending_segment_cost_included": false
+}

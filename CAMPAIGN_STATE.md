@@ -10,31 +10,26 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Complete band7 thermal reconstruction001 accepted: all100 original energies;
-53 complete angular contractions x32768finepoints x2grids,47 missing-support
-energies bounded without gap filling; signed fine weights retained.
-Original coefficient-first totals replay exactly. Gap-first reconstruction
-lowers eachside0.28123%/0.34579%, but pairedspread rises3.22708%→3.29182%.
-Missing-support absolute bound8.50057235346786e-89 pergrid; ~1.3e-17 allowances
-are summation/contraction roundoff models, not physical/native-field bounds.
-All3native projection fields match saved cache exactly at all100energies;
-prior slice61/derivative bytes exact. No new gap/native offgrid field solve.
-[Scientific result and next decision](research/BAND7_THERMAL_RESULT001.md).
-Extraction29.927040125243366s/174.796875MiB; contraction19.23265704140067s/
-53.28125MiB. All1193/1200closure pins accepted;443tests74.798s/424Python/
-moment/diffcheck/nativefixtures/freshnativebuildPASS. Source2b5657b
-CI46213371101PASS; protocols53a88d2 CI46213402197PASS andd6c81bd
-CI46213650936PASS. No livejob/watcher.
-Guardedtotal25362.349278460108s/26100;remaining737.6507215398924s.
-Goal NOT achieved. Whole-response2.8415% discrepancy and conditioning/functional/
-2K/4K/1%/publiccoldstart gates open. Next physical-functional/angular-field
-source/literature/cost audit before numerical admission; no more isolated
-interpolation-order or selected-edge probes as the proposed remedy.
-Physical-functional source audit now records a concrete independent periodic
-lattice control:2*Hartree current slope versus uniform-gap conventional BCS
-stiffness, plus the explicit varying-gap gradient term. Numerical control is
-NOT executed/qualified yet; no vertex/mass factor inferred or fitted.
-[Bridge audit and next check](research/FUNCTIONAL_BRIDGE_AUDIT001.md).
+Independent periodic current-functional control001 accepted.9cases on256²/512²:
+2*Hartree slope equals conventional uniform-gap BCS stiffness; varying-gap
+identity includes explicit nonzero gap-gradient term. Maxidentity7.6762e-17,
+maxrefinement1.1103e-16; independent grand-potential curvature errors<9.934e-10.
+This qualifies declared model sign/factor2, NOT physical Nb mass/vertex or1%.
+[Result/limits/next](research/LATTICE_CURRENT_RESULT001.md),
+[accepted receipt](research/lattice_current001_result.json).
+447tests75.850s/426Python/moment/diffcheck/nativefixturesPASS;
+sourcebcfe6c2 CI46214543441PASS; protocole7c2108 CI46214576619PASS.
+Guard3.8610933334566653s/57.03125MiBindividual. All14model closure pins accepted.
+Guardedtotal25366.210371793564s/26100;remaining733.7896282064357s.
+No livejob/watcher. [Cumulative agent meter](research/campaign_agent_usage003.json)
+separates model/time snapshots from guarded laptop runtime; no dollar/energy cost.
+Prior complete band7 thermal test retained: all100energies exact native cache
+replay; gap-first spread3.22708%→3.29182%, missing support bound8.5006e-89.
+[Band7 result](research/BAND7_THERMAL_RESULT001.md).
+Goal NOT achieved. Whole-response2.8415% discrepancy and conditioning/physical
+functional/2K/4K/isotropic/1%/publiccoldstart gates remain open. Next actual
+cross-temperature Z/K dependency and cost qualification, then explicit bounded
+material admission; no more synthetic/local-edge tests as material substitutes.
 
 ## Active owner and next action
 
