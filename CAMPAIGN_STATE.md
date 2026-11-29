@@ -36,8 +36,8 @@ Failure record research/TEMPERATURE_CANDIDATE_FAILURE001.md. No automatic retry.
 Fresh2K mode computation ACCEPTED, seed route REJECTED;
 selected_index=0; no qualified conventional mode and no gap solve launched.
 Result research/TEMPERATURE_MODE_RESULT001.md; root raw/temperature-mode-2k-001.
-Latest charged guarded campaign total28918.96682016723s (includes failed8.555s and68.967s);
-current admitted ceiling30000s;remaining1081.0331798327716s. Historical11357.646588s
+Latest charged guarded campaign total29004.66281458441s (includes failed8.555s and68.967s);
+current admitted ceiling30000s;remaining995.337185415589s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -258,3 +258,18 @@ forecast<130s/<1.6GiBindividual. Before28918.96682016723s/cap30000;
 worst180 leaves901.0331798327716s. No full pass admitted. New corrected
 owner temperature_residual_v2_run.py; inspect terminal receipt before deciding
 next work. No automatic retry/cap increase.
+
+Corrected002 launcher49886 terminalPASS85.695994417s; watch completed.
+Independent readback/2391closurepins ACCEPTED; no live material job.
+Manifest/admission public4cdbc68 before launch. See qualificationRESULT002.
+
+## Actual2K nonlinear pilot accepted
+
+Source78b804e, publicCI46235601631PASS; guard85.695994417s, group975618048B.
+Direct128==64+64 BITWISE; uncached selected errors<=5.294e-23; independently
+recomputed occupations4.235e-22error;2391closurepinsPASS. Rows times1.798163/
+0.889548/0.905988s. Full-pass forecast1028.676s including conservative overhead,
+15% row margin1170.662s. Current995.337s remainder insufficient for that
+forecast. Separate explicit conditional-budget decision needed before a full
+pass; no automatic deadline/cap widening. Full residual/conditioning/response
+remain open. Result research/TEMPERATURE_RESIDUAL_QUALIFICATION_RESULT002.md.

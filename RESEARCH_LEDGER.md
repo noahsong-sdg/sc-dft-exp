@@ -7149,3 +7149,15 @@ direct128vs64+64, unchanged native/readback/thresholds;hard180s/3GiB,quiet120,
 forecast<130s/<1.6GiBindividual. Before28918.96682016723s/cap30000;
 no full pass or cap increase. Publish exact manifest before launch.
 Records-only diff gate; scientific goal incomplete.
+
+## Actual2K nonlinear qualification002 accepted
+
+GuardPASS85.6959944171831s; independent2391closurepinsPASS;direct128==64+64
+BITWISE. Uncached maxerror5.293955920339377e-23; independent occupations
+error4.235164736271502e-22. Group975618048B/individual959840256B; source557
+tests/471compile/moment/build/CI reused unchanged. Postread0.092635375s
+additional. No full nonlinear residual or physical response accepted.
+Charged29004.66281458441s/cap30000;remaining995.337185415589s.
+Measured maxrowrate projects946.573s rows +82.102s conservative guard overhead
+=1028.676s;15%row margin1170.662s. Unsampled row mix unknown; hard stop needed.
+No full pass admitted by pilot result. Records-only diff gate; no live job.
