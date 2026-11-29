@@ -9525,3 +9525,20 @@ Source47f549140b0aa4ad63977f09b61a377bbc718e49 CI46314617168 PASS884tests
 638Pythoncompile/moment/diffPASS recorded above. No native study/admission;
 35872.96136987381s/cap36500 unchanged. Need actual contraction/formation-error
 producer, not just small-matrix arithmetic. Goal incomplete; no owned job.
+
+## Streaming contraction maxima and endpoint source verified
+
+New versioned cross_projection_summary records input-column A maxima and
+orientation weighted-entry maxima inside existing normalization loops. Native
+fixtures compare all H/G/raw int64 bits to frozen core and independently check
+every extremum, unequal sides/tile tails/stale/nonfinite/shape cases. Focused
+3PASS1.645s. Conditional dot/square-sum endpoints include mandatory factor
+formation errors; posterior positive-square bound avoids n*maximum² magnitude
+loss, with underflow/formation-corner controls3PASS0.001s. These are components,
+not a complete producer/material certificate. Need driver/owner/readback and
+actual normalization/old C/Y/input error accounting.
+Final python3.13 research/macos_research_checks_v2.py PASS890tests167.921s,
+native build fixtures included;641Pythoncompiled, moment_refinement.py/diffPASS.
+No separate typecheck configured. See research/CONTRACTION_SUMMARY_ENCLOSURE001.md.
+No study run/admission or cap change: native35872.96136987381s/cap36500.
+Tests/preparation additional; physical response goal incomplete.
