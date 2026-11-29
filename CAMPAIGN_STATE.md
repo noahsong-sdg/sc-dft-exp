@@ -10,20 +10,21 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Separate2K uncached oracle native source prepared and fresh10objectbuildPASS;
-[Trace/verification](research/TEMPERATURE_Z_ORACLE_SOURCE001.md).
-464tests77.637s/442Pythoncompile/moment/diffcheckPASS; no separate typecheck.
-Not executed on material; Python owner/pin/sample-readback/receipt checks still
-required before a separate prospective runtime admission. Sweep source8876026
-remains unchanged; no new full Z/gap/response certificate.
+New2K oracle Python owner/readback source ready, not material run.
+[Trace/gate](research/TEMPERATURE_Z_ORACLE_OWNER001.md):467tests78.147sPASS,
+444Pythoncompile/moment/diffcheck/fresh10objectnativebuildPASS; no typecheck.
+Real six-sample geometry layout exactly reproduced; no old Z certificate reused.
+[Conditional protocol](research/TEMPERATURE_Z_ORACLE_PROTOCOL001.md) requires
+completed accepted2K sweep and public source CI before prospective manifest.
+Earlier native-source CI46220883928 on918be6dPASS.
 
-Segment004 ACCEPTED: completion33024/66867; prior24832left doubles
+Segment005 ACCEPTED: completion41216/66867; prior33024left doubles
 unchanged byte-for-byte; exact2K context/beta/finite/padding/guard and
-closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT004.md).
-Guard108.05131129175425s;sampled group1629339648B
-(1.517441GiB). Latest guarded total25850.915561458878s/
-cap27900;remaining2049.084438541122s. No livejob/watcher.
-Next bounded interval33025:41216 under existing remaining2K Z
+closurepinsPASS. [Result](research/TEMPERATURE_Z_SEGMENT_RESULT005.md).
+Guard104.90529087465256s;sampled group1708818432B
+(1.591461GiB). Latest guarded total25955.82085233353s/
+cap27900;remaining1944.1791476664694s. No livejob/watcher.
+Next bounded interval41217:49408 under existing remaining2K Z
 admission, unchanged source8876026. No full Z/new gap/response qualified.
 [Traced final-Z verification dependency](research/TEMPERATURE_Z_ORACLE_PLAN001.md).
 Entries below are historical and superseded by this latest state.

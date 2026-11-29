@@ -6564,3 +6564,30 @@ build1.8861562912352383sPASS. No configured separate typecheck. Build/testprep
 outside guarded wall ledger; no material runtime/qualification. Python owner,
 sample readback/pins/terminal receipt and prospective admission remain open.
 See research/TEMPERATURE_Z_ORACLE_SOURCE001.md and source_build001.json.
+
+## 2 K Z segment005 accepted
+
+Completion41216/66867;8192new rows33025:41216; first33024left bytes
+unchanged. Exact beta/context/finite/padding/guard/closurepinsPASS.
+Wall104.90529087465256s;individual1679458304B/group1708818432B.
+Cumulative25955.82085233353s/cap27900;remaining1944.1791476664694s;no livejob/watcher.
+Frozen source/local gates/CI reused unchanged; no source edits. Prospective
+manifest38c3352 public before launch. Result research/TEMPERATURE_Z_SEGMENT_RESULT005.md.
+No full Z/gap/response qualification. Next bounded continuation under existing
+admission; final oracle dependency traced separately without changing frozen
+8.05K files. Docs/results-only diffcheckPASS; no redundant source tests.
+
+## 2 K oracle owner/readback prepared, not material run
+
+Separate strict temperature-chain owner plus independent native-geometry sample
+selection and exact output/metadata/context/pin checks. Old8.05K certificate
+not reused. Three readback tests0.047sPASS; full467tests78.147sPASS;
+444Pythoncompile/moment/diffcheck/fresh10objectbuild2.080755124799907sPASS.
+Initial stale-beta fixture mutation was a no-op due to float spelling; fixed
+fixture asserts actual changed bytes. No material failure/retry. Actual six
+sample layouts/xi/dk bitwise match old native selection, not2K Z qualification.
+Conditional protocol registered after observing old native oracle receipt
+65.70440083323047s; forecast<150s/1.8GiB, hard240s/3GiB, cap27900 unchanged.
+Do not launch until full accepted sweep and public new-source CI. Source tests/
+build prep excluded from guarded native ledger, not claimed total workflow cost.
+See research/TEMPERATURE_Z_ORACLE_OWNER001.md and owner_gate001.json.

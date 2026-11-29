@@ -1,0 +1,83 @@
+{
+  "build_command": [
+    "/usr/bin/make",
+    "-f",
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle.mk",
+    "RESEARCH=/Users/noahs/Developer/sc-dft-exp/research",
+    "QE_ROOT=/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-004/qe",
+    "temperature-z-oracle.x"
+  ],
+  "wall_s": 2.080755124799907,
+  "fresh_objects": [
+    "hash_pipe.o",
+    "hash_stream.o",
+    "native_coefficients.o",
+    "native_oracle_z.o",
+    "native_rotation.o",
+    "native_state_io.o",
+    "slab_operator.o",
+    "temperature_z_oracle_control.o",
+    "temperature_z_oracle_driver.o",
+    "z_checkpoint.o"
+  ],
+  "executable_built": true,
+  "material_oracle_executed": false,
+  "guarded_campaign_wall_includes_this_build": false,
+  "full_tests": 467,
+  "full_tests_wall_s": 78.147,
+  "narrow_tests": 3,
+  "narrow_tests_wall_s": 0.047,
+  "python_compile_sources": 444,
+  "moment_refinement": "PASS",
+  "diff_check": "PASS",
+  "separate_configured_typecheck": false,
+  "actual_geometry_sample_layout_bitwise_matches_old_native": true,
+  "old_805k_certificate_reused": false,
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle_run.py",
+      "bytes": 8817,
+      "sha256": "7c9263d26da6ca1fefb867b4ba5ed16b82d3ef357aef65075785ce030aca0801"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_temperature_z_oracle_run.py",
+      "bytes": 4266,
+      "sha256": "495780e3c6d7b6a665d7c5851b730634048732f53ba3c27b7c100e86974f9538"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle_driver.f90",
+      "bytes": 3966,
+      "sha256": "22d646e5fbde25d18754b723d68ded2b1e44661cefde09758f61ca23688ec21d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle_control.f90",
+      "bytes": 1014,
+      "sha256": "e9f0824918db8a3def83abb1ae072e20ba41c066b3a689b05f61b36098404b78"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_z_oracle.mk",
+      "bytes": 841,
+      "sha256": "de94a47a45836b6860ab965d111475fe7e8b717594245152bf3260198e1bdfcc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-oracle-build-002/build.log",
+      "bytes": 25409,
+      "sha256": "3be29026e06f74e158f274ae26b612d10a7f1907fc56c4fcf727f17d6fa72c22"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-oracle-001/z-samples.meta",
+      "bytes": 757,
+      "sha256": "3fecc5d184cd20035c71c328ef0d280603385b40433dbcea83ae689cfcffb4a0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta",
+      "bytes": 335,
+      "sha256": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin",
+      "bytes": 6523840,
+      "sha256": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+    }
+  ]
+}
