@@ -8975,3 +8975,30 @@ full-space norm, conditioned error and physical response remain unaccepted.
 Next: streamed saved-field action verification, without a new native sweep.
 Goal incomplete; no second native pass/retry/extension admitted.
 
+
+## Complete 2 K P saved-field action controls passed
+
+Public source daa80beb1356435798f441f5a737e06525f02eb2 adds streamed
+P phi=Q^T D(A phi), avoiding division by zero/tiny D and using the accepted
+full native nonlinear checkpoint with sign/Z normalization exactly once.
+Real parent-bound readback passed all58 rank coordinates on ONE checked field:
+max error5.800481622797449e-18, max error/bound1.094225010781701e-6.
+No held-out direction claimed; this is not a norm or all-entry certificate.
+Postprocessing27.128643207717687s/89079808B (~85MiB), additional to native ledger.
+Native total35726.027377416234s/cap36500 unchanged;773.972622583766s remain.
+No owned native job or watcher. Pressure normal after real readback.
+Local final gate819tests PASS129.558s,590Python compiled,moment/diff PASS;
+source CI46275350701 pending at publication. Public result:
+research/temperature_complete_P_action001_result.json. Goal incomplete.
+
+Next root-cause boundary: frozen compact_defect_material.py requires the old
+selected-seed parent/19-object build and Dv action keys. Current2K closure uses
+explicit2K startup/20-object build and saved phi action. Do not bypass or rewrite
+historical contracts. Add a distinct matched2K defect owner with exact current
+parents and field-control replay. Reuse qualified compact_defect_native_pass_v2
+arithmetic and exact both-orientation/same-side UC controls. One prospective
+small full-row diagnostic could reject this sufficient norm without a full
+second pass; source gate, exact public admission and resource decision must
+precede any native build/run. No new native work is admitted by this note.
+Physical current, conditioned error, 4K state, grids and public cold start remain open.
+
