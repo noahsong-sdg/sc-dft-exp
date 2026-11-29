@@ -10,6 +10,11 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Separate bounded phonon cache helper implemented (2.75MiB array payload),
+mechanism fixtures and21,600 unmodified-native cold/warm bitwise comparisons
+PASS. [Implementation/evidence/limits](research/PHONON_WEIGHT_CACHE001.md).
+Not integrated; material-row timing and equality remain the next gate.
+
 Exact phonon-weight repetition audit:2,671,296 calls/function across16 saved
 field evaluations but55,280 distinct argument tuples. Ideal call ratio48.323,
 NOT a measured speedup. [Dependency audit and bounded next test](research/PHONON_WEIGHT_REUSE_AUDIT001.md).

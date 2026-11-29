@@ -6405,3 +6405,18 @@ Source6766ac5 CI46211780173PASS; protocol70fff4a CI46211826506PASS.
 aftergate. Nativecharge25310.625120584703s/26100; remaining789.374879415297s.
 No livejob/watcher. Scientific goal unachieved; conditioning/functional/2K/4K/
 1%/coldstart remainopen. Fine-weight extraction is input qualification only.
+
+
+### Bounded phonon-weight cache source qualification001
+
+Prior turn progress: exact metadata repetition audit published66d2753.
+Separate serial native-value cache now implemented;2.75MiB array payload,
+bitwise3argument keys, invalidation on beta/kernel/zero_kelvin, direct-mapped
+replacement. No frozen source or production solver changed. Counted mechanism
+fixturesPASS; unmodified SHA-qualified SCTK functions pass21,600cold/warm
+bitwise comparisons across thresholds/temperature/modes, all outputs finite.
+449tests75.630s/427Pythoncompile/moment/diffcheckPASS; native compile/checkPASS.
+No material timing or speedup claim. No new guarded solver work: accepted
+charge25366.210371793564s/26100 unchanged. No livejob/watcher. Next fresh
+matched selected-row baseline/cache material admission, equality and timing;
+conditioning/physical response/2K/4K/1%/coldstart gates stay open.
