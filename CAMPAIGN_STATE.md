@@ -14,8 +14,12 @@ historical, not completion of this objective.
 See [rejection](research/TEMPERATURE_RESIDUAL_WITNESS001.md). Pilot row1 gives
 Rinf lower bound1.7151667508813806e-5Ry versus1e-10Ry. Full001 deliberately
 stopped; no owned job remains. Charged total29312.197704417482s of30300s.
-Remaining987.802295582518s. Do not resume this rejected candidate. Next saved-data
-projection/normalization diagnosis before any new native allocation. Earlier
+Remaining987.802295582518s. Do not resume this rejected candidate as an acceptance test.
+Saved-data [diagnosis](research/TEMPERATURE_OCCUPATION_DIAGNOSIS001.md) finds15.6%
+nonlinear occupation outside Q, ~43.4MiB diagnostic; retained16384row prefix may
+support separately validated enrichment work, but no resume is admitted. Next:
+new-source prefix-completion validation before any new native allocation. Use
+[macOS fixture runner](research/MACOS_FIXTURE_REPLACEMENT002.md) for local checks. Earlier
 append-only live/admission sections below are historical and superseded here.
 
 **Actual2K ordered Z completed and independent native six-sum checks ACCEPTED.**

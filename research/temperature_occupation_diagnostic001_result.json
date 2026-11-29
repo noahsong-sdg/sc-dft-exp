@@ -1,0 +1,37 @@
+{
+  "temperature_kelvin": 2,
+  "beta": 78943.75620101669,
+  "context_sha256": "544c531434730c9516cd384e441c2a45882c65d6136eb8092c2803633e63d102",
+  "rank": 51,
+  "candidate_closure_pins": 2241,
+  "occupation_norm2": 0.022639351733572177,
+  "discarded_occupation_norm2": 0.003533218858082321,
+  "discarded_relative_norm2": 0.15606537235087287,
+  "coefficient_residual": 1.5612511283791264e-16,
+  "linear_times_phi_vs_nonlinear_chi_error": 4.235164736271502e-22,
+  "inherited_all_images_once_normalized_bitwise": true,
+  "wall_s": 10.05095879221335,
+  "process_peak_rss_bytes": 45481984,
+  "guarded_native_seconds": 0,
+  "physical_response_verified": false,
+  "interrupted_prefix": {
+    "completed_left_rows": 16384,
+    "first128_equal_accepted_pilot_bitwise": true,
+    "first8192_preserved_bitwise": true,
+    "seed_artifacts_unchanged": true,
+    "terminal_guard_pass": false,
+    "complete_right_sums": false,
+    "admitted_for_resume": false
+  },
+  "interpretation": "Unweighted Euclidean projection defect; not an operator-action or response error bound",
+  "source_sha256": "0b08f4ae08291701298e32533e0e93a82bb63c37653c61bc1428feb71e74d38e",
+  "parents": {
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_candidate002_manifest.json": "86e8b47962e1e20d1deec8d728af9db397e600ebf6dab8ce1e5bd31764c10b39",
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_candidate002_result.json": "eee3c21690127bf99934c9660b6c6e686e3d0fff72890c8ca8e222cde68dbc2b",
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_mode001_manifest.json": "6886dfa84cd5e9309d5544da66692671da93d2cd9a80835444ade77460110976",
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_mode001_result.json": "8fc0f19d4dde7a6853f2d56718c195cd073db87c82fc68f707a2a63eb924b087",
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_qualification002_manifest.json": "0293a117d7b0e2e2e91995f2dd19ad7f89b7efec6d1a22acdd466f5774e6995d",
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_qualification002_result.json": "838f28f213c4c4d88beb8532758fe3182ea597f425c455fec39e82a30a8eea8f",
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_residual_witness001_result.json": "eaab8af5536d559f8dfb716c9a49c3d148fa113b8ccb7d8cce475c65550f5181"
+  }
+}

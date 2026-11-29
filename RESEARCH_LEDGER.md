@@ -7201,3 +7201,39 @@ gitdiffcheckPASS. Existing native code unchanged, native fixture builds run in
 full suite; no separate typecheck. Source-only rejection check needs no new
 production executable. Full result/source/artifact hashes in
 research/temperature_residual_witness001_result.json. Goal incomplete.
+
+## Saved occupation diagnostic001 and bounded next alternative
+
+Public rejection commitb930ded CI46237236052PASS. Streamed accepted2241pin
+candidate/complete fresh-mode plus accepted residual-pilot provenance check:
+occupation projection defect15.6065372351% in unweighted2norm; coefficient
+residual1.56125e-16. Linearweights*phi vs nonlinearchi agrees4.23516e-22;
+acceptedmode had already checked allonce-normalizedU entries bitwise. These
+observations support a missing nonlinear direction, not a response-error bound
+or exhaustive proof that no implementation error exists.
+Stop-pinned checkpoint16384finite/padding/metadataPASS; first128LEFT rows match
+acceptedpilotbitwise; first8192LEFT rows preservedbitwise. PartialRIGHT sums
+remain incomplete, guardreceiptFAIL; seed NOT admitted for resume.
+Complete diagnostic10.05095879221335s /45481984B(~43.4MiB), zero guardednative.
+Next source work: separately validate interruptedprefix completion with uncached
+imported/newLEFT and FULLRIGHT controls, then one rank51->52 occupation enrichment.
+Planning only: remaining50483rows~714.64s+82.10soverhead~796.74s; hypothetical
+hard900fits987.80sremaining. No actualnativeadmission/budgetchange here.
+See research/TEMPERATURE_OCCUPATION_DIAGNOSIS001.md for source/test/receipt gates.
+Final validation results follow; an older full_step_segment_analysis subtest
+failed in one full run while precedinglocal561testset/CI and focused3test rerun
+passed. Failure cause is under inspection; no newnativejob admitted meanwhile.
+
+Final failure diagnosis: the562test run finished104.058s, one fixture child
+SIGKILL(-9) before receipt mutation. OS reportverify-gap-seed.x-2026-11-28-231944.ips
+explicitly CODESIGNING /Taskgated Invalid Signature, not evidence of OOM.
+Frozenfixtureexecutes then overwrites samebinarypath; staleinode signingstate
+is the supported mechanism. NewmacOSrunner uses scopedfreshinodeatomicreplace;
+no scientificcode/historicaltest edited, no skippedtest/retry/tolerancechange.
+Replacement2testsPASS0.003s; finalMacrunner564testsPASS122.469s including native
+fixturebuilds and receiptcase. 476PythoncompilePASS; momentrefinementexit0;
+gitdiffcheckPASS; no separatetypecheck/productionnativebuild applies.
+Read-onlysystemqueryafterfailure:58%systemmemoryfree metric, swap7612MiB used;
+that does not establish pressure atfailure. No unrelated app was modified.
+Campaignusage008:goal-meter7639869tokens/110848elapsedseconds at observation;
+not billabletoken/CPUenergy/dollar estimates. Native29312.197704417482s separate.

@@ -1,0 +1,15 @@
+{
+  "observed_at_utc": "2026-11-29 07:22:43 UTC",
+  "goal_status": "active",
+  "goal_achieved": false,
+  "goal_meter_tokens_used": 7639869,
+  "goal_meter_elapsed_seconds": 110848,
+  "new_campaign_guarded_native_wall_s": 29312.197704417482,
+  "historical_native_wall_s_separate": 11357.646588,
+  "pending_native_job": null,
+  "pending_source_ci": "Rejection b930ded CI46237236052 PASS; local macOS fixture runner and saved occupation diagnostic not yet pushed at observation",
+  "scope": "Goal-meter totals are not billable tokens, CPU time or energy. Guarded native ledger excludes source tests/build preparation, staging, model time, publication and post-guard checks. One local562-test run failed because a fixture was killed by macOS code-signature validation; its cost is additional, not hidden as a passing run.",
+  "billable_token_breakdown": null,
+  "monetary_cost": null,
+  "energy_j": null
+}
