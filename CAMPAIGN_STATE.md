@@ -2387,3 +2387,24 @@ Source08d0b0c,913localPASS185.281s/652compile/moment/diffPASS;CI46321017772 pend
 Native35917.76106216558s/cap36500 unchanged. No owned study/watcher/admission.
 Goal incomplete; next native-weight comparison or bounded-weight input path,
 then A normalization/kernel and D/CD/H/raw/M formation/complete-bound accounting.
+
+## Native v2 weight capture/readback qualified locally
+
+Traced gap: v1 computes and discards actual weights, so mathematical intervals
+cannot measure native errors from reconstructed Python tanh. Versioned native
+driver/make emit actual weights once before kernels, fresh-only/v2protocol,
+~1.03MiB output/no new array or sweep. Historical sources/artifacts untouched.
+Paired compiled baseline/v2 all H/G/maxima/kernel/raw bits equal;7native tests
+PASS20.928s incl stale weights/v1 protocol/rounding/state/tails. Readback3PASS
+0.003s bounds every native-to-interval discrepancy including outside points;
+invalid payloads reject, zero lower prevents global relative claim.
+Final python3.13 research/macos_research_checks_v2.py PASS923tests178.603s incl
+native builds;655Pythonfiles compiled(doraise=True),moment_refinement.py and
+git diff --check PASS. No separate typecheck configured. SourceCI pending.
+See research/NATIVE_WEIGHT_CAPTURE001.md. No actual v2 material build/run or
+native-error adoption. Next versioned build and material owners must bind actual
+weights/source/state/order/beta/interval hashes/receipt and compare every entry
+before A formation propagation. No old v1 owner reuse or silent cap increase.
+Previous thermal source08d0b0c CI46321017772 PASS913tests123.806s+moment.
+Native35917.76106216558s/cap36500 unchanged;tests/preparation additional.
+No owned study/watcher, goal incomplete. Brave/Docker/OrbStack untouched.
