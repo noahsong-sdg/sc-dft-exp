@@ -8625,3 +8625,14 @@ additional. Watcher56659/session96895 terminal; no owned heavy job.
 Native34055.1763510833s/cap34500;444.8236489167s remain. Next qualify one
 streamed direction from this complete rejected validation, preserving historical
 rejection-only sources. No further native run/cap increase admitted. Goal incomplete.
+
+## Rank58 preparation007 source qualified locally
+
+Version7 binds rank57/generation6 and complete rejected validation001 whose
+screen did not reject; frozen earlier preparations unchanged. Same streamed
+three-pass method and byte-preserving old Q/U copy.4focused PASS0.312s;
+754tests PASS102.304s;559Python compile/moment/diff PASS. See
+research/TEMPERATURE_OCCUPATION_PREPARATION_SOURCE007.md. Exact public source CI
+required before one fresh Python preparation/replay; no new native run or cap
+extension. Native34055.1763510833s/cap34500 unchanged; no owned heavy job.
+Goal incomplete; full response/conditioning gates remain open.

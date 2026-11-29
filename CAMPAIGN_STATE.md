@@ -10,6 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank58 preparation007 source qualified locally
+
+Version7 binds rank57/generation6 and complete rejected validation001 whose
+screen did not reject; frozen earlier preparations unchanged. Same streamed
+three-pass method and byte-preserving old Q/U copy.4focused PASS0.312s;
+754tests PASS102.304s;559Python compile/moment/diff PASS. See
+research/TEMPERATURE_OCCUPATION_PREPARATION_SOURCE007.md. Exact public source CI
+required before one fresh Python preparation/replay; no new native run or cap
+extension. Native34055.1763510833s/cap34500 unchanged; no owned heavy job.
+Goal incomplete; full response/conditioning gates remain open.
+
 ## Complete rank57 validation001 accepted arithmetic; gap rejected narrowly
 
 All66867rows/nine checkpoints/complete uncached controls PASS,3057pins.
