@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank55 full-action004 arithmetic ACCEPTED; gap REJECTED.**
+[Result](research/TEMPERATURE_OCCUPATION_ACTION_RESULT004.md): full infinity
+3.152345956914781e-9Ry>1e-10; RMS3.6109040486936136e-6<1e-5. Both required;
+no equilibrium/response acceptance.2865closure pins, all66867rows/controls PASS;
+first128LEFT/weights bitwise preserved. Guard570.682836833s/1015.22MiB sampled
+group; watcher96116/session52046 terminal. Native32453.649346125163s/cap33100,
+646.350653874837s remain. Next streamed preparation005/replay only; no native
+followup admitted. Goal incomplete; earlier entries historical.
+
 **Rank56 preparation005 source public; execution pending full action004.**
 Source1229907 qualifies the narrow rank55 boundary and generation4 ancestry.
 [Source gate](research/temperature_occupation_source_gate005.json):4focused tests
