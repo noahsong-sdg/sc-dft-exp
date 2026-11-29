@@ -2220,3 +2220,16 @@ Source3cddcc3d64813a407d28471712d6a82c57a83a5e CI46316463661 PASS894tests
 make-plan controls. Local894PASS156.414s/642Pythoncompile/moment/diffPASS.
 No real source build/material pilot/admission; native35872.96136987381s/cap36500
 unchanged. Build owner/readback/error accounting and scientific response open.
+
+## Cross source build owner verified locally
+
+Versioned temperature_cross_projection_build pins one19-object cross closure,
+exact compile/link/reference archives, strict rounding flags and cache902;
+rejects stale objects/changed pins/console/cache/limits before result acceptance.
+Historical P/defect owners unchanged. Focused6PASS0.092s; final
+python3.13 research/macos_research_checks_v2.py PASS900tests155.916s including
+native builds;644Pythoncompiled, moment_refinement.py/diffPASS. No separate
+typecheck configured. See research/CROSS_PROJECTION_BUILD_OWNER001.md.
+No real cross build/study/admission yet. Native35872.96136987381s/cap36500
+unchanged; tests/prep additional. ExactsourceCI then prospective one60s build
+admission required. Full response goal remains incomplete.
