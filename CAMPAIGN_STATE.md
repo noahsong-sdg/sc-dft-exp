@@ -10,6 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank54 candidate003 exact manifest staged for public launch.**
+Source1c7e98e CI46247335274 PASS;2689pin prospective manifest
+`research/temperature_occupation_candidate003_manifest.json`. Before
+31025.152760250345s/cap31700; onehard120s trial, no cap increase. Next public
+push then quiet120normal-pressure gate. No watcher/native process launched yet.
+Screen sourcea9c3e32 locally qualified; its public CI pending. Scientific goal
+incomplete; no full residual or response accepted. Earlier entries historical.
+
 **Rank54 screen source locally qualified; candidate trial staging.**
 [Screen source](research/TEMPERATURE_OCCUPATION_SCREEN_SOURCE003.md):662tests/
 520compile/moment PASS. Conditional screen requires accepted candidate003,
