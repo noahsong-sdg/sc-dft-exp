@@ -2112,3 +2112,10 @@ Prior001 pressure failure preserved. Fresh3503-pin root002/check25.7856322503648
 tree identical. See research/ORIGINAL_U_GRAM_ADMISSION002.md. One60s attempt
 after public admission, quiet120/3GiB; no cap change/retry. Before
 35859.993869165744s/cap36500. No owned watcher/child yet. Goal incomplete.
+
+## Gram002 quiet watcher owned
+
+Public51004f8 preceded launch. GuardPID26037 verified live; handle79020 owns
+one quiet120 watcher for raw/original-u-gram-002, labelgram60s/3GiB. Observed
+pressure1 and initial normal timer0. No duplicate or cap change. Terminal cost
+not yet known; native35859.993869165744s unchanged. Brave/unrelated jobs untouched.
