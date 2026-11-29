@@ -9351,3 +9351,12 @@ full847PASS264.474s,616Pythoncompile/moment/diffPASS (additional cost).
 No new native study cost:35827.97162920688s/cap36500. See
 research/TEMPERATURE_ONE_PASS_BOUND_ALGEBRA001.md. Not an outward enclosure,
 material result, new full-pass admission or completion of the campaign.
+
+## Signed norm enclosure oracle and budget arithmetic correction
+
+Added exact-rational endpoint reference, not a material runner. Final6focused
+PASS0.005s/full852PASS258.906s (sixth test added after discovery),618Pythoncompile,
+moment/diffPASS. Costs additional; native35827.97162920688s/cap36500 unchanged.
+Correct headroom672.02837079312s; preceding algebra doc's632.02837079312s wrong.
+No projected input-formation/old C/kernel errors supplied by this oracle. No
+new native pass/adoption. See research/TEMPERATURE_PROJECTED_BOUND_ENCLOSURE001.md.

@@ -1927,3 +1927,18 @@ moment/diffPASS. See research/TEMPERATURE_ONE_PASS_BOUND_ALGEBRA001.md.
 No native kernels or admission; native35827.97162920688s/cap36500 unchanged.
 Rounding enclosures, combined H/G cost forecast, full norm/root and physical
 response remain open. No owned material job/watcher live; goal incomplete.
+
+## Signed enclosure reference checked; native budget correction
+
+New exact-endpoint reference encloses the signed H/G/Gram norm expression,
+including cancellation and underflow; independent dense rank2 and scalar
+corner/interior controls pass. Full852PASS258.906s; finalfocused6PASS0.005s
+(one dense test added after full-suite discovery);618Pythoncompiled/moment/diffPASS.
+Prior source CI46293830522 PASS. New source requires its own public CI.
+See research/TEMPERATURE_PROJECTED_BOUND_ENCLOSURE001.md for scope and controls.
+Native35827.97162920688s/cap36500 unchanged; correct headroom672.02837079312s,
+not632.02837079312s misstated in preceding algebra document/commentary.
+Illustrative combined CPU667.7146086612546s is NOT a qualified forecast and
+leaves inadequate overhead margin; no full pass admitted. Need measured combined
+saved-tile cost and upstream formation enclosures. No owned material job/watcher.
+Physical response/conditioning/cold start remain unqualified; goal incomplete.
