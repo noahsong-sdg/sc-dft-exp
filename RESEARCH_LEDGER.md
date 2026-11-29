@@ -9645,3 +9645,28 @@ Admission5d8ee57 public before launch. GuardPID89148/scoped caffeinate89465
 verified live, launcher70554. Same fresh native-cross-pilot-001, one60s run
 after120continuousnormal seconds/3GiB. Follow same handle, no duplicate/retry.
 Nativebefore35885.37877345769s until terminal receipt. Goal incomplete.
+
+## Native cross pilot001 accepted; low-memory readback measured
+
+Sole fresh matched2K64LEFT-row guard PASS32.38228870788589s/hard60.
+Individualpeak1169997824B (1.090GiB), sampledgroup897908736B (0.836GiB),
+not additive. No peak reduction versus an equivalent baseline established.
+Provisional<30s estimate was exceeded; hard60s limit respected. Both kernel
+control tiles and every7818806 H +7818806 G coefficient bitwise match their
+accepted references. All134807 input maxima and2weighted maxima independently
+reconstructed; raw fsum control maxerror/bound0.013807460183550753. CPU kernel
+0.512284s/contraction0.255318s for64rows. Opposite orientation incomplete.
+
+Independent persisted acceptance3570pins PASS. Streamed readback35.682301375083625s,
+69189632B (~65.98MiB) processpeak additional; staging32.439301958773285s/44302336B
+additional; quiet120seconds/source checks/tests/publication also additional.
+Small Python memory footprint measured, no claim of end-to-end savings or energy.
+Public native_cross_pilot001_manifest/result.json and NATIVE_CROSS_PILOT_RESULT001.md.
+Source22d8a1e/CI46318802941 PASS905tests177.973s+moment; local905PASS163.666s,
+648Pythoncompiled/moment/diffPASS. No separate typecheck configured.
+
+Native35885.37877345769 ->35917.76106216558s/cap36500; headroom582.2389378344225s.
+Historical11357.646588s separate; combined47275.40765016558s. Terminal watcher
+completed; no owned study process remains. Brave/Docker/OrbStack untouched.
+No full norm, outward formation bound, conditioned root or response accepted.
+Goal incomplete. No retry/resume/full run/cap increase admitted.
