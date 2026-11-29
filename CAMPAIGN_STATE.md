@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank53 screen002 arithmetic ACCEPTED; gap REJECTED.**
+[Result](research/TEMPERATURE_OCCUPATION_SCREEN_RESULT002.md): completeLEFT1 lower
+bound7.017548234297085e-8Ry vs1e-10Ry,9observations/6unique rows reject; same row
+improved24.66x versus rank52. Direct/split/uncached/occupation PASS, guard70.253s,
+999.88MiB sampled group,2636pins. Watcher11880 gone; no heavy scientific job.
+Native30487.694124833997s/cap31000;remaining512.3058751660028s. Saved-array rank53 occupation
+defect diagnostic is running (Python only); no full action/cap increase admitted.
+No full rank53 residual/RMS measured. Earlier state below is historical.
+
 **Rank53 native screen002 watcher LIVE.** Owned watcher11880 confirmed in ps,
 normal pressure, launcherexec80318; root
 `research/raw/temperature-occupation-screen-2k-002`. Source9057772
