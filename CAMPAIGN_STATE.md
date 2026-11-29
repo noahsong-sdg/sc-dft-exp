@@ -10,6 +10,14 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Fresh2K Z pilot001 staged with1041pins; source8c4d841 CI46217950759PASS,
+manifest339173e CI46217965676PASS.459tests75.934s/439Pythoncompile/
+moment/diffcheck/fresh11objectnativebuildPASS.
+One guarded watcher active at `raw/temperature-z-2k-pilot-001`, hard240s.
+Inspect live process/watch/receipt before resuming; do not duplicate/retry.
+[Prospective protocol](research/TEMPERATURE_Z_PILOT_PROTOCOL001.md).
+No2K checkpoint accepted yet; latest completed ledger25376.5394918349s.
+
 Temperature rebuild source/cost decision001 prepared: one fresh2K256row Z
 pilot admitted within existing cap (forecast<150s/1.7GiB;hard240s); full2K/4K
 production and resource expansion NOT admitted. [Decision/evidence](research/TEMPERATURE_REBUILD_DECISION001.md).
