@@ -9465,3 +9465,10 @@ git diff --check PASS. No separate typecheck configured. Tests/preparation
 additional; no new native study cost. Native35859.993869165744s/cap36500.
 See research/PROJECTED_GRAM_ENCLOSURE001.md. No material certificate, accepted
 root or response; actual Gram intervals still absent. Goal incomplete.
+
+## Projected Gram exact-source CI passed
+
+Sourcebda6abee3786a8ba168c6988a368bcceea47e14d public CI46313187849 PASS:
+879tests134.410s plus moment replay. Local879tests164.960s and exact controls
+recorded above. No native study launched or further admission; current
+35859.993869165744s/cap36500 unchanged. All physical gates remain open.
