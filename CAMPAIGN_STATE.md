@@ -10,6 +10,17 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Temperature rebuild source/cost decision001 prepared: one fresh2K256row Z
+pilot admitted within existing cap (forecast<150s/1.7GiB;hard240s); full2K/4K
+production and resource expansion NOT admitted. [Decision/evidence](research/TEMPERATURE_REBUILD_DECISION001.md).
+New temperature control/driver compiled fresh; no frozen8.05K sources changed.
+457tests74.775s/437Pythoncompile/moment/diffcheck/finalnativebuildPASS.
+No live job/watcher; no2K Z accepted. Next sourceCI, prospective pinned
+manifest/runner/independent readback, then quiet-window pilot.
+Guarded ledger unchanged25376.5394918349s; remaining723.4605081650989s.
+[Updated cumulative goal meter](research/campaign_agent_usage004.json):6.414M
+tokens/94490elapsed seconds; separate from laptop wall and monetary cost.
+
 Ordered-Z compact profile001 accepted: unchanged ordered loop/existing Coulomb
 basis reuse; four combined entire67940x2 arrays bitwise equal, left baseline
 exactly replays accepted native rows.606closurepinsPASS. Selected mean timing

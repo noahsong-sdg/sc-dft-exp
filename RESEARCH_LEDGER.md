@@ -6454,3 +6454,31 @@ Source d6554f0 CI46216667733/input8a170ae CI46216670988PASS.
 Stop table tuning; next actual temperature-specific rebuild/solve cost and
 conditional admission decision. Scientific goal not achieved: physical,
 conditioning,2K/4K,isotropic,1%,whole public coldstart gates remain open.
+
+
+### Temperature rebuild cost decision and new native source001
+
+Prior turn progress777a365: compact ordered-Z exactness and modest1.16ratio.
+Receipt-only audit now separates PASS/FAIL and repeated candidate costs. Z
+subset2075.969141s includes630.615716failed; successful chain1445.353426s
+(including76.078163qualification). Initial16vector imagechain768.885630PASS/
+2.847260FAILs; enrichment7758.561861PASS/881.853813FAILs. Final candidate
+residual segments688.877349s plus separate36.779333qualification. These
+subsets are not cumulative campaign cost or new-temperature measurements.
+
+New separate temperature_z_driver/control/makefile: original initialization
+verification then registered2/4/8.05K beta, fresh context; direct vs cached
+256rows plus split checkpoint bitwise qualification before continuation.
+No phonon-cache integration. Reader digest-length truncation caught inreview
+and fixed beforegate with overlong/nonhex/oldschema regressions.457tests
+74.775s/437Pythoncompile/moment/diffcheck/finalfreshnativebuildPASS; audit
+independent replayPASS. No separatetypecheck. No executable source edits
+aftergate. Scientific 2K pilot not yet run.
+
+Admit one2K rows1:256 qualification only: forecast<150s/1.7GiB,hard240s,
+quiet120/3GiB/onejob. Fits723.4605081650989s remaining under26100cap; no
+tranche expansion or fulltemperature admission. Next exact prospective
+manifest/runner/readback and sourceCI. No livejob/watcher; guardedtotal
+unchanged25376.5394918349s. Goal meter6,413,892tokens/94490elapsed seconds
+Nov29 02:50:14UTC; cost/energy/billable breakdown unknown. Actual response,
+conditioning,2K/4K gaps,isotropic,1% and whole public coldstart gates stay open.
