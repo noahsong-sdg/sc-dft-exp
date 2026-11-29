@@ -1,0 +1,56 @@
+{
+  "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/lattice-current-control-001",
+  "command": [
+    "/opt/homebrew/opt/python@3.13/bin/python3.13",
+    "/Users/noahs/Developer/sc-dft-exp/research/lattice_current_control.py"
+  ],
+  "guard_seconds": 60,
+  "launch_normal_seconds": 120,
+  "group_rss_cap_bytes": 3221225472,
+  "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+  "new_native_total_before_s": 25362.349278460108,
+  "admitted_native_cap_s": 26100,
+  "source_commit": "bcfe6c2",
+  "source_gate": "447tests75.850sPASS;426PythoncompilePASS;moment_refinementPASS;diffcheckPASS;nativeFixturesPASS",
+  "forecast": "<20s/128MiB;hard60s/3GiB;quiet120",
+  "acceptance": "9periodic cases;256-to512 and integrated identity abs<=1e-9;normal exact0;2independent grand-potential curvatures Richardson(.01,.005) abs<=1e-7;no material or physical vertex qualification/no retry",
+  "ledger_parent_manifest": "/Users/noahs/Developer/sc-dft-exp/research/band7_thermal001_manifest.json",
+  "ledger_parent_result": "/Users/noahs/Developer/sc-dft-exp/research/band7_thermal001_result.json",
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/linear_response.py",
+      "bytes": 1183,
+      "sha256": "3329783e2668d0118da635e52aed6cd2f9111c73965364820b89eae557e6ccee"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/lattice_current_control.py",
+      "bytes": 4260,
+      "sha256": "6f60d1d4aa5327a8c3830801e7f4b66717e02407d855f31f0b25f5565c34dd2b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_lattice_current_control.py",
+      "bytes": 1848,
+      "sha256": "1a22e8e012f792057950982d6c8fcc8bee59adeef0fe202ea72b6455b475eada"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/LATTICE_CURRENT_PROTOCOL001.md",
+      "bytes": 2995,
+      "sha256": "7116627e055f06fe62d7f531eeb96fe8217e23a608be100572f5dd4afbfa9f32"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py",
+      "bytes": 8403,
+      "sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/band7_thermal001_manifest.json",
+      "bytes": 230888,
+      "sha256": "f4d40259190fe931214b7a08208bc3de6b5265eb8bac7e114120f3fe020ad226"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/band7_thermal001_result.json",
+      "bytes": 3142,
+      "sha256": "80fea89dd7b11844838f81b750d76469d1a43a3c4c2141d4d227a8e6020f0927"
+    }
+  ]
+}
