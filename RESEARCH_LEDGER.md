@@ -6720,3 +6720,18 @@ qualification then at most9x300s contiguous <=8192row segments, reforecast after
 first; separately pinned <=180s fresh mode within cap. No new gap/residual/4K
 production or basis enrichment admitted. No job/watcher live; public source CI
 and exact input publication precede launch. All stages costed separately.
+
+## Ordered2K direct/split runtime qualification accepted
+
+Sourcee4bc185 CI46224994148PASS;prospective manifestf3d51d3 public before
+launch. Guard194.2033952078782s;individual1148289024B;sampled
+group1178877952B;quiet120passed. Direct128 versus64+64
+checkpoint binary BITWISE equal,all51column native controls and independent
+streamed complete finite/support/old-left/control readbackPASS;2023closurepins.
+No source edit/retry. New guardedtotal26714.033540083878s/cap30000;remaining3285.9664599161224s;
+historical11357.646588s separate;no livejob/watcher. Full images/gap unachieved.
+Measured cold~57.7s/shared~17.4s overhead revises first8192row forecast from
+<260s to<280s BEFORE production, hard300s unchanged. Decision/risk/costs in
+research/TEMPERATURE_IMAGE_QUALIFICATION_RESULT001.md. First segment remains
+unlaunched and must have public exact manifest. Reforecast before continuation.
+Docs/results-only diffcheckPASS; existing482tests/build/CI reused unchanged.

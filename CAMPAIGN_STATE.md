@@ -24,12 +24,8 @@ not exhaustive independent all-entry recalculation or a physical error bound.
 Full array: research/raw/temperature-z-2k-segment-009/full-z.bin and full-z.meta.
 Do not edit old sweep raw flags or frozen source files.
 
-No live job/watcher. Latest guarded campaign total26519.830144876s;
-current admitted ceiling30000s;remaining3480.1698551240006s.
-[New admission](research/TEMPERATURE_IMAGE_ADMISSION001.md) permits a300s
-direct/split qualification then at most9orderedimage segments, <=8192rows/300s
-each, and a separately pinned <=180s fresh mode check within30000.
-No2Kgap/4Kproduction admitted. Historical11357.646588s
+No live job/watcher. Latest guarded campaign total26714.033540083878s;
+current admitted ceiling30000s;remaining3285.9664599161224s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -45,28 +41,29 @@ response cost, CPU time and energy remain unknown. [Goal meter005](research/camp
 6,715,942goal tokens/98,808elapsed seconds at2026-11-29 04:02:02UTC;
 not a billable-token breakdown, laptop CPU time, dollar or energy estimate.
 
-Next scientific dependency: prospective fresh2K trial-image pilot, then a new
-mode/candidate and complete native nonlinear residual if admitted. Only old Q
-may be proposed as cross-temperature trial directions. Recompute images,
-occupations, operator context and Jacobian at the new beta/Z; never relabel
-old AQ/eigenvalues or the8.05K mode certificate. Source trace and unresolved
-costs: [trial-image trace](research/TEMPERATURE_TRIAL_IMAGE_TRACE001.md).
-New Q-only source and a single240s partial pilot are prepared under
-[protocol001](research/TEMPERATURE_TRIAL_IMAGE_PROTOCOL001.md), within27900s.
-No full image sweep,2Kgap or4Kproduction admission. Local474tests87.721sPASS;
-448PythoncompilePASS;moment exit0;fresh15objectbuild8.2563sPASS.
-Public source70bf98b CI46223996801PASS; manifest2450444 public before launch.
-Pilot ACCEPTED91.0079838335514s /1.077118GiBsampled group; all51columns
-uncached controls/independent stream readback/1985closurepinsPASS.
-[Result](research/TEMPERATURE_TRIAL_IMAGE_RESULT001.md). Four64row times
-1.288219–1.525886s project1345.9–1594.2s row-only for full sweep, before
-setup/checkpoints/validation/variability. Current1380.17sremaining is inadequate
-for that forecast plus overhead. New checkpointed source path and measured conditional admission prepared;
-482tests134.924sPASS;451PythoncompilePASS;moment exit0;fresh17objectbuildPASS.
-No runtime qualification/full-sweep launch yet. Public source CI and qualification
-manifest must precede launch; require direct128 versus64+64 checkpoint bitwise.
-Pilot cost statements above precede this new source-only gate.
-Old images avoided:55439040B; no measured global RAM reduction claim.
+Next scientific dependency: complete fresh2K images, fresh mode/candidate,
+then complete native nonlinear residual only if separately admitted. Q-only
+cross-temperature trial directions retain8.05K provenance; images/occupations/
+operator context/Jacobian must be rebuilt. Never transfer old AQ/eigenvalues or
+mode certificates. [Trace](research/TEMPERATURE_TRIAL_IMAGE_TRACE001.md).
+
+[Partial pilot](research/TEMPERATURE_TRIAL_IMAGE_RESULT001.md) accepted91.008s,
+1.077118GiBsampled group. New ordered-image sourcee4bc185 CI46224994148PASS;
+482tests134.924s/451Pythoncompile/moment/fresh17objectbuild/diffcheckPASS.
+[Direct/split qualification](research/TEMPERATURE_IMAGE_QUALIFICATION_RESULT001.md)
+ACCEPTED194.2033952078782s; direct128 versus64+64 checkpoint BITWISE equal;
+all51column uncached controls/streamed finite/support/oldleft checks and2023pinsPASS.
+Source/runtime files now frozen. No full production segment has run.
+
+[Admission](research/TEMPERATURE_IMAGE_ADMISSION001.md): at most9contiguous
+<=8192row segments, hard300s each/3GiB, within30000s; separately pinned <=180s
+fresh mode check only within cap. First rows1:8192 forecast revised BEFORE
+launch to<280s using actual cold/shared qualification overhead (~270s projected).
+See qualification result for the prospective decision. Source gates/CI reused;
+exact first manifest must be public before launch. Reforecast after first;
+stop on failure/pressure/context/control mismatch, no automatic retry.
+Q-only avoids55439040B oldimages; no measured global RAM reduction claim.
+No new gap/full-residual/4Kproduction admission or physical1%acceptance.
 
 ## Frozen 8.05 K anchor and open scientific gates
 
