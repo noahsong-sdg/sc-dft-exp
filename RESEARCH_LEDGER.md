@@ -8275,3 +8275,18 @@ arithmetic and pinned history. Eight focused PASS.051s; full696PASS95.272s;
 534compile/moment/diff PASS. Real2827screen/2776preparation bindings verified
 72.275323750s/91308032B, additional Python cost. No cap activation/native launch
 before exact source CI and public manifest; no automatic retry or followup.
+
+## Rank55 full-action004 exact prospective admission activated
+
+**Rank55 full-action004 prospectively admitted; not yet launched.**
+Exact source ea6588a271b8e60d886d7920cf2703306f02ece0 public CI
+[46252077158](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46252077158)
+completed SUCCESS. [Exact manifest](research/temperature_occupation_action004_manifest.json)
+pins2835 inputs. Admission004 now activates cumulative cap32400→33100s:
+before31882.966509291753s; remainder1217.033490708247s; one hard900s action
+leaves317.033490708247s worst case. Within conditional16h campaign authority.
+Fresh raw/temperature-occupation-action-2k-004; quiet120/3GiB/single thread;
+no automatic retry/resume/deadline or tolerance change. Full image is enrichment
+material for an already rejected root, not scientific acceptance. No owned
+native job at publication. Earlier entries historical; goal incomplete.
+
