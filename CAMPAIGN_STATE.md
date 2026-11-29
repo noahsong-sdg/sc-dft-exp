@@ -160,8 +160,9 @@ Source-versioned repair002 prepared: driver numerical source differs only by
 trim(adjustl(line)) on canonical initialization flag; old pinned source kept.
 Actual Fortran-writer regression reproduces v1 failure and validates v2 plus
 false/malformed rejection. Twelve focused testsPASS2.257s;full516PASS97.409s;
-462Pythoncompile/momentPASS;fresh2objectv2buildPASS0.758815416s. Source CI,
-separate corrected-source admission/exact manifest required before runtime.
+462Pythoncompile/momentPASS;fresh2objectv2buildPASS0.758815416s. Source0c3c34f
+CI46232470558PASS;separate admission002 and2229pin exact manifest prepared
+for public publication before launch. Same90s limit/amplitudes/tolerances.
 See research/TEMPERATURE_CANDIDATE_REPAIR002.md. No material job live.
 
 Current-functional identifiability inventory and randomized-conditioning

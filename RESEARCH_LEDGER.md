@@ -7046,3 +7046,14 @@ required before any separately admitted corrected-source fresh-root attempt.
 No material job/live watcher. Charged total28821.673175791595s/cap30000
 unchanged;preparation/test/model/publication costs additional. Record:
 research/TEMPERATURE_CANDIDATE_REPAIR002.md. Scientific goal incomplete.
+
+## Corrected-source candidate002 prospective decision
+
+Source0c3c34f CI46232470558PASS,516test/source gate reused unchanged.
+Admission002 records a fresh attempt after the diagnosed pre-solve parser bug;
+not an automatic algorithmic retry. Failed001 inputs/artifacts verified and
+preserved in the2229pin new manifest;8.555155667s failure remains charged.
+Before28821.673175791595s/cap30000;reserve<=90s, no cap increase;quiet120/3GiB,
+one job;forecast<60s/<512MiBindividual;exact original1/2meV starts and all
+thresholds unchanged. Public exact manifest/admission before launch. No full
+native residual/4K/enrichment/current allocation. Records-only diff gate.
