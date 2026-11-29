@@ -10,22 +10,24 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Fresh2K Z pilot001 staged with1041pins; source8c4d841 CI46217950759PASS,
-manifest339173e CI46217965676PASS.459tests75.934s/439Pythoncompile/
-moment/diffcheck/fresh11objectnativebuildPASS.
-One guarded watcher active at `raw/temperature-z-2k-pilot-001`, hard240s.
-Inspect live process/watch/receipt before resuming; do not duplicate/retry.
-[Prospective protocol](research/TEMPERATURE_Z_PILOT_PROTOCOL001.md).
-No2K checkpoint accepted yet; latest completed ledger25376.5394918349s.
+Fresh2K native Z pilot001 ACCEPTED: first256left rows/all67940right partners;
+entire partial Z cached/direct and split checkpoint comparisons BITWISE equal.
+Independent beta78943.75620101669/context/completion/padding/readbackPASS;
+1054closurepinsPASS. [Result](research/TEMPERATURE_Z_PILOT_RESULT001.md).
+Guard46.84494283283129s; individual1.549225GiB/group1.570358GiB.
+Latest guarded total25423.384434667732s/26100;remaining676.6155653322676s.
+No livejob/watcher. No full2K Z, gap or response accepted; right sums partial.
+459tests75.934s/439Pythoncompile/moment/diffcheck/fresh11objectbuildPASS;
+source8c4d841/input339173e CIsPASS. Next bounded same-context2K continuation
+and measured full-Z admission decision; no new budget expansion yet.
 
 Temperature rebuild source/cost decision001 prepared: one fresh2K256row Z
 pilot admitted within existing cap (forecast<150s/1.7GiB;hard240s); full2K/4K
 production and resource expansion NOT admitted. [Decision/evidence](research/TEMPERATURE_REBUILD_DECISION001.md).
 New temperature control/driver compiled fresh; no frozen8.05K sources changed.
 457tests74.775s/437Pythoncompile/moment/diffcheck/finalnativebuildPASS.
-No live job/watcher; no2K Z accepted. Next sourceCI, prospective pinned
-manifest/runner/independent readback, then quiet-window pilot.
-Guarded ledger unchanged25376.5394918349s; remaining723.4605081650989s.
+Prior source preparation below; the2K partial-Z pilot above is now accepted.
+Prior pre-pilot ledger25376.5394918349s; latest total above.
 [Updated cumulative goal meter](research/campaign_agent_usage004.json):6.414M
 tokens/94490elapsed seconds; separate from laptop wall and monetary cost.
 

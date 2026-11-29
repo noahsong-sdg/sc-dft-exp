@@ -6482,3 +6482,24 @@ manifest/runner/readback and sourceCI. No livejob/watcher; guardedtotal
 unchanged25376.5394918349s. Goal meter6,413,892tokens/94490elapsed seconds
 Nov29 02:50:14UTC; cost/energy/billable breakdown unknown. Actual response,
 conditioning,2K/4K gaps,isotropic,1% and whole public coldstart gates stay open.
+
+
+### Fresh actual2K native Z pilot001 accepted
+
+Prior turn progress0db44b6: measured cost separation, new temperature driver.
+Now genuine2K beta78943.75620101669, native initial geometry reconstructed/
+verified and coefficient hashes checked; no8.05K Z imported. First256leftrows
+all67940partners: entire padded67940x2 arrays cached/direct BITWISE equal;
+split128/128 checkpoint continuation BITWISE equal. Independent beta/context/
+counts256/128/finite/padding/native markers and1054closurepinsPASS.
+Right sums remain partial, not fullZ; no gap/response accepted.
+
+Guard46.84494283283129s; fresh11objectbuild2.063996833s, native setup/all
+qualification43.397356292s, cached256row traversal2.310337s (nested scopes).
+Individual1,663,467,520B/group1,686,159,360B; forecasts/hardcaps met.
+Total25423.384434667732/26100s; remaining676.6155653322676s. No livejob/watcher.
+459tests75.934s/439Pythoncompile/moment/diffcheck/fresh11objectbuildPASS;
+source8c4d841 CI46217950759/manifest339173e CI46217965676PASS.
+No source edits aftergate. Next bounded exact-context contiguous2K continuation
+then production/resource decision, no automatic retry or tranche expansion.
+Conditioning/physicalresponse/2K4Kgaps/isotropic/1%/publiccoldstart stayopen.
