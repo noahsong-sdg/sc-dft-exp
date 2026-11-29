@@ -2575,3 +2575,26 @@ and kernel-formation errors explicit. Then CD/H/raw/M/Y and complete-coverage
 bounds/whole-path value review. Theoretical<=1%response/4K/current/reference/
 public cold start remain separate open gates. Do not spend remaining budget
 on an automatically launched full sweep.
+
+
+### Normalization error transported through accepted pilot coverage
+
+Published source445e169: mandatory stored-kernel A normalization error bound,
+including actual thermal-weight error, multiply/divide/denominator rounding and
+underflow. Four independent regression tests; full940tests PASS178.251s,
+663compile/moment/diffPASS. No separate typecheck. Source CI46324981422 pending
+at analysis time. No native launch.
+
+Saved-data result NORMALIZED_G_RAW_RESULT001.md / normalized_g_raw001_result.json:
+all3712G entries for RIGHT-output/first64LEFT-input enclosed for exact thermal
+normalization of frozen stored kernels, storedU/Z/D exact. Partial raw square
+intervals LEFT-output/RIGHT-input[.03051212441373795,.03051212447412734] and
+RIGHT-output/first64LEFT-input[.01917512211800265,.019175122156336617], each4348160
+visited pairs. All3597input identities checked. Kernel/true derivative errors,
+fullnorm/root/physicalresponse NOT certified. No extrapolation to omitted rows.
+11.384153707884252s/41304064B (~39.39MiB) analysis; serialization/publication and
+checks additional. Zero new native calls; total35965.964857998624s/cap36500,
+headroom534.0351420013758s unchanged. No owned study/watcher or unrelated changes.
+Goal incomplete. Next CD/H/M/Y, kernel/derivative error, fullcoverage value review
+and physical-current/4K/grids/reference/public-cold-start gates. No automatic
+full sweep or budget increase.
