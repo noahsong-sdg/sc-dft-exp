@@ -2054,3 +2054,10 @@ Finalfocused3GramPASS0.343s/2ownerPASS0.005s,full875PASS156.726s;
 39174144B additional. See research/ORIGINAL_U_GRAM_OWNER001.md. New sourceCI
 then distinct public one60s admission required. Before35859.99018979058s/cap36500
 unchanged; no owned material job/watcher. Full norm/root/response open; goal incomplete.
+
+## Original-U Gram one60s admission published; not launched
+
+Sourceb8f4f66 CI46311730750 PASS875tests112.804s+moment. Fresh3503-pin manifest
+staged23.118683625012636s/34177024B additional. See
+research/ORIGINAL_U_GRAM_ADMISSION001.md; quiet120/3GiB/one60s, no cap increase.
+Native35859.99018979058s/cap36500 unchanged. No owned watcher/job yet.
