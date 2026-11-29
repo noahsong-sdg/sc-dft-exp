@@ -8772,3 +8772,19 @@ terminal. Native34926.579662707954s/cap35300;373.420337292046s remain.
 No owned heavy job or followup native admission. Stop occupation enrichment;
 next conditioning/error transport/current interpretation,with4K/grids/reference/
 1% uncertainty/public cold start still open. Scientific goal incomplete.
+
+## Matched inverse001 complete and independently checked
+
+GuardPASS32.3570946669206s; peak process81920000B (78.125MiB), sampled group
+79052800B. Full2K matched input replay, streamed M/correction and compact state
+PASS;3172 accepted pins. Model correction infinity1.6824954557284406e-11Ry,
+inverse action residual1.5550026163716585e-26. NOT full conditioning or response.
+All compact Q/U/state bytes, two-sided W, selected M and derivative controls
+independently replayed; postguard13.454008125s/81117184B additional.
+Native34958.936757374875s/cap35300;341.063242625125s remain. Watcher12598,
+owner15814,session3308 terminal; no owned heavy job or watcher.
+See research/TEMPERATURE_INVERSE_RESULT001.md. Native derivative compatibility
+needs a versioned regression: Python old-subtractive-form reproduction exceeds
+the old driver's derivative tolerance at17 states; actual native failure not
+yet demonstrated. No tolerance widening or historical mutation. Next qualify
+matched native state/derivative then assess full-operator pilot. Goal incomplete.
