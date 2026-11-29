@@ -10,6 +10,32 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Matched 2 K selected defect diagnostic accepted; unweighted norm route fails
+
+One admitted64/64 run PASS29.93012133287266s/hard90, individual peak1240875008B
+(~1.156GiB), sampled group1239252992B. Explicit2K state/startup, complete closure,
+four progress records, native D and fingerprint checked. Independent saved-kernel
+LEFT full-column row sums1/32/64 =3.6595248824778395/2.681131658069351/
+3.8419157971878684, each >1; maximum native row sum8.705276158305628 atLEFTrow5.
+RIGHT sample sums0.0042193827145692725/0.0025986261903290214/0.0036410880820156397
+are partial-column only. Six row controls PASS (max error/bound1.4965423803327498e-5);
+348C controls PASS (max error/bound4.293760860081607e-6).
+Postread42.05088970810175s/91963392B additional. Native35737.40959241599 ->
+35767.339713748865s/cap36500;732.6602862511354s remain. Historical11357.646588s
+separate; combined47124.98630174887s. No owned job/watcher remains; pressure1.
+See research/TEMPERATURE_COMPACT_DEFECT_MATERIAL_RESULT001.md and public result.
+
+This rejects the CURRENT fixed inverse/unweighted-infinity sufficient numerical
+criterion; not physical solution existence or general conditioning. Ordinary
+binary64, not outward certified. Fullspace bound and conditioned error remain
+unaccepted. Do NOT pay for a full second pass of this same failing norm.
+Next use saved C/U/state/kernel evidence to separate same-side/cross-side terms
+and assess a justified weighted norm or structured inverse before any new
+native admission. No new native work/cap increase admitted by this result.
+Physical current,4K/grids/1% response and public cold start remain open;
+scientific goal incomplete. Source8d6d447 CI46276204730PASS;822localtests
+PASS129.929s,592Python compiled,moment/diff PASS.
+
 ## Sole matched defect material001 watcher live
 
 Exact3331-pin manifest/one90s material admission public12b4cc7 before launch.

@@ -1,0 +1,135 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "cb43eefbbb5d4cc53363ab9cdf271dcc589c82743815f3698fcf50cc10e77609",
+  "verified_input_count": 3331,
+  "temperature_kelvin": 2,
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/compact-defect-native.x",
+      "-in",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/native.in"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001",
+    "wall_s": 29.93012133287266,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 1240875008,
+    "sampled_peak_group_rss_bytes": 1239252992,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 90.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "complete_coverage": false,
+  "diagnostic_max_row_sum": 8.705276158305628,
+  "native_derivative_max_difference": 8.881784197001252e-16,
+  "cpu_s": [
+    0.130431999999999,
+    0.43627099999999785,
+    0.2254039999999975,
+    0.07015099999999919
+  ],
+  "independent_rows": [
+    1,
+    32,
+    64,
+    66868,
+    100837,
+    134807
+  ],
+  "independent_row_sums": [
+    3.6595248824778395,
+    2.681131658069351,
+    3.8419157971878684,
+    0.0042193827145692725,
+    0.0025986261903290214,
+    0.0036410880820156397
+  ],
+  "row_absolute_errors": [
+    4.440892098500626e-16,
+    2.0872192862952943e-14,
+    1.509903313490213e-14,
+    8.673617379884035e-19,
+    8.673617379884035e-19,
+    4.336808689942018e-19
+  ],
+  "row_bounds": [
+    3.8667003019206005e-09,
+    1.3946944060690149e-09,
+    2.569519506377619e-09,
+    4.952265464639988e-12,
+    3.12658089771782e-12,
+    2.1206006091128206e-12
+  ],
+  "independent_coefficient_controls": 348,
+  "coefficient_max_error": 5.204170427930421e-18,
+  "coefficient_max_error_over_bound": 4.293760860081607e-06,
+  "row_max_error_over_bound": 1.4965423803327498e-05,
+  "independent_sample_rows_above_one": [
+    1,
+    32,
+    64
+  ],
+  "outward_certified": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "compact-c.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/compact-c.bin",
+      "bytes": 62550448,
+      "sha256": "938299af48a8b2b19f7cdbd6e318b293e7b2cb99f41acef3dbb2ab2f47ed0927"
+    },
+    "compact-defect-rows.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/compact-defect-rows.bin",
+      "bytes": 1078456,
+      "sha256": "12efe5000fdac171f2b946a2c3a1c8750de9e5fc087458c3a469f70e5a8d0598"
+    },
+    "defect-kernel-left.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/defect-kernel-left.bin",
+      "bytes": 1630560,
+      "sha256": "5ba38b1b5ac21d6d61d5090c39936535026bb1426126e68220226b70dd23102f"
+    },
+    "defect-kernel-right.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/defect-kernel-right.bin",
+      "bytes": 1536,
+      "sha256": "2d02b7eac7aeb5b0c99ec01eb71148cab23f274ee1649fda1d321d939fc04912"
+    },
+    "compact-defect.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/compact-defect.meta",
+      "bytes": 429,
+      "sha256": "cdbf047febfe4b14c52d94e8bae21f7ea9217b7cafb7428d06c97c3009b99435"
+    },
+    "compact-defect-progress.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/compact-defect-progress.txt",
+      "bytes": 564,
+      "sha256": "6f412c5d17bdb80207da63b60429ce182341292ab0b5d0b0e6017ed9df05d439"
+    }
+  },
+  "full_space_norm_measured": false,
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "8d6d447964f9135feedc8cba8dcbcd5942e74999",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46276204730"
+  },
+  "source_gate": {
+    "focused_tests": 3,
+    "focused_wall_s": 3.461,
+    "full_tests": 822,
+    "full_wall_s": 129.929,
+    "python_compile_files": 592,
+    "moment_replay_exit": 0,
+    "separate_typecheck": "not configured"
+  },
+  "independent_persisted_recheck": true,
+  "post_guard_recheck_cost": {
+    "wall_s": 42.05088970810175,
+    "process_peak_rss_bytes": 91963392,
+    "excluded_from_guarded_native_total": true
+  },
+  "guarded_native_total_before_s": 35737.40959241599,
+  "guarded_native_total_after_s": 35767.339713748865,
+  "guarded_native_cap_s": 36500
+}
