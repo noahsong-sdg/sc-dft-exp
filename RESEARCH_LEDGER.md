@@ -9746,3 +9746,16 @@ before A formation propagation. No old v1 owner reuse or silent cap increase.
 Previous thermal source08d0b0c CI46321017772 PASS913tests123.806s+moment.
 Native35917.76106216558s/cap36500 unchanged;tests/preparation additional.
 No owned study/watcher, goal incomplete. Brave/Docker/OrbStack untouched.
+
+## Weight-capturing v2 build owner locally qualified
+
+Versioned temperature_cross_projection_build_v2 pins v2driver/Makefile and
+explicitcross-v2 phase only; fresh19objects, reference archives/strict flags,
+console=plan/cache902/input/source/output controls preserved.6focusedPASS0.095s.
+Final python3.13 research/macos_research_checks_v2.py PASS929tests182.651s incl
+native build fixtures;657Pythonfiles compiled(doraise=True),moment_refinement.py
+and git diff --check PASS. No separate typecheck. SourceCI pending.
+See research/CROSS_PROJECTION_BUILD_V2_OWNER001.md. No v2 source-stack build
+or material adoption. SourceCI then prospective fresh60s build admission.
+Native35917.76106216558s/cap36500 unchanged;tests/prep additional. Goal incomplete.
+Previous driver830c527 CI46321680578 PASS923tests137.695s+moment.
