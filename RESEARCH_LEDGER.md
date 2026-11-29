@@ -8093,3 +8093,13 @@ source documents. Trial focused7PASS.016s, screen7PASS.030s; full688PASS97.454s,
 531compile/moment/diff PASS. Real2776pin validation61.460732875s/87293952B is
 additional Python cost, not a native action. Trial120s/screen180s separately
 conditional; exact CI and public manifest still required. No automatic launch.
+
+## Rank55 candidate004 prospective manifest
+
+**Rank55 trial004 exact manifest staged for public launch.**
+Sourceaee60a1 CI46250490189 PASS;2784pin prospective manifest
+`research/temperature_occupation_candidate004_manifest.json`. Before
+31715.531941833757s/cap32400; onehard120s two-start reduced trial; no cap increase.
+Next public push then quiet120normal-pressure gate. No watcher/native process
+yet. Screen shares qualified source, but still requires accepted trial result
+and actual terminal charge. Scientific goal incomplete; earlier entries historical.

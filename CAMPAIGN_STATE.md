@@ -10,6 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank55 trial004 exact manifest staged for public launch.**
+Sourceaee60a1 CI46250490189 PASS;2784pin prospective manifest
+`research/temperature_occupation_candidate004_manifest.json`. Before
+31715.531941833757s/cap32400; onehard120s two-start reduced trial; no cap increase.
+Next public push then quiet120normal-pressure gate. No watcher/native process
+yet. Screen shares qualified source, but still requires accepted trial result
+and actual terminal charge. Scientific goal incomplete; earlier entries historical.
+
 **Rank55 trial/screen source locally qualified; exact public CI pending.**
 [Trial](research/TEMPERATURE_OCCUPATION_CANDIDATE_SOURCE004.md) and
 [screen](research/TEMPERATURE_OCCUPATION_SCREEN_SOURCE004.md):688tests/531compile/
