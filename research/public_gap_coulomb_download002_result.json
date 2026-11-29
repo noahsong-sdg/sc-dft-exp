@@ -1,0 +1,322 @@
+{
+  "files": [
+    {
+      "name": "pwscf.vel1",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "90426552853f9e9029a8dea43ceb31a54d401fa2f3c4f1dbcf58d85af571a00a"
+    },
+    {
+      "name": "pwscf.vel2",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "21c641239c7d8d0f7d3bb88354f13e2cb4494f33701e7a3737b1f89e8d0b5273"
+    },
+    {
+      "name": "pwscf.vel3",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "400e3f97e7f6f298a1c691d28bdacbf1fe19bb1741493929225d81acc9c78732"
+    },
+    {
+      "name": "pwscf.vel4",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "15c8204ac1aec1b61ce2823cfc9e174ddd42f78646681771ee1c1d6e531eb0a3"
+    },
+    {
+      "name": "pwscf.vel5",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "c8dfff93e49ed7eca2ff15f8b40e8a0cc29a225fa391f64de80b341b5cdc9d1e"
+    },
+    {
+      "name": "pwscf.vel6",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "5ade6e82bb5c02c9f89af166734aacc581b08bd469a8a87b2863a28bdcb3a5f5"
+    },
+    {
+      "name": "pwscf.vel7",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "30f5b7fb849186190fb8ed3699609e6651a2559cfc5efd6a12c18307a6a23eb6"
+    },
+    {
+      "name": "pwscf.vel8",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "ad44923a33ff7484d1b06bf84149300ffd9437d77f6d8ac29b1fa6975c8386f2"
+    },
+    {
+      "name": "pwscf.vel9",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "e2c4d8ff62098fea818911c6198eaaa6322d64b1a05d2ac7e627b8868e5f7055"
+    },
+    {
+      "name": "pwscf.vel10",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "f553f941949502dde77c85cf542c44ff7688e3748bc59aa397341a618aaffd94"
+    },
+    {
+      "name": "pwscf.vel11",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "9c7c4211ea84eaeea8406706d2bc16f41900782a8bd36e7225af0dc836ec4933"
+    },
+    {
+      "name": "pwscf.vel12",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "76d9f0329b21919ff621feea070ae75426bfc825e2ef737b04c0c897ea08203e"
+    },
+    {
+      "name": "pwscf.vel13",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "669446ce6f7c70c8055a6970563cb4cada8f4283deb97834396430edc603ebf9"
+    },
+    {
+      "name": "pwscf.vel14",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "969a1046e9209fcb8adcce0027c8a1a023ef3fd832e9f77c715c78fdc93f52b2"
+    },
+    {
+      "name": "pwscf.vel15",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "c591ac329a54d8d16e61237731dca3e65ec666499127e06009aee8eb548260d9"
+    },
+    {
+      "name": "pwscf.vel16",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "ec410136227ebda7094b1031ccf28111ff048a58f60a374af6b9a2691851d406"
+    },
+    {
+      "name": "pwscf.vel17",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "7c2761cdd4929fcb30a102f13f3558862d2fd8fc339df4b1320205a513e12a65"
+    },
+    {
+      "name": "pwscf.vel18",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "0825f9229a868d10005a12fe92cea245366e1c94522feb2077417eac65255e54"
+    },
+    {
+      "name": "pwscf.vel19",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "f2d9632862cd8ba7bce1cd578cefb760abb795755420df879dadbe31d864285f"
+    },
+    {
+      "name": "pwscf.vel20",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "e60dac2f4e55dfb42f8d212406625d30b8e90022da1505425f2abbc2b1a3fdfa"
+    },
+    {
+      "name": "pwscf.vel21",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "1af6dbedb7fc842f7a054ac955de8c66f3ce27f776c00c50925335302fe4555c"
+    },
+    {
+      "name": "pwscf.vel22",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "03a73505333e9e6d7034ab7998afaa2b21dcee26cf81ad360606a3ee5f74b52a"
+    },
+    {
+      "name": "pwscf.vel23",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "d001f2280c2ef853938a413f47ac7e0dcc5065097cd0ef83a4d7c09bfcfa0b8c"
+    },
+    {
+      "name": "pwscf.vel24",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "2751b226a339d251d74a387be76ef6612423b08e76c682620b1c2a81583426ed"
+    },
+    {
+      "name": "pwscf.vel25",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "c84dec158f5526894b0df4e63bfcc60d90f7e0cdd94c5472f1140342f5d7fbaa"
+    },
+    {
+      "name": "pwscf.vel26",
+      "status": "downloaded",
+      "bytes": 55378012,
+      "sha256": "dc2360e6bcd2cc708c921f08a31dea63dd0096c02c8cd6586fceb919a703d6b9"
+    }
+  ],
+  "wall_s": 169.72384854080155,
+  "manifest_sha256": "2be3a5e94d95b21a0938e83c51a5a5b86fca63bd12825d51fc779f633aecbaac",
+  "total_bytes": 1439828312,
+  "bytes_downloaded": 1439828312,
+  "destination": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002",
+  "scope": "All26Coulomb bodies downloaded from original host and independently matched to retained hashes; not end-to-end cold start, physical response or redistribution clearance",
+  "schema": "public-gap-coulomb-all-body-acquisition-result-v1",
+  "source_manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/public_gap_coulomb_download002_manifest.json",
+    "bytes": 7608,
+    "sha256": "2be3a5e94d95b21a0938e83c51a5a5b86fca63bd12825d51fc779f633aecbaac"
+  },
+  "fetch_source": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/fetch_public_response_inputs.py",
+    "bytes": 4379,
+    "sha256": "ef6c29a14ca6c58abe7be79f3b6ee36f404a69d31e41df8baac651cf9ac1bd53"
+  },
+  "raw_fetch_result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/acquisition-receipt.json",
+    "bytes": 5080,
+    "sha256": "95636a08ff83b703c0fbfafb922c5ec94d70f9d6c578f7be54f352e11f0a6a05"
+  },
+  "independently_rehashed": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel1",
+      "bytes": 55378012,
+      "sha256": "90426552853f9e9029a8dea43ceb31a54d401fa2f3c4f1dbcf58d85af571a00a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel2",
+      "bytes": 55378012,
+      "sha256": "21c641239c7d8d0f7d3bb88354f13e2cb4494f33701e7a3737b1f89e8d0b5273"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel3",
+      "bytes": 55378012,
+      "sha256": "400e3f97e7f6f298a1c691d28bdacbf1fe19bb1741493929225d81acc9c78732"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel4",
+      "bytes": 55378012,
+      "sha256": "15c8204ac1aec1b61ce2823cfc9e174ddd42f78646681771ee1c1d6e531eb0a3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel5",
+      "bytes": 55378012,
+      "sha256": "c8dfff93e49ed7eca2ff15f8b40e8a0cc29a225fa391f64de80b341b5cdc9d1e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel6",
+      "bytes": 55378012,
+      "sha256": "5ade6e82bb5c02c9f89af166734aacc581b08bd469a8a87b2863a28bdcb3a5f5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel7",
+      "bytes": 55378012,
+      "sha256": "30f5b7fb849186190fb8ed3699609e6651a2559cfc5efd6a12c18307a6a23eb6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel8",
+      "bytes": 55378012,
+      "sha256": "ad44923a33ff7484d1b06bf84149300ffd9437d77f6d8ac29b1fa6975c8386f2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel9",
+      "bytes": 55378012,
+      "sha256": "e2c4d8ff62098fea818911c6198eaaa6322d64b1a05d2ac7e627b8868e5f7055"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel10",
+      "bytes": 55378012,
+      "sha256": "f553f941949502dde77c85cf542c44ff7688e3748bc59aa397341a618aaffd94"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel11",
+      "bytes": 55378012,
+      "sha256": "9c7c4211ea84eaeea8406706d2bc16f41900782a8bd36e7225af0dc836ec4933"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel12",
+      "bytes": 55378012,
+      "sha256": "76d9f0329b21919ff621feea070ae75426bfc825e2ef737b04c0c897ea08203e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel13",
+      "bytes": 55378012,
+      "sha256": "669446ce6f7c70c8055a6970563cb4cada8f4283deb97834396430edc603ebf9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel14",
+      "bytes": 55378012,
+      "sha256": "969a1046e9209fcb8adcce0027c8a1a023ef3fd832e9f77c715c78fdc93f52b2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel15",
+      "bytes": 55378012,
+      "sha256": "c591ac329a54d8d16e61237731dca3e65ec666499127e06009aee8eb548260d9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel16",
+      "bytes": 55378012,
+      "sha256": "ec410136227ebda7094b1031ccf28111ff048a58f60a374af6b9a2691851d406"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel17",
+      "bytes": 55378012,
+      "sha256": "7c2761cdd4929fcb30a102f13f3558862d2fd8fc339df4b1320205a513e12a65"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel18",
+      "bytes": 55378012,
+      "sha256": "0825f9229a868d10005a12fe92cea245366e1c94522feb2077417eac65255e54"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel19",
+      "bytes": 55378012,
+      "sha256": "f2d9632862cd8ba7bce1cd578cefb760abb795755420df879dadbe31d864285f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel20",
+      "bytes": 55378012,
+      "sha256": "e60dac2f4e55dfb42f8d212406625d30b8e90022da1505425f2abbc2b1a3fdfa"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel21",
+      "bytes": 55378012,
+      "sha256": "1af6dbedb7fc842f7a054ac955de8c66f3ce27f776c00c50925335302fe4555c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel22",
+      "bytes": 55378012,
+      "sha256": "03a73505333e9e6d7034ab7998afaa2b21dcee26cf81ad360606a3ee5f74b52a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel23",
+      "bytes": 55378012,
+      "sha256": "d001f2280c2ef853938a413f47ac7e0dcc5065097cd0ef83a4d7c09bfcfa0b8c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel24",
+      "bytes": 55378012,
+      "sha256": "2751b226a339d251d74a387be76ef6612423b08e76c682620b1c2a81583426ed"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel25",
+      "bytes": 55378012,
+      "sha256": "c84dec158f5526894b0df4e63bfcc60d90f7e0cdd94c5472f1140342f5d7fbaa"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-gap-coulomb-download-002/pwscf.vel26",
+      "bytes": 55378012,
+      "sha256": "dc2360e6bcd2cc708c921f08a31dea63dd0096c02c8cd6586fceb919a703d6b9"
+    }
+  ],
+  "all26_original_bodies_verified": true,
+  "post_fetch_recheck_cost": {
+    "wall_s": 0.5882250000722706,
+    "process_peak_rss_bytes": 27164672,
+    "excluded_from_guarded_native_total": true
+  },
+  "acquisition_peak_rss": "not instrumented; observed resident sample30960KiB is not a peak",
+  "guarded_native_seconds": 0
+}

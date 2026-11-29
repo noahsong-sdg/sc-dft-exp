@@ -8466,3 +8466,16 @@ same session97007; no duplicate/retry. Post-guard accepter
 /tmp/sc-dft-accept-occupation-action005.py only after terminal PASS. Preparation006
 source0b260f4 qualified726tests/547compile/moment; do not execute until accepted
 full action005. Goal incomplete; earlier entries historical.
+
+## All26original Coulomb body acquisition verified
+
+**All26original Coulomb bodies acquired and independently rehashed.**
+[Evidence](research/PUBLIC_GAP_COULOMB_ACQUISITION002.md):1,439,828,312bytes,
+169.723848541s fresh original-host download; all26sizes/SHA256 PASS; independent
+rehash0.588225s/27.16MB. Source unchanged,prospective manifest00f4323 public
+before launch; raw bodies not rehosted. Full cold-start/rights/physics still open.
+Native full-action watcher77073/session97007 remains sole heavy study job;
+checkpoints through32768 saved,normal pressure,last native82806 live. Native
+32650.65709720863s before/cap33800,terminal charge pending. No retry/new native
+admission. Rank57 trial/helper/screen local sources14focused PASS; full gate
+pending terminal current job. Goal incomplete; earlier entries historical.
