@@ -9403,3 +9403,14 @@ parent/layout/cancellation/error cases PASS. Focused6PASS0.002s/full866PASS138.2
 run; no new native cost.35859.99018979058s/cap36500. Exact-source CI required.
 See research/TEMPERATURE_RESTRICTED_CROSS_SCREEN001.md. Full bound/root/response
 remain unqualified; goal incomplete.
+
+## Restricted complete-orientation saved result
+
+Source19cee47 CI46309812390 PASS866tests128.286s+moment. Point Frobenius
+0.10630622026197152 on64 LEFT-input columns/all67940 RIGHT outputs;9 Gram
+and3 original complete-column controls PASS. Does not reject full-Frobenius
+route or establish any full norm. Includes stored-small-inverse residual;
+formation/SVD/old C/physical errors not enclosed. No extrapolation.
+Additional Pythonprocessing17.111676999833435s/179191808B;3496identities.
+Native35859.99018979058s/cap36500 unchanged. No job/live watcher/new admission.
+See research/TEMPERATURE_RESTRICTED_CROSS_RESULT001.md. Goal incomplete.

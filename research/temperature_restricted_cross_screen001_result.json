@@ -1,0 +1,95 @@
+{
+  "point": {
+    "raw": 0.019175122137168037,
+    "cross": -0.02714372548520924,
+    "quadratic": 0.019269615814428008,
+    "squared_frobenius_point": 0.011301012466386803,
+    "frobenius_point": 0.10630622026197152,
+    "stored_inverse_residual_max": 1.5543122344752192e-15,
+    "input_columns": 64,
+    "full_space_norm_measured": false,
+    "outward_certified": false,
+    "physical_response_verified": false,
+    "stored_small_matrix_formation_error_enclosed": false
+  },
+  "original_gram_entries_checked": 9,
+  "gram_max_error_over_bound": 0.00015098907430830506,
+  "original_full_column_controls": [
+    {
+      "input_left_column": 1,
+      "output_right_states": 67940,
+      "direct_squared_norm": 7.156165578423123e-05,
+      "expansion_squared_norm": 7.156165578422983e-05,
+      "error_over_bound": 6.70299770207499e-05
+    },
+    {
+      "input_left_column": 32,
+      "output_right_states": 67940,
+      "direct_squared_norm": 1.1744417802684294e-09,
+      "expansion_squared_norm": 1.1744417802684069e-09,
+      "error_over_bound": 3.3159507901323184e-05
+    },
+    {
+      "input_left_column": 64,
+      "output_right_states": 67940,
+      "direct_squared_norm": 0.0011937952049632292,
+      "expansion_squared_norm": 0.001193795204963398,
+      "error_over_bound": 9.799290664736864e-05
+    }
+  ],
+  "orientation": "RIGHT output, first64 LEFT inputs",
+  "output_states": 67940,
+  "complete_input_columns": 64,
+  "complete_opposite_orientation": false,
+  "full_frobenius_route_numerically_excluded": false,
+  "operator_two_norm_criterion_rejected": false,
+  "full_norm_certified": false,
+  "physical_response_verified": false,
+  "u_factor_gram_error_enclosed": false,
+  "source_files": {
+    "temperature_restricted_cross_screen.py": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_restricted_cross_screen.py",
+      "bytes": 7266,
+      "sha256": "6cd768f4adfa9c3137a915765ed02ca1421eb246a4ac4013fbbb17207bfa53d7"
+    },
+    "restricted_cross_screen.py": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/restricted_cross_screen.py",
+      "bytes": 2166,
+      "sha256": "51a3c0531001dec6504fa26e0fde947923fbb5d83890c9a414841c135140e08e"
+    }
+  },
+  "checked_input_identities": 3496,
+  "wall_s": 17.111676999833435,
+  "process_peak_rss_bytes": 179191808,
+  "new_native_kernel_calls": 0,
+  "guarded_native_total_unchanged": true,
+  "source_commit": "19cee47daaa5920cb747dee38b886043aacbcc85",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "19cee47daaa5920cb747dee38b886043aacbcc85",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46309812390"
+  },
+  "parent_manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_combined_projection001_manifest.json",
+    "bytes": 804370,
+    "sha256": "6e1c6f5d8be6cd25291b6ac7ca163cc3b60904346339dd01437fd50f58e4fcf5"
+  },
+  "parent_result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_combined_projection001_result.json",
+    "bytes": 6773,
+    "sha256": "95f3b607db707df158f9669b25cc5c7481bda02478cb9c75f4177e5578d6b26f"
+  },
+  "native_total_before_s": 35859.99018979058,
+  "native_total_after_s": 35859.99018979058,
+  "processing_excluded_from_guarded_native_total": true,
+  "source_gate": {
+    "local_full_tests": 866,
+    "local_full_wall_s": 138.226,
+    "focused_tests": 6,
+    "focused_wall_s": 0.002,
+    "python_compile_files": 627,
+    "moment_replay_exit": 0,
+    "separate_typecheck": "not configured"
+  }
+}

@@ -38,6 +38,11 @@ The [combined H/G/squares comparison](research/TEMPERATURE_COMBINED_PROJECTION_R
 measured a modest1.095x saved-work speedup, at537.5MiB sampled group RSS.
 It does not justify a full kernel sweep under the remaining native budget.
 
+A [saved restricted-cross screen](research/TEMPERATURE_RESTRICTED_CROSS_RESULT001.md)
+gives0.1063 on64 LEFT-input columns/all RIGHT outputs, with original-factor
+controls passing at170.9MiB peak. This is a point diagnostic, not a full norm
+bound; missing columns cannot be extrapolated.
+
 Current guarded native total is35859.99018979058s under the36500s ceiling;
 historical11357.646588s is separate. Preparation, tests, readbacks, model,
 publication and quiet waits are additional. No accepted whole-response cost

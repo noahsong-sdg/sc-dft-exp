@@ -2010,3 +2010,17 @@ Original9 Gram entries and3 complete original-factor columns are prospective
 material controls, not yet executed. Source CI first. See
 research/TEMPERATURE_RESTRICTED_CROSS_SCREEN001.md. No native kernels/admission;
 native35859.99018979058s/cap36500 unchanged. Goal incomplete.
+
+## Restricted cross screen completed:0.1063, inconclusive for full norm
+
+Exactsource19cee47 CI46309812390 PASS866tests128.286s+moment. Saved first64
+LEFT-input/ALL67940 RIGHT-output stored-small-system cross Frobenius point
+0.10630622026197152; squared0.011301012466386803. All9 original Gram entries
+and3 complete original-factor column controls PASS, retaining (I-WM)C.
+No full-Frobenius route exclusion and no full-space/certified bound. Columns
+vary strongly; no extrapolation. Formation/SVD/old C/physical errors unbounded.
+See research/TEMPERATURE_RESTRICTED_CROSS_RESULT001.md and resultJSON.
+Processing17.111676999833435s/179191808B170.89MiB additional;3496identities.
+Zero new kernels/native guard. Native35859.99018979058s/cap36500 unchanged.
+No owned material job/watcher; goal incomplete. Next whole-path/budget-policy
+review before another material action; no cap increase or run admitted here.
