@@ -10,6 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Sole rank58 screen007 watcher
+
+Exact manifest public4d97cfa before launch. GuardPID22555 / exec session35015
+confirmed waiting for120 continuous normal-pressure seconds (pressure1).
+Fresh raw/temperature-occupation-screen-2k-007;hard180s/3GiB;before
+34169.44877887456s/cap34500 unchanged. Follow same handle; no duplicate/retry.
+On terminal PASS run /tmp/sc-dft-accept-occupation-screen007.py once; then frozen
+temperature_residual_witness.py or evaluate() on public screen007 manifest/result,
+bind3input identities, record actual witness cost, publish and charge. On failure
+preserve/charge; no automatic deadline extension. No full validation admitted.
+No other owned heavy job; scientific goal incomplete.
+
 ## Rank58 screen007 prospective manifest
 
 Accepted candidate007 publicb80fcef; sourceb057615 / exactCI46262247533 PASS.
