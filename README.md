@@ -34,7 +34,11 @@ measured2.15× versus its reference with all controls passing, at about361MiB
 sampled group RSS. This is not a whole-workflow speedup or a demonstrated
 peak-memory reduction.
 
-Current guarded native total is35827.97162920688s under the36500s ceiling;
+The [combined H/G/squares comparison](research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md)
+measured a modest1.095x saved-work speedup, at537.5MiB sampled group RSS.
+It does not justify a full kernel sweep under the remaining native budget.
+
+Current guarded native total is35859.99018979058s under the36500s ceiling;
 historical11357.646588s is separate. Preparation, tests, readbacks, model,
 publication and quiet waits are additional. No accepted whole-response cost
 or physical prediction is available.4K, conditioning/error transport, physical

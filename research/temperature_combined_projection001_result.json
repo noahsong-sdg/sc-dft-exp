@@ -1,0 +1,153 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "6e1c6f5d8be6cd25291b6ac7ca163cc3b60904346339dd01437fd50f58e4fcf5",
+  "measured": {
+    "projections": {
+      "h": {
+        "all_coefficients_compared": 7818806,
+        "comparison_max_error": 0.0,
+        "comparison_bound": 2.6139150217451114e-09,
+        "independent_coefficients": 18,
+        "independent_max_error_over_bound": 0.00011399410078484811
+      },
+      "g": {
+        "all_coefficients_compared": 7818806,
+        "comparison_max_error": 0.0,
+        "comparison_bound": 3.0657530089947155e-09,
+        "independent_coefficients": 18,
+        "independent_max_error_over_bound": 0.00018055090336318124
+      }
+    },
+    "weighted_square_controls": 4,
+    "weighted_square_max_error_over_bound": 0.013807460183550753,
+    "independently_reconstructed_raw_squares": [
+      0.030512124443974775,
+      0.019175122137168037
+    ],
+    "repeated_trials": 8,
+    "stop_left_row": 64,
+    "separate_wall_s": 3.928168,
+    "separate_cpu_s": 3.848366,
+    "combined_wall_s": 3.586444,
+    "combined_cpu_s": 3.5533859999999997,
+    "saved_combined_speedup": 1.0952821234626833,
+    "complete_H": false,
+    "complete_G": false,
+    "native_kernels_evaluated": false,
+    "inverse_adopted": false,
+    "full_space_norm_measured": false,
+    "outward_certified": false,
+    "physical_response_verified": false
+  },
+  "outputs": {
+    "cross-projection.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/cross-projection.x",
+      "bytes": 70112,
+      "sha256": "802c15b38fc0c7d3f085a6a9d154181a7256ada993fbff071237696532ee2bbd"
+    },
+    "projection-build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/projection-build-command.json",
+      "bytes": 749,
+      "sha256": "5e0268e8f1af69c9f88a8d8e49aca1643b0b4ca305bca8a7a563813f8e6eded1"
+    },
+    "separate-h.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/separate-h.bin",
+      "bytes": 62550448,
+      "sha256": "eda1f3d435f887be1b66f9cec4e9db46d385e376429d4b5be5223f5181c27b54"
+    },
+    "combined-h.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/combined-h.bin",
+      "bytes": 62550448,
+      "sha256": "eda1f3d435f887be1b66f9cec4e9db46d385e376429d4b5be5223f5181c27b54"
+    },
+    "separate-g.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/separate-g.bin",
+      "bytes": 62550448,
+      "sha256": "dbdb4bb8b7baed10a7f8bede32028c969e59d1af8b21a0fa67b486b26d63e903"
+    },
+    "combined-g.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/combined-g.bin",
+      "bytes": 62550448,
+      "sha256": "dbdb4bb8b7baed10a7f8bede32028c969e59d1af8b21a0fa67b486b26d63e903"
+    },
+    "separate-raw.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/separate-raw.bin",
+      "bytes": 16,
+      "sha256": "59456fe958301abae2599f9b7a68505839b87fe93e68ef0cd6a2155a376f52dd"
+    },
+    "combined-raw.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/combined-raw.bin",
+      "bytes": 16,
+      "sha256": "59456fe958301abae2599f9b7a68505839b87fe93e68ef0cd6a2155a376f52dd"
+    },
+    "combined-timing.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/combined-timing.txt",
+      "bytes": 200,
+      "sha256": "24f1d87683ff2de9db8448bc2c74c36926073d1438c52eec39a34cde2b9ac97f"
+    },
+    "cross_projection_blocked.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/cross_projection_blocked.mod",
+      "bytes": 1698,
+      "sha256": "0e61795d16fed418c706bdbffe259900c150540a6608c0c1bd6e3ef7388ebb43"
+    },
+    "cross_projection_combined.mod": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/cross_projection_combined.mod",
+      "bytes": 1758,
+      "sha256": "deae9238082542e2b2b28d85646554617cd9929f79d3aefc3130adc77ae47cd4"
+    }
+  },
+  "native_kernels_evaluated": false,
+  "inverse_adopted": false,
+  "complete_H": false,
+  "complete_G": false,
+  "full_space_norm_measured": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_cross_projection_combined.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001",
+    "wall_s": 32.01856058370322,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 535887872,
+    "sampled_peak_group_rss_bytes": 563609600,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 90.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "2333121d81483929b2e387fc73421c7d876f50639f30bb83ab87a35863bf922e",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "dcb8be626377b341113a96e611d83dc2106de19a",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46296001037"
+  },
+  "source_gate": {
+    "full_tests": 860,
+    "full_wall_s": 256.983,
+    "focused_benchmark_tests": 2,
+    "focused_benchmark_wall_s": 2.536,
+    "focused_owner_tests": 2,
+    "focused_owner_wall_s": 0.012,
+    "python_compile_files": 623,
+    "moment_replay_exit": 0,
+    "separate_typecheck": "not configured"
+  },
+  "independent_persisted_recheck": true,
+  "post_guard_recheck_cost": {
+    "wall_s": 39.3303052498959,
+    "process_peak_rss_bytes": 366804992,
+    "excluded_from_guarded_native_total": true
+  },
+  "dynamic_libraries": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/cross-projection.x:\n\t/opt/homebrew/opt/gcc/lib/gcc/current/libgfortran.5.dylib (compatibility version 6.0.0, current version 6.0.0)\n\t/opt/homebrew/opt/gcc/lib/gcc/current/libquadmath.0.dylib (compatibility version 1.0.0, current version 1.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n",
+  "architecture": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/cross-projection.x: Mach-O 64-bit executable arm64\n",
+  "guarded_native_total_before_s": 35827.97162920688,
+  "guarded_native_total_after_s": 35859.99018979058,
+  "guarded_native_cap_s": 36500
+}

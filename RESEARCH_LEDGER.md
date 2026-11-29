@@ -9381,3 +9381,15 @@ kernel normalizations. Full H/G comparisons plus independent36 coefficient and
 moment/diffPASS. Parentpreflight19.104279125109315s/36421632B additional.
 No new native run/cost/admission. Native35827.97162920688s/cap36500.
 See research/TEMPERATURE_COMBINED_PROJECTION_OWNER.md. Goal incomplete.
+
+## Combined comparison accepted; no owned job live
+
+All15,637,612 H/G coefficients bitwise equal;36 independent coefficient and4
+square controls PASS. Eight repeats each;1.0952821234626833x saved speedup
+(8.699% less time), no whole-path claim. Guard32.01856058370322s/90,
+individual535887872B/group563609600B537.5MiB, overlapping not additive.
+Postverification39.3303052498959s/366804992B additional; accepted3494pins.
+Native35859.99018979058s/cap36500,headroom640.0098102094198s. No full sweep admitted;
+illustrative648.17sCPU is not a qualified forecast. See
+research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md. Full norm/conditioned
+root/physical response unqualified; goal incomplete. Brave/unrelated jobs untouched.
