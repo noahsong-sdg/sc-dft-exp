@@ -9371,3 +9371,13 @@ PASS258.312s;619Pythoncompiled/moment/diffPASS. Costs additional. No material
 kernel or combined saved-tile timing generated; native35827.97162920688s unchanged.
 See research/TEMPERATURE_COMBINED_PROJECTION_CORE001.md for remaining cost,
 rounding and ownership gates. Scientific goal incomplete.
+
+## Combined saved-tile benchmark source gate
+
+New benchmark/readback/owner preserve matched U storage and both independent
+kernel normalizations. Full H/G comparisons plus independent36 coefficient and
+4 square controls; exact fixtures and corruption/stale cases PASS. Focused
+2benchmarkPASS2.536s/2ownerPASS0.012s,full860PASS256.983s,623Pythoncompiled,
+moment/diffPASS. Parentpreflight19.104279125109315s/36421632B additional.
+No new native run/cost/admission. Native35827.97162920688s/cap36500.
+See research/TEMPERATURE_COMBINED_PROJECTION_OWNER.md. Goal incomplete.

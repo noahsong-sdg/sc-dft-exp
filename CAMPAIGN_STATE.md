@@ -1955,3 +1955,19 @@ See research/TEMPERATURE_COMBINED_PROJECTION_CORE001.md. No real saved-tile
 combined benchmark yet; no new native admission or measured memory/speed claim.
 Native35827.97162920688s/cap36500 unchanged,672.02837079312s headroom.
 No owned material job/watcher; full bound/conditioned root/physical response open.
+
+## Combined benchmark source ready; not staged or launched
+
+New strict5-path saved-tile protocol loads matched n-by-r U explicitly and
+compares separate H/G plus square pass against shared-tile combined core.
+Readback checks both full coefficient sets,36 independent oriented coefficients
+and4 independently reconstructed scalar results. Exact fixtures include all
+three remainders and partial coverage; matching both-variant corruption, stale U,
+control/timing/output and owner/fresh-root boundaries reject. Initial path
+wiring fixture failed shape boundary; fixed explicit U/kernel mapping and all
+exact G/scalar checks passed. Focused2benchmarkPASS2.536s/2ownerPASS0.012s;
+full860PASS256.983s,623Pythoncompile/moment/diffPASS. Parentpreflight3471pins
+19.104279125109315s/36421632B additional. See
+research/TEMPERATURE_COMBINED_PROJECTION_OWNER.md. Native35827.97162920688s
+unchanged. New sourceCI then separate public manifest/admission required.
+No owned material job/watcher; actual combined speed/RSS unknown; goal incomplete.
