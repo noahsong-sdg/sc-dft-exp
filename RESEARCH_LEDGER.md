@@ -9154,3 +9154,26 @@ No native admission/cap increase from this note. Do not repeat full sweep of
 either failing infinity criterion. Physical current,4K/grids/1% response and public
 cold start remain open; goal incomplete.
 
+
+## Saved same-side block spectrum source locally qualified; no native run
+
+New block_factor_spectrum.f90 computes singular norms of F G for every saved
+row of each same-side block, with F=diag(1/h)U and G=C diag(D*h). Two thin SVDs
+avoid denseE and kernel work. Rank-deficient/zero factors supported without
+truncation; top input witness reapplied through original factors.
+Independent block_factor_readback checks factor orthogonality/nine originalGram
+entries, unit witness, every original-factor output state and image norm.
+Matched temperature_block_spectrum.py replays current defect001, binds reference
+compiler/archives/currentstate and stages fixed unit/gapthermal/quadratureD
+scalings; derived-input replay checks exactclosure/bitwiseD/h and controls.
+Positive quadrature domain required, no clipping or fitting E. Full block2norm
+can exclude correspondingfull2norm if>1; small blocks cannotcertify cross/radius.
+
+Focused4PASS0.421s;full828tests PASS130.117s,598Python compiled,moment/diffPASS.
+Real parentpreflight3346pins PASS47.39018112514168s/91734016B additional.
+See research/TEMPERATURE_BLOCK_SPECTRUM_OWNER.md. Previous terms source320665b
+CI46277825215PASS. New source/publicCI needed before exact prospectivemanifest
+and one90s admission. Native35767.339713748865s/cap36500 unchanged;732.6602862511354s
+remain;historical11357.646588s separate. No owned job/watcher/no new native run.
+Goal still reliable physical response, not a small matrix diagnostic; incomplete.
+
