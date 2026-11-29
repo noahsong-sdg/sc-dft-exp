@@ -114,13 +114,18 @@ RESEARCH_LEDGER.md and immutable public commits. Do not edit pinned historical
 source/input/readback/result files. Relevant public progress publication is
 authorized; raw third-party data redistribution still needs rights evidence.
 
-## In-progress response/mode preparation (not qualified)
+## Fresh mode preparation (not runtime-qualified)
 
-Untracked temperature_mode_driver.f90, temperature_mode.mk, temperature_mode_run.py,
-temperature_mode_readback.py and test_temperature_mode_readback.py prepare a fresh
-complete-image normalization/Ritz path, with no old mode imported. Not built,
-tested, committed or admitted for runtime yet; finish owner/independent readback
-and gates after the image sweep. Do not alter frozen image sources.
-Current-functional identifiability audit and inventory are also untracked;
-primary sources checked, no runtime/threshold change. Publish separately after
-the running orchestration completes; avoid concurrent git mutations.
+New temperature_mode_driver.f90/make/owner/independent readback prepare a fresh
+complete-image normalization/Ritz path, with no old mode imported. Eleven new
+tests PASS15.099s; full493testsPASS154.473s;455Pythoncompile/momentPASS;
+fresh14objectbuildPASS5.500632666s. Public source CI and exact prospective
+runtime manifest remain required. No mode/gap/response accepted yet; hard180s
+mode reservation within existing30000s cap remains unchanged.
+See research/TEMPERATURE_MODE_PROTOCOL001.md. Do not alter frozen image sources.
+
+Current-functional identifiability inventory and randomized-conditioning
+feasibility audit published at9971da5. Zero-Q gap qualification does not identify
+an unrestricted current functional; randomized spectral-norm bounds cannot
+silently replace the registered infinity-norm proof. Neither audit closes a
+physical/numerical gate or authorizes another material run.

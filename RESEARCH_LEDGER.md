@@ -6911,3 +6911,35 @@ Next separately source-tested/pinned <=180s normalization/Ritz check within
 existing30000s ceiling; no old mode certificate.
 Result research/TEMPERATURE_IMAGE_SEGMENT_RESULT009.md.
 Unnormalized images only; no mode/gap/response accepted. Docs-only diffcheckPASS.
+
+## Complete2K images and prospective fresh-mode source gate
+
+All nine ordered image segments accepted/public through66867/66867, no retries.
+Production guard2015.6907009994611s, row-only1239.460957s, peak sampled group
+1175617536B; quiet periods add at least1080s. Excludes qualification/pilot,
+development/tests/source-build preparation, staging/model/publication/upstream.
+New guarded total28729.72424108334s/30000;remaining1270.27575891666s.
+No whole-workflow or matched memory-reduction claim. Complete unnormalized
+images are not a new equilibrium gap or physical-response acceptance.
+
+Separate source audits9971da5 record the current-functional identifiability
+boundary and the spectral/infinity norm distinction; five source/raw-primary
+hashes match inventory; raw third-party HTML remains excluded from publication.
+
+Traced old reduced driver requires a same-context conventional eigenmode;
+retain lambda>1 and residual<=1e-9. New separate fresh2K normalization/Ritz path
+loads Q-only trial geometry, complete2K sums and qualified2K Z; normalizes once;
+never imports old AQ/eigenvalues/certificates. Independent complete-image
+normalization/selected-action recombination separates computation acceptance
+from seed adequacy. No mode result, gap allocation or threshold relaxation yet.
+
+Exact checks with Python3.13: research cwd unittest test_temperature_mode_readback
+test_temperature_mode_run11PASS15.099s; repository cwd unittest discover -s
+research -p 'test_*.py' -v493PASS154.473s; compile455maintained research/*.pyPASS;
+moment_refinement exit0; fresh14objecttemperature-mode.x build5.500632666sPASS.
+No separate configured typecheck. Initial owner tests needed the documented
+research cwd and resolved macOS temporary-root fixture; no production guard
+change. Final staged diff and source CI required before runtime. Existing
+<=180s mode reservation,3GiB/quiet120/onejob/no retry unchanged; no new gap,
+full residual,4K or enrichment admission. Preparation costs excluded from
+guarded total, not represented as free work.
