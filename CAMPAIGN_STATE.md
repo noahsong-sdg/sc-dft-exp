@@ -10,25 +10,24 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No live material job/watcher/owncaffeinate. Isolatedfiner64velocity test complete:
-prepare64PASS6.883621791377664s/96321536B; cachePASS36.38840987533331s/
-207536128B(~197.92MiB),2548input/2562acceptedclosurepins; rank51replayPASS
-1.0280572911724448s/182665216B(~174.20MiB),2562pins. Same frozenrank51gap,
-original32nodes/DOS/curvature/energy/quadrature/assignment support unchanged.
-Finer64velocities only change response-0.5005873/-0.4870629% vs32fourth:
-[0.00011102736416628257,0.00010791669906579992]. Pairedgridspread2.8415158%
-still>1%target; no convergencederrorbound or physicalresponse acceptance.
-Comparedoriginal32second, responses+8.7293/+8.6156%; do not treat old9%stencil
-change as a certified error bar. Computedaveragingbounds~1.60/1.78ppm, conditional.
-Samegridcontrol precedingtest matchedALLcachefieldsbitwise/assignmentexactly.
-Sourceunchanged after401tests105.884s/387Pythoncompile/moment/diffcheckPASS;
-CI46202906056PASS, finerprotocolCI46203847449PASS,replayCI46204134154PASS.
-Currentcharge25224.479007459096s/26100(7h15m) leaves875.5209925409035s.
-Recordedconditional32/64experiment complete; no further numericalrun admitted.
-Next diagnose pairedquadrature2.84% difference by commonenergy/band and thermal/
-curvature contributions with identicalfrozengap; no newDFT/gridtransfer. Full
+No livejob/watcher/owncaffeinate. Pairedresponsedecomposition001 terminalPASS
+1.2301039998419583s/182140928B(~173.70MiB),2570pins.378signedgroup rows
+reproduce BOTH savedrank51/finer64velocity totals EXACTLY. Paireddifference
+3.1106651004826527e-6: thermalvelocity-squared fraction1.0000003813,curvature
+-3.813e-7. Band7 contributes106.2215% ofnetdifference, band6 offsets6.2202%;
+>99.99% near |xi|<=10kBT; native-single branch -0.001319% ofnetdifference.
+This localizes algebraic discrepancy, not physicalcause or discretizationbound.
+Sourcef013923 CI46204732651PASS;404tests74.996s/389Pythoncompile/moment/
+diffcheckPASS/nativefixtures. No source changes aftergate. Charge25225.70911145894s/
+26100 leaves874.2908885410616s; no further numericalrun/expansion admitted.
+Next exactcentered-product diagnostic on commonenergy/band: separate paired
+momentmarginals, DOSweightedmeanthermalcoefficients and centeredproductresidual,
+including curvature/singlebranches, then reconcile totals. This can distinguish
+mean gapweight vs gap/angularmomentcorrelation contributions before admitting
+newgap/angulargrid work. No further densebandDFT indicated bycurrentlocalization.
+Finer64velocity sensitivity-0.501/-0.487%, pairedspread2.8415% unchangedproblem;
 conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
-[Velocity isolation results](research/NESTED_BAND_MESH.md).
+[Paired-grid localization evidence](research/NESTED_BAND_MESH.md).
 
 ## Active owner and next action
 

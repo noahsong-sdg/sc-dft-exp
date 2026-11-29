@@ -549,3 +549,50 @@ change ppm. Cheaper than another DFT/kernel/response run, and saved totals alone
 do not identify energy/band/term localization. Priorbase replay1.028s/174.2MiB;
 forecast<5s/256MiB,hard20s/3GiB/quiet120. Cap26100unchanged,charge25224.479007459096s.
 No other material/convergence run or budgetexpansion admitted. Sourcegate pending.
+
+## Paireddecomposition001 terminal result
+
+GuardPASS1.2301039998419583s, individualpeak182140928B(~173.70MiB),sampled
+1245184B(shortjob undersampled).2570pins unchanged, exactowner/command/cwd/
+manifest/receipt/watch/readback identities verified.378groupedrows cover all
+native states including signed singlebranch terms. BOTH totals reconcile
+**exactly** with the previous qualified replay:0.00011102736416628257 and
+0.00010791669906579992. Registered64eps absolute-termsum bounds were
+1.579397810e-18/1.534994860e-18; actual reconciliation difference0.
+
+Sourcef013923 CI46204732651PASS;404localtestsPASS74.996s/389Pythoncompile/
+moment/diffcheckPASS, nativefixtures included. No source changes aftergate.
+Public `paired_response_decomposition001_result.json` includes all378rows and
+band/branch/energy/term summaries with receipt/input/rawoutput bindings.
+
+Signed paired difference:3.1106651004826527e-6. Its decomposition:
+
+| Component | Signed difference | Fraction of net difference |
+| --- | ---: | ---: |
+| Thermal velocity-squared term | 3.110666286619467e-6 | 100.000038% |
+| Curvature term | -1.186136813674889e-12 | -0.000038% |
+| Band7 (all terms) | 3.304194965682454e-6 | 106.221495% |
+| Band6 (all terms) | -1.934888345495277e-7 | -6.220176% |
+| Native single-state branch (all bands) | -4.103065027760333e-11 | -0.001319% |
+
+Over99.99% of the signed difference lies in |xi|<=10kBT. Both energy signs
+contribute similarly; this is not a far-energy-tail or curvature-dominated
+discrepancy. Percentages above100 and negative offsets are cancellations in
+signed sums, not probabilities. No confidence/error attribution is implied.
+The result is algebraic localization on this fixedgap/cache, not proof of the
+physical cause of nonconvergence. The pairedspread remains2.8415%, uncertified.
+
+Inference for next control: concentrate on band7's near-Fermi gap/thermal
+coefficient weighting and angular moment correlations before another denseband
+calculation. A useful exact follow-up can group commonenergy/band and compute
+per-side DOSweightedmean coefficients, momentmarginals and centered-product
+residuals. The paired product difference splits symmetrically into commonmean
+coefficient times momentdifference, commonmean moment times coefficientdifference,
+and centered-product difference. Preserve signedrawmoments, do not divide by
+a possibly cancelling velocitymoment sum, and reconcile the whole response.
+That control can locate whether mean gapweight or angularcorrelation dominates;
+it still cannot certify a refinedgap solution or physical response.
+
+Charge25225.70911145894s/26100 leaves874.2908885410616s. No further numerical
+run or budgetexpansion admitted. Wholeworkflowcost includes additionalstaging/
+readback/tests/quietwait beyond guarded ledger. Full scientificgoal remainsopen.

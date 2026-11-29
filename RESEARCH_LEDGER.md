@@ -6093,3 +6093,14 @@ includingnative singlestates, before another materialconvergence admission.
 Paired-grid decomposition source/preparation: exact qualifiedthermal*rawsecond+curvature*rawcurvature, actualsinglebranch, groups byband/energy/sign/|beta*xi|windows.3focusedtestsPASS incl signedweights/independentstiffness/stalesupport. Value: localize2.84%pairedspread before morematerialcompute. Admitonly20sreadback/quiet120/3GiB aftersourcegate/publication;forecast<5s/256MiB from1.028sbasereplay. Cap26100/charge25224.479007459096 unchanged.
 
 Paireddecomposition finalsourcegate404testsPASS74.996s;389PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate typecheck.2570pins staged2.805079s separateworkflow. No source edits aftergate. Publish20sreadback protocol beforelaunch.
+
+Paireddecomposition001 terminalPASS1.2301039998419583s/182140928B,2570pins.
+378rows reproducebothqualifiedtotalsEXACTLY; paireddiff3.1106651004826527e-6.
+Thermalvelocityterm100.000038% ofnetdiff; curvature-.000038%. Band7+106.2215%,
+band6-6.2202%; >99.99% in|xi|<=10kBT; native-single-.001319%. Signedshares
+are algebraic/cancelling, not errorprobabilities/causalproof. Sourcef013923
+CI46204732651PASS;404tests74.996s/389Pythoncompile/moment/diffcheckPASS;
+no sourcechangesaftergate. Charge25225.70911145894s/26100, remaining
+874.2908885410616s. No next run/expansion. Next commonenergy/band centered
+coefficient-moment split to distinguish meangapweight/angularcorrelation before
+furthergap/angulargrid work. Physical/conditioning/1%acceptance stillopen.
