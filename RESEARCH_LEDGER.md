@@ -8916,3 +8916,20 @@ compiled,moment/diff PASS. Native35012.19199429112s/cap35300 unchanged,
 287.80800570888096s remain. No owned heavy job/watcher. Next measured scientific-
 value/cost decision comparing complete first-pass evidence with another targeted
 sample; do not auto-expand cap from non-rejection. Full campaign goal incomplete.
+
+## Bounded complete2K P decision and completion owner source qualified
+
+Choose complete first pass over another inconclusive sampled-column producer:
+reuse material-qualified executable/64-row checkpoint, unlock complete C and
+full-column defect plus independent action checks. See
+research/TEMPERATURE_COMPLETE_P_VALUE_DECISION001.md. Conditional one1200s action
+may raise cap35300->36500 only after sourceCI/exact published admission; no
+second pass/retry/automatic extension. Ledger remains35012.19199429112s/cap35300,
+287.80800570888096s remain until that admission. Combined historical+proposedcap
+47857.646588s(~13.29h) below16native hours. No native job/watcher launched.
+New temperature_compact_p_complete.py validates matched2K/rank58/cost predecessor,
+copies exact current controls/binary, resumes64->66867 and checks final short
+coverage/progress/old prefix. Native arithmetic unchanged. Parent preflight3254
+pins PASS15.161386958s/57851904B additional. Focused2PASS2.367s;815suite PASS125.183s;
+586Python compiled,moment/diff PASS. Complete-P acceptance stays provisional
+until independent full-action checks; conditioning/physical response still open.
