@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank56 screen005 exact manifest admitted prospectively; not yet launched.**
+[Manifest](research/temperature_occupation_screen005_manifest.json):2899pins,
+source b8d51b96264e8126ec1bf779686f82333c66d93d exactCI46254367254 SUCCESS,
+accepted candidate005 public987c6d3. Native before32536.909187666923s/cap33100;
+hard180 worst leaves383.090812333077s. Fresh root raw/temperature-occupation-screen-2k-005,
+qualification only,direct128/split64+64,same frozen witness. Quiet120/3GiB/single
+thread/sole owner; no retry/full sweep/cap or tolerance change. No owned watcher
+at publication. Goal incomplete; earlier entries historical.
+
 **Rank56 candidate005 reduced root ACCEPTED; full residual unqualified.**
 [Result](research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT005.md):2891pins;
 starts1/2meV each5Newton; coefficient residuals<3.5e-16; cross-start1.17e-14.
