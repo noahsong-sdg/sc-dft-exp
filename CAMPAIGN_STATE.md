@@ -2233,3 +2233,11 @@ typecheck configured. See research/CROSS_PROJECTION_BUILD_OWNER001.md.
 No real cross build/study/admission yet. Native35872.96136987381s/cap36500
 unchanged; tests/prep additional. ExactsourceCI then prospective one60s build
 admission required. Full response goal remains incomplete.
+
+## One fresh cross build admitted prospectively
+
+Source7d336f65 CI46317271954 PASS900tests160.573s+moment. Fresh3184pin root
+native-cross-build-001 staged6.855676291976124s/30244864B additional. See
+research/CROSS_PROJECTION_BUILD_ADMISSION001.md. One60s fresh19custom-object
+build after publication/quiet120/3GiB; no pilot or cap change. Before
+35872.96136987381s/cap36500. No owned watcher launched yet. Goal incomplete.
