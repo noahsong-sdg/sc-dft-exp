@@ -2041,3 +2041,16 @@ bound<1; conditional endpoints do not supply missing material input enclosures.
 Focused4PASS0.001s/full870PASS167.433s;629Pythoncompiled/moment/diffPASS.
 See research/PROJECTED_ERROR_BOUND001.md and temperature_u_factor_condition001.json.
 No new material norm, kernels or factorization; goal incomplete; no owned job.
+
+## Original-U Gram enclosure source ready; no material launch
+
+New direct recurrence checks binary64 nearest/gradual environment; exact maxima
+and gamma2n plus absolute-underflow theorem enclose every stored-factor Gram
+entry. Original-factor Fraction tests check every small fixture entry;18 exact
+selected material dots prospective. No Gram inversion/new kernel. Boundary
+review normalized interval tuples to JSON lists; round-trip regression passes.
+Finalfocused3GramPASS0.343s/2ownerPASS0.005s,full875PASS156.726s;
+634Pythoncompiled/moment/diffPASS. Parentpreflight3499pins15.347714208066463s/
+39174144B additional. See research/ORIGINAL_U_GRAM_OWNER001.md. New sourceCI
+then distinct public one60s admission required. Before35859.99018979058s/cap36500
+unchanged; no owned material job/watcher. Full norm/root/response open; goal incomplete.

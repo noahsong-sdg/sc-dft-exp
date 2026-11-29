@@ -9427,3 +9427,13 @@ approximation or extra kernel pass. Conditional input endpoints, no material
 certificate. Focused4PASS0.001s/full870PASS167.433s,629Pythoncompile/moment/diffPASS.
 Native35859.99018979058s/cap36500 unchanged; no job/admission. See
 research/PROJECTED_ERROR_BOUND001.md and WHOLE_PATH_VALUE_REVIEW001.md.
+
+## Direct original-factor Gram enclosure source gate
+
+Direct saved-U dot recurrence, runtime nearest/gradual checks, exact max bounds,
+explicit gamma2n+underflow radius and outward endpoints. Small native fixtures
+all exact entries, corruption/stale inputs and JSON round-trip PASS; final3Gram
+PASS0.343s/2ownerPASS0.005s/full875PASS156.726s,634Pythoncompile/moment/diffPASS.
+Parentpreflight15.347714208066463s/39174144B,3499pins additional. No material
+execution, kernel or Gram inverse. Native35859.99018979058s/cap36500 unchanged.
+See research/ORIGINAL_U_GRAM_OWNER001.md. Exact-source CI/admission required.
