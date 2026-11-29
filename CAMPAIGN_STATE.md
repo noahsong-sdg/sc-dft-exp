@@ -232,3 +232,18 @@ later. No nonlinear residual/arithmetic performance evidence. Failure charged,
 all2288pins unchanged; no live material job. Next actual-driver lifecycle
 regression and separate source-versioned relocation of Q0 check after verified
 initialization; retain nonzero-Q rejection. No corrected run admitted.
+
+## Q0 lifecycle repair002 source ready
+
+Actual frozen-driver lifecycle regression reproduces failure before grid
+allocation; versioned v2 driver completes three actions in fixture and retains
+initialized nonzero-Q rejection. Only ANY(dxq/=0) placement changes, moved after
+verified initialization; separate v2 make/owner select its object. All pinned
+old source/runtime retained; native kernel/readback/thresholds unchanged.
+Lifecycle2PASS1.424s;owner6PASS0.050s;full557PASS166.522s;471Pythoncompile/
+momentPASS;fresh16objectbuildPASS5.260382875s. Exact new source CI next.
+See research/TEMPERATURE_RESIDUAL_REPAIR002.md and
+research/temperature_residual_source_gate002.json. No corrected runtime
+admitted or live material job. Charged28918.96682016723s/cap30000;remaining
+1081.0331798327716s. Need explicit fresh002pilot decision/manifest after CI;
+failed001 is preserved/charged, not an algorithmic retry or tolerance change.

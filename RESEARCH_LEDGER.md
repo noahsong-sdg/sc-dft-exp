@@ -7125,3 +7125,16 @@ Q0 rejection; all source/CI gates and new explicit decision before any attempt.
 Peak individual133152768B/group142180352B is failed early residency, not an
 improvement. Charged total28918.96682016723s/cap30000; remaining1081.0331798327716s.
 No material job or automatic retry. Records-only diff gate.
+
+## Versioned Q0 lifecycle repair002 source gate
+
+Actual frozen driver fixture fails before grid allocates dxq; v2 with check
+after verified initialization completes all3qualification actions; initialized
+nonzero dxq rejected before action. Only check placement changes numerically;
+v2make/owner objectpaths versioned, frozen001 preserved. Kernel/occupations/
+readback/thresholds unchanged. Two lifecycle testsPASS1.424s;owner6PASS0.050s;
+full557PASS166.522s;471Pythoncompile/momentPASS;fresh16objectbuildPASS
+5.260382875s;no separate configured typecheck;staged diff gate.
+Source gate002/repair002 records in research; public exact-sourceCI next.
+No corrected job admitted/live. Charged total28918.96682016723s/cap30000;
+remaining1081.0331798327716s;failed001 remains preserved and fully charged.
