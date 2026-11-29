@@ -2332,3 +2332,20 @@ Historical11357.646588s separate; combined47275.40765016558s. Terminal watcher
 completed; no owned study process remains. Brave/Docker/OrbStack untouched.
 No full norm, outward formation bound, conditioned root or response accepted.
 Goal incomplete. No retry/resume/full run/cap increase admitted.
+
+## Corrected cross interval algebra qualified locally
+
+New corrected_cross_enclosure.py traces L=W(H+C)+(I-W M)C using mandatory
+input intervals and exact rational small-matrix endpoint operations. Feeds
+outward L to existing signed Frobenius oracle; includes imperfect W residual,
+no missing-error defaults or negative-square clamping. Full same-side residual
+blocks still require separate bounds. Dense exact rectangular control and2187
+uncertainty combinations/invalid-stale inputs:4PASS0.017s. Full python3.13
+research/macos_research_checks_v2.py PASS909tests154.467s including native build
+fixtures;650Pythonfiles compiled(doraise=True), moment_refinement.py and
+git diff --check PASS. No separate typecheck configured. SourceCI pending.
+See research/CORRECTED_CROSS_ENCLOSURE001.md. No material norm certified.
+Native35917.76106216558s/cap36500 unchanged; tests/preparation additional.
+No owned study/watcher, no new admission/cap change. Goal incomplete.
+Next actual saved-input H/G/raw and CD/A/M formation enclosures; cannot pass
+point values as error-free intervals or extrapolate64columns to full space.
