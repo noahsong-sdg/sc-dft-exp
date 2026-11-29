@@ -9712,3 +9712,16 @@ See research/THERMAL_WEIGHT_ENCLOSURE001.md. No material application yet;sourceC
 pending. Native35917.76106216558s/cap36500 unchanged;tests/prep additional.
 Goal incomplete; no study/admission/cap change.
 Previous corrected-cross source8912b7b CI46320365472 PASS909tests160.510s+moment.
+
+## Actual all-state thermal interval scan completed
+
+All134807 matched2K stored-input thermal weights enclosed; maximum absolute
+width6.938893903907228e-18, relativewidth2.2202556226126356e-16. Widths are not
+native errors. Native weights not emitted/compared; kernel/D/CD errors remain
+open.3570accepted pins rechecked. Additional14.097497584298253s/37830656B; no
+new native kernels. See research/THERMAL_WEIGHT_INPUT_RESULT001.md recipe and
+thermal_weight_input001_result.json/hash of local2156912B interval output.
+Source08d0b0c,913localPASS185.281s/652compile/moment/diffPASS;CI46321017772 pending.
+Native35917.76106216558s/cap36500 unchanged. No owned study/watcher/admission.
+Goal incomplete; next native-weight comparison or bounded-weight input path,
+then A normalization/kernel and D/CD/H/raw/M formation/complete-bound accounting.
