@@ -1,0 +1,15 @@
+{
+  "observed_at_utc": "2026-11-29 06:03:20 UTC",
+  "goal_status": "active",
+  "goal_achieved": false,
+  "goal_meter_tokens_used": 7216616,
+  "goal_meter_elapsed_seconds": 106075,
+  "new_campaign_guarded_native_wall_s": 28813.11802012505,
+  "historical_native_wall_s_separate": 11357.646588,
+  "pending_native_job": null,
+  "pending_source_ci": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46231639951",
+  "scope": "Goal-meter totals are not billable-token breakdown, laptop CPU time or energy. Guarded native ledger excludes source tests/build preparation, staging, model time, publication and post-guard checks.",
+  "billable_token_breakdown": null,
+  "monetary_cost": null,
+  "energy_j": null
+}

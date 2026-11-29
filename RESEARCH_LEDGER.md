@@ -6990,3 +6990,19 @@ drivers/core/source records unchanged. Preparation costs outside guarded total.
 Candidate forecast<60s/<512MiBindividual/hard90s/3GiB/quiet120/onejob, versus
 2015.69s for another51column image production sweep. No material candidate or
 new runtime yet; guarded total28813.11802012505s/cap30000 unchanged.
+
+## Prospective nonlinear candidate001 admission
+
+Source2075f72 CI46231639951PASS;504test/source gate reused unchanged.
+TEMPERATURE_CANDIDATE_ADMISSION001.md admits one fresh two-start job after
+exact2212pin manifest publication. Forecast<60s/<512MiB;hard90s/3GiB/quiet120;
+no retry, extra amplitude, tolerance or deadline changes. No cap expansion;
+guarded before28813.11802012505s/30000 leaves1186.88197987495s. Worst-case90s
+leaves1096.88197987495s; no subsequent full native residual run admitted.
+Uses current2K U/Q and occupations; old8.05K gap shape only as initial iterate.
+Both positive nonzero reduced roots and independent readback must agree.
+Any failure charged and stopped. Leave Brave/Docker/other studies untouched.
+Source/readback/current/old-gap closures verified during staging; no historical
+custom objects used by the fresh two-object build. Records-only diffcheck.
+Goal meter006 records7,216,616tokens/106,075elapsed seconds at06:03:20UTC;
+not billable cost/CPU/energy; guarded native/historical totals separate.

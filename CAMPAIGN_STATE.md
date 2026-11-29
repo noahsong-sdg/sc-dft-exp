@@ -40,8 +40,8 @@ Docker and other studies untouched. No paid compute, outreach or subagents.
 1052.2826692075469s guarded; quiet adds at least1320s. Guard+quiet lower bound
 39.54min excludes development/tests/build prep, staging/model/publication and
 upstream input/build. Peak sampled group1.591461GiB;2s sampling. Whole accepted
-response cost, CPU time and energy remain unknown. [Goal meter005](research/campaign_agent_usage005.json):
-6,715,942goal tokens/98,808elapsed seconds at2026-11-29 04:02:02UTC;
+response cost, CPU time and energy remain unknown. [Goal meter006](research/campaign_agent_usage006.json):
+7,216,616goal tokens/106,075elapsed seconds at2026-11-29 06:03:20UTC;
 not a billable-token breakdown, laptop CPU time, dollar or energy estimate.
 
 Fresh2K images complete; fresh rank51Ritz yields no qualified seed. Next assess
@@ -138,10 +138,12 @@ New separate temperature_candidate driver/make/owner/readback prepare the
 registered nonlinear warm-start route with exactly1and2meV initial scales.
 Old gap is an initial shape only;2K occupations/current U/Q used; no old
 certificate imported. Eleven controlsPASS1.726s;full504testsPASS154.067s;
-459Pythoncompile/momentPASS;fresh2objectbuildPASS1.215492750s. Public source
-CI and a separate exact runtime admission/manifest still required. Forecast
-<60s/<512MiBindividual;proposed hard90s within unchanged30000s, quiet120/3GiB.
-See research/TEMPERATURE_CANDIDATE_PROTOCOL001.md. No material candidate yet.
+459Pythoncompile/momentPASS;fresh2objectbuildPASS1.215492750s. Source2075f72
+CI46231639951PASS;2212pin exact manifest and separate90s admission prepared
+for public publication before launch. Forecast<60s/<512MiBindividual;hard90s
+within unchanged30000s, quiet120/3GiB. No material candidate result yet.
+See research/TEMPERATURE_CANDIDATE_PROTOCOL001.md and
+research/TEMPERATURE_CANDIDATE_ADMISSION001.md.
 
 Current-functional identifiability inventory and randomized-conditioning
 feasibility audit published at9971da5. Zero-Q gap qualification does not identify
