@@ -112,3 +112,7 @@ r=dict(target='stored kernels normalized with exact thermal weights and stored Z
        process_peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,new_native_kernel_calls=0,guarded_native_total_unchanged=True)
 out.write_text(json.dumps(r,indent=2,allow_nan=False)+'\n');print(json.dumps({k:v for k,v in r.items() if k not in ('g_intervals_fortran_order','A_formation_errors_by_left_input')},indent=2))
 ```
+
+Post-publication verification: source CI46324981422 and result CI46325064220
+both completed SUCCESS (offline regression suite/native fixtures and committed
+moment refinement). Verified remote runs; local worktree clean before recording.

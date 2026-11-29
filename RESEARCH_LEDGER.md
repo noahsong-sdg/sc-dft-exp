@@ -9936,3 +9936,7 @@ headroom534.0351420013758s unchanged. No owned study/watcher or unrelated change
 Goal incomplete. Next CD/H/M/Y, kernel/derivative error, fullcoverage value review
 and physical-current/4K/grids/reference/public-cold-start gates. No automatic
 full sweep or budget increase.
+
+Post-publication verification: source CI46324981422 and result CI46325064220
+both completed SUCCESS (offline regression suite/native fixtures and committed
+moment refinement). Verified remote runs; local worktree clean before recording.
