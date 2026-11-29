@@ -6251,3 +6251,23 @@ so no whole-study RSS/speedup claim. Next smallest scientific step: reproduce
 registered exactcoarsepoint nonzeroenergy Z/map rows with this selectedpayload,
 keeping all67940partnerstates, numeric q IDs and both channels. Separate protocol
 and reference tolerances required before that evaluation; no automatic launch.
+
+### Native selected-field row contraction source
+
+Previous turn classified progress: reader002 accepted/published with exact real
+input/selected hashes and a measured107.92MiB individual peak. This turn adds
+selected_field_row.f90, preserving native Z spin-first/phonon-order signed
+contraction and pairing normalization against caller-supplied all-partner data.
+No material row result yet. Minimal pinned-native-math storage recipe avoids
+full QE initialization; original kernel/Gauss sources and quadrature sequence
+are unchanged. Fresh real pinned math+row compilePASS. Analytic MOCK-kernel
+native fixturesPASS signed/zero weights, phonon band boundary/cutoff equality,
+channels/normalization/zeroenergy and incompatible-input rejection; these are
+not real material or native special-function accuracy evidence.
+Finalgate:421tests78.551sPASS;406PythoncompilePASS;moment_refinementPASS;
+git diff --checkPASS. No separate typecheck configured. Adjacent invariants
+reviewed: all26bands Coulomb/SF, phonons6–7, signed dk, numeric q ID boundary,
+accepted freq_min=0 and unmodified channel arithmetic. No nativejob or additional
+ledgercharge. Next implement bounded expansion/material owner with accepted
+reader002 + exact registered right-state/gg/omega/occupation bindings, then
+preregister comparisons before measuring four rows. Scientific goal unachieved.

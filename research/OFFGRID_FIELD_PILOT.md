@@ -199,3 +199,44 @@ protocol CI46209312968/46209328875PASS. No Z/map/field/solve or whole-study
 memory-savings claim. Next four registered rowcontrols must preserve numeric
 q ordering for gg/omega AND selected Coulomb, not reuse geometry001 column
 order without explicit ID mapping. Guard total25268.089291625973s/26100.
+
+## Native row contraction implementation (no material evaluation yet)
+
+selected_field_row.f90 now contracts one band7 target against caller-supplied
+ALL-partner arrays. It keeps native make_Z accumulation order: each partner's
+spin contribution first, then three ordered phonon subtractions. Pairing uses
+native Kweight plus calc_Kel and signed dk*Delta*tanh(beta*E/2)/(2E), followed
+by -image/(1+Z). Phonons act only on partner bands6–7; Coulomb/SF act on1–26.
+The frequency comparison is native strict less-than (equality is included).
+The accepted input has freq_min=0 and freq_min_ratio=-1, not an assumed positive
+cutoff. No native source, cached operator, or old caller was edited.
+
+Occupation uses sqrt(xi**2+Delta**2) in the native arithmetic order for this
+reproduction test; the exact E=0 limit is beta*dk*Delta/4. It must also be
+compared to the frozen checkpoint occupation before interpreting row agreement.
+This is a nonzero-target-energy pilot, not a change to the gap or energy grid.
+Shape/channel/index/finite-state and positive-normalization boundaries reject
+incompatible caller data. Negative integration weights remain permitted.
+
+selected_field_kernel_source.py requires exact SHA-bound unchanged qualified
+sctk_kernel_weight and sctk_gauss_legendre sources, supplies only kinds/pi/storage
+and the original stdin quadrature initialization sequence (nmf=nci=10,
+emin=1e-7, scdft_kernel2, finiteT). Its errore aborts quadrature failure;
+there is no fallback or replacement special-function expression.
+Fresh standalone compilation of real pinned math plus row module is required.
+
+Analytic MOCK-kernel native fixture independently checks signed weights,
+channel distinctions, full partner-band support, zero/nonzero quasiparticle
+energy, target/partner absolute-energy use, frequency equality and exclusion,
+and normalization; incompatible channel/array/index inputs reject. This does
+NOT qualify real-kernel numerical values or the material Z/map. Future material
+owner must supply only accepted reader002 payload, reconstruct gg/omega with
+native read_elph arithmetic/numeric q IDs and hash both against prior references,
+compare direct/interpolated floating expansion at coarse nodes, and bind exact
+registered right-state geometry/gap/weights/occupation. No material job or new
+native-time admission in this implementation. Native ledger unchanged.
+
+Source gate for row implementation:421tests78.551sPASS;406PythoncompilePASS;
+moment_refinement/diffcheckPASS; real pinned native kernel+Gauss+row fresh
+standalone compilePASS. No material evaluation and no executable changes after
+gate. Native total unchanged25268.089291625973s/26100.

@@ -27,6 +27,14 @@ and numeric q IDs required for Coulomb, gg and omega. Separate predeclared
 protocol required before material evaluation. Objective NOT achieved; paired
 response spread2.8415%, conditioning/functional/2K/4K/1%/coldstart gates open.
 
+Current source continuation: selected_field_row.f90 implements the native
+one-target row contraction with all partners; selected_field_kernel_source.py
+requires unchanged hash-pinned kernel/Gauss sources and original quadrature
+initialization. Fresh real-math+row compilePASS; analytic mock fixturesPASS.
+Final gate421tests78.551s/406Pythoncompile/moment/diffcheckPASS. No material
+row or new guarded job. Next expansion/material owner and frozen coarse-row
+comparison protocol; real Z/map agreement remains unproven.
+
 ## Active owner and next action
 
 Reduced004 terminalPASS1.473093417007476s/178372608B; strict1365pins,
