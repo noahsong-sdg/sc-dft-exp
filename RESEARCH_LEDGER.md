@@ -8364,3 +8364,14 @@ single thread; native before32453.649346125163s/cap33100 unchanged. One trial
 only; no retry/deadline/tolerance change or followup launch. No owned watcher/job
 at publication. Reduced result will still need independent acceptance and separate
 screen staging. Goal incomplete; earlier entries historical.
+
+## Rank56 candidate005 live watcher
+
+**Rank56 candidate005 watcher LIVE.** Watcher40739 verified in ps; launcher
+exec61376; exact manifest/admission e6c6033 public before launch. Source f51713c
+CI46254139835 SUCCESS. Root raw/temperature-occupation-candidate-2k-005; quiet120
+normal pressure(sysctl1 observed) then hard120s/3GiB,single thread,sole owner.
+Native before32453.649346125163s/cap33100; terminal actual charge pending. Poll
+same session61376; no duplicate/retry. Post-guard accepter
+/tmp/sc-dft-accept-occupation-candidate005.py only after terminal PASS.
+No full/response acceptance. Goal incomplete; earlier entries historical.
