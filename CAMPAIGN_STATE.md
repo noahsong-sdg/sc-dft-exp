@@ -2300,3 +2300,10 @@ cost and streams one kernel column, avoiding full Python tile/factor loads.
 Only partial H/G; no full norm, outward formation errors, conditioned root or
 physical response accepted. Goal incomplete. Whole-path value/budget review
 required before any complete run. Brave/Docker/OrbStack/unrelated jobs untouched.
+
+## Native cross pilot001 quiet watcher owned
+
+Admission5d8ee57 public before launch. GuardPID89148/scoped caffeinate89465
+verified live, launcher70554. Same fresh native-cross-pilot-001, one60s run
+after120continuousnormal seconds/3GiB. Follow same handle, no duplicate/retry.
+Nativebefore35885.37877345769s until terminal receipt. Goal incomplete.
