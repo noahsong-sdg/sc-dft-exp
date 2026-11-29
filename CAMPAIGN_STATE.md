@@ -10,6 +10,12 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Completion sourceaa098ed CI46238496799PASS.** Prospective2451pin completion001
+admits one hard900s action for occupation enrichment after public admission and
+quiet120s. No runtime launched at this record; before29312.197704417482s of30300s.
+Candidate002 remains rejected. New complete imported/newLEFT and FULLRIGHT
+controls are mandatory; no generic failed-run import or retry.
+
 **Latest:2K candidate002 REJECTED by complete-left-row native witnesses.**
 See [rejection](research/TEMPERATURE_RESIDUAL_WITNESS001.md). Pilot row1 gives
 Rinf lower bound1.7151667508813806e-5Ry versus1e-10Ry. Full001 deliberately
