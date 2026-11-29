@@ -10,6 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank55 saved-array occupation diagnosis005 PASS.**
+[Assessment](research/TEMPERATURE_OCCUPATION_DIAGNOSIS005.md): occupation defect
+0.0016527950%, down from0.012012%;66.260s/83.61MiB, native0s.688tests/532compile/
+moment PASS. Screen still rejects at3.09e-10Ry vs1e-10Ry; no global/RMS/response
+qualification. No heavy study job. Native31882.966509291753s/cap32400;517.033s
+remain. Next separately qualify full action for one matched enrichment only;
+no cap increase/native followup admitted. Goal incomplete; earlier entries historical.
+
 **Rank55 screen004 arithmetic ACCEPTED; gap REJECTED.**
 [Result](research/TEMPERATURE_OCCUPATION_SCREEN_RESULT004.md): lowerbound
 3.092400743879251e-10Ry vs1e-10 atLEFT96;7of9observations/5of6unique rows reject.
