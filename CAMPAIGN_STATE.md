@@ -2241,3 +2241,10 @@ native-cross-build-001 staged6.855676291976124s/30244864B additional. See
 research/CROSS_PROJECTION_BUILD_ADMISSION001.md. One60s fresh19custom-object
 build after publication/quiet120/3GiB; no pilot or cap change. Before
 35872.96136987381s/cap36500. No owned watcher launched yet. Goal incomplete.
+
+## Cross build quiet watcher owned
+
+Public07f94f6 preceded launch. GuardPID33232 and scoped caffeinate33546 verified
+live, launcher43972. One quiet120 watcher for native-cross-build-001 labelbuild
+60s/3GiB, pressure1/normal timer0. No material kernel/pilot or duplicate run.
+No cap change; native35872.96136987381s until terminal receipt.
