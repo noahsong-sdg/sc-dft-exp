@@ -6615,3 +6615,15 @@ manifest2315fc4 public before launch. Result research/TEMPERATURE_Z_SEGMENT_RESU
 No full Z/gap/response qualification. Next bounded continuation under existing
 admission; final oracle dependency traced separately without changing frozen
 8.05K files. Docs/results-only diffcheckPASS; no redundant source tests.
+
+## 2 K Z segment008 accepted
+
+Completion65792/66867;8192new rows57601:65792; first57600left bytes
+unchanged. Exact beta/context/finite/padding/guard/closurepinsPASS.
+Wall125.7594233751297s;individual1614479360B/group1630322688B.
+Cumulative26292.048364791404s/cap27900;remaining1607.9516352085957s;no livejob/watcher.
+Frozen source/local gates/CI reused unchanged; no source edits. Prospective
+manifest881831f public before launch. Result research/TEMPERATURE_Z_SEGMENT_RESULT008.md.
+No full Z/gap/response qualification. Next bounded continuation under existing
+admission; final oracle dependency traced separately without changing frozen
+8.05K files. Docs/results-only diffcheckPASS; no redundant source tests.
