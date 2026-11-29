@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank54 matched basis PREPARED and independently REPLAYED.**
+[Preparation](research/TEMPERATURE_OCCUPATION_PREPARATION003.md): oldQ/U bitwise
+preserved; pointwise occupation/image errors2.98e-18/1.90e-18 vs2e-13.2676pins,
+117400320B basis;42.892s/76.33MiB preparation,3.489s/54.52MiB replay, native0s.
+648tests/514compile/moment PASS. No new root/equilibrium or physical response.
+Native31025.152760250345s/cap31700;674.847239749655s remain. No heavy job.
+Next qualify rank54 two-start trial and screen; no native followup admitted yet.
+Scientific goal incomplete. Earlier entries are historical.
+
 **Rank53 full-action002 arithmetic ACCEPTED; gap REJECTED.**
 [Result](research/TEMPERATURE_OCCUPATION_ACTION_RESULT002.md): all66867rows,
 uncached controls exact, first128LEFT/weights bitwise preserved;2675pins.
