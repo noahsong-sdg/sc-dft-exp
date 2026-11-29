@@ -9195,3 +9195,18 @@ factor Gram/action/witness checks. No fullspace/crossblock/radius/current accept
 No owned native job/watcher yet; goal incomplete. See
 research/TEMPERATURE_BLOCK_SPECTRUM_ADMISSION001.md and prospective manifest.
 
+
+## Sole matched block-spectrum001 watcher live
+
+Exact3357-pin manifest/one90s admission public45578db before launch.
+Watcher73148/launcher session97722 confirmedlive waiting atpressure1;
+scopedcaffeinate73459;require120continuousnormal seconds. Fresh
+raw/temperature-block-spectrum-001. Sourceac3323d/CI46278619639PASS.
+Follow samehandle only;no duplicate/retry/resume/extension. Nativebefore
+35767.339713748865s/cap36500;charge wholeterminalguard even failure.
+/tmp/sc-dft-accept-block-spectrum001.py prepared butnotrun; requireterminalPASS,
+then parent/derivedD/h replay, independent originalfactor/SVD/witness checks,
+source/output/receipt/architecture/library validation. Onlythisquietwatcher.
+No newkernel/nofullspaceconditionederror/currentaccepted;goal incomplete.
+Brave/Docker/OrbStack/unrelated workloads untouched.
+
