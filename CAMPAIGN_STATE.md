@@ -10,24 +10,25 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No livejob/watcher/owncaffeinate. Pairedresponsedecomposition001 terminalPASS
-1.2301039998419583s/182140928B(~173.70MiB),2570pins.378signedgroup rows
-reproduce BOTH savedrank51/finer64velocity totals EXACTLY. Paireddifference
-3.1106651004826527e-6: thermalvelocity-squared fraction1.0000003813,curvature
--3.813e-7. Band7 contributes106.2215% ofnetdifference, band6 offsets6.2202%;
->99.99% near |xi|<=10kBT; native-single branch -0.001319% ofnetdifference.
-This localizes algebraic discrepancy, not physicalcause or discretizationbound.
-Sourcef013923 CI46204732651PASS;404tests74.996s/389Pythoncompile/moment/
-diffcheckPASS/nativefixtures. No source changes aftergate. Charge25225.70911145894s/
-26100 leaves874.2908885410616s; no further numericalrun/expansion admitted.
-Next exactcentered-product diagnostic on commonenergy/band: separate paired
-momentmarginals, DOSweightedmeanthermalcoefficients and centeredproductresidual,
-including curvature/singlebranches, then reconcile totals. This can distinguish
-mean gapweight vs gap/angularmomentcorrelation contributions before admitting
-newgap/angulargrid work. No further densebandDFT indicated bycurrentlocalization.
-Finer64velocity sensitivity-0.501/-0.487%, pairedspread2.8415% unchangedproblem;
-conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
-[Paired-grid localization evidence](research/NESTED_BAND_MESH.md).
+No livejob/watcher/owncaffeinate. DOScenteredcoefficient/moments001 terminalPASS
+1.4157124585472047s/181583872B(~173.17MiB),2572pins,330energy/band/term rows.
+BOTH materialresponse totals reproducedEXACTLY; allproduct identities/components
+reconcile. Signedpaired difference attribution under declaredDOScentering:
+centeredcoefficient-momentproduct73.69166%, meanthermal/curvaturecoeff26.30653%,
+momentmarginals0.0031337%, native-single-0.0013190%, unmatched0.
+Band7thermal momentmarginal~zero; mean coefficient22.866% andcentered83.355%
+ofnetdifference, partiallyoffsetband6. This is algebraic localization, not
+causalerrorprobability or convergencedsolution. Pairedspreadstill2.8415%.
+Source1c1a3d0 CI46205365605PASS;407tests86.811s/391Pythoncompile/moment/
+diffcheckPASS/nativefixtures. No source changes aftergate. Charge25227.124823917486s/
+26100 leaves872.8751760825144s; no next numericalrun or expansion admitted.
+Next inspect owning native angular gap-grid/microscopicinput path (read_elph,
+coarse qmesh/kernel/gapstate construction) to establish whether angulargrid
+refinement is supported by releasedinputs and what exactreuse/compute it needs.
+Do not equate moment-only SCTK_MOMENT_GRID with a refinedequilibriumoperator.
+No further densebandDFT indicated bycurrentnear-Fermi thermal localization.
+Conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
+[Coefficient/moment split evidence](research/NESTED_BAND_MESH.md).
 
 ## Active owner and next action
 

@@ -6108,3 +6108,14 @@ furthergap/angulargrid work. Physical/conditioning/1%acceptance stillopen.
 DOScentered coefficient/moment source diagnostic: positive nativeDOSweightedmean coefficients, signedrawmoments, symmetricpairedproduct identity pluscenteredresidual, unmatchedbins andnative singlesseparate.3focusedtestsPASS incl zero-summoment/layout/staleinvalidweights. Admitonly20sreadback aftergate/publication,forecast<5s/256MiB from1.230s/173.7MiBprior. Cap26100/charge25225.70911145894 unchanged; no newmaterialsolve or errorbound.
 
 Coefficientmoments finalsourcegate407testsPASS86.811s;391PythoncompilePASS,moment_refinement exit0,diffcheckPASS; no separate typecheck.2572pins staged3.346518s separateworkflow. No source edits aftergate. Publish20sreadback protocol beforelaunch.
+
+Coefficientmoments001 terminalPASS1.4157124585472047s/181583872B,2572pins.
+330energy/band/term rows andallproductidentitiesreconcile; BOTH fulltotalsEXACT.
+Under preregisteredDOScentering, paireddifference73.69166%centeredproduct,
+26.30653%meancoefficient,.0031337%momentmarginal,-.001319%native-single,0unmatched.
+Band7thermalmomentmarginalnegligible; this localizes coefficient/angularweighting,
+not physicalcause/errorprobabilities. Source1c1a3d0 CI46205365605PASS;
+407tests86.811s/391Pythoncompile/moment/diffcheckPASS, no codeeditsaftergate.
+Charge25227.124823917486s/26100 leaves872.8751760825144s. No nextrun/expansion.
+Nexttraceangular gap/operator microscopicinput requirements andexactreuse before
+refinement; response-onlyMOMENT_GRID doesnotqualify newequilibriumoperator.

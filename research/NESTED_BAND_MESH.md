@@ -624,3 +624,45 @@ decomposition1.230s/173.7MiB, forecast<5s/256MiB. This can distinguish marginal
 moment changes from mean gapweight/centeredproduct differences without another
 material solve. Cap26100unchanged,charge25225.70911145894s. No other numerical
 run or expansion admitted; this algebraic diagnostic cannot establish1%accuracy.
+
+## Coefficientmoments001 terminal: discrepancy follows gap weighting
+
+GuardPASS1.4157124585472047s, individualpeak181583872B(~173.17MiB),sampled
+1441792B (shortjob undersampled).2572pins unchanged; exactmanifest/owner/
+command/cwd/receipt/watch/rawoutput binding checked.330commonenergy/band/term
+rows reproduce BOTH qualifiedtotals **exactly**. Each pairedproduct identity
+and the summedcomponents reconcile within their registered roundoff bounds.
+No unmatchedenergy contribution occurred. Source1c1a3d0 CI46205365605PASS;
+407localtestsPASS86.811s/391Pythoncompile/moment/diffcheckPASS, nativefixtures
+included. No source changes aftergate. Publicpaired_coefficient_moments001_result
+contains allmeans,moments,centeredterms, identitybounds, sourcepins andreceipt.
+
+| DOS-centered component | Signed difference | Fraction of net difference |
+| --- | ---: | ---: |
+| Centered coefficient–moment product | 2.292300739394474e-6 | 73.691660% |
+| Mean coefficient | 8.183079139512264e-7 | 26.306526% |
+| Raw moment marginal | 9.747778722446290e-11 | 0.003134% |
+| Native single-state branch | -4.103065027760333e-11 | -0.001319% |
+| Unmatched energy bins | 0 | 0% |
+
+Band7's thermal momentmarginal difference is-3.51e-21, negligible here. Its
+mean-coefficient and centered-product contributions are respectively7.11283e-7
+and2.59291e-6 (22.866%/83.355% of total netdifference); band6 partially offsets
+those contributions. Thus the alreadyqualified momenttotals agree while the gap
+coefficient weighting across angularstates differs. This does NOT prove which
+quadrature is accurate or that the underlyingkernel/gap discretization is valid.
+The coefficient means are nonlinear gap-dependent thermal means, not mean gap.
+Shares depend on the stated DOScentering and may cancel; not causalprobabilities.
+
+Decision: stop chasing finer electronicbands as the immediate explanation for
+this pairedspread. Next inspect the actual angular gapstate/operator/input
+construction and whether released electron–phonon/Coulomb data support a finer
+angular grid. Moment-only responsecell refinement is not automatically a valid
+refinedequilibriumkernel: trace read_elph, nq/k grids and state/kernel allocation
+before proposing a run. Establish exactreuse boundaries, missinginput requirements
+and boundedcost. This is a next investigation, not an assertion that expensive
+upstream regeneration is required or that an interpolated gap is qualified.
+
+Charge25227.124823917486s/26100 leaves872.8751760825144s. No next numerical
+run/budgetexpansion admitted. Conditioning, physicalfunctional, temperatures,
+convergence and publiccoldstart acceptance remain incomplete; goal staysactive.
