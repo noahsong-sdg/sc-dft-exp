@@ -6316,3 +6316,23 @@ a new equilibrium solution, conditioning or final1% response certification.
 Next preregister a bounded energy-dependent offgrid field check using this
 qualified evaluator, preserving fixedcoarsepartners; must target the observed
 angular coefficient mismatch, not replace finalresponse acceptance with rows.
+
+### Offgrid edge001 source/selection
+
+Previous turn progress:16native material row reproductions accepted af8b401.
+New directed diagnostic selects dominant saved band7 thermal energy and adjacent
+coefficient-contrast/leverage edge412->476, axis0, beta*xi1.2237423098717977.
+Saved endpoints and metadata selection frozen before offgrid evaluation. New
+versioned drivers/owner use qualified fieldrows001/reader002, unchanged kernel,
+allpartners/bothchannels, fractional native interpolation; no oldsource edits.
+Eightpoints including3periodic copies x2TR. Fixed endpoint/periodic/TR/occupation
+bounds plus EXACT periodic interactionbytes; local field-versus-linear gap and
+thermal coefficient diagnostic has no fitted acceptance threshold. New tests
+cover selection/ties/periodicboundary and stale/invalid/coverage/normalization/
+bytepayload checks. Both real native programs freshly compilePASS. One120s
+protocol in OFFGRID_FIELD_PILOT.md, cap unchanged. No material result yet.
+
+Offgrid source finalgate:432tests107.543sPASS;414PythoncompilePASS;
+moment_refinement/diffcheckPASS; BOTH fresh real Fortran programs compilePASS.
+All10 recorded coefficient-diagnostic input hashes and exact field seed gap SHA
+match; pin these identities in the launch manifest. No source edits aftergate.

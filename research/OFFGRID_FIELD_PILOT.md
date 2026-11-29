@@ -297,3 +297,34 @@ remains below its fixed bound; no threshold was changed. Source/protocol CI
 accepted against immutable rawreadback/receipt/watch/525pins/outputidentities.
 Nativecharge25273.75506995976s/26100. Evaluator reproduction at these coarse
 rows is qualified; general offgrid/response/conditioning gates remainopen.
+
+## Offgrid edge001 preregistration
+
+Directed diagnostic, NOT held-out validation. Select largest absolute saved
+band7 thermal energy discrepancy: xi6.239331689122935e-5Ry, beta*xi1.2237423098717977.
+Among adjacent resolved positive-weight left states at this energy, maximize
+(sum absolute centered-coefficient*moment leverage)*absolute coefficient contrast;
+ties cell then axis. Frozen edge412->476, axis0; endpoints left53541/62259.
+Coordinates (6,3,3)/8 -> (7,3,3)/8. Selection uses PRIOR response outcomes.
+No new offgrid result entered selection. See offgrid_edge001_registration.json.
+
+Evaluate fractions0,1/4,1/2,3/4,1 along edge and lattice-vector copies of the
+three interiors:8points for EACH explicit TR setting,16evaluations. All67940
+coarse right states, both channels/all26bands, native finiteT/kernel/units and
+qualified source math remain fixed. Accepted fieldrows001 closure required;
+regenerate both registrations and bind all moment/native/reference bytes.
+No finer microscopic inputs or new self-consistent solve introduced.
+
+Acceptance BEFORE result: native compact hashes exact; all interpolation
+weights0..1/positive partner normalizers; endpoints match saved Z/map using
+2e-13+2e-12*abs(reference); periodic and TR row comparisons same envelope.
+Normalization2e-18+2e-13*abs(mapped); partner occupation1e-14 as qualified.
+DYADIC lattice-shifted interior interaction payloads must be byte-identical,
+checked using only two blocks in memory. Full expansion payload34668544B.
+Record local field gap versus straight endpoint-gap interpolation and the
+corresponding thermal-coefficient difference. No smallness criterion is imposed
+on this unknown diagnostic; it is NOT an integrated/global response-error bound.
+
+One fresh sourcebuild+run after final sourcegate/public manifest: forecast<60s/
+256MiB individual, hard120s/3GiB/120snormal, no budget expansion or automatic
+retry. Currentcharge25273.75506995976s/26100 leaves826.24493004024s.

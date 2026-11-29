@@ -1,0 +1,177 @@
+{
+  "schema": "offgrid-edge-registration-v1",
+  "beta": 19613.355577892344,
+  "operator_sha256": "6efcf2d527d3c81ae9620e3280916bb6b58db4809e6683cf0795256ed9fcce62",
+  "band": 7,
+  "xi_ry": 6.239331689122935e-05,
+  "beta_xi": 1.2237423098717977,
+  "cell": 412,
+  "neighbor": 476,
+  "axis": 0,
+  "selection_score": 1.9709152843479755e-06,
+  "selection": "Largest absolute band7 thermal energy difference; adjacent positive resolved left support; maximize centered-moment leverage times coefficient contrast; ties cell then axis",
+  "selected_from_prior_response_outcomes": true,
+  "held_out": false,
+  "points": [
+    {
+      "fraction": 0.0,
+      "periodic_copy": false,
+      "kv": [
+        0.75,
+        0.375,
+        0.375
+      ]
+    },
+    {
+      "fraction": 0.25,
+      "periodic_copy": false,
+      "kv": [
+        0.78125,
+        0.375,
+        0.375
+      ]
+    },
+    {
+      "fraction": 0.5,
+      "periodic_copy": false,
+      "kv": [
+        0.8125,
+        0.375,
+        0.375
+      ]
+    },
+    {
+      "fraction": 0.75,
+      "periodic_copy": false,
+      "kv": [
+        0.84375,
+        0.375,
+        0.375
+      ]
+    },
+    {
+      "fraction": 1.0,
+      "periodic_copy": false,
+      "kv": [
+        0.875,
+        0.375,
+        0.375
+      ]
+    },
+    {
+      "fraction": 0.25,
+      "periodic_copy": true,
+      "kv": [
+        1.78125,
+        0.375,
+        0.375
+      ]
+    },
+    {
+      "fraction": 0.5,
+      "periodic_copy": true,
+      "kv": [
+        1.8125,
+        0.375,
+        0.375
+      ]
+    },
+    {
+      "fraction": 0.75,
+      "periodic_copy": true,
+      "kv": [
+        1.84375,
+        0.375,
+        0.375
+      ]
+    }
+  ],
+  "endpoint_references": [
+    {
+      "index": 53541,
+      "cell": 412,
+      "Z": 2.9659624536172866,
+      "normalized_map_ry": 1.3965255075311373e-05
+    },
+    {
+      "index": 62259,
+      "cell": 476,
+      "Z": 2.2711159787412885,
+      "normalized_map_ry": 1.1054268285698248e-05
+    }
+  ],
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/paired_coefficient_moments001_result.json",
+      "bytes": 343522,
+      "sha256": "19aa1f48b4198ed854da61a4eaa49bd2d1d6a6a51378f1fc6f5443aa8fbf0de8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/run-manifest.json",
+      "bytes": 334382,
+      "sha256": "2fe44d8c97aaaed8ed801bff13684ad0e0d9be0e4770f652d2ee9a7c990e1d48"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/gap-seed.meta",
+      "bytes": 217,
+      "sha256": "f457b76039026bb337a424ac7194fe03b0ba1478f576166755b098d27a7d872a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/gap-seed.bin",
+      "bytes": 1087040,
+      "sha256": "303b379af5a563e82e1a9c54bec0b36fada9ff94cd4622d7e1a83d6df296f3d7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/full-map.bin",
+      "bytes": 4348160,
+      "sha256": "4738cd9dee699dcfff928565bece797ceeb613d25fa432570b6a1fe045d72711"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/native-init.meta",
+      "bytes": 335,
+      "sha256": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/native-init.bin",
+      "bytes": 6523840,
+      "sha256": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/full-z.meta",
+      "bytes": 309,
+      "sha256": "289418f57bb1421baad2320e53e81aba35ee520ed39dd6eccb16b0718284e6da"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/full-z.bin",
+      "bytes": 1087040,
+      "sha256": "4fb37410679421519e6dbae552f800ba197ca4db8c9303ffabf4781cec486426"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-raw.txt",
+      "bytes": 277,
+      "sha256": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-raw.bin",
+      "bytes": 6555200,
+      "sha256": "161f6b4e94e8e6cb1191c32465e725002bd98d726f2b108bfe16354d589da6f6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-averaged.txt",
+      "bytes": 282,
+      "sha256": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-averaged.bin",
+      "bytes": 6555200,
+      "sha256": "8b526742f55e01151660cac7906e8453eaf1b12bb7dde9328aaa385a594fc8e8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/offgrid_edge_registration.py",
+      "bytes": 5121,
+      "sha256": "4701e2ebc79b11a89e65c899ca986c6be3c63b3aa909206135c5b9b6cb5b2b9f"
+    }
+  ],
+  "microscopic_convergence_test": false,
+  "physical_response_verified": false
+}
