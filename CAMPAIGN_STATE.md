@@ -29,6 +29,7 @@ control against theseexactcoarsepoints/energies/Z/map, with native record/hash
 and stale/truncated/channel fixtures. No offgridinterpretation beforepass.
 See [field pilot](research/OFFGRID_FIELD_PILOT.md).
 
+Source0669352 CI46208020938PASS.
 415tests74.175s/399Pythoncompile/moment/diffcheckPASS. No executablechanges
 aftergate. No numericalrun/expansion admitted. Nativechargeunchanged
 25261.83227583425s/26100 leaves838.167724165749s. Registration/test/readback
