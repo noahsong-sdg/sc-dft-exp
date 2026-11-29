@@ -1878,3 +1878,16 @@ no duplicate/retry/resume/extension/cap increase/newkernel. Nativebefore
 prepared butnotrun; requiresPASS thenclosure/control replay,everycoefficient
 comparison,18independentcoefficientcontrols,timings/output/library validation.
 No otherownedstudyjob/watcher. Goal incomplete;Brave/Docker/OrbStack untouched.
+
+## Four-column contraction source ready; no real benchmark launch
+
+Candidate reuses rank-major testfactor across4outputcolumns,keeps ascending
+reductionorder/precision and explicit1/2/3-column remainders. ExactFraction
+unequalside fixturesPASSallcoefficients; nondyadic explicitascendingoracleBITWISE.
+Initial testagainstgenericMac-lblas failedbitsbecauseSDKresolvesAccelerate;
+correctedtestpremise(no weakenedassertion),realbenchmarkstillpinnedreference.
+Full843tests PASS253.935s;focused5PASS3.001s;614Pythoncompile/moment/diffPASS.
+Parentpreflight3449pins15.342077750246972s/35389440B additional. SourceCI then
+one90s prospectivemanifest/admission;no newnativework/capincrease. Before
+35801.910440623615s/cap36500. See research/TEMPERATURE_BLOCKED_PROJECTION_OWNER.md
+and VALUE_DECISION001.md. Goal incomplete;Brave/Docker/OrbStack untouched.

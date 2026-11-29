@@ -9320,3 +9320,14 @@ normalpressure. Source533f391/CI46283075964PASS838tests110.523s+moment;local
 proxy625.03s/~1.14× illustrative only,not H forecast. Next exactcolumnblocking
 hypothesis needsfixtures/onebounded savedtile test;no capincrease/fullpassadmission.
 See research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md. Goal incomplete.
+
+## Four-column C D A source gate
+
+New versioned blockedcore/benchmark/readback/owner only; historicalfilesfrozen.
+ExactFractionallcoefficients for33/37,34/38,35/39 sides and allremaindersPASS;
+nondyadic explicitascendingoracleBITWISE. GenericMac-lblas bitwise comparison
+was an invalidpremise(SDKAccelerate); replacedoracle,not tolerance. Focused5PASS
+3.001s/full843PASS253.935s/614Pythoncompile/moment/diffPASS. Parentpreflight
+15.342077750246972s/35389440B additional. No realbenchmark/newnativecost yet;
+35801.910440623615s/cap36500. ExactsourceCI/prospectiveadmission beforeone90s
+savedtile test. See TEMPERATURE_BLOCKED_PROJECTION_OWNER.md. Goal incomplete.
