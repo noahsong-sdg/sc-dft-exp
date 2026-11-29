@@ -2024,3 +2024,20 @@ Processing17.111676999833435s/179191808B170.89MiB additional;3496identities.
 Zero new kernels/native guard. Native35859.99018979058s/cap36500 unchanged.
 No owned material job/watcher; goal incomplete. Next whole-path/budget-policy
 review before another material action; no cap increase or run admitted here.
+
+## Whole-path review and stronger same-pass norm route
+
+Resource review confirms current36500 cap is an action-specific admission;
+measurement/value-based expansion is allowed by original mandate, not automatic.
+Native35859.99018979058s + historical11357.646588s =47217.63677779058s; current
+headroom640.00981020942s, conservative combined16h unadmitted remainder10382.36s.
+No cap/run admitted. See research/WHOLE_PATH_VALUE_REVIEW001.md for independent
+4K/current/reference/grid1%/public-cold-start requirements still on critical path.
+Matched unit U singular ratios point~1.50e14/~1.07e14 warn against full Gram
+inversion. Existing same-pass H/G/raw can instead support projected-subspace
+operator bound retaining full Frobenius remainder; no extra kernel sweep.
+Exact orthonormal/nonorthogonal fixtures demonstrate Frobenius>1 but stronger
+bound<1; conditional endpoints do not supply missing material input enclosures.
+Focused4PASS0.001s/full870PASS167.433s;629Pythoncompiled/moment/diffPASS.
+See research/PROJECTED_ERROR_BOUND001.md and temperature_u_factor_condition001.json.
+No new material norm, kernels or factorization; goal incomplete; no owned job.

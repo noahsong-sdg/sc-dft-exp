@@ -1,0 +1,41 @@
+{
+  "parent_manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_combined_projection001_manifest.json",
+    "bytes": 804370,
+    "sha256": "6e1c6f5d8be6cd25291b6ac7ca163cc3b60904346339dd01437fd50f58e4fcf5"
+  },
+  "records": [
+    {
+      "side": 1,
+      "states": 66867,
+      "rank": 58,
+      "largest": 4.256114205277088,
+      "smallest": 2.8350600045320866e-14,
+      "singular_ratio_point": 150124307720941.5,
+      "input_identity": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-block-spectrum-001/unit/block-1-factor-singular.bin",
+        "bytes": 464,
+        "sha256": "5412d64a223857449bf2afbcfed777d6ee9c9a0bbaa14892ca5c739a8b0f4743"
+      }
+    },
+    {
+      "side": 2,
+      "states": 67940,
+      "rank": 58,
+      "largest": 4.269413243879439,
+      "smallest": 3.997388964170089e-14,
+      "singular_ratio_point": 106805049049456.88,
+      "input_identity": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-block-spectrum-001/unit/block-2-factor-singular.bin",
+        "bytes": 464,
+        "sha256": "37ea3955671e14680a48a5acbd44aa29a3e3d7912d9d7324395e8ed961f42e5e"
+      }
+    }
+  ],
+  "ratio_is_numerical_point": true,
+  "gram_inversion_qualified": false,
+  "wall_s": 0.004083249717950821,
+  "process_peak_rss_bytes": 29523968,
+  "native_total_s": 35859.99018979058,
+  "new_native_kernel_calls": 0
+}

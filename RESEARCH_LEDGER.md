@@ -9414,3 +9414,16 @@ formation/SVD/old C/physical errors not enclosed. No extrapolation.
 Additional Pythonprocessing17.111676999833435s/179191808B;3496identities.
 Native35859.99018979058s/cap36500 unchanged. No job/live watcher/new admission.
 See research/TEMPERATURE_RESTRICTED_CROSS_RESULT001.md. Goal incomplete.
+
+## Whole-path/resource review and conditional projected norm inequality
+
+Original policy permits prospective value-based expansion; no cap changed.
+All physical-response/4K/convergence/cold-start gates retained. Matched saved-U
+singular ratios~1e14 make a full Gram inverse unsafe. Inspection0.004083249717950821s/
+29523968B, two identities matched accepted manifest. New exact projected-output
+bound uses same future H/G/raw, accounts for nonorthogonal basis through positive
+Gram bounds and keeps omitted directions in full Frobenius remainder. No physics
+approximation or extra kernel pass. Conditional input endpoints, no material
+certificate. Focused4PASS0.001s/full870PASS167.433s,629Pythoncompile/moment/diffPASS.
+Native35859.99018979058s/cap36500 unchanged; no job/admission. See
+research/PROJECTED_ERROR_BOUND001.md and WHOLE_PATH_VALUE_REVIEW001.md.
