@@ -10,6 +10,22 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Saved-column partial defect screen completed; inconclusive
+
+New temperature_partial_defect.py replays accepted pilot/parents, consumes only
+64complete LEFTcolumns, preserves same-side UC and A10orientation, and streams
+U to select top8correction-envelope rows per side plus fixed rows.22unique rows,
+max partial sum0.004204065632021645 atLEFT47248. Neither rejects inverse nor
+certifies contraction; missing columns/rows and outward-error gates remain.
+Result/source/costs in research/TEMPERATURE_PARTIAL_DEFECT001.md and
+research/temperature_partial_defect001_result.json. Final read15.172608959s/
+58671104B RSS; initial fixed-row exploration15.511544292s/58245120B additional.
+No new kernels/native action. Focused3PASS2.321s;813suite PASS122.714s;584Python
+compiled,moment/diff PASS. Native35012.19199429112s/cap35300 unchanged,
+287.80800570888096s remain. No owned heavy job/watcher. Next measured scientific-
+value/cost decision comparing complete first-pass evidence with another targeted
+sample; do not auto-expand cap from non-rejection. Full campaign goal incomplete.
+
 ## Matched2K P pilot001 accepted; full pass not admitted
 
 GuardPASS30.647532667s,peak process/group1107263488B(~1.031GiB); exact2K native
