@@ -8876,3 +8876,13 @@ After publication admit exactlyone hard90s action,quiet120s/3GiB/one-thread/
 scoped caffeinate,64continuous+32/32replay,21coefficient readback. Nativebefore
 34981.54446162455s/cap35300;318.45553837544867s remain. No retry/resume/extension;
 full pass not admitted. No owned job/watcher yet. Conditioning/response open.
+
+## Sole matched2K P pilot001 watcher live
+
+Exact3238-pin manifest/one90s admission public8c16be5 before launch.
+Watcher35951/launcher session95809 confirmed live waiting atpressure1; require
+120continuous normal seconds. Follow only same handle, no duplicate/retry/
+resume/extension. Nativebefore34981.54446162455s/cap35300;318.45553837544867s
+remain. Charge full terminal guard then independent matched controls/parents/
+21coefficient/checkpoint readback. Full pass NOT admitted. Kernel material
+qualification pending; full conditioning and physical response still open.
