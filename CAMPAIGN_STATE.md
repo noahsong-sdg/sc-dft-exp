@@ -10,6 +10,21 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Native derivative cancellation reproduced; versioned passes fixed
+
+Synthetic actual-native regression demonstrates old P and defect drivers reject
+a positive thermal derivative exported by the frozen solver at xi0,beta*E40.
+New compact_p_native_pass_v2.f90 / compact_defect_native_pass_v2.f90 reuse the
+solver's exponential occupation_ratio; old1e-30+1e-12*scale check unchanged.
+Both new passes accept the valid tail, reject stale D, and retain bitwise P/C/
+defect-row/kernel outputs on the ordinary fixture. Versioned make plans bind
+the shared core; historical owners/source/artifacts unchanged. Final792tests
+PASS107.931s;574Python compiled,moment/diff PASS. No material v2 run yet.
+See research/COMPACT_DERIVATIVE_TAIL_V2.md. Next source-qualified matched2K
+native build/owner must explicitly select v2 sources before operator pilot.
+Native34958.936757374875s/cap35300 unchanged;341.063242625125s remain.
+No owned heavy job/watcher. Full conditioning/physical-response goal incomplete.
+
 ## Matched inverse001 complete and independently checked
 
 GuardPASS32.3570946669206s; peak process81920000B (78.125MiB), sampled group
