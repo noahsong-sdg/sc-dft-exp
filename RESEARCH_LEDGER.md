@@ -9050,3 +9050,20 @@ Build source81674cc/CI46270102573PASS; new matched owner8d6d447
 CI46276204730 currently running, required before a later material admission.
 Only this quiet watcher; Brave/Docker/OrbStack untouched. Goal incomplete.
 
+
+## Matched defect build001 accepted; owner CI passed
+
+Sole build guard PASS11.382214999757707s/hard60, peak individual133120000B,
+sampled group130482176B. Twenty fresh objects, exact prospective/actual/console
+plan,902bitwise cache checks and independent persisted replay PASS; arm64,
+reference BLAS/LAPACK, no Accelerate. Accepted closure3227pins.
+Postread4.957278666086495s/31096832B additional (child peak not measured).
+Native35726.027377416234 ->35737.40959241599s;cap36500,
+remaining762.5904075840084s. Historical11357.646588s remains separate.
+Public temperature_compact_defect_build001_result.json owns build evidence;
+material_runtime_qualified false. No owned native job/watcher remains.
+New owner8d6d447964f9135feedc8cba8dcbcd5942e74999 CI46276204730PASS.
+Next separately stage matched64/64 material diagnostic with exact public
+manifest/admission before one90s run. No full second pass/norm/current accepted;
+scientific goal incomplete.
+
