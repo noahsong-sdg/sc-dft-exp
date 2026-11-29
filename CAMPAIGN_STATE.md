@@ -1998,3 +1998,15 @@ Native35859.99018979058s/cap36500,headroom640.0098102094198s. No full sweep admi
 illustrative648.17sCPU is not a qualified forecast. See
 research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md. Full norm/conditioned
 root/physical response unqualified; goal incomplete. Brave/unrelated jobs untouched.
+
+## Restricted complete-orientation screen source ready
+
+After user resume, worktree clean ce98f13 and no owned material process observed.
+New saved-data screen uses complete first64 LEFT-input/RIGHT-output H/G and unit
+U spectrum; retains stored-small-inverse R C correction. Fraction rank2 direct
+T(A+UC)D control and malformed/cancellation/stale-parent/layout tests pass.
+Focused6PASS0.002s/full866PASS138.226s,627Pythoncompiled/moment/diffPASS.
+Original9 Gram entries and3 complete original-factor columns are prospective
+material controls, not yet executed. Source CI first. See
+research/TEMPERATURE_RESTRICTED_CROSS_SCREEN001.md. No native kernels/admission;
+native35859.99018979058s/cap36500 unchanged. Goal incomplete.

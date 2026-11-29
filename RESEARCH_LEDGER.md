@@ -9393,3 +9393,13 @@ Native35859.99018979058s/cap36500,headroom640.0098102094198s. No full sweep admi
 illustrative648.17sCPU is not a qualified forecast. See
 research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md. Full norm/conditioned
 root/physical response unqualified; goal incomplete. Brave/unrelated jobs untouched.
+
+## Restricted saved cross-block screen source gate
+
+Finite stored-small-system point formula retains I-WM residual; no exact-inverse
+assumption, no clamping negative squares. Exact rank2 independent dense test,
+parent/layout/cancellation/error cases PASS. Focused6PASS0.002s/full866PASS138.226s,
+627Pythoncompiled/moment/diffPASS, all additional cost. Material screen not yet
+run; no new native cost.35859.99018979058s/cap36500. Exact-source CI required.
+See research/TEMPERATURE_RESTRICTED_CROSS_SCREEN001.md. Full bound/root/response
+remain unqualified; goal incomplete.
