@@ -1,0 +1,15 @@
+# Qualification-only screen for the enriched2K candidate
+
+The rank52 reduced root passed its fixed two-start solve but has no accepted full residual. Before any expensive full image, compute complete LEFT partner sums for selected rows, with uncached native controls. A single sufficiently large complete-row residual rejects the gap. Passing these rows cannot accept it.
+
+The frozen residual owner finds a candidate's original operator via `mode_manifest`. The enriched candidate instead has `preparation_manifest`, whose accepted full-action ancestry leads to that original operator. Direct reuse therefore fails before native execution; relabeling preparation as a mode would destroy the provenance distinction. In plain terms, the new input has different recorded ancestry, while the physical calculation stays the same.
+
+`temperature_occupation_screen_run.py` is a separate owner. It accepts the reduced candidate and2K Z oracle, independently revalidates the preparation and recorded pointwise replay, binds its geometry/operator to the candidate and Z lineage, and checks all inherited pins. Its only admitted phase is `qualification`: direct rows1:128 and split1:64+65:128 with exact checkpoint layouts. It cannot admit a full action. This keeps the change limited to input ownership and the screening boundary; native code and numerical thresholds are unchanged.
+
+The source-only16object build, frozen native driver, candidate reader, ordered residual application, independent nonlinear weights and saved-array readback are reused unchanged. Uncached LEFT controls are complete partner sums; RIGHT controls are partial increments and are not rejection witnesses. The frozen witness evaluator can consume the resulting accepted qualification without a mode lookup. It computes a conservative rejection lower bound using the sampled arithmetic comparison allowance, not a physical uncertainty bound.
+
+Seven focused owner tests cover successful unpromoted qualification, temperature/candidate/Z acceptance, conflicting closures, stale candidate context, reused roots/cases, changed controls/manifest, build failure, geometry/operator/rank lineage and rejection of a full phase. Existing native and readback regressions remain required in the full suite. The adjacent source-gate JSON records final checks. Source publication itself admits no native job.
+
+A prospective screen must retain quiet120 continuous normal-pressure seconds, one owned job OR watcher,3GiB group/workspace, single-thread BLAS/OpenMP, fresh root and scoped caffeinate. The previous same native128row direct/split qualification cost85.696s; new preparation validation adds roughly20s. A separately recorded hard180s screen fits the current498.498538790886s remainder of30300s, without increasing the cap. No automatic retry or full sweep follows either outcome.
+
+Native ledger is still29801.501461209114s. Preparation/tests/build preparation/model/publication/quiet/post-guard checks are additional costs. No unrelated app, Brave, Docker or other study changes. Campaign response, conditioning, grids, matched comparison and physical-current gates remain open.
