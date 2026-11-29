@@ -10,13 +10,16 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Selected native cache benchmark001 source50dab41 CI46215893930PASS;
-protocol/inputsc3f905f CI46215911574PASS.452tests74.635s/431Pythoncompile/
-moment/diffcheck/freshnativebuildPASS.
-Guarded launch watcher active at `raw/phonon-cache-rows-001`; inspect its
-watch JSON and process/receipt before resuming; do not duplicate.
-[Prospective ABBA protocol](research/PHONON_CACHE_ROWS_PROTOCOL001.md).
-No timing result accepted yet; ledger remains25366.210371793564s.
+Selected native cache benchmark001 accepted: all four16row passes bitwise
+equal and exactly replay accepted parent rows. Cache95.885%hits but only
+1.04829mean complete-row time ratio, with substantial pass variation.
+[Result/limits](research/PHONON_CACHE_ROWS_RESULT001.md).
+No production integration or full-study speed claim.599closurepins accepted.
+Guard6.586027499753982s;51.90625MiBindividual/45.953125MiBsampledgroup.
+Guarded total25372.79639929332s/26100;remaining727.2036007066818s.
+No livejob/watcher. Source50dab41/protocolc3f905f CIsPASS;
+452tests74.635s/431Pythoncompile/moment/diffcheck/freshnativebuildPASS.
+Next profile actual full-Z cached-Coulomb path before another optimization.
 
 Separate bounded phonon cache helper implemented (2.75MiB array payload),
 mechanism fixtures and21,600 unmodified-native cold/warm bitwise comparisons
@@ -38,7 +41,7 @@ This qualifies declared model sign/factor2, NOT physical Nb mass/vertex or1%.
 447tests75.850s/426Python/moment/diffcheck/nativefixturesPASS;
 sourcebcfe6c2 CI46214543441PASS; protocole7c2108 CI46214576619PASS.
 Guard3.8610933334566653s/57.03125MiBindividual. All14model closure pins accepted.
-Guardedtotal25366.210371793564s/26100;remaining733.7896282064357s.
+Historical pre-cache guard total25366.210371793564s; latest total above.
 No livejob/watcher. [Cumulative agent meter](research/campaign_agent_usage003.json)
 separates model/time snapshots from guarded laptop runtime; no dollar/energy cost.
 Prior complete band7 thermal test retained: all100energies exact native cache

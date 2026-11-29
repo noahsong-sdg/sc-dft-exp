@@ -6420,3 +6420,18 @@ No material timing or speedup claim. No new guarded solver work: accepted
 charge25366.210371793564s/26100 unchanged. No livejob/watcher. Next fresh
 matched selected-row baseline/cache material admission, equality and timing;
 conditioning/physical response/2K/4K/1%/coldstart gates stay open.
+
+
+### Selected native cache ABBA001 accepted
+
+All16rows x4passes Z/image/map bytes exactly equal; first baseline also equals
+accepted prior parent row bytes.599closurepins/terminalguard/independentreadback
+PASS.95.88544%hits, mean times0.850083/0.8109205s ratio1.04829388; second
+cache pass0.848379s nearly equals baseline. Weak selected-row timing evidence,
+NOT full-Z speedup. No production integration. Guard6.586027499753982s,
+individual54,427,648B/group48,185,344B. Total25372.79639929332/26100s;
+remaining727.2036007066818s. No livejob/watcher. Source50dab41 CI46215893930
+and protocolc3f905f CI46215911574PASS.452tests74.635s/431Pythoncompile/
+moment/diffcheck/freshnativebuildPASS. Next profile actual full-Z path with
+its existing cached Coulomb basis; no more table tuning on these16rows.
+Physical/conditioning/2K/4K/1%/coldstart gates remain open.

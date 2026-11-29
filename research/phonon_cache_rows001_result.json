@@ -1,0 +1,145 @@
+{
+  "rows": 16,
+  "all_four_passes_bitwise_equal": true,
+  "timings": [
+    {
+      "pass_index": 1,
+      "mode": "baseline",
+      "wall_s": 0.853225,
+      "hits": 0,
+      "misses": 0
+    },
+    {
+      "pass_index": 2,
+      "mode": "cache",
+      "wall_s": 0.773462,
+      "hits": 2561384,
+      "misses": 109912
+    },
+    {
+      "pass_index": 3,
+      "mode": "cache",
+      "wall_s": 0.848379,
+      "hits": 2561384,
+      "misses": 109912
+    },
+    {
+      "pass_index": 4,
+      "mode": "baseline",
+      "wall_s": 0.846941,
+      "hits": 0,
+      "misses": 0
+    }
+  ],
+  "mean_baseline_s": 0.850083,
+  "mean_cache_s": 0.8109204999999999,
+  "selected_rows_speed_ratio": 1.048293883309153,
+  "full_Z_speedup_proven": false,
+  "physical_response_verified": false,
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "fba557bd63a7d53b24980a6185c45ad01fcf5eed9e32086f75107af20c45113b",
+  "outputs": {
+    "partners.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/partners.bin",
+      "bytes": 2174080,
+      "sha256": "0d0c8c974d6ffecfa40a255c2ba538051cfd390c6742c13fe171ca6135f44fd9"
+    },
+    "rows.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/rows.in",
+      "bytes": 121,
+      "sha256": "073102c2f46ad03e26a58ad5e8db650fc6de2e4645bc83cd5a8fcab531ce70c9"
+    },
+    "expanded.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/expanded.bin",
+      "bytes": 17334272,
+      "sha256": "f1014126a6d8dff858d03705ab137c660965cffb4d06ca6535269ba3815ee969"
+    },
+    "storage.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/storage.f90",
+      "bytes": 330,
+      "sha256": "99fe66c8d136d828a5ffbb95a761fff016a52d097ad227b60739e15357dd2e0b"
+    },
+    "sctk_gauss_legendre.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/sctk_gauss_legendre.f90",
+      "bytes": 1918,
+      "sha256": "cc39a7cdde47cfb633eb518f0464c2bc11e4ddd3df7ecb2bd433198cca2c9f37"
+    },
+    "sctk_kernel_weight.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/sctk_kernel_weight.f90",
+      "bytes": 31781,
+      "sha256": "be65635480e03d9e62c4ebffa7b943e040e5e64476ae3e3e4456e33fe58897be"
+    },
+    "initialize.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/initialize.f90",
+      "bytes": 656,
+      "sha256": "153e50ff0438a4559c1a7a82c0ad374ed90e7258f789021ed343bf811a14d7a4"
+    },
+    "cached_row.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/cached_row.f90",
+      "bytes": 2740,
+      "sha256": "c271e3e5ac6fca7c27adf97ad7f9ac2276e7034f7b2daffc212513c788640cee"
+    },
+    "build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/build-command.json",
+      "bytes": 881,
+      "sha256": "3efe9c66193748a56bcc9c596ca4de8710d10bcde1b412b6f3b24ec6c84b35f5"
+    },
+    "build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "rows.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/rows.x",
+      "bytes": 104632,
+      "sha256": "ff997bcb9d94573ad558dea5ac1781ac6ee89fe75ce0176e5479653cb37340e7"
+    },
+    "rows.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/rows.log",
+      "bytes": 54,
+      "sha256": "bbdefc6f7d763d319667e756a3116c356f14e85694c1ef56abc92746b4117184"
+    },
+    "values.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/values.bin",
+      "bytes": 1536,
+      "sha256": "4fa7ce4cfa37baa47a451a8d62e053bd7e160aade0b9142c586272735ba0bcfa"
+    },
+    "timings.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/timings.txt",
+      "bytes": 232,
+      "sha256": "7758064bbbfdb88e47bfa48303bf6968d80402c4d823cebd645a917a02f9667d"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/phonon_cache_rows_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001",
+    "wall_s": 6.586027499753982,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 54427648,
+    "sampled_peak_group_rss_bytes": 48185344,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 90.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "0552489fc8bc2579e6dafd0be66371d6c082157a9bbb62ee4fe3291c727da684",
+  "source_gate": "452tests74.635sPASS;431PythoncompilePASS;moment_refinementPASS;diffcheckPASS;freshNativeBuildPASS",
+  "source_ci": {
+    "commit": "50dab41",
+    "run": 46215893930,
+    "conclusion": "success"
+  },
+  "protocol_ci": {
+    "commit": "c3f905f",
+    "run": 46215911574,
+    "conclusion": "success"
+  },
+  "independent_binary_readback": true,
+  "original_accepted_parent_row_bytes_equal": true
+}
