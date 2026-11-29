@@ -9550,3 +9550,18 @@ Source90c9619445171f31c76c02e474ae5c92395534b7 CI46315404622 PASS890tests
 summary controls. Local890PASS167.921s/641Pythoncompile/moment/diffPASS.
 No native study run/admission;35872.96136987381s/cap36500 unchanged.
 Need complete producer/formation-error accounting; actual physical goal open.
+
+## Fresh native cross driver source verified
+
+Connected matched2K state/stable derivative and ordered native build_tile to
+summary core. No repeated baselines: releases unused Q/small and original U
+after transpose. Fresh-only H/G/maxima/raw/CPU checkpoints, explicit partial
+coverage, strict control/state/C shape/rounding checks; no resume/adoption.
+Actual compiled synthetic full/partial/short-tail/state/rounding/stale tests
+and explicit make plan4PASS7.114s. Final python3.13
+research/macos_research_checks_v2.py PASS894tests156.414s, native builds included;
+642Pythoncompiled, moment_refinement.py/diffPASS. No separate typecheck.
+See research/NATIVE_CROSS_PROJECTION001.md. Real source build owner, admission,
+pilot readback/formation errors and measured resource forecast still required.
+No real SCTK build/runtime, material norm or memory-saving claim. Native study
+35872.96136987381s/cap36500 unchanged; tests/preparation additional. Goal incomplete.
