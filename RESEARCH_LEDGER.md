@@ -7138,3 +7138,14 @@ full557PASS166.522s;471Pythoncompile/momentPASS;fresh16objectbuildPASS
 Source gate002/repair002 records in research; public exact-sourceCI next.
 No corrected job admitted/live. Charged total28918.96682016723s/cap30000;
 remaining1081.0331798327716s;failed001 remains preserved and fully charged.
+
+## Corrected-source nonlinear qualification002 prospective admission
+
+Source78b804e CI46235601631PASS.557test/471compile/moment/fresh16object
+source gate reused unchanged. Separate admission after reproduced/diagnosed
+pre-grid failure, not algorithmic retry.2369pin exact manifest retains failed
+001 artifacts/charge; new fresh002root, corrected lifecycle only. One init,
+direct128vs64+64, unchanged native/readback/thresholds;hard180s/3GiB,quiet120,
+forecast<130s/<1.6GiBindividual. Before28918.96682016723s/cap30000;
+no full pass or cap increase. Publish exact manifest before launch.
+Records-only diff gate; scientific goal incomplete.

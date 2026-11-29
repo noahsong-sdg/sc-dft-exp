@@ -36,7 +36,7 @@ Failure record research/TEMPERATURE_CANDIDATE_FAILURE001.md. No automatic retry.
 Fresh2K mode computation ACCEPTED, seed route REJECTED;
 selected_index=0; no qualified conventional mode and no gap solve launched.
 Result research/TEMPERATURE_MODE_RESULT001.md; root raw/temperature-mode-2k-001.
-Latest charged guarded campaign total28918.96682016723s (includes failed8.555s);
+Latest charged guarded campaign total28918.96682016723s (includes failed8.555s and68.967s);
 current admitted ceiling30000s;remaining1081.0331798327716s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
@@ -247,3 +247,14 @@ research/temperature_residual_source_gate002.json. No corrected runtime
 admitted or live material job. Charged28918.96682016723s/cap30000;remaining
 1081.0331798327716s. Need explicit fresh002pilot decision/manifest after CI;
 failed001 is preserved/charged, not an algorithmic retry or tolerance change.
+
+## Corrected-source qualification002 prospective decision
+
+Source78b804e CI46235601631PASS; separate admission002 and2369pin exact
+manifest prepared for public publication before launch. Failed001 fully
+verified/preserved/charged; no numerical retuning. Root
+research/raw/temperature-residual-2k-qualification-002;hard180s/3GiB;quiet120;
+forecast<130s/<1.6GiBindividual. Before28918.96682016723s/cap30000;
+worst180 leaves901.0331798327716s. No full pass admitted. New corrected
+owner temperature_residual_v2_run.py; inspect terminal receipt before deciding
+next work. No automatic retry/cap increase.
