@@ -1,0 +1,135 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "136220fedd014235b1218f4158cd59b8694e182fbf7288406dbd9e390a30fd01",
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-native.x",
+      "-in",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/native.in"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001",
+    "wall_s": 33.830442583188415,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 1170046976,
+    "sampled_peak_group_rss_bytes": 1152630784,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 60.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "fingerprint": "11bf61523abddb1984b1310d0db59646fc3fa2149b435cb979354609b42dc7a8",
+  "verified_input_count": 3560,
+  "measured": {
+    "native_weight_error_bound": {
+      "all_native_weights_compared": 134807,
+      "native_points_outside_reference_intervals": 3448,
+      "maximum_absolute_error_upper": 6.938893903907228e-18,
+      "maximum_relative_error_upper": 4.428254511642619e-16,
+      "reference_zero_lower_count": 0,
+      "interval_provenance_required": true,
+      "kernel_error_enclosed": false,
+      "physical_response_verified": false
+    },
+    "all_h_coefficients_bitwise_equal": 7818806,
+    "all_g_coefficients_bitwise_equal": 7818806,
+    "kernel_controls_bitwise_equal": 2,
+    "all_input_maxima_reconstructed": 134807,
+    "weighted_maxima_reconstructed": 2,
+    "independently_reconstructed_raw_squares": [
+      0.030512124443974775,
+      0.019175122137168033
+    ],
+    "weighted_square_max_error_over_bound": 0.013807460183550753,
+    "kernel_cpu_s": 0.5297780000000003,
+    "contraction_cpu_s": 0.2726550000000003,
+    "completed_left_rows": 64,
+    "complete_H": false,
+    "complete_G": false,
+    "native_kernels_evaluated": true,
+    "outward_certified": false,
+    "full_space_norm_measured": false,
+    "physical_response_verified": false
+  },
+  "outputs": {
+    "cross-h.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-h.bin",
+      "bytes": 62550448,
+      "sha256": "eda1f3d435f887be1b66f9cec4e9db46d385e376429d4b5be5223f5181c27b54"
+    },
+    "cross-g.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-g.bin",
+      "bytes": 62550448,
+      "sha256": "dbdb4bb8b7baed10a7f8bede32028c969e59d1af8b21a0fa67b486b26d63e903"
+    },
+    "cross-amax.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-amax.bin",
+      "bytes": 1078456,
+      "sha256": "db1c1917b3d79fea279435240a638b49791a2bda7d03178bbfd756759a040ed9"
+    },
+    "cross-summary.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-summary.bin",
+      "bytes": 48,
+      "sha256": "fa33814dee16fa698fb9673bea8de31a5dc5b8460a03be0041cdedd8a88bf58b"
+    },
+    "cross-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-checkpoint.meta",
+      "bytes": 376,
+      "sha256": "72118116537bfb9fbf4404862e0170cf3b055c19d54e9de1c79fceaed9d83e0d"
+    },
+    "cross-progress.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-progress.txt",
+      "bytes": 154,
+      "sha256": "b843f7b8af050f1390a858327461ee21d1a4aa567d1db7373d652f5cd3fb54d6"
+    },
+    "cross-kernel-1.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-kernel-1.bin",
+      "bytes": 34785280,
+      "sha256": "80b28970c86826dcc4320ef577145f1981026af141caee381d2b70b7a99003d9"
+    },
+    "cross-kernel-2.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-kernel-2.bin",
+      "bytes": 34785280,
+      "sha256": "9c2b2126acfa55c76aceb0f30a2f8e4d3a187c49282df09cff0e941a5fd074e3"
+    },
+    "cross-weights.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-weights.bin",
+      "bytes": 1078456,
+      "sha256": "542db749232afe1750366d41eda932a00f85f4d8ea5631b7126bdb2d01a2455b"
+    }
+  },
+  "independent_kernel_evaluation": false,
+  "material_restart_qualified": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "native_weight_arithmetic_budget_met": true,
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "ab40e32188bb47536b8969e1c0de43c0ff1f24f0",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46323282267"
+  },
+  "source_gate": {
+    "full_tests": 936,
+    "full_wall_s": 170.543,
+    "focused_owner_tests": 4,
+    "focused_owner_wall_s": 0.014,
+    "focused_readback_tests": 3,
+    "focused_readback_wall_s": 3.647,
+    "python_compile_files": 661,
+    "moment_replay_exit": 0,
+    "separate_typecheck": "not configured"
+  },
+  "readback_sha256": "a670e06aa7efefaef68661c1d00922f3e553bd5e19b1b2883ba669fc42e92873",
+  "independent_persisted_recheck": true,
+  "post_guard_recheck_cost": {
+    "wall_s": 39.471136999782175,
+    "process_peak_rss_bytes": 72974336,
+    "excluded_from_guarded_native_total": true
+  },
+  "guarded_native_total_before_s": 35932.134415415436,
+  "guarded_native_total_after_s": 35965.964857998624,
+  "guarded_native_cap_s": 36500
+}
