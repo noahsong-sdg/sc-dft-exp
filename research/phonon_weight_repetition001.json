@@ -1,0 +1,182 @@
+{
+  "scope": "Exact finite argument-repetition metadata from previously qualified16 selected field evaluations; no cached kernel executed",
+  "beta": 19613.355577892344,
+  "kernel": 2,
+  "zero_kelvin": false,
+  "selected_evaluations": 16,
+  "phonon_partners": 55652,
+  "native_weight_calls_each_function": 2671296,
+  "unique_exact_argument_tuples_across_selected_evaluations": 55280,
+  "ideal_unbounded_memoization_call_reduction": 48.32301013024602,
+  "rows": [
+    {
+      "time_reversal": false,
+      "point": 1,
+      "arm": 1,
+      "row": 1,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5699
+    },
+    {
+      "time_reversal": false,
+      "point": 1,
+      "arm": 1,
+      "row": 2,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5699
+    },
+    {
+      "time_reversal": false,
+      "point": 1,
+      "arm": 1,
+      "row": 3,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5699
+    },
+    {
+      "time_reversal": false,
+      "point": 1,
+      "arm": 2,
+      "row": 1,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5699
+    },
+    {
+      "time_reversal": false,
+      "point": 1,
+      "arm": 2,
+      "row": 2,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5699
+    },
+    {
+      "time_reversal": false,
+      "point": 1,
+      "arm": 2,
+      "row": 3,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5699
+    },
+    {
+      "time_reversal": false,
+      "point": 2,
+      "arm": 1,
+      "row": 4,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 6497
+    },
+    {
+      "time_reversal": false,
+      "point": 2,
+      "arm": 2,
+      "row": 4,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 6497
+    },
+    {
+      "time_reversal": true,
+      "point": 1,
+      "arm": 1,
+      "row": 1,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5699
+    },
+    {
+      "time_reversal": true,
+      "point": 1,
+      "arm": 1,
+      "row": 2,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5699
+    },
+    {
+      "time_reversal": true,
+      "point": 1,
+      "arm": 1,
+      "row": 3,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5699
+    },
+    {
+      "time_reversal": true,
+      "point": 1,
+      "arm": 2,
+      "row": 1,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5632
+    },
+    {
+      "time_reversal": true,
+      "point": 1,
+      "arm": 2,
+      "row": 2,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5632
+    },
+    {
+      "time_reversal": true,
+      "point": 1,
+      "arm": 2,
+      "row": 3,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 5632
+    },
+    {
+      "time_reversal": true,
+      "point": 2,
+      "arm": 1,
+      "row": 4,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 6497
+    },
+    {
+      "time_reversal": true,
+      "point": 2,
+      "arm": 2,
+      "row": 4,
+      "native_weight_calls_each_function": 166956,
+      "unique_exact_argument_pairs": 6420
+    }
+  ],
+  "measured_cache_speedup": false,
+  "full_Z_speedup_proven": false,
+  "full_state_temperature_reuse_qualified": false,
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/selected_field_rows001_manifest.json",
+      "bytes": 97411,
+      "sha256": "721744fc3e4b484201b4c236f5b8d7c36b7f0298945b3858f73ad808f6eef0df"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/selected_field_rows001_result.json",
+      "bytes": 12663,
+      "sha256": "38d8a7c27f0d9bcde16a40060a2414da8c1e8c9f8dcf836f3494fc758f95c7bc"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/selected-field-rows-001/partners.bin",
+      "bytes": 2174080,
+      "sha256": "0d0c8c974d6ffecfa40a255c2ba538051cfd390c6742c13fe171ca6135f44fd9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/selected-field-rows-001/expanded.bin",
+      "bytes": 17334272,
+      "sha256": "f1014126a6d8dff858d03705ab137c660965cffb4d06ca6535269ba3815ee969"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/selected-field-rows-001/rows.in",
+      "bytes": 121,
+      "sha256": "073102c2f46ad03e26a58ad5e8db650fc6de2e4645bc83cd5a8fcab531ce70c9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/selected_field_row.f90",
+      "bytes": 2623,
+      "sha256": "b31611438eab139c7c08cb1c8d951772a6bda28017206b377e6a83bde6aea465"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-004/qe/SCTK/src/sctk_kernel_weight.f90",
+      "bytes": 31781,
+      "sha256": "be65635480e03d9e62c4ebffa7b943e040e5e64476ae3e3e4456e33fe58897be"
+    }
+  ],
+  "audit_wall_s": 0.9237504592165351
+}

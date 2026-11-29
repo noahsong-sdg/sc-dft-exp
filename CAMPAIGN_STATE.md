@@ -10,6 +10,11 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Exact phonon-weight repetition audit:2,671,296 calls/function across16 saved
+field evaluations but55,280 distinct argument tuples. Ideal call ratio48.323,
+NOT a measured speedup. [Dependency audit and bounded next test](research/PHONON_WEIGHT_REUSE_AUDIT001.md).
+No solver is running; guarded ledger unchanged.
+
 Independent periodic current-functional control001 accepted.9cases on256²/512²:
 2*Hartree slope equals conventional uniform-gap BCS stiffness; varying-gap
 identity includes explicit nonzero gap-gradient term. Maxidentity7.6762e-17,
