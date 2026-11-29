@@ -24,8 +24,8 @@ not exhaustive independent all-entry recalculation or a physical error bound.
 Full array: research/raw/temperature-z-2k-segment-009/full-z.bin and full-z.meta.
 Do not edit old sweep raw flags or frozen source files.
 
-No live job/watcher. Latest guarded campaign total28382.61927916607s;
-current admitted ceiling30000s;remaining1617.3807208339313s. Historical11357.646588s
+No live job/watcher. Latest guarded campaign total28621.092958083227s;
+current admitted ceiling30000s;remaining1378.9070419167729s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -53,18 +53,18 @@ mode certificates. [Trace](research/TEMPERATURE_TRIAL_IMAGE_TRACE001.md).
 [Direct/split qualification](research/TEMPERATURE_IMAGE_QUALIFICATION_RESULT001.md)
 ACCEPTED194.2033952078782s; direct128 versus64+64 checkpoint BITWISE equal;
 all51column uncached controls/streamed finite/support/oldleft checks and2023pinsPASS.
-Source/runtime files now frozen. Latest production segment007 ACCEPTED;
-ordered completion57344/66867. [Result](research/TEMPERATURE_IMAGE_SEGMENT_RESULT007.md).
-Guard239.6208026665263s;row-only151.457937s;sampled group
-1.046478GiB. All51column controls, full streamed finite/support/
+Source/runtime files now frozen. Latest production segment008 ACCEPTED;
+ordered completion65536/66867. [Result](research/TEMPERATURE_IMAGE_SEGMENT_RESULT008.md).
+Guard238.4736789171584s;row-only152.041127s;sampled group
+1.094254GiB. All51column controls, full streamed finite/support/
 old-left byte preservation/context/terminal closurePASS. Check raw root
-research/raw/temperature-image-2k-segment-007 before restarting.
+research/raw/temperature-image-2k-segment-008 before restarting.
 
 [Admission](research/TEMPERATURE_IMAGE_ADMISSION001.md) remains <=9contiguous
 segments, <=8192rows/hard300s/3GiB each, within30000s. No source edits/retries.
-Next contiguous rows57345:65536; same frozen source/context.
-Measured guard239.6208026665263s remains below280s forecast; remaining
-2segments at280s=560s plus reserved180s mode <=remaining1617.3807208339313s.
+Next contiguous rows65537:66867; same frozen source/context.
+Measured guard238.4736789171584s remains below280s forecast; remaining
+1segments at280s=280s plus reserved180s mode <=remaining1378.9070419167729s.
 First-segment row cost151.785189s/8192, but keep conservative<280s per full
 segment to allow row/cache/closure variability. Hard300s unchanged. Public exact
 next manifest before launch; recheck forecast after each receipt. No automatic
