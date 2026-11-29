@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank58 trial007 exact prospective manifest
+
+Exact sourceb05761594872219093b25a30b590093c8b6e898a / CI46262247533 PASS.
+Fresh research/temperature_occupation_candidate007_manifest.json binds3071pins;
+root raw/temperature-occupation-candidate-2k-007. Publish before one guarded
+trial launch. Hard120s/quiet120/3GiB/single-thread; native before34055.1763510833s,
+cap34500 unchanged; worst trial leaves324.8236489167s. No result yet; no full
+space/physical acceptance. No other owned heavy job. Goal incomplete.
+
 ## Rank58 trial/helper/screen007 source locally qualified
 
 15focused PASS0.047s;769tests PASS100.725s;565Python compile/moment/diff PASS.
