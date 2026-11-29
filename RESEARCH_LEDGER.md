@@ -6815,3 +6815,23 @@ next manifest before launch; recheck forecast after each receipt. No automatic
 retry or tolerance/deadline widening.
 Result research/TEMPERATURE_IMAGE_SEGMENT_RESULT004.md.
 Unnormalized images only; no mode/gap/response accepted. Docs-only diffcheckPASS.
+
+## Ordered2K image segment005 accepted
+
+Rows32769:40960;completion40960/66867;all51column
+uncached controls/streamed finite/support/preserved prior-left bytes/terminal
+closurePASS. Error8.218252467440124e-17<=bound2.366323954858118e-13.
+Guard238.48177954135463s;rows151.142336s;individual
+1145323520B/group1174257664B.
+Sourcee4bc185 CI46224994148 and local482tests/build gates reused unchanged.
+Exact prospective manifest public before launch;no retries/source changes.
+New guardedtotal27903.65516812479s/cap30000;remaining2096.344831875209s;no livejob/watcher.
+Next contiguous rows40961:49152; same frozen source/context.
+Measured guard238.48177954135463s remains below280s forecast; remaining
+4segments at280s=1120s plus reserved180s mode <=remaining2096.344831875209s.
+First-segment row cost151.785189s/8192, but keep conservative<280s per full
+segment to allow row/cache/closure variability. Hard300s unchanged. Public exact
+next manifest before launch; recheck forecast after each receipt. No automatic
+retry or tolerance/deadline widening.
+Result research/TEMPERATURE_IMAGE_SEGMENT_RESULT005.md.
+Unnormalized images only; no mode/gap/response accepted. Docs-only diffcheckPASS.
