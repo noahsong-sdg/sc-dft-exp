@@ -8817,3 +8817,13 @@ pilot remain unqualified; no owned job/watcher. Native34970.24797341632s/cap3530
 unchanged,329.75202658367925s remain. Next exact-source CI then fresh prospective
 build admission; no imported8.05K acceptance or tolerance change. Conditioning
 and physical-response goal incomplete.
+
+## Exact v3 matched2K P build002 staged; not launched
+
+Source81674cc1c0bbdb97f1d32a375b84eb2482afbfd3/CI46270102573 PASS.
+3184-pin manifest binds fresh raw/temperature-compact-P-build-002, exact20-source
+prospective plan and reference libraries. Staging8.357566s/33439744B parent peak
+additional. Publish before one hard60s build with quiet120s/3GiB/one-thread/
+scoped caffeinate. No material pilot admitted. Native34970.24797341632s/cap35300,
+329.75202658367925s remain. See research/TEMPERATURE_COMPACT_P_BUILD_ADMISSION002.md.
+No owned job/watcher yet; full conditioning and response remain unverified.
