@@ -36,8 +36,8 @@ Failure record research/TEMPERATURE_CANDIDATE_FAILURE001.md. No automatic retry.
 Fresh2K mode computation ACCEPTED, seed route REJECTED;
 selected_index=0; no qualified conventional mode and no gap solve launched.
 Result research/TEMPERATURE_MODE_RESULT001.md; root raw/temperature-mode-2k-001.
-Latest charged guarded campaign total28849.999364458807s (includes failed8.555s);
-current admitted ceiling30000s;remaining1150.000635541193s. Historical11357.646588s
+Latest charged guarded campaign total28918.96682016723s (includes failed8.555s);
+current admitted ceiling30000s;remaining1081.0331798327716s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -219,5 +219,16 @@ one native initialization, direct128 vs64+64, original arithmetic/controls.
 Hard180s/3GiB; quiet120;forecast<120s/<1.6GiBindividual; one job/no retry.
 Before28849.999364458807s/cap30000; worst180 leaves970.000635541193s.
 No full pass admitted; inspect terminal receipt before any next native decision.
+Qualification launcher33057 terminalFAIL68.967455708s; watch failed, no action
+checkpoint/readback. Manifest/admission public8904381 before launch. No retry.
 See research/TEMPERATURE_RESIDUAL_QUALIFICATION_ADMISSION001.md and
 research/temperature_residual_qualification001_manifest.json.
+
+## Qualification001 early native failure
+
+See research/TEMPERATURE_RESIDUAL_QUALIFICATION_FAILURE001.md. New driver
+checks allocatable dxq before grid initialization; upstream allocation happens
+later. No nonlinear residual/arithmetic performance evidence. Failure charged,
+all2288pins unchanged; no live material job. Next actual-driver lifecycle
+regression and separate source-versioned relocation of Q0 check after verified
+initialization; retain nonzero-Q rejection. No corrected run admitted.

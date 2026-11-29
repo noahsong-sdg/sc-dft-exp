@@ -7113,3 +7113,15 @@ this pilot qualifies nonlinear arithmetic/checkpoints and measures a full-pass
 forecast.2288pin exact manifest/admission must be public before launch.
 Charged before28849.999364458807s/cap30000; no cap increase/full-pass admission.
 Failure charged/no automatic retry. Records-only diff gate.
+
+## Nonlinear qualification001 early native failure
+
+Terminal FAIL68.96745570842177s, child SIGSEGV before coefficients/grid; no
+weights/action/checkpoints/readback.2288pins unchanged. Early new ANY(dxq/=0)
+precedes allocation in upstream grid construction; old map checks after init.
+Source/symbol/disassembly trace recorded; actual-driver lifecycle regression
+next. Preserve failed source/root, version smallest placement fix and retain
+Q0 rejection; all source/CI gates and new explicit decision before any attempt.
+Peak individual133152768B/group142180352B is failed early residency, not an
+improvement. Charged total28918.96682016723s/cap30000; remaining1081.0331798327716s.
+No material job or automatic retry. Records-only diff gate.
