@@ -8352,3 +8352,15 @@ requires accepted trial005,exact passed screen CI and public prospective manifes
 with actual terminal charge. Trial source f51713c CI46254139835 still installing
 native fixture dependencies at last live check. No watcher/native job. Cap33100/
 used32453.649346125163s unchanged; goal incomplete; earlier entries historical.
+
+## Rank56 candidate005 prospective exact admission
+
+**Rank56 candidate005 exact manifest prospectively admitted; not yet launched.**
+[Manifest](research/temperature_occupation_candidate005_manifest.json):2879pins,
+source f51713c198c5597fed9a16568581e640c3f18568 exactCI46254139835 SUCCESS.
+Source screen b8d51b96264e8126ec1bf779686f82333c66d93d CI46254367254 SUCCESS.
+Fresh raw/temperature-occupation-candidate-2k-005; quiet120 then hard120s/3GiB,
+single thread; native before32453.649346125163s/cap33100 unchanged. One trial
+only; no retry/deadline/tolerance change or followup launch. No owned watcher/job
+at publication. Reduced result will still need independent acceptance and separate
+screen staging. Goal incomplete; earlier entries historical.

@@ -10,6 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank56 candidate005 exact manifest prospectively admitted; not yet launched.**
+[Manifest](research/temperature_occupation_candidate005_manifest.json):2879pins,
+source f51713c198c5597fed9a16568581e640c3f18568 exactCI46254139835 SUCCESS.
+Source screen b8d51b96264e8126ec1bf779686f82333c66d93d CI46254367254 SUCCESS.
+Fresh raw/temperature-occupation-candidate-2k-005; quiet120 then hard120s/3GiB,
+single thread; native before32453.649346125163s/cap33100 unchanged. One trial
+only; no retry/deadline/tolerance change or followup launch. No owned watcher/job
+at publication. Reduced result will still need independent acceptance and separate
+screen staging. Goal incomplete; earlier entries historical.
+
 **Rank56 rejection-screen005 source locally qualified; exact public CI pending.**
 [Source](research/TEMPERATURE_OCCUPATION_SCREEN_SOURCE005.md):7focused PASS0.030s,
 714tests PASS97.449s;542Python compile/moment/diff PASS. Only rank/generation/source
