@@ -10,6 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank57 screen006 arithmetic accepted; sampled witnesses do not reject
+
+3016pins/readback/direct-split PASS; nine observations/six complete LEFT rows
+have no rejection. Max lower bound2.3519347617396682e-11Ry<1e-10; full norms
+unknown, NOT equilibrium acceptance. See research/TEMPERATURE_OCCUPATION_SCREEN_RESULT006.md.
+Guard130.549072375s/~1030MiB sampled group; readback0.0462s and witness5.2714s
+additional. Watcher24827/session21867 terminal; no owned heavy job.
+Native33465.21189395836s/cap33800;334.78810604164s remain. Next qualify a
+separate full-residual validation owner/admission; rejected-only enrichment
+owner is inapplicable. No native followup/cap extension admitted. Goal incomplete.
+
 ## Sole rank57 screen006 watcher
 
 Exact manifest public7f63452 before launch. WatcherPID24827 / exec session21867
