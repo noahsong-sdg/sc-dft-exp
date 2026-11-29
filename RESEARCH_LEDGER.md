@@ -8933,3 +8933,16 @@ coverage/progress/old prefix. Native arithmetic unchanged. Parent preflight3254
 pins PASS15.161386958s/57851904B additional. Focused2PASS2.367s;815suite PASS125.183s;
 586Python compiled,moment/diff PASS. Complete-P acceptance stays provisional
 until independent full-action checks; conditioning/physical response still open.
+
+## Exact complete2K P admission001 staged; cap36500, not launched
+
+Source9909ed50c6b3f46028ce74cbb593afed3437801b/CI46273272932 PASS.
+3263-pin manifest binds fresh raw/temperature-compact-P-complete-001 and qualified
+v3/checkpoint64/matched2K provenance. Staging16.964025208s/57982976B additional.
+See research/TEMPERATURE_COMPLETE_P_ADMISSION001.md and recorded value decision.
+Upon publication nativecap35300->36500 solely for one hard1200s completion;
+native35012.19199429112s,1487.808005708881s available,worstafter36212.19199429112s.
+Historical11357.646588s separate;combinedcap47857.646588s<16h. No automatic
+retry/resume/extension/second pass. Quiet120s/3GiB/one-thread/scoped caffeinate.
+Rows65:66867,unchanged executable; independent full-P action/norm/response still
+open even if structure completes. No owned job/watcher yet; goal incomplete.

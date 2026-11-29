@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Exact complete2K P admission001 staged; cap36500, not launched
+
+Source9909ed50c6b3f46028ce74cbb593afed3437801b/CI46273272932 PASS.
+3263-pin manifest binds fresh raw/temperature-compact-P-complete-001 and qualified
+v3/checkpoint64/matched2K provenance. Staging16.964025208s/57982976B additional.
+See research/TEMPERATURE_COMPLETE_P_ADMISSION001.md and recorded value decision.
+Upon publication nativecap35300->36500 solely for one hard1200s completion;
+native35012.19199429112s,1487.808005708881s available,worstafter36212.19199429112s.
+Historical11357.646588s separate;combinedcap47857.646588s<16h. No automatic
+retry/resume/extension/second pass. Quiet120s/3GiB/one-thread/scoped caffeinate.
+Rows65:66867,unchanged executable; independent full-P action/norm/response still
+open even if structure completes. No owned job/watcher yet; goal incomplete.
+
 ## Bounded complete2K P decision and completion owner source qualified
 
 Choose complete first pass over another inconclusive sampled-column producer:
