@@ -6363,3 +6363,18 @@ Source27f85b5 CI46211113465PASS; protocol2da3203 CI46211145442PASS.
 aftergate. Charge25280.325115043055s/26100; remaining819.674884956945s.
 No livejob/watcher. Both individual and sampledgroup peaks reported; no matched
 whole-study RAM/speedup claim. Conditioning/functional/2K/4K/1%/coldstart open.
+
+### Fine-response single-energy weight extraction source
+
+Previous goal turn progress: qualified offgrid effect published702596f. Source
+trace found calc_dosk energy rows independent: same native tetrahedra/bands and
+one original energy can reproduce full raw moment row without100-energy work.
+New fine_response_slice driver/makefile freshly compile the unchanged qualified
+nested velocity/current geometry path, dump32768 band7 fine DOS/v/h weights and
+project each to512cells x2sides. New scale-specific comparator/rejection tests;
+predeclared bounds and hard60s/quiet120/3GiB in OFFGRID_FIELD_PILOT.md.
+No gap or weighted response result yet; no materialjob/admission expansion.
+
+Fine-slice source finalgate:434tests78.458sPASS;416PythoncompilePASS;
+moment_refinement/diffcheckPASS; fresh native sourcebuildPASS with517unchanged
+link/source inputs. No executable edits aftergate. No separate typecheck.

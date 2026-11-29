@@ -339,3 +339,31 @@ Source/protocol CI46211113465/46211145442PASS; accepted result
  offgrid_field_edge001_result.json. Nativecharge25280.325115043055s/26100.
 Next controlled weighted response comparison must decide how to reconstruct
 angular gap field consistently; single-edge variation is not final acceptance.
+
+## Fine response weights slice001 preregistration
+
+The prior directed edge is NOT an angular integral. Extract original32-node
+fine DOS, nested64 fourth-order velocity and unchanged curvature at exactly the
+dominant band7 energy6.239331689122935e-5Ry. Follow the owning native moment path
+with unchanged qualified current_geometry/nested_velocity_input; calc_dosk
+is independent in energy index. Temporarily nx=1 with xi0(1)=the existing native
+energy; retain its original dx0. No new energy quadrature or gap calculation.
+Freshly compile driver/current_geometry/nested_velocity_input against pinned
+qualified serial QE archives/modules; old objects/executable not reused.
+
+Before weighting a gap, project fine DOS/velocity-squared/curvature to all512
+cells on EACH shifted/unshifted response grid with unchanged interpol_indx.
+Require all3fields to reproduce saved raw moment energy row. Per-field bound
+2e-12*maxabs(reference)+256*eps*sumabs(reference), fixed BEFORE material run.
+Scale-specific bound preserves tiny velocity/curvature units; allzero references
+require exactzero. Fine dump3*32768 doubles786432B, projection3*1024 doubles24576B.
+Require exact energy/dx/q/volume, native completion marker, finite arrays,
+immutable source/build/used-input pins and terminal guardPASS. Preserve signed
+fine weights; no probability/sampling or response-convergence interpretation.
+
+One fresh execution after sourcegate/public pinning: forecast<20s/256MiB,
+hard60s/3GiB/120snormal. Existing total25280.325115043055s/26100;
+remaining819.674884956945s. No budget expansion/automatic retry. Sourcebuild/
+tests/preparation separately unmetered per ledger policy. This extracts and
+qualifies weights only; next actual weighted comparison must retain the complete
+angular support or explicitly measure excluded support without inventing gaps.
