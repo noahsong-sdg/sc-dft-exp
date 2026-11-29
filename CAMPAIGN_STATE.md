@@ -10,6 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Sole rank58 trial007 watcher
+
+Exact manifest public40c22c6 before launch. GuardPID13588 / exec session27902
+confirmed waiting for120continuous normal-pressure seconds (observed1).
+Fresh raw/temperature-occupation-candidate-2k-007;hard120s/3GiB;before
+34055.1763510833s/cap34500. Follow this handle only; no duplicate/retry.
+On terminal PASS run /tmp/sc-dft-accept-occupation-candidate007.py once;
+independently replay/read back, publish actual charge/result before staging
+screen007. On failure preserve/charge; no deadline extension. No full action
+admitted. Scientific goal incomplete; no other owned heavy job.
+
 ## Rank58 trial007 exact prospective manifest
 
 Exact sourceb05761594872219093b25a30b590093c8b6e898a / CI46262247533 PASS.
