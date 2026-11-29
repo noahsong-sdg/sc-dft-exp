@@ -10,6 +10,11 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Segment006 watcher/job active: research/raw/temperature-z-2k-segment-006;
+owner98091, manifest288f25e public before launch, unchanged sweep source8876026.
+Rows41217:49408; quiet120/hard240s/cap27900s. Inspect live owner/receipt
+before resuming; no duplicate/retry. No006 result accepted yet.
+
 New2K oracle Python owner/readback source ready, not material run.
 [Trace/gate](research/TEMPERATURE_Z_ORACLE_OWNER001.md):467tests78.147sPASS,
 444Pythoncompile/moment/diffcheck/fresh10objectnativebuildPASS; no typecheck.
