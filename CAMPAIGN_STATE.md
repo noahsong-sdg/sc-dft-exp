@@ -10,6 +10,24 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Matched 2 K selected defect owner locally qualified; no material launch
+
+New temperature_compact_defect.py replays the full-P saved-field action controls,
+requires the same inverse in both20-object builds, exact prospective/actual
+reference plans and explicit2K startup. Frozen native defect_v2 arithmetic and
+independent saved-kernel row/C readback reused. Old19-object/seed/Dv contracts
+remain frozen. Native thermal-tail fixture and stale/legacy parent/receipt/
+limits/progress/C regression checks PASS. Focused3PASS3.461s;
+full822tests PASS129.929s,592Python compiled,moment/diff PASS.
+See research/TEMPERATURE_COMPACT_DEFECT_OWNER.md.
+Previous saved-field source daa80be CI46275350701PASS; result b978dae
+CI46275444028PASS. Current new owner public source CI required before material.
+Value decision research/TEMPERATURE_DEFECT_VALUE_DECISION001.md proposes separate
+one60s build and one90s selected-row diagnostic inside unchanged36500s cap;
+native35726.027377416234s,773.972622583766s remain. No cap increase or full second
+pass/retry admitted; exact separate public manifests required before launches.
+No owned native job/watcher yet. Goal incomplete; no norm or physical response.
+
 ## Complete 2 K P saved-field action controls passed
 
 Public source daa80beb1356435798f441f5a737e06525f02eb2 adds streamed
