@@ -6158,3 +6158,14 @@ nativeguard ledger remains separate/unmetered. No nextrun/expansion admitted.
 Next trace nativeinterpolation exactcoarsenodevalues before an off-grid
 energydependent gap-equation extension pilot. Stockdeltaf zeroenergy/output
 and frequencyinterpolation semantics are not a finer equilibrium certificate.
+
+### Coarse interpolation coefficient001 admission
+
+One fresh build+native normalized-coefficient replay, all512coarse targets,
+512partners,512*26compactsource slots/pair, bothTRsettings. Exactinteger
+A*sumB-B*sumA==0 atdyadicnodes; positive normalizers; weights0/1;
+originalassignmenttotals mustequal geometry001. NoDFTpayload/Z/gap/response.
+Forecast<120s/256MiB hard180s/3GiB/120squiet; within remaining866.5604407071696s,
+no expansion. Pinned unchanged fournative routines plusstorage/driver only.
+This is mathematical coefficientreproduction, not realpayload rounding or
+microscopic convergence. See ANGULAR_INPUT_FEASIBILITY.md preregistration.

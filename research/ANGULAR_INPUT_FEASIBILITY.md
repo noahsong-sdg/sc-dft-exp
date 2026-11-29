@@ -163,3 +163,44 @@ any off-grid response interpretation. Specify target energy and interpolation
 of frequencies explicitly. A successful extension would test response quadrature
 for a declared coarse-input model; independent finer microscopic inputs and
 full conditioning/normalization still remain necessary for a1% claim.
+
+## Coarse interpolation coefficient001 admission
+
+Admit one fresh source-only control within the remaining866.5604407071696s;
+no budget expansion. Forecast<120s/<256MiB, hard180s/3GiB,120s normal-pressure
+prerequisite. The guard covers compilation and both explicit time-reversal cases.
+No interaction payload, Z, gap equation or response is evaluated in this control.
+Build only the pinned unmodified k_kplusq_sym, k_kplusq_sym_f, interpol_g_v
+and interpol_indx routines against storage declarations and the new driver.
+Use the accepted geometry001 actual-cell/Cartesian-q input unchanged except tag.
+
+Root question: expand_g_v_f applies a second symmetry/interpolation average
+and then divides by a partner-dependent weight sum. Does that reproduce the
+original expand_g_v normalized compact-source coefficients at coarse nodes?
+A correct index map alone did not answer this normalization question.
+
+For EACH512 coarse unshifted target and512 shifted partner, count every source
+(k,irreducible-q) contribution in the original expansion as B, and every nonzero
+interpolated contribution as A. All interpolation weights must be EXACT0 or1
+at these dyadic nodes. Require positive normalizers b=sum(B), a=sum(A), then
+check EVERY integer cross product A*b-B*a equals0. int64 arithmetic avoids a
+floating tolerance. Each pair has512*26 source slots, including absent slots.
+This proves equality of the linear coefficients for arbitrary compact-source
+values, stronger than testing a few selected interaction payloads. It does NOT
+assert floating accumulation order/bitwise equality for arbitrary real inputs.
+Exact equality of normalized coefficients implies mathematical equality of
+interpolated gg, Vc and phonon frequencies at these nodes; finite-precision
+value replay and downstream Z/map remain separate before physics use.
+
+All512 targets, both time-reversal settings, all partners/source slots must
+pass. Direct assignment totals must equal accepted geometry001638976/1277952.
+No tolerance relaxation or automatic rerun if the identity fails. Native output
+records each target's cross-product error, assignment totals and normalizer range.
+Tests reject changed source, duplicate/missing routine, stale/truncated/extra rows,
+wrong coefficient error, zero normalizer and reordered targets. The compiled
+material replay supplies the substantive native arithmetic test.
+
+Memory uses two bounded integer coefficient counters for ONE target at a time,
+the native geometry lookup and interpolation workspace. It never materializes a
+full four-momentum interaction tensor. This check can qualify a native extension
+mechanism for a declared coarse-input model, not missing microscopic angular data.
