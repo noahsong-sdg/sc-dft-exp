@@ -24,8 +24,8 @@ not exhaustive independent all-entry recalculation or a physical error bound.
 Full array: research/raw/temperature-z-2k-segment-009/full-z.bin and full-z.meta.
 Do not edit old sweep raw flags or frozen source files.
 
-No live job/watcher. Latest guarded campaign total26428.822161042448s;
-current admitted ceiling27900s;remaining1471.177838957552s. Historical11357.646588s
+No live job/watcher. Latest guarded campaign total26519.830144876s;
+current admitted ceiling27900s;remaining1380.1698551240006s. Historical11357.646588s
 separate. Remaining-Z admission does not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -51,7 +51,14 @@ New Q-only source and a single240s partial pilot are prepared under
 [protocol001](research/TEMPERATURE_TRIAL_IMAGE_PROTOCOL001.md), within27900s.
 No full image sweep,2Kgap or4Kproduction admission. Local474tests87.721sPASS;
 448PythoncompilePASS;moment exit0;fresh15objectbuild8.2563sPASS.
-Public source CI and exact manifest must pass/publicly precede pilot launch.
+Public source70bf98b CI46223996801PASS; manifest2450444 public before launch.
+Pilot ACCEPTED91.0079838335514s /1.077118GiBsampled group; all51columns
+uncached controls/independent stream readback/1985closurepinsPASS.
+[Result](research/TEMPERATURE_TRIAL_IMAGE_RESULT001.md). Four64row times
+1.288219–1.525886s project1345.9–1594.2s row-only for full sweep, before
+setup/checkpoints/validation/variability. Current1380.17sremaining is inadequate
+for that forecast plus overhead. New checkpointed source path and conditional
+resource admission needed before complete images; no full-sweep launch yet.
 Old images avoided:55439040B; no measured global RAM reduction claim.
 
 ## Frozen 8.05 K anchor and open scientific gates

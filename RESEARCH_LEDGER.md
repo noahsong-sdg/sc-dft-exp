@@ -6682,3 +6682,20 @@ research/temperature_trial_image_gate001.json. Prospective protocol001 admits
 one240s partial pilot within existing27900s cap, not full image/gap production.
 No runtime launch yet; public source CI and input manifest precede launch.
 Guarded total unchanged26428.822161042448s; no live job/watcher.
+
+## Fresh2K all51column partial image pilot accepted
+
+Source70bf98b CI46223996801PASS;prospective inputs2450444 public before
+launch. Actual guard91.0079838335514s,individual1131331584B,
+sampled group1156546560B;quiet120passed. Qonly/nooldimages,
+Gram/finite/padding/beta/context,all51column uncached sums/increments and
+independent persisted partial readbackPASS;1985acceptedclosurepins. Error
+3.6422416731934915e-20<=bound2.366250553200091e-13. No full image/gap/response accepted.
+Four64row block times[1.517896, 1.345909, 1.288219, 1.525886]s; row-only full projection
+1345.9–1594.2s excludes overhead/variability. New guarded total
+26519.830144876s/cap27900;remaining1380.1698551240006s. No livejob/watcher.
+Current cap insufficient for upper row projection plus overhead; do not run
+a full sweep without new checkpointed source/prospective resource decision.
+Q-only avoids~53MiBobsoleteAQ, not measured global RAM reduction.
+Result research/TEMPERATURE_TRIAL_IMAGE_RESULT001.md. Docs/results-only
+diffcheckPASS; prior source tests/build/CI unchanged, no redundant fullsuite.
