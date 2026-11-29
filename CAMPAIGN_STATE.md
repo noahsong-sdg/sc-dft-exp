@@ -10,6 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank53 candidate002 ACCEPTED as a reduced root only.**
+[Result](research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT002.md):39.799904167s,
+181.59MiB sampled group;2606pins; two starts agree5.17e-14, independent
+ancestry/saved-array checks PASS. Fermi means1.39773/1.39120meV. Native
+30417.441150542665s/cap31000;remaining582.5588494573349s. Source for conditional screen
+9057772 CI46244220737 PASS; next exact screen manifest/publication then quiet
+resource gate. No full residual/response acceptance. Earlier live state is historical.
+
 **Rank53 candidate002 watcher LIVE.** Watcher8056 verified live, normal pressure;
 launcherexec1507; root `research/raw/temperature-occupation-candidate-2k-002`.
 Source62ee76a CI46243984231 PASS; exact2594pin manifest8472f35 public before
