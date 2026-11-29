@@ -6,58 +6,30 @@ Read [current state](CAMPAIGN_STATE.md) and
 an actually reliable, reproducible material response on the laptop; it is **not
 yet achieved**. Progress and negative controls will remain public here.
 
-Current checkpoint: the [independent saved-data diagnosis](research/FAILED_INVERSE_DIAGNOSIS.md)
-rejects the66-column inverse candidate: its3training rows pass, but5of6validation
-rows still fail. No full-norm sweep was run. The original inverse job timed out
-across Mac sleep and remains failed; a separate44.95s/128.89MiB readback checked
-its data without rerunning the inverse. A [saved-row audit](research/SAVED_ROW_COVERAGE.md) verified88reusable rows
-across both grids for broader diagnosis before further kernel work. The scientific goal remains open.
+Current checkpoint: both the fresh2K and8.05K niobium candidates pass the
+registered full stationary-residual thresholds. These are residual gates,
+not conditioned solution-error bounds or accepted physical response predictions.
+See [2K evidence](research/FRESH_STATIONARITY_2K.md) and
+[8.05K evidence](research/FRESH_STATIONARITY_805K.md).
 
-Latest: the fresh source-only8.05K niobium candidate passes both registered full
-stationary-residual thresholds. A separately checked inverse-correction step
-reduces the maximum residual by3.97×; the negative step fails the maximum target.
-See the [stationarity evidence](research/FRESH_STATIONARITY_805K.md) and
-[correction evidence](research/CORRECTION_ACTION_805K.md). These are finite residual
-gates, not a conditioned gap-error bound or an accepted physical response.
+At2K the complete saved same-side error blocks exclude all three tested
+fixed operator2norm criteria for the current inverse. A targeted block
+correction is [numerically feasible](research/TEMPERATURE_BLOCK_RESOLVENT_RESULT001.md):
+all small-matrix entries, inverse products and every-state original-factor
+identities pass independent controls. Its saved-data diagnostic took9.43s with
+184.77MiB peak process RSS. It evaluates no new kernels and adopts no inverse;
+transformed cross-side error remains unqualified. The
+[next saved-field probe](research/TEMPERATURE_BLOCK_CROSS_PROBE_OWNER.md) avoids
+assuming unverified inherited basis actions. Source tests are public; real probe
+results are pending exact source CI.
 
-The compact streamed route now has a [qualified material restart](research/compact_p_material001_result.json):
-continuous64 and checkpoint32+32 give bitwise-identical partial P, independently
-matching the earlier accepted material output. That test took30.05s with1.00GiB
-peak RSS. The [complete P pass](research/compact_p_segment001_result.json) has now finished
-all66,867left rows in506.08s with1004.83MiB peak RSS. Checkpoint/provenance and
-full progress checks pass. [Independent saved-image controls](research/compact_p_actions001_result.json)
-pass all51rank components (maxdifference1.64e-14). A [selected defect diagnostic](research/compact_defect_material001_result.json)
-then found three independently checked complete row sums123.7–272.5, far above
-the unit-contraction requirement. The current stored inverse does not qualify
-the unweighted infinity-norm route; the full second sweep was not launched.
-A [retained-row diagnosis](research/RETAINED_ROW_SPECTRUM.md) then found99.953%
-of the sampled squared defect concentrated in one input direction almost outside
-the existing basis. It took6.43s and268.53MiB peak memory, with independent checks.
-Derivative-weighted trial inputs now have [complete interaction actions and
-projection rows](research/FULL_ENRICHMENT_ADMISSION.md), computed in507.83s at
-967.67MiB peak with36numerical controls passing. The [fixed held-out inverse test](research/ENRICHED_INVERSE_PROTOCOL.md) reduced
-all nine row sums about tenfold but left11.67–25.69, still above one. That
-candidate is rejected for this contraction route; no full sweep or inverse
-adoption. The diagnostic took30.27s at312.83MiB peak.
-Completing the original nine resolved training directions also [failed the
-fixed inverse gate](research/RESOLVED_INVERSE_PROTOCOL.md): checked row sums
-remain11.19–25.49. The selected directions disappear accurately, but remaining
-error persists. An [updated training-residual diagnosis](research/UPDATED_TRAINING_SPECTRUM.md)
-identified three different candidate directions. Their [saved native context](research/UPDATED_NATIVE_CONTEXT.md)
-was assembled in5.34s using29.69MiB, preserving every projection record bitwise.
-The [next action test](research/ITERATIVE_ACTION_PASS.md) computes only the three
-missing actions. They are now complete and independently checked. The
-[63-column inverse](research/ITERATIVE_INVERSE_PROTOCOL.md) improves tested row
-defects to2.17–5.99 but still fails the below-one gate; it is rejected and no full
-norm sweep is launched. The next [saved-row diagnosis](research/ITERATED_TRAINING_SPECTRUM.md)
-uses original training data only. No inverse or physical response is qualified.
-This is a numerical-route result, not rejection of the niobium solution. The [budget decision and
-resource limits](research/COMPLETE_P_ADMISSION.md) are public.
-Converged gaps at2K/4K, complete conditioning/error transport, response normalization,
-state mapping and the registered1% uncertainty target remain unqualified.
-
-The earlier bounded campaign and benchmark history follow below. Their passing
-diagnostics do not establish a physical response prediction.
+Current guarded native total is35790.71774099892s under the36500s ceiling;
+historical11357.646588s is separate. Preparation, tests, readbacks, model,
+publication and quiet waits are additional. No accepted whole-response cost
+or physical prediction is available.4K, conditioning/error transport, physical
+current and normalization, relevant grids/reference1% uncertainty and a full
+public cold start remain open. Consult the current state and chronological
+ledger for exact receipts, failed routes, budgets and live ownership.
 
 ---
 
