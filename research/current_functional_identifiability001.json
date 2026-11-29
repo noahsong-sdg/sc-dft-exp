@@ -1,0 +1,46 @@
+{
+  "checked_utc": "2026-11-29T04:50:17.591946+00:00",
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/linear_response.py",
+      "sha256": "3329783e2668d0118da635e52aed6cd2f9111c73965364820b89eae557e6ccee"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-004/qe/SCTK/src/sctk_broyden.f90",
+      "sha256": "1062c2a6656455b223111928fbc37996fce564d6dcf0a3acc945b973a9101598"
+    }
+  ],
+  "web_sources": [
+    "https://arxiv.org/html/2603.05123v2",
+    "https://arxiv.org/html/1610.00109v1",
+    "https://arxiv.org/html/2508.13779v1"
+  ],
+  "native_job": "temperature-image-2k-segment-002; independent source audit only",
+  "physical_response_qualified": false,
+  "raw_primary_html": [
+    {
+      "url": "https://arxiv.org/html/2603.05123v2",
+      "local_path": "/Users/noahs/Developer/sc-dft-exp/research/raw/current-functional-identifiability-001/2603.05123v2.html",
+      "bytes": 671453,
+      "sha256": "ace8a9023b2511a56b76531a9be7f0533e97f9141edcfd40f992c5bba933aa7c",
+      "retrieved_utc": "2026-11-29T04:57:44.766658+00:00",
+      "redistributed": false
+    },
+    {
+      "url": "https://arxiv.org/html/1610.00109v1",
+      "local_path": "/Users/noahs/Developer/sc-dft-exp/research/raw/current-functional-identifiability-001/1610.00109v1.html",
+      "bytes": 951017,
+      "sha256": "77bae4dc2c2ce61c174ebcb138ac6735905c331be302e917047cdf115c7e914a",
+      "retrieved_utc": "2026-11-29T04:57:45.419041+00:00",
+      "redistributed": false
+    },
+    {
+      "url": "https://arxiv.org/html/2508.13779v1",
+      "local_path": "/Users/noahs/Developer/sc-dft-exp/research/raw/current-functional-identifiability-001/2508.13779v1.html",
+      "bytes": 408706,
+      "sha256": "0a309fe86ecccdfa516ac63e51776492ca135c26cf03d12833bb87501f7cd6c1",
+      "retrieved_utc": "2026-11-29T04:57:45.804114+00:00",
+      "redistributed": false
+    }
+  ]
+}
