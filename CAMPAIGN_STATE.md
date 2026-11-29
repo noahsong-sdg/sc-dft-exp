@@ -2261,3 +2261,18 @@ New native35885.37877345769s/cap36500/headroom614.6212265423092s; historical1135
 separate, combined47243.025361457694s. No owned study/watcher or pilot/full-pass
 admission. Real source-build prerequisite closed; material runtime,formation
 enclosures/fullnorm/root/physical response remain open. Goal incomplete.
+
+## Native cross pilot owner/readback source verified
+
+Joins accepted cross build, combined64-row H/G reference and original2K startup
+with exact inverse/U/C/state/kernel identities; new fingerprint/strict fresh
+controls/one60s native receipt. Readback compares every H/G bit and both kernel
+tiles; independently reconstructs all maxima/raw weighted squares with one
+column streaming, validates checkpoint/progress/context/CPU. Partial only, no
+restart or norm adoption. Compiled readback2PASS2.845s/owner3PASS0.012s.
+Real parentpreflight3545pins35.75373679213226s/41353216B additional; final
+metadata checks rerun at later staging. Full python3.13
+research/macos_research_checks_v2.py PASS905tests163.666s;648Pythoncompiled,
+moment_refinement.py/diffPASS. No separate typecheck configured.
+See research/NATIVE_CROSS_PILOT_OWNER001.md. No pilot/admission yet; sourceCI
+required. Native35885.37877345769s/cap36500 unchanged. Goal incomplete.
