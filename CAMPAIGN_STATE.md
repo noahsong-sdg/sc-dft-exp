@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank54 candidate003 ACCEPTED as a reduced root only.**
+[Result](research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT003.md):53.972217500s,
+260.50MiB sampled group,2701pins; independent ancestry/saved arrays PASS.
+Two starts agree6.98e-14, Fermi means1.397118/1.390505meV. Watcher87489/group
+exited; no owned heavy job. Native31079.12497775009s/cap31700;620.875s remain.
+Screen sourcea9c3e32 CI46247541274 PASS; next publish exact screen manifest,
+then quiet/resource gate. No full-space residual/response accepted. Earlier
+entries historical; scientific goal incomplete.
+
 **Rank54 candidate003 watcher LIVE.** Watcher87489 confirmed in ps,
 normal pressure; launcherexec66447. Exact2689pin manifest33007f2 public before
 launch, source1c7e98e CI46247335274 PASS. Quiet120 then hard120s/3GiB; root
