@@ -1742,3 +1742,11 @@ and B R only. Four focused tests PASS0.600s; full832tests PASS130.616s;
 Source/public CI then separate90s prospective admission required. No inverse
 adoption, new kernel, cap increase or physical result. Native total unchanged
 35781.29081608247s/cap36500. See research/TEMPERATURE_BLOCK_RESOLVENT_OWNER.md.
+
+## Block-resolvent001 prospective admission
+
+Source05d43ee/CI46280348412PASS;3404-pin fresh manifest staged53.231503709219396s,
+95240192B additional. One90s saved-data diagnostic after public admission;
+quiet120/3GiB, native before35781.29081608247s/cap36500. No cap increase/kernel
+or inverse adoption; independent full matrix replay required after guard.
+See research/TEMPERATURE_BLOCK_RESOLVENT_ADMISSION001.md. No owned watcher yet.
