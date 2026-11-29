@@ -10,6 +10,21 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Matched2K compact build owner source qualified; exact staging next
+
+New temperature_compact_build.py accepts inverse001/complete closure, selects
+explicit2K startup and one stable P/defect pass, pins configured compilers and
+reference QE libraries. Exact20-source/object dry plan, exact2 executable link
+sets, actual console/object equality and902cache controls required. Rejects
+legacy/duplicate/stale sources, objects, altered guards and missing reference
+libraries; old owners untouched. Full800testsPASS112.354s; focused8PASS1.106s,
+577Python compiled,moment/diff PASS. Startup6fc5472/CI46268583438PASS.
+No real material build or pilot yet. See
+research/TEMPERATURE_COMPACT_BUILD_SOURCE001.md. Next require exact owner source
+CI, stage/publish P-build manifest and one60s admission before quiet120s launch.
+Native34958.936757374875s/cap35300 unchanged;341.063242625125s remain.
+No owned heavy job/watcher; full conditioning/physical-response goal incomplete.
+
 ## Explicit2K compact startup source qualified; material build next
 
 Old compact linker would select nonlinear_map_probe.f90 with hardcoded8.05K.
