@@ -10,6 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Rank54 low-memory occupation diagnosis004 PASS.**
+[Assessment](research/TEMPERATURE_OCCUPATION_DIAGNOSIS004.md): relative occupation
+defect0.0120120811%, down from0.0995394574%;50.771s/80.02MiB, native0s.662tests/
+521compile/moment PASS. Screen still rejects at sampled3.47e-9Ry vs1e-10Ry.
+No heavy job. Native31163.943121250104s/cap31700;536.057s remain. Next prepare
+separately qualified complete action for matched enrichment only; no cap increase
+or native followup admitted. Scientific goal incomplete; earlier entries historical.
+
 **Rank54 screen003 arithmetic ACCEPTED; gap REJECTED.**
 [Result](research/TEMPERATURE_OCCUPATION_SCREEN_RESULT003.md): largest sampled
 lowerbound3.469690036493428e-9Ry vs1e-10; all9observations/6unique rows reject.
