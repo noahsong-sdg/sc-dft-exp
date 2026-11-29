@@ -1732,3 +1732,13 @@ One quiet watcher/current owned job only; hard1200s;30300cap; no retry.
 Poll same handle plus checkpoint/receipt. Expected post-reader prepared at
 /tmp/sc-dft-accept-temperature-residual-full001.py; do not invoke before terminal
 PASS. Source78b804e and all runtime files now frozen in full001 manifest.
+
+## Saved block-resolvent source ready; no material launch
+
+New owner tests the proposed M_s=I-C_s D_s U_s correction using saved factors
+and B R only. Four focused tests PASS0.600s; full832tests PASS130.616s;
+602Python compiled, moment/diffPASS. Real accepted-parent preflight3398pins,
+52.72381179081276s/95207424B additional preparation. No native job/watcher.
+Source/public CI then separate90s prospective admission required. No inverse
+adoption, new kernel, cap increase or physical result. Native total unchanged
+35781.29081608247s/cap36500. See research/TEMPERATURE_BLOCK_RESOLVENT_OWNER.md.

@@ -9240,3 +9240,13 @@ cannot simply be relabeled as newcrossdefect. See source resultdocument.
 This is a proposed algebraic route, not an adopted inverse or newnativeadmission.
 No cap increase/retry/full sweep. Physical current/4K/grids/1%/coldstart gates open.
 
+
+## Block-resolvent feasibility source gate
+
+Saved same-side defects exceed one; targeted candidate T=(I-E_diag)^-1
+cancels diagonal error exactly but still requires transformed cross-side
+qualification. New standalone small-matrix diagnostic and independent streamed
+controls; no kernel or inverse adoption. Focused4PASS0.600s/full832PASS130.616s;
+602Python compile/moment/diffPASS. Preflight52.72381179081276s/95207424B additional.
+Native unchanged35781.29081608247s/cap36500. Separate publication/CI/admission
+before material. See research/TEMPERATURE_BLOCK_RESOLVENT_OWNER.md.
