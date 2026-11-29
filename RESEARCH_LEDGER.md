@@ -7028,3 +7028,21 @@ all source/CI gates; new explicit corrected-source resource decision/manifest
 before any runtime. No tolerance/amplitude retuning or kernel allocation.
 Records-only staged diff gate; original504tests describe failed source coverage,
 not proof that the real serialization was accepted. Scientific goal incomplete.
+
+## Candidate reader repair002 source gate
+
+Preserved all failed v1 pinned files. Separate v2 numerical driver differs
+only by trimming surrounding whitespace before comparing canonical'T'; make/
+owner select v2 source/object closure. Frozen readback/core unchanged. Real
+Fortran logical-writer regression reproduces v1 failure and proves v2 success
+through independent nonlinear readback;false/malformed flags still rejected.
+Adjacent stale state/branch/coefficients/provenance/fresh-root/terminal controls
+retained. No new mathematical algorithm or post-failure tolerance change.
+
+Python3.13 focused v2driver/owner12PASS2.257s;full516PASS97.409s;
+462maintained PythoncompilePASS;moment replay exit0;fresh2objectbuild
+PASS0.758815416s. No separate configured typecheck. Staged diff/source CI
+required before any separately admitted corrected-source fresh-root attempt.
+No material job/live watcher. Charged total28821.673175791595s/cap30000
+unchanged;preparation/test/model/publication costs additional. Record:
+research/TEMPERATURE_CANDIDATE_REPAIR002.md. Scientific goal incomplete.

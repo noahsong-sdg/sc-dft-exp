@@ -156,6 +156,14 @@ actual Fortran list-directed logical serialization, version the smallest trim
 fix/owner build paths, retain false-flag rejection, source gates/CI and explicit
 fresh-root resource decision before any new run. No corrected run admitted yet.
 
+Source-versioned repair002 prepared: driver numerical source differs only by
+trim(adjustl(line)) on canonical initialization flag; old pinned source kept.
+Actual Fortran-writer regression reproduces v1 failure and validates v2 plus
+false/malformed rejection. Twelve focused testsPASS2.257s;full516PASS97.409s;
+462Pythoncompile/momentPASS;fresh2objectv2buildPASS0.758815416s. Source CI,
+separate corrected-source admission/exact manifest required before runtime.
+See research/TEMPERATURE_CANDIDATE_REPAIR002.md. No material job live.
+
 Current-functional identifiability inventory and randomized-conditioning
 feasibility audit published at9971da5. Zero-Q gap qualification does not identify
 an unrestricted current functional; randomized spectral-norm bounds cannot
