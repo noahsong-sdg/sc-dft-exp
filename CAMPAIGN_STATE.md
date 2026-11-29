@@ -10,6 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Sole rank57 trial006 watcher
+
+Manifest public ac80bbd before launch. Guard watcher PID14044 / exec session33951
+is waiting for120 continuous normal-pressure seconds; observed pressure1.
+Fresh raw/temperature-occupation-candidate-2k-006; hard120s/3GiB after quiet
+admission. Follow the same handle; do not launch a duplicate. Native ledger
+33236.08217291706s/cap33800 before terminal charge. On terminal PASS run
+/tmp/sc-dft-accept-occupation-candidate006.py once, publish actual receipt/readback
+and charge; on failure preserve and charge without retry. No screen launched.
+
 **Rank57 trial006 staged; exact source CI46257911873 PASS.**
 Source6e74da7fad62092fb8bc69a119622dde70fc81e3; fresh prospective
 research/temperature_occupation_candidate006_manifest.json binds2974pins.

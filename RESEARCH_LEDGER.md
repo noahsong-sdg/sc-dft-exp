@@ -8521,3 +8521,13 @@ research/temperature_occupation_candidate006_manifest.json binds2974pins.
 Hard120s, quiet120s, group cap3GiB, single-thread; native before
 33236.08217291706s/cap33800. Manifest published before launch; no result yet.
 No other owned heavy job. Goal incomplete; older entries are historical.
+
+## Sole rank57 trial006 watcher
+
+Manifest public ac80bbd before launch. Guard watcher PID14044 / exec session33951
+is waiting for120 continuous normal-pressure seconds; observed pressure1.
+Fresh raw/temperature-occupation-candidate-2k-006; hard120s/3GiB after quiet
+admission. Follow the same handle; do not launch a duplicate. Native ledger
+33236.08217291706s/cap33800 before terminal charge. On terminal PASS run
+/tmp/sc-dft-accept-occupation-candidate006.py once, publish actual receipt/readback
+and charge; on failure preserve and charge without retry. No screen launched.
