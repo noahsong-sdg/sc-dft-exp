@@ -7791,3 +7791,13 @@ Source1c7e98e CI46247335274 PASS;2689pin prospective manifest
 push then quiet120normal-pressure gate. No watcher/native process launched yet.
 Screen sourcea9c3e32 locally qualified; its public CI pending. Scientific goal
 incomplete; no full residual or response accepted. Earlier entries historical.
+
+## Rank54 candidate003 live watcher
+
+**Rank54 candidate003 watcher LIVE.** Watcher87489 confirmed in ps,
+normal pressure; launcherexec66447. Exact2689pin manifest33007f2 public before
+launch, source1c7e98e CI46247335274 PASS. Quiet120 then hard120s/3GiB; root
+`research/raw/temperature-occupation-candidate-2k-003`. Before31025.152760250345s,
+cap31700; terminal charge pending. No retry/duplicate or automatic followup.
+Screen sourcea9c3e32 CI46247541274 still pending; no screen launched.
+Scientific goal incomplete. Earlier entries historical; inspect live owner first.
