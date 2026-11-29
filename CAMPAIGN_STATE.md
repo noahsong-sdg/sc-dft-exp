@@ -24,14 +24,20 @@ not exhaustive independent all-entry recalculation or a physical error bound.
 Full array: research/raw/temperature-z-2k-segment-009/full-z.bin and full-z.meta.
 Do not edit old sweep raw flags or frozen source files.
 
-No live material job/watcher. Candidate001 failed before solving on a metadata
+Candidate002 terminal PASS; independent readback ACCEPTED both prescribed starts.
+Mean Fermi gaps1.114416710908/1.111996185632meV; cross-start relative
+spread1.137682614379e-12. Reduced candidate only: full2K native residual,
+conditioning and physical response NOT yet qualified. No owned live job.
+Result research/TEMPERATURE_CANDIDATE_RESULT002.md; raw root
+research/raw/temperature-candidate-2k-002. Source0c3c34f remains frozen.
+Candidate001 failed before solving on a metadata
 parser bug; raw root research/raw/temperature-candidate-2k-001 preserved.
 Failure record research/TEMPERATURE_CANDIDATE_FAILURE001.md. No automatic retry.
 Fresh2K mode computation ACCEPTED, seed route REJECTED;
 selected_index=0; no qualified conventional mode and no gap solve launched.
 Result research/TEMPERATURE_MODE_RESULT001.md; root raw/temperature-mode-2k-001.
-Latest charged guarded campaign total28821.673175791595s (includes failed8.555s);
-current admitted ceiling30000s;remaining1178.326824208405s. Historical11357.646588s
+Latest charged guarded campaign total28849.999364458807s (includes failed8.555s);
+current admitted ceiling30000s;remaining1150.000635541193s. Historical11357.646588s
 separate. Old remaining-Z admission did not admit2Kgap/4Kproduction. Before a
 new heavy action, record its measured forecast/scientific return/checkpoints
 and limits within the user's conditional16h policy. No automatic retry or
@@ -47,9 +53,9 @@ response cost, CPU time and energy remain unknown. [Goal meter006](research/camp
 7,216,616goal tokens/106,075elapsed seconds at2026-11-29 06:03:20UTC;
 not a billable-token breakdown, laptop CPU time, dollar or energy estimate.
 
-Fresh2K images complete; fresh rank51Ritz yields no qualified seed. Next assess
-a distinct nonlinear continuation candidate, then complete native nonlinear
-residual only if separately admitted. Q-only
+Fresh2K images and nonlinear reduced candidate complete. Next trace and qualify
+a new temperature-explicit rank1 full-native residual path, then make a separate
+resource decision before any native residual job. Q-only
 cross-temperature trial directions retain8.05K provenance; images/occupations/
 operator context/Jacobian must be rebuilt. Never transfer old AQ/eigenvalues or
 mode certificates. [Trace](research/TEMPERATURE_TRIAL_IMAGE_TRACE001.md).
@@ -163,7 +169,7 @@ false/malformed rejection. Twelve focused testsPASS2.257s;full516PASS97.409s;
 462Pythoncompile/momentPASS;fresh2objectv2buildPASS0.758815416s. Source0c3c34f
 CI46232470558PASS;separate admission002 and2229pin exact manifest prepared
 for public publication before launch. Same90s limit/amplitudes/tolerances.
-See research/TEMPERATURE_CANDIDATE_REPAIR002.md. No material job live.
+See research/TEMPERATURE_CANDIDATE_REPAIR002.md. Candidate002 subsequently completed and independent readback passed; see result002.
 
 Current-functional identifiability inventory and randomized-conditioning
 feasibility audit published at9971da5. Zero-Q gap qualification does not identify

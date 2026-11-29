@@ -7057,3 +7057,15 @@ Before28821.673175791595s/cap30000;reserve<=90s, no cap increase;quiet120/3GiB,
 one job;forecast<60s/<512MiBindividual;exact original1/2meV starts and all
 thresholds unchanged. Public exact manifest/admission before launch. No full
 native residual/4K/enrichment/current allocation. Records-only diff gate.
+
+## Candidate002 reduced nonlinear result
+
+Terminal PASS28.32618866721168s; independent reread2241closurepins PASS.
+Both1/2meV starts converge, Fermi means1.114416710908/1.111996185632meV,
+relative spread1.137682614379e-12. Coefficient residuals1.5613e-16/5.1799e-15.
+No full-native residual, conditioning or physical response qualification.
+Peak group209895424B; individual181665792B. Postread6.323082375s additional.
+Charged28849.999364458807s/cap30000; remaining1150.000635541193s.
+Source516tests/462compile/moment/fresh build and CI reused unchanged.
+Records-only diff check. No live owned job. Next new2K full residual path
+needs source gates and separate admission. See research/TEMPERATURE_CANDIDATE_RESULT002.md.
