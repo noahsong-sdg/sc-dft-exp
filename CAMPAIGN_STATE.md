@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Matched2K P control build002 accepted; material pilot owner next
+
+GuardPASS11.2964882082s; exact20fresh objects/prospective+actual plan+console,
+902cache controls and independent persisted replay PASS. Accepted3229pins,
+source81674cc/CI46270102573 PASS. Actual v3 uses explicit2K startup/reference
+libraries, no legacy launcher/Accelerate. Peakprocess133152768B,sampledgroup
+127451136B; postguard4.95490425s/31064064B parentpeak additional. Watcher13726/
+session93029 terminal, no owned heavy job/watcher. Native34981.54446162455s/cap35300,
+318.45553837544867s remain. See research/TEMPERATURE_COMPACT_P_BUILD_RESULT002.md.
+Next source-qualify matched pilot owner with complete controls/candidate/Z/
+compact-state/library context and independent coefficient+restart readback.
+No material kernel action or full-space norm/physical response accepted.
+
 ## Sole v3 matched2K P build002 watcher live
 
 Exact3184-pin manifest and one60s admission publicafadba8 before launch.
