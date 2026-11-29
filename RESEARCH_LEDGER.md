@@ -9067,3 +9067,19 @@ Next separately stage matched64/64 material diagnostic with exact public
 manifest/admission before one90s run. No full second pass/norm/current accepted;
 scientific goal incomplete.
 
+
+## Exact matched 2 K selected defect material001 staged; not launched
+
+Source8d6d447964f9135feedc8cba8dcbcd5942e74999/CI46276204730PASS,
+822localtests/129.929s,592Python compiled,moment/diff PASS.
+3331-pin manifest binds accepted defect build001, complete matchedP001 and
+independently replayed saved-field action, same inverse, exact2K candidate/Z/
+startup and reference libraries. Real preflight/staging37.32255241693929s,
+peak88440832B additional; no kernel work. Fresh raw/temperature-compact-defect-material-001.
+After exact publication admit one90s64/64 selected-row diagnostic only;
+quiet120/3GiB/one-thread/scoped caffeinate. Native35737.40959241599s/cap36500,
+remaining762.5904075840084s,worst35827.40959241599s. No cap increase/retry/full sweep.
+Full-column LEFT1:64 and partial RIGHT sums, six independent saved-kernel rows
+and all58coefficients at six columns; ordinary-float diagnostic, not outward
+norm/radius/current. No owned job/watcher yet; goal incomplete.
+
