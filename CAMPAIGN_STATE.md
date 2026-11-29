@@ -10,6 +10,13 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
+Ordered-Z compact material profile001 source d6554f0 CI46216667733PASS;
+input registration8a170ae CI46216670988PASS.454tests75.905s/434Pythoncompile/
+moment/diffcheck/freshnativebuildPASS. One guarded watcher active at
+`raw/z-path-profile-001`; inspect process/watch/receipt before resuming,
+do not duplicate. [Protocol](research/Z_PATH_PROFILE_PROTOCOL001.md).
+No new timing accepted; ledger remains25372.79639929332s.
+
 Selected native cache benchmark001 accepted: all four16row passes bitwise
 equal and exactly replay accepted parent rows. Cache95.885%hits but only
 1.04829mean complete-row time ratio, with substantial pass variation.
