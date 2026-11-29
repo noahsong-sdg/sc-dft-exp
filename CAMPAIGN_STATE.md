@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+**Occupation native screen001 watcher LIVE.** Owned watcher35629 confirmed
+in `ps`, waiting at normal pressure; launcher exec32168, root
+`research/raw/temperature-occupation-screen-2k-001`. Exact2517pin manifestab29b0a
+public before launch; source8a5f4ce CI46241204271 PASS;610localtests PASS.
+Quiet120 then hard180s/3GiB; no retry/full action/deadline extension. Before
+29801.501461209114s of30300; terminal charge pending. Inspect the owner/receipt
+before continuing; do not duplicate. No qualification result accepted yet.
+Earlier live/no-live status below is historical.
+
 **Rank52 occupation candidate001 accepted as a REDUCED root only.**
 [Result](research/TEMPERATURE_OCCUPATION_CANDIDATE_RESULT001.md): guardPASS27.7954s,
 238.67MiB group; two starts agree1.39e-14, independent saved-array and fresh
