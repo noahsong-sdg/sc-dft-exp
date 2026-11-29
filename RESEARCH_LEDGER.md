@@ -8957,3 +8957,21 @@ nativebefore35012.19199429112s;1487.808005708881s available. Follow samehandle o
 no duplicate/retry/resume/extension. Charge whole terminal guard, then independent
 prefix/progress/coverage/control readback. Completion remains provisional until
 full-action checks; no second pass/norm/physical response accepted. Goal incomplete.
+
+## Complete matched 2 K P pass finished; independent action check pending
+
+The sole complete-P attempt001 terminated PASS, all 66,867 LEFT rows covered,
+66 progress records, finite 62,550,448-byte checkpoint, and predecessor prefix
+preserved. Frozen owner independently replayed the input closure and outputs.
+Source9909ed5/CI46273272932 PASS. Native guard713.8353831251152s,
+peak individual1128103936B (~1.051 GiB), sampled group1107427328B.
+No native job/watcher remains. Native total35012.19199429112 ->
+35726.027377416234s; cap36500, remaining773.972622583766s.
+Historical11357.646588s remains separate; combined47083.67396541623s.
+Post-read21.4387670843862s/61079552B additional, excluded from native total.
+See research/TEMPERATURE_COMPLETE_P_RESULT001.md and public result JSON.
+Complete P is structural acceptance only: independent full-action check,
+full-space norm, conditioned error and physical response remain unaccepted.
+Next: streamed saved-field action verification, without a new native sweep.
+Goal incomplete; no second native pass/retry/extension admitted.
+

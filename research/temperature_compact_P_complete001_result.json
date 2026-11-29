@@ -1,0 +1,86 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "8f4801c9149b73e745bdd2102bd194705a99c0ada935df19561b3237948d69f0",
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-complete-001/compact-P-native.x",
+      "-in",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-complete-001/native.in"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-complete-001",
+    "wall_s": 713.8353831251152,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 1128103936,
+    "sampled_peak_group_rss_bytes": 1107427328,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 1200.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "verified_input_count": 3263,
+  "fingerprint": "6d05b4994b34f2e5009a0ef561a22105e354dd521ef822567b08a064b82cb61b",
+  "temperature_kelvin": 2,
+  "rank": 58,
+  "checkpoint": {
+    "completed_left_rows": 66867,
+    "cpu_s": [
+      443.0218559999985,
+      241.80107499999917
+    ],
+    "binary_sha256": "d28e0807964b79564a0473b79a8faaabf1df928bfcdf1993342f233d71190652",
+    "binary_bytes": 62550448,
+    "all_values_finite": true,
+    "unvisited_left_columns_zero": true
+  },
+  "progress_records": 66,
+  "completed_left_prefix_bitwise_equal": true,
+  "outputs": {
+    "compact-p.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-complete-001/compact-p.meta",
+      "bytes": 230,
+      "sha256": "a168641fa7588219ed4fa996797b5c9cc14b6ff7fb158ac3f3b9b4e5af52e4a6"
+    },
+    "compact-p.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-complete-001/compact-p.bin",
+      "bytes": 62550448,
+      "sha256": "d28e0807964b79564a0473b79a8faaabf1df928bfcdf1993342f233d71190652"
+    },
+    "compact-P-progress.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-complete-001/compact-P-progress.txt",
+      "bytes": 5082,
+      "sha256": "2706f3be12261eb291a610b17044921799f72ad1887d899812fa010ab56ba5b8"
+    }
+  },
+  "complete_P": true,
+  "independent_full_P_action_controls_passed": false,
+  "full_space_norm_measured": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "9909ed50c6b3f46028ce74cbb593afed3437801b",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46273272932"
+  },
+  "source_gate": {
+    "focused_tests": 2,
+    "focused_wall_s": 2.367,
+    "full_tests": 815,
+    "full_wall_s": 125.183,
+    "python_compile_files": 586,
+    "moment_replay_exit": 0,
+    "separate_typecheck": "not configured"
+  },
+  "independent_persisted_recheck": true,
+  "post_guard_recheck_cost": {
+    "wall_s": 21.4387670843862,
+    "process_peak_rss_bytes": 61079552,
+    "excluded_from_guarded_native_total": true
+  },
+  "guarded_native_total_before_s": 35012.19199429112,
+  "guarded_native_total_after_s": 35726.027377416234,
+  "guarded_native_cap_s": 36500
+}
