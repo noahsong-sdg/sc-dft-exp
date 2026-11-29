@@ -1,0 +1,101 @@
+{
+  "kind": "metadata/support audit; no alternative reconstruction evaluated",
+  "selection": "all band7 energies with every native cell present at positive state weight on both grids; no response-magnitude selection",
+  "complete_energy_count": 53,
+  "complete_energies_ry": [
+    -0.007833410440046491,
+    -0.0058964917968700676,
+    -0.004395247840199977,
+    -0.003244625212239232,
+    -0.002372332414504698,
+    -0.001718092226747371,
+    -0.0012325279128912606,
+    -0.0008758548874936742,
+    -0.0006165110042196312,
+    -0.0004298217426487994,
+    -0.00029676399176684667,
+    -0.00020286525455700326,
+    -0.00013725432002143327,
+    -9.18644532541104e-05,
+    -6.078019824040091e-05,
+    -3.971302700245162e-05,
+    -2.5588323194100442e-05,
+    -1.6225654621771766e-05,
+    -1.009520045610003e-05,
+    -6.134948096876012e-06,
+    -3.615412126797549e-06,
+    -2.0408432053858683e-06,
+    -1.0779917154248971e-06,
+    -5.053601157217465e-07,
+    -1.774721069962596e-07,
+    0.0,
+    1.7758962635133342e-07,
+    5.062050805689615e-07,
+    1.0812582929401653e-06,
+    2.0505121192999967e-06,
+    3.6399796465533933e-06,
+    6.191411932138034e-06,
+    1.0215977689153716e-05,
+    1.647028356465031e-05,
+    2.6062809604161562e-05,
+    4.0601167350544893e-05,
+    6.239331689122935e-05,
+    9.471893223199392e-05,
+    0.00014219031842320286,
+    0.00021122536817644842,
+    0.0003106575431039234,
+    0.0004525091150246721,
+    0.0006529530172210419,
+    0.0009334845138433788,
+    0.0013223151812495463,
+    0.0018559869851697214,
+    0.002581182165164128,
+    0.003556674137134734,
+    0.004855325262360287,
+    0.006565989708856485,
+    0.008795125818716991,
+    0.011667866336920739,
+    0.015328242645868559
+  ],
+  "resolved_band7_energy_count": 88,
+  "unsupported_energy_count": 35,
+  "unsupported_thermal_original_totals": [
+    5.662389121140559e-94,
+    6.540171433834102e-94
+  ],
+  "complete_thermal_original_totals": [
+    0.00010404174883282789,
+    0.00010073755610703215
+  ],
+  "minimum_unsupported_abs_beta_xi": 202.09587269115173,
+  "bound_for_unrepresented_thermal_coefficient": "0 <= C(xi,Delta) <= beta*sech^2(beta*xi/2) for any finite real Delta; need absolute fine weights before integrating a bound",
+  "band6_complete_energy_count": 0,
+  "physical_response_verified": false,
+  "whole_response_error_bounded": false,
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/paired_coefficient_moments001_result.json",
+      "bytes": 343522,
+      "sha256": "19aa1f48b4198ed854da61a4eaa49bd2d1d6a6a51378f1fc6f5443aa8fbf0de8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/gap-seed.meta",
+      "bytes": 217,
+      "sha256": "f457b76039026bb337a424ac7194fe03b0ba1478f576166755b098d27a7d872a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/native-init.meta",
+      "bytes": 335,
+      "sha256": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-context-001/native-init.bin",
+      "bytes": 6523840,
+      "sha256": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+    }
+  ],
+  "band7_native_single_cells_each_side": [
+    0,
+    0
+  ]
+}
