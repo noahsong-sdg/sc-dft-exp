@@ -9304,3 +9304,19 @@ PASS, owner/stale/corruptioncontrolsPASS. Full838PASS132.152s;finalfocused4PASS
 No material benchmark/no newnativecost yet. Native35790.71774099892s/cap36500.
 ExactsourceCI/publicprospectiveadmission beforeone90s saved-kernelbenchmark.
 See research/TEMPERATURE_CROSS_PROJECTION_OWNER.md. Goal incomplete.
+
+## Rank-major saved-real-tile comparison accepted
+
+Same referenceBLAS originalTT/TN1.806733s versus rank-majorNT/NN1.143184s
+for8ordered repeats each;ratio1.5804393693403687. All7818806coefficients compared
+(maxdifference3.2526065174565133e-19),18independent oriented controlsPASS
+(maxerror/bound0.00011399410078484811),variantrepeatsbitwise. No newkernels,
+fullH/norm/conditionedgap/inverseadoption/response accepted. GuardPASS
+11.192699624691159s,peak347209728B/group378175488B;3445accepted closurepins.
+Native35801.910440623615s/cap36500;698.089559376385s remain;historical11357.646588s
+separate. Postrecheck9.76468245871365s/243630080B additional. No ownedjob/watcher,
+normalpressure. Source533f391/CI46283075964PASS838tests110.523s+moment;local
+838PASS132.152s/focused4PASS0.767s/610Pythoncompile/moment/diffPASS. Wholeoldpass
+proxy625.03s/~1.14× illustrative only,not H forecast. Next exactcolumnblocking
+hypothesis needsfixtures/onebounded savedtile test;no capincrease/fullpassadmission.
+See research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md. Goal incomplete.

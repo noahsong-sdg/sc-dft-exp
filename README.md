@@ -23,7 +23,13 @@ transformed cross-side error remains unqualified. The
 assuming unverified inherited basis actions. The [real probe result](research/TEMPERATURE_BLOCK_CROSS_PROBE_RESULT001.md)
 passes controls at50.86MiB peak but cannot establish a full norm upper bound.
 
-Current guarded native total is35790.71774099892s under the36500s ceiling;
+A [saved real-kernel layout comparison](research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md)
+measured1.58× faster contractions under the same reference BLAS, with all output
+and independent coefficient controls passing. That is not a whole-workflow
+speedup: kernel construction remains a measured separate cost. Complete H and
+full error transport are still unqualified.
+
+Current guarded native total is35801.910440623615s under the36500s ceiling;
 historical11357.646588s is separate. Preparation, tests, readbacks, model,
 publication and quiet waits are additional. No accepted whole-response cost
 or physical prediction is available.4K, conditioning/error transport, physical

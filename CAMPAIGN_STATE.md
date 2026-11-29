@@ -10,6 +10,29 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
+
+Sole guardPASS11.192699624691159s/90;individualpeak347209728B (~331.125MiB),
+sampledgroup378175488B (~360.656MiB).8orderedrepeats each originalTT/TN versus
+rank-majorNT/NN SAMEreferenceBLAS:wall1.806733s/1.143184s,ratio1.5804393693403687.
+All7818806coefficients compared,maxerror3.2526065174565133e-19;18independent
+orientedcontrolsPASS,maxerror/bound0.00011399410078484811.3445acceptedpins.
+No kernels/fullH/norm/inverseadoption/physicalresponse accepted. Illustrative
+oldfullpassproxy625.03s (~1.14×),not an H forecast. Source533f391/CI46283075964PASS.
+Native35801.910440623615s/cap36500;698.089559376385s remain;historical11357.646588s
+separate. Persistedterminalrecheck9.76468245871365s/243630080B additional.
+No ownedjob/watcher;normalpressure;Brave/Docker/OrbStack untouched. See
+research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md and result001.json.
+
+Next exactoptimizationhypothesis:4-column blocking of referenceNN/NT-style
+rank-major updates to reuse testfactor across columns, preserving each reduction
+order/precision. Separate fixtures including unequal sides/remainders and one
+bounded savedtile benchmark before anymaterialHforecast/admission. No cap
+increase or borderlinefullpass. FullH action can latercheck116rankcoordinates
+againstC D(Aphi) fromONEmeasuredfield withoutinheritedU=AQ. Fullnorm/conditioned
+error/current/reference/4K/grids/1%/coldstart remain open;goal incomplete.
+
+
 ## Saved measured-field cross probes accepted; full norm still open
 
 Two cross-probes from ONE independently measured phi/Aphi give unit2norm
