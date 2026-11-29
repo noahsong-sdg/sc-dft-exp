@@ -10,22 +10,26 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-Weighted angular slice001 terminalPASS2.564460708759725s/45.75MiB individual.
-All32768 fine nodes and512gap nodes eachside; signed weights retained.
-Original coefficient-first slice reproduced within fixed roundoff bounds;
-independent native coarse contraction exact. Gap-first reconstruction lowers
-left/right slice0.27137%/0.33051%, paired spread rises3.208119%→3.267424%.
-This does not explain or replace the whole-response2.8415% discrepancy.
-No new gap/native offgrid field or physical/global uncertainty bound.
-[Interpretation and next step](research/WEIGHTED_GAP_SLICE_RESULT.md),
-[accepted result](research/weighted_gap_slice001_result.json).
-438tests79.965s/419Python/moment/diffcheck/nativefixturesPASS;
-source d5cb0d2 CI46212569732PASS; protocol9c117f9 CI46212600057PASS.
-All1160 closure pins accepted. No livejob/watcher.
-Guarded total25313.189581293464s/26100;remaining786.810418706536s.
-Goal NOT achieved: conditioning/functional/2K/4K/1%/publiccoldstart gates open.
-Next plan whole-response angular-gap test with explicit support/cost admission,
-not extrapolation from one energy or more isolated edge probes.
+Complete band7 thermal reconstruction001 accepted: all100 original energies;
+53 complete angular contractions x32768finepoints x2grids,47 missing-support
+energies bounded without gap filling; signed fine weights retained.
+Original coefficient-first totals replay exactly. Gap-first reconstruction
+lowers eachside0.28123%/0.34579%, but pairedspread rises3.22708%→3.29182%.
+Missing-support absolute bound8.50057235346786e-89 pergrid; ~1.3e-17 allowances
+are summation/contraction roundoff models, not physical/native-field bounds.
+All3native projection fields match saved cache exactly at all100energies;
+prior slice61/derivative bytes exact. No new gap/native offgrid field solve.
+[Scientific result and next decision](research/BAND7_THERMAL_RESULT001.md).
+Extraction29.927040125243366s/174.796875MiB; contraction19.23265704140067s/
+53.28125MiB. All1193/1200closure pins accepted;443tests74.798s/424Python/
+moment/diffcheck/nativefixtures/freshnativebuildPASS. Source2b5657b
+CI46213371101PASS; protocols53a88d2 CI46213402197PASS andd6c81bd
+CI46213650936PASS. No livejob/watcher.
+Guardedtotal25362.349278460108s/26100;remaining737.6507215398924s.
+Goal NOT achieved. Whole-response2.8415% discrepancy and conditioning/functional/
+2K/4K/1%/publiccoldstart gates open. Next physical-functional/angular-field
+source/literature/cost audit before numerical admission; no more isolated
+interpolation-order or selected-edge probes as the proposed remedy.
 
 ## Active owner and next action
 

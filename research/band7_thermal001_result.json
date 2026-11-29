@@ -1,0 +1,100 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "f4d40259190fe931214b7a08208bc3de6b5265eb8bac7e114120f3fe020ad226",
+  "beta": 19613.355577892344,
+  "operator_sha256": "6efcf2d527d3c81ae9620e3280916bb6b58db4809e6683cf0795256ed9fcce62",
+  "band": 7,
+  "complete_energies": 53,
+  "bounded_energies": 47,
+  "comparisons": {
+    "coefficient_interpolation": {
+      "totals": [
+        0.00010404174883282789,
+        0.00010073755610703215
+      ],
+      "signed_difference": 3.3041927257957386e-06,
+      "relative_paired_spread": 0.03227076805213418,
+      "absolute_sum_roundoff_and_missing_allowance": [
+        1.3066287807133925e-17,
+        1.2692113590057745e-17
+      ],
+      "intervals": [
+        [
+          0.00010404174883281481,
+          0.00010404174883284097
+        ],
+        [
+          0.00010073755610701944,
+          0.00010073755610704486
+        ]
+      ]
+    },
+    "gap_interpolation": {
+      "totals": [
+        0.00010374915169828189,
+        0.0001003892173480824
+      ],
+      "signed_difference": 3.3599343501994984e-06,
+      "relative_paired_spread": 0.03291820509682218,
+      "absolute_sum_roundoff_and_missing_allowance": [
+        1.3029690246513738e-17,
+        1.2647020284560215e-17
+      ],
+      "intervals": [
+        [
+          0.00010374915169826885,
+          0.00010374915169829493
+        ],
+        [
+          0.00010038921734806974,
+          0.00010038921734809505
+        ]
+      ]
+    }
+  },
+  "roundoff_scope": "512eps*sumabs contraction/summation model; not a thermal-transcendental or gap-error certificate",
+  "new_gap_solved": false,
+  "native_offgrid_field_evaluated": false,
+  "whole_response_error_bounded": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "band7-thermal.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/band7-thermal-reconstruction-001/band7-thermal.json",
+      "bytes": 56828,
+      "sha256": "48b14736fadd7a2522db64933e18e8f412e0c76279ea6afc04c3f51d041c14cf"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/band7_thermal_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/band7-thermal-reconstruction-001",
+    "wall_s": 19.23265704140067,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 55869440,
+    "sampled_peak_group_rss_bytes": 55869440,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 120.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "06625706426db77651a3416372b5eeba24267734cdc743798839652815b9c118",
+  "source_gate": {
+    "commit": "2b5657b",
+    "tests": 443,
+    "test_seconds": 74.798,
+    "python_sources_compiled": 424,
+    "moment_refinement": "PASS",
+    "diff_check": "PASS",
+    "native_fixtures": "PASS",
+    "fresh_native_build": "PASS",
+    "github_ci_run": 46213371101,
+    "github_ci": "PASS"
+  },
+  "protocol_ci_run": 46213650936,
+  "protocol_ci": "PASS"
+}
