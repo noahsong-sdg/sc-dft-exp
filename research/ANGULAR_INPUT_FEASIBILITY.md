@@ -204,3 +204,46 @@ Memory uses two bounded integer coefficient counters for ONE target at a time,
 the native geometry lookup and interpolation workspace. It never materializes a
 full four-momentum interaction tensor. This check can qualify a native extension
 mechanism for a declared coarse-input model, not missing microscopic angular data.
+
+## Coarse interpolation coefficient001 result: PASS
+
+Guarded build+both native cases28.39271654142067s. Peak native individual
+121896960B(116.25MiB), sampled group149389312B(142.46875MiB).
+All446 input pins unchanged,462 accepted closure identities. Unmodified
+upstream routines, actual crystal/q controls from accepted geometry001.
+
+All512 targets x512 partners x13312 compact-source coefficient slots in EACH
+case reproduce exactly:6979321856 integer cross products checked across both,
+maximum error0. WithoutTR original638976 vs interpolated30670848 nonzero
+contributions; original normalizers1–8 vs interpolation48–384. WithTR
+original1277952 vs interpolated122683392 contributions; normalizers2–16 vs
+192–1536. Every partner normalizer positive, every coarse weight0 or1.
+Both complete512-row native records re-read at acceptance; generated source,
+command, control-file equality to parent, receipt/watch and output pins checked.
+
+This proves mathematical coarse-node reproduction of normalized linear
+interaction coefficients for arbitrary compact input values in this registered
+context. It is not measured agreement of floating payload accumulation, Z,
+gap-equation output, off-grid values, microscopic-grid convergence or response.
+No interaction payload was loaded; no fitted tolerance or threshold changed.
+The double symmetry average and its weight normalization pass this prerequisite.
+
+Source845f059 CI46207164577PASS;412tests75.581s,397Pythoncompile,
+moment_refinement, standalone Fortran compilation and diff check PASS.
+Protocol1cbc310 CI46207187164PASS. No executable changes after this gate.
+Native total25261.83227583425s/26100; remaining838.167724165749s.
+Tests/build gate/staging/120s quiet wait/acceptance remain separate unmetered
+workflow costs, not hidden in the guarded native total. No next run or expansion
+admitted. The current physical response and acceptance gates remain open.
+
+Next move from geometry to energy-dependent native field evaluation: trace the
+portable state/compact-Coulomb loader and native_pair/prefix_Z arithmetic needed
+to reproduce a few preregistered saved left rows at EXACT coarse points and
+nonzero target energies. Read-only selection must precede examining new outputs.
+Require the same8.05K beta, frozen rank51 gap, full partner weights, band/side
+conventions, original Z and full-map normalization. At coarse nodes, compare
+floating expanded interaction values and directly recomputed Z/map to qualified
+saved evidence before interpreting any off-grid extension. This is a bounded
+pilot, not a fresh finer-grid solve. Stock deltaf's zero-energy/meV/extrapolation
+semantics must not enter silently. Any off-grid pilot must state its interpolated
+phonon-frequency model and preserve the distinction from microscopic convergence.

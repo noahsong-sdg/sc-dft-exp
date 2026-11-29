@@ -6169,3 +6169,18 @@ Forecast<120s/256MiB hard180s/3GiB/120squiet; within remaining866.5604407071696s
 no expansion. Pinned unchanged fournative routines plusstorage/driver only.
 This is mathematical coefficientreproduction, not realpayload rounding or
 microscopic convergence. See ANGULAR_INPUT_FEASIBILITY.md preregistration.
+
+### Coarse interpolation coefficients001 terminalPASS
+
+28.39271654142067s; native116.25MiB/group142.46875MiB.446pins/462closure.
+All6979321856 normalizedinteger coefficientcrossproducts EXACTzero, bothTR,
+all512targets/512partners/13312sourceslots; positive normalizers andweights0/1.
+Original/interpolatedcontributions638976/30670848 and1277952/122683392.
+Qualifies mathematical coarse-node linearcoefficients for arbitrarycompactinputs;
+not floatingpayload/Z/map/offgrid/physicalresponse. NoDFTpayload orsolve.
+412tests75.581s/397Pythoncompile/moment/freshFortranbuild/diffcheckPASS.
+Source845f059CI46207164577PASS, protocol1cbc310CI46207187164PASS.
+Nativecharge25261.83227583425s/26100 leaves838.167724165749s; outsideguard
+workflowcost separate/unmetered. No nextpilot/expansion admitted. Nextsource
+trace and preregistration for exactcoarsepoint NONZEROenergy interaction/Z/map
+rowcontrol against fixedrank51/8.05K evidence before offgridfield interpretation.

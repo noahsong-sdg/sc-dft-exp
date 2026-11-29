@@ -10,29 +10,29 @@ The earlier twelve-hour audit and NARROW verdict are historical, not completion.
 
 ## Current continuation
 
-No livejob/watcher/owncaffeinate. Cross-gridgeometry001 terminalPASS
-6.314735375344753s/68665344B (~65.48MiB);425inputpins/441acceptedclosure.
-Actualcell +26qheaders +48rotations, both time-reversal settings: all native
-counts/indices EXACT vs independent doubledintegers. 638976/1277952assignments;
-ALL262144pairs covered; multiplicity1–8/2–16; coordinateerror1.11e-16.
-Portable/native geometrybody exact. Rules out tested origin/sign/index mismatch,
-not interactionvalues, physicalresponse orcause of2.8415%pairedspread.
-Source4da07ae CI46206447001PASS;410tests75.772s/394Pythoncompile/moment/
-diffcheckPASS, no executableeditsaftergate; protocol8a4f0fa CI46206470400PASS.
-Nativecharge25233.43955929283s/26100 leaves866.5604407071696s.
-No nextrun/expansion admitted. Source/test/staging/wait/acceptance workflow
-cost separate from guardednativeledger.
+No livejob/watcher/owncaffeinate. Coarseinterpolationcoefficients001 terminalPASS
+28.39271654142067s; native121896960B(116.25MiB), group149389312B(142.47MiB).
+446inputpins/462acceptedclosure. BothTRsettings, all512targets/512partners/
+13312sourcecoeffslots:6979321856 normalizedintegercrossproducts EXACTzero.
+Original/interpolatedassignments638976/30670848 and1277952/122683392;
+allnormalizerspositive, coarseweights0/1. This qualifies mathematical coarse-node
+linearcoefficients for arbitrarycompactinput values, NOT floatingpayload/Z/map,
+off-gridvalues, microscopicgridconvergence orresponse. No payload/gapsolve.
+Source845f059 CI46207164577PASS;412tests75.581s/397Pythoncompile/moment/
+standaloneFortranbuild/diffcheckPASS; protocol1cbc310 CI46207187164PASS.
+Source unchangedaftergate. Nativecharge25261.83227583425s/26100 leaves
+838.167724165749s. Source/test/staging/wait/acceptance costs separate/unmetered.
+No nextrun/expansion admitted.
 
-Prior coefficient/moment analysis reproduces BOTH response totals exactly;
-DOScentered paired difference73.69%centeredproduct,26.31%meancoefficient,
-.00313%momentmarginal. Algebraiclocalization, not causalerrorprobability.
-Owning equilibrium grid tied to released8^3microscopic inputs. Next trace
-upstream interpol_g_v coarse-node interactionvalue reproduction and off-grid
-gap-equation extension against savedcoarsegap. Stockdeltaf fixes targetenergy0,
-interpolates frequencies separately and doesnot solve finerequilibrium; qualify
-nodevalues/Z/map/side and explicitenergy before any response use. This could
-provide cheaper responsequadrature control of declaredcoarseinputmodel, not
-microscopicgridconvergence. No silent gapinterpolation/newsolve/regeneration.
+Next trace source-only portable state/compactCoulomb/nativepair/prefixZ path;
+preregister a few exactcoarsepoint NONZEROenergy target rows from saved evidence.
+Qualify floatinginteraction, recomputedZ and fullmap against fixedrank51/8.05K
+state before any off-grid energydependent field interpretation. Native _f
+interpolates gg,Vc,phononfrequency separately; stockdeltaf targetenergy0/meV/
+extrapolation/one-side conventions cannot be imported silently. Coarse-input
+model responsequadrature is distinct from new microscopic information.
+Priorgeometry001 exactallindices; priorcoefficientmoment split localizes near-
+Fermi thermalweighting, not causalerrorprobability. Pairedspreadstill2.8415%.
 Conditioning/functional/2K/4K/1%/publiccoldstart remainopen. See
 [angular input feasibility](research/ANGULAR_INPUT_FEASIBILITY.md).
 

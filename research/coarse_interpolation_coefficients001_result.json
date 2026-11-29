@@ -1,0 +1,121 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "c4cb4b4ba1e2c6c118e9ef7d0b438902c702e36e0355b6c026e9d84bced4363c",
+  "cases": [
+    {
+      "nodes": 512,
+      "partners_per_node": 512,
+      "coefficient_slots_per_pair": 13312,
+      "coefficient_cross_product_max_error": 0,
+      "direct_assignments": 638976,
+      "interpolated_nonzero_assignments": 30670848,
+      "direct_normalizer_min": 1,
+      "direct_normalizer_max": 8,
+      "interpolation_normalizer_min": 48,
+      "interpolation_normalizer_max": 384,
+      "coefficients_normalized_exact": true,
+      "interaction_payload_loaded": false,
+      "time_reversal": false
+    },
+    {
+      "nodes": 512,
+      "partners_per_node": 512,
+      "coefficient_slots_per_pair": 13312,
+      "coefficient_cross_product_max_error": 0,
+      "direct_assignments": 1277952,
+      "interpolated_nonzero_assignments": 122683392,
+      "direct_normalizer_min": 2,
+      "direct_normalizer_max": 16,
+      "interpolation_normalizer_min": 192,
+      "interpolation_normalizer_max": 1536,
+      "coefficients_normalized_exact": true,
+      "interaction_payload_loaded": false,
+      "time_reversal": true
+    }
+  ],
+  "gap_solved": false,
+  "off_grid_values_qualified": false,
+  "physical_response_verified": false,
+  "outputs": {
+    "interpolation.f90": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/interpolation.f90",
+      "bytes": 15193,
+      "sha256": "9d4615b1fac915c3fe5f7b61db85c3b769e2d5557c1295565fc6a0eb0958efb3"
+    },
+    "interpolation.x": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/interpolation.x",
+      "bytes": 69680,
+      "sha256": "84c3a9ee98840272e65b7fc6aedfd1678f67e39dc4fc703ae8c3ea844ceb9946"
+    },
+    "build-command.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/build-command.json",
+      "bytes": 317,
+      "sha256": "1ee1b82b5f06218fa01e4f1cf280dbc91770f6e955f3c5eefb01fb109a71509d"
+    },
+    "build.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "without-tr/coarse-interpolation.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/without-tr/coarse-interpolation.txt",
+      "bytes": 92748,
+      "sha256": "74c525a2846af3c2109a7243797108eff3d1da5b083eb34bf544b193d1fc4f8f"
+    },
+    "without-tr/console.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/without-tr/console.log",
+      "bytes": 86,
+      "sha256": "bc59cf5c1f5dc3ec963cad22ff4d121d06c270a1878b8c4e113f9c50d50bb873"
+    },
+    "without-tr/geometry.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/without-tr/geometry.in",
+      "bytes": 2533,
+      "sha256": "a58162507faed1e34d2426fd6e5ec702295d358ddfeef0fe05675913bd9dc4fd"
+    },
+    "with-tr/coarse-interpolation.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/with-tr/coarse-interpolation.txt",
+      "bytes": 92748,
+      "sha256": "1a4c4baa57d0ff538d2b8f427d7d26ffe863b31f303a059fc3aff3dab4dd147e"
+    },
+    "with-tr/console.log": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/with-tr/console.log",
+      "bytes": 87,
+      "sha256": "63c53e9f8fd7dff93cf766d64cfeaf1114338236b3e048e014dd65a3abb44cb3"
+    },
+    "with-tr/geometry.in": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/with-tr/geometry.in",
+      "bytes": 2533,
+      "sha256": "2f1a3c552ed37813845a19a1f7a8a93717523fb61a5ef38c9915d5734df02056"
+    }
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/coarse_interpolation_run.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001",
+    "wall_s": 28.39271654142067,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 121896960,
+    "sampled_peak_group_rss_bytes": 149389312,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 180.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "readback_sha256": "3f127b659e4f99c5a38dd695f2fb5d0fa1d3f006fbc93100bfb70a54061f4787",
+  "source_gate": {
+    "commit": "845f059",
+    "tests": 412,
+    "test_seconds": 75.581,
+    "python_sources_compiled": 397,
+    "moment_refinement": "PASS",
+    "diff_check": "PASS",
+    "fresh_standalone_fortran_build": "PASS",
+    "github_ci_run": 46207164577,
+    "github_ci": "PASS"
+  }
+}
