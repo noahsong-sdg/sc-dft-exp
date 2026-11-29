@@ -9501,3 +9501,19 @@ unchanged: omitted directions remain in full Frobenius remainder. Processing
 for exact recipe and projected_gram_selection001_result.json for all endpoints/
 transforms/identities. Need enclosed Y/total/errors; no fullnorm/root/physical
 response. No owned job or full-pass admission; goal incomplete.
+
+## Projected covariance scalar inputs source verified
+
+Traced H/G/raw ordinary accumulation has no formation enclosures. New
+projected_covariance_bound combines qualified direct-dot roundoff with explicit
+row-formation perturbation n*(m_i e_j+e_i m_j+e_i e_j), then exact endpoints/
+Gershgorin spectral upper/PSD trace lower. Requires actual independently
+justified maxima/errors; no default missing error or material certificate.
+Small p-by-p summaries avoid needing full intervalY storage in future producer.
+No producer/kernel/pass or measured memory-saving claim. See
+research/PROJECTED_COVARIANCE_BOUND001.md. Focused5PASS0.004s; full
+python3.13 research/macos_research_checks_v2.py PASS884tests150.627s including
+native build fixtures;638Pythoncompiled, moment_refinement.py/diffPASS.
+No separate typecheck configured. Tests/preparation additional. Native
+35872.96136987381s/cap36500 unchanged. Nextactual producer and H/G/Y/raw
+formation errors still required; full root/response goal incomplete.
