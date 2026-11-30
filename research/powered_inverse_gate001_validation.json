@@ -1,0 +1,17 @@
+{
+  "scope": "Independent exact/Decimal gate verification; no material actions",
+  "all_four_decimal_radius_rows_pass": true,
+  "power3_eta_threshold_pass": true,
+  "minimal_probe_count_integer_check": true,
+  "finite_sign_moment_fixtures": 28,
+  "exhaustive_sign_vectors": 2032,
+  "noncommuting_power_identities": 16,
+  "own_material_q_or_eta_measured": false,
+  "physical_response_verified": false,
+  "new_native_calls": 0,
+  "cost": {
+    "wall_s": 0.0032754172571003437,
+    "peak_rss_bytes": 17612800,
+    "additional_unguarded_saved_analysis": true
+  }
+}

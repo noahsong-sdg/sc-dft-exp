@@ -10,6 +10,25 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Powered fixed-preconditioner gate qualified as CONDITIONAL design only.
+Read research/POWERED_INVERSE_GATE_RESULT001.md and powered_inverse_gate001_result/validation.json.
+Decision: bounded complete-action prototype BEFORE fullkernel4directionFrob-only
+sweep. E=I-BnewJ0,Pk=sum(E^j)Bnew =>I-PkJ0=E^k. Bnew EXACTchosen T B0 from
+JOINT_COLUMN_ALGEBRA001; do NOT substitute stream_inverse_action.solve_small.
+K2<=47572.4,q2proxyceiling .7019789; K3<=303109,q3=4/5 needsOWNeta<=5.66633e-9Ry.
+Oldeta isproxy only; powers/effectiveness NOT measured. Proposedfinite-sign
+137probes/twofixedpowers uniondelta<=8.84773e-13 conditional onindependentuniform
+signs/actionerrors; notadopteddeterministicphysicalguarantee. Oneprobematrix
+147748472B excludesnativecache/copies/residual RHS. Existingactioncap13 unchanged.
+IndependentDecimal4rows,integerprobe minimality,28exactsignfixtures2032vectors,
+16noncommutingidentitiesPASS. Primarywhole5.43s/40714240B,replay.03s/17629184B,
+zeroswaps. Source379bd7a unchanged/CIqualified. No nativecall/capincrease/fullrun.
+NEXT versioned bounded forwardA/frozenBnew action source+fixtures, then timed
+partialmaterial/errorpilot, then conditionalfullchain decision. Do notbypass
+13RHS/D0-v-D/coverage/pin/guard gates.351ledger/new41706.9638246228/42000s,
+remaining293.0361753772013s; conditional16h headroom4535.389587s NOTadmission.
+No livejob; physicalgoal incomplete; unrelatedapps untouched.
+
 Complete saved-G tail20 bound/replay PASS, full116 test INCONCLUSIVE.
 Read research/FULL_BASIS_TAIL_RESULT001.md, full_basis_tail001_result.json and
 full_basis_tail001_validation.json. All134807columns/bothorientations,40exact

@@ -12163,3 +12163,15 @@ sourcechange,351ledgerunchanged. Wholepublicreplayfilebyteverificationpassed;
 naiveinnerfence extractionfailed onliteralbackticks, correctedouterfence matched
 sameexecuted85d68b7recipe. See FULL_BASIS_TAIL_RESULT001.md. Nextcost/value
 choice direct4data vs sharpernorm route before fullpass. Scientificgoalopen.
+
+## 2026-11-30 powered fixed-preconditioner feasibility
+
+Prioritize bounded complete actions over anotherFrob-only4direction sweep.
+ExactI-PkJ0=E^k withfrozenchosenBnew=T B0 (notstreamsolve_small). K2qproxyceiling
+.701979; K3q=.8 needsowneta<=5.66633e-9Ry; owneta/q unknown. Proposed137sign
+probes twofixedpowers delta<=8.84773e-13 assumesuniformindependent signs and
+validactionerrors; no adoptedphysicalconfidence. IndependentDecimal/integer,
+28momentfixtures/2032signs/16noncommutingidentitiesPASS. Primary5.43s/40714240B,
+replay.03s/17629184B,zeroswaps. No source/native/capchange;351ledgerunchanged.
+NextversionedboundedforwardA/Bnewsource+fixtures and partialtiming/errorpilot;
+existing13RHSfrozen. See POWERED_INVERSE_GATE_RESULT001.md. Goalstillopen.
