@@ -10888,3 +10888,8 @@ Exact c00737d publicCI46375400696 SUCCESS1037tests262.402s/moment. Staging sessi
 
 
 Projected pilot001 public admission/manifest bytes verified at1e8dbcd before launch. Session44196 owned launcher31400/guard31718/caffeinate31719; waiting for120normal-pressure seconds. Prospective accounting/readback/recheck recipes published separately. Guarded total remains unchanged until terminal charge. No physical acceptance.
+
+
+## Projected pilot001 terminal charge before readback
+
+Session44196 terminal0. Guard PASS73.50856400001794s/180, watcher completed; launcher31400/guard31718/caffeinate31719/child37711 gone.337 receipts rehashed/reconciled. New38898.21034712298s/cap41000, remaining2101.7896528770216s, historical11357.646588291973s separate; combined50255.85693541495s. Accounting0.16s/40058880B additional overhead. Numerical acceptance remains false pending both saved analyses.

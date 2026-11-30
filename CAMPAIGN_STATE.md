@@ -16,12 +16,14 @@ kernels. Full Frobenius q0 upper6.233281031966923 is inconclusive for contractio
 K upper6576.877437640801. No root or physical response accepted.
 See research/JOINT_PROOF_STREAM_RESULT001.md and result/validation JSON.
 Guard1828.8030447084457s, sampled group peak100302848B (~95.66MiB).
-New ledger38824.70178312296s/cap41000; remaining2175.2982168770395s;
-historical11357.646588291973s separate, combined50182.34837141493s.
-No owned material job active. Driver c00737d public CI46375400696 passed1037 tests.
+New ledger38898.21034712298s/cap41000; remaining2101.7896528770216s;
+historical11357.646588291973s separate, combined50255.85693541495s.
+Projected pilot001 guard PASS73.50856400001794s; all owned PIDs gone.
+Full receipt charged before readback; no numerical acceptance yet.
+Driver c00737d public CI46375400696 passed1037 tests.
 Fresh projected pilot staged3758pins,71.92s/~70.42MiB,512saved columns;
 public admission/manifest precede launch. ONE180s guard only, unchanged cap;
-no automatic retry/full pass. Next verify public bytes and launch exact command.
+no automatic retry/full pass. Next saved readback then separate persisted recheck. No automatic full pass.
 Complete norm, kernel construction, eta/root and physical goal remain open.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup

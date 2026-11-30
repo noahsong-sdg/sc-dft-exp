@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "error": null,
+  "command": [
+    "/opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13",
+    "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_pilot.py",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-pilot-001/run-manifest.json"
+  ],
+  "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-pilot-001",
+  "wall_s": 73.50856400001794,
+  "exit": 0,
+  "max_individual_descendant_rss_bytes": 107167744,
+  "sampled_peak_group_rss_bytes": 103841792,
+  "macos_ru_maxrss_units": "bytes",
+  "rss_sample_interval_s": 2,
+  "continuous_deadline_s": 180.0,
+  "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+}

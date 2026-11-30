@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-11-30T07:52:48.303870+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_pilot001_manifest.json",
+    "bytes": 3066222,
+    "sha256": "8c5b659955491a00fa90af0ed2e3d0cf0046a04dfb2fd73ab495a25596a6379c"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-pilot-001/results/pilot/receipt.json",
+    "bytes": 758,
+    "sha256": "07f44c69b3ecd03f037c4ee623c55b5457ce04e050d0897821aaeb68a963a7c6"
+  },
+  "watch_snapshot": {
+    "pid": 31718,
+    "phase": "completed"
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 73.50856400001794,
+  "new_guarded_before_s": 38824.70178312296,
+  "new_guarded_after_s": 38898.21034712298,
+  "all_terminal_receipt_count": 337,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 50255.85693541495,
+  "new_guarded_cap_s": 41000,
+  "remaining_new_guarded_s": 2101.7896528770216,
+  "scientific_acceptance": false
+}
