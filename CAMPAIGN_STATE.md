@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: complete-output corrected first64 LEFT columns001 (last section below);
+Latest checkpoint: all-state mathematical derivative001 (last section below);
 no native study active. Current native total35992.47109883124s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -3053,3 +3053,15 @@ corrected-column checkpoint CI46334762034SUCCESS. No new native kernels/cap
 change/owned study; full conditioning/response objective remains incomplete.
 Next use pinned saved compact inputs to enclose D and quantify D0 error, then
 corrected pilot-defect intervals before pricing complementary input coverage.
+
+## All-state mathematical derivative001 accepted from saved inputs
+
+All134807D=phi'(g0) enclosed independently of stored D0. Maximum absolute D0
+errors LEFT5.551115123125783e-16/RIGHT6.661338147750939e-16.3575pins/11Decimal
+controls/fullbinaryreadbackPASS.21.589614s/46317568B; prior failed duplicate-pin
+attempt extra, retained raw001; accepted raw002. Native unchanged35992.47109883124s
+/cap36500; no native calls/study/cap increase. Source2cbec9c full971testsPASS,
+CI pending during saved analysis, no native admission. Details
+research/OCCUPATION_DERIVATIVE_INPUT_RESULT001.md and resultJSON. Next feed D
+intervals to corrected pilot defect, then price complete input coverage; full
+conditioning/physical response/coldstart objective remains incomplete.

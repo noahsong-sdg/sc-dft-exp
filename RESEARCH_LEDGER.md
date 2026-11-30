@@ -10379,3 +10379,13 @@ Positive analytic formula/independently checked rational sqrt/thermal intervals.
 3focusedtestsPASS including60highprecisioncomparisons;971fulltestsPASS173.508s;
 684compile/moment/diffPASS. No material adoption/new native calls/cap increase.
 Details research/OCCUPATION_DERIVATIVE_ENCLOSURE001.md.
+
+### All-state mathematical derivative input001
+
+134807derivativeintervals; stored-D0 evaluation error upper5.551115123125783e-16
+LEFT/6.661338147750939e-16RIGHT.3575pins/11Decimalcontrols/fullreadbackPASS.
+21.589614083059132s/46317568B, no native calls. Earlier duplicate-pin failure
+extra/not separately timed; failed raw001 preserved, accepted fresh raw002.
+Source2cbec9c published before application; local971testsPASS,CIpending.
+No full q0/K/root/physical acceptance. Exact recipe/result limits in
+research/OCCUPATION_DERIVATIVE_INPUT_RESULT001.md.
