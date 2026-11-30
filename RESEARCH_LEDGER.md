@@ -10656,3 +10656,18 @@ Next stage fresh native-joint-full-001, successfulsourceCI, publishmanifest/
 admission thenONEquietwatcher/guard; existingruntime/resourcepolicy unchanged.
 Numericalsource unchanged from1025gate/704compile/moment/CI7c2996bPASS.
 Decision/audit extraunguardedoverhead; full scientificgoal incomplete.
+
+### Complete native001 staged; publication precedes quiet watch
+
+Freshraw/native-joint-full-001,3675pins; publicnative_joint_full001_manifest.json
+byte-identical rootmanifest, owner/readback/guard exact7c2996b successfulCI46362091409.
+Stagingsession14835terminal0, outer65.10s/70287360B, internal59.795273333s
+additional. native_joint_full001_staging.json and NATIVE_JOINT_FULL_ADMISSION001.md
+retain exactrecipe/limits/launch/acceptance instructions. No watcher/guard yet.
+Budgetdecision320f833 publishedbeforestage; cap41000/newtotal36004.44660149794s,
+1500native and conditional3000proof reserved; historical11357.646588291973s
+separate. Full receipt charge before postchecks; independentowneranalyze twice
+required before acceptedcompleteparent. No actualnorm/root/physics accepted.
+Next verify publicadmission/manifest bytes thenONEscopedcaffeinate guard;120s
+continuousnormalpressurewatch,1500deadline,existing3GiB/disk/log policy unchanged.
+Follow exactsession/PID, neverrestartonpolltimeout. Unrelatedwork untouched.

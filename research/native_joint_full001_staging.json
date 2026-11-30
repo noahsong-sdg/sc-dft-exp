@@ -1,0 +1,35 @@
+{
+  "exit": 0,
+  "session_id": 14835,
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/staging-recipe.py",
+    "bytes": 2823,
+    "sha256": "2327cb9d5c9c6131365d34cbe1dfb3f9dc94f295a7481164fffdabccd9ae0873"
+  },
+  "console": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/staging-console.log",
+    "bytes": 1308,
+    "sha256": "437746224fe5521e4714f2e859f14af49c32ff90b7819ba0de3202868a5c4892"
+  },
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_manifest.json",
+    "bytes": 857794,
+    "sha256": "4aef956e9b5e895585848813c75deba1b27ab9a8fef7cf2ef6a9721fee0e39ff"
+  },
+  "pins": 3675,
+  "outer_wall_s": 65.1,
+  "outer_user_s": 50.28,
+  "outer_system_s": 12.03,
+  "outer_peak_rss_bytes": 70287360,
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "7c2996bf19d8034f9232c880a00405900d127394",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46362091409"
+  },
+  "new_guarded_total_s": 36004.44660149794,
+  "admitted_new_guarded_cap_s": 41000,
+  "guard_started": false,
+  "quiet_watcher_started": false,
+  "excluded_from_guarded_native_total": true
+}
