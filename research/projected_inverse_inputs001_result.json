@@ -1,0 +1,72 @@
+{
+  "scope": "Saved complete LEFT-column input preparation only; no inverse or norm evaluated",
+  "columns": [
+    0,
+    63
+  ],
+  "full_output_states_per_column": 67940,
+  "right_orientation_prepared": false,
+  "source_inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_point_full001_result.json",
+      "bytes": 8657,
+      "sha256": "e040e17c893ea6a185e7534b582d1f64a7ad6bcc3dfb35da6e1f8b180479e4c1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_point_full001_validation.json",
+      "bytes": 1195,
+      "sha256": "eb3224067c7e9a4521f39ed446d3cd42a014c29ead8f739829925a0d358ae857"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_result.json",
+      "bytes": 703313,
+      "sha256": "ac52a0ddd26a12d860f67d71c9d044a306d430501038671896e4a14978771994"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/occupation_derivative_input001_result.json",
+      "bytes": 7591,
+      "sha256": "2e5b70216518b9694358103242e23623dbd7ad703069c343ae4f48793eeca069"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/a_curvature_budget001_result.json",
+      "bytes": 4617,
+      "sha256": "7997be9668fb2226b729a595df9ff2d5ac61bd3eae9daa08370a913a4f036fa9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/basis-point-full-001/native-basis-points.bin",
+      "bytes": 62550448,
+      "sha256": "361b6ce4c0a551ef7f306902426e98242e0ffcf27128967b5b7978c584df5b09"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/occupation-derivative-002/derivative-intervals.bin",
+      "bytes": 2156912,
+      "sha256": "15bd2bf60d509ef66edaf5f30fc4bafac82f3ccad9fea3d113f0755cf166f7cf"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/a-curvature-budget-001/a-column-square-intervals.bin",
+      "bytes": 2156912,
+      "sha256": "da1e693ab6ecea5f201ccc5a138dd5f9d33d4c2a4751f5926c70a5f40e9080e3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/PROJECTED_INVERSE_INPUTS_ADMISSION001.md",
+      "bytes": 6242,
+      "sha256": "455d25a9b1e8303f01a14de31efab8663d620479280440f30b17315631cc000e"
+    }
+  ],
+  "tile": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-inputs-001/column-inputs.json",
+    "bytes": 429059,
+    "sha256": "ffbc6f402b8ccfe162586e8f5b779c259e0fee3178750421ccdca43965446a26"
+  },
+  "checked_bindings": 3907,
+  "maximum_projection_interval_width": 3.129913349981736e-10,
+  "new_native_calls": 0,
+  "material_pilot_admitted": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 12.218826791271567,
+    "peak_rss_bytes": 38027264,
+    "additional_unguarded_saved_analysis": true
+  }
+}

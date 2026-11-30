@@ -12114,3 +12114,15 @@ and2.15435s for256columns; peak60440576B,whole2.51s,zero swaps. Fixtureonly,
 not material cost or accepted inverse. Scientificgoal incomplete;350receipt
 ledger unchanged,remaining293.2979080853984s. Next prospectively admitted
 savedcompleteLEFT-column material prototype with formation/error controls.
+
+## 2026-11-30 streaming complete-column input preparation
+
+Published/download-verified exact recipec9d9579 before execution. SelectedLEFT
+columns0/63 each cover67940outputs, actual formedbasis/trueD/Gram/A-squares and
+normalization/reduction bounds. 3907bindings; local429059Btile not redistributed.
+Whole12.41s/38027264B/zero swaps; maximum projection width3.12991335e-10.
+Structural recheck13456Gram entries/disjoint support/order and positiveGram
+parent PASS; independent original-kernel column controls still pending. No
+inverse/norm evaluated; no nativecalls/guard/build/cap increase;350ledger stays
+41706.7020919146s. No physical acceptance. Next independent column controls and
+separately registered guarded diagnosticK tile. Scientific objective incomplete.

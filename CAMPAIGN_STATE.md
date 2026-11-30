@@ -10,6 +10,22 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Saved complete LEFT-column inputs0/63 now prepared; no material pilot launched.
+Read research/PROJECTED_INVERSE_INPUTS_ADMISSION001.md and
+projected_inverse_inputs001_result.json. Public prospective recipec9d9579 verified
+before execution; whole12.41s/38027264B/zero swaps,3907bindings; streamreads
+avoid whole projection/point arrays. Local tile429059B, SHA
+ffbc6f402b8ccfe162586e8f5b779c259e0fee3178750421ccdca43965446a26.
+Actual formation/reduction/normalization interval maxwidth3.12991335e-10;
+trueD and complete A-square inputs same2Kstate. Structural recheck all13456
+Gram entries/support/interval ordering, point-to-Gram and positive spectral
+parent PASS. This is input preparation only, NOT original-column independent
+controls or material inverse evaluation. No K selected; no norm/root/response.
+NEXT independent original-kernel controls then prospective guarded diagnostic
+K tile evaluation with full charge-before-readback/public exact source contract.
+No fullpass/cap increase admitted;350receipts unchanged41706.7020919146/42000s,
+remaining293.2979080853984s. No livejob; unrelatedapps untouched. Goalincomplete.
+
 Replacement-inverse block arithmetic qualified; local gate and exact public CI PASS.
 Read research/PROJECTED_INVERSE_COLUMNS001.md. Newprojected_inverse_columns_v1.py
 84non-testlines composes two1..64directionblocks through unchangednativeproduct;

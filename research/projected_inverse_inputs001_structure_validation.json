@@ -1,0 +1,12 @@
+{
+  "tile_sha256": "ffbc6f402b8ccfe162586e8f5b779c259e0fee3178750421ccdca43965446a26",
+  "point_parent_matches_Gram": true,
+  "positive_Gram_parent_checked": true,
+  "all_13456_Gram_entries_match": true,
+  "disjoint_support_zeros_checked": true,
+  "interval_endpoint_ordering_checked": true,
+  "derivatives_in_unit_interval": true,
+  "independent_original_kernel_column_controls_done": false,
+  "material_pilot_admitted": false,
+  "physical_response_verified": false
+}
