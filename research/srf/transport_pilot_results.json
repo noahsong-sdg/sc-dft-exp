@@ -1,0 +1,80 @@
+{
+  "model": "fixed Delta/Delta0=1; T/Tc=0.2; periodic q*xi0=1; no Maxwell/gap/stability solve",
+  "independent_kernel": 0.806292752044323,
+  "local_kernel_T02": 0.9988544189196974,
+  "zero_temperature_kernel_q1": 0.806842175551706,
+  "low_temperature_kernel_T002_q1": 0.8068407076204889,
+  "runs": [
+    {
+      "nx": 64,
+      "nmu": 16,
+      "nphi": 16,
+      "nw": 64,
+      "amplitude": 0.0001,
+      "wall_seconds": 1.2662494579999999,
+      "values": {
+        "kernel_linear": 0.8062581189973089,
+        "kernel_transport": 0.8059027637288135,
+        "relative_transport_error": 0.00044074628226664636
+      },
+      "resource_receipt": "        1.26 real         0.90 user         0.00 sys\n             1818624  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                 272  page reclaims\n                  23  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   3  voluntary context switches\n                1244  involuntary context switches\n          6541710343  instructions retired\n          2813451253  cycles elapsed\n             1098040  peak memory footprint\n"
+    },
+    {
+      "nx": 128,
+      "nmu": 16,
+      "nphi": 16,
+      "nw": 64,
+      "amplitude": 0.0001,
+      "wall_seconds": 2.0898990000000004,
+      "values": {
+        "kernel_linear": 0.8062581189973089,
+        "kernel_transport": 0.8061743909242631,
+        "relative_transport_error": 0.00010384772701566014
+      },
+      "resource_receipt": "        2.08 real         1.82 user         0.01 sys\n             1818624  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                 293  page reclaims\n                   4  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   1  voluntary context switches\n                2732  involuntary context switches\n         13119295766  instructions retired\n          5648920695  cycles elapsed\n             1098040  peak memory footprint\n"
+    },
+    {
+      "nx": 256,
+      "nmu": 16,
+      "nphi": 16,
+      "nw": 64,
+      "amplitude": 0.0001,
+      "wall_seconds": 4.3751634169999996,
+      "values": {
+        "kernel_linear": 0.8062581189973089,
+        "kernel_transport": 0.8062376613733636,
+        "relative_transport_error": 2.537354162812644e-05
+      },
+      "resource_receipt": "        4.37 real         3.73 user         0.02 sys\n             1818624  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                 291  page reclaims\n                   4  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   0  voluntary context switches\n                6203  involuntary context switches\n         26247647967  instructions retired\n         11533951949  cycles elapsed\n             1098040  peak memory footprint\n"
+    },
+    {
+      "nx": 256,
+      "nmu": 32,
+      "nphi": 32,
+      "nw": 128,
+      "amplitude": 0.0001,
+      "wall_seconds": 31.243434291,
+      "values": {
+        "kernel_linear": 0.8062841073855348,
+        "kernel_transport": 0.8062635106162772,
+        "relative_transport_error": 2.5545299812912425e-05
+      },
+      "resource_receipt": "       31.23 real        26.47 user         0.21 sys\n             1818624  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                 292  page reclaims\n                   3  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   0  voluntary context switches\n               63878  involuntary context switches\n        209278656938  instructions retired\n         83052535699  cycles elapsed\n             1098040  peak memory footprint\n"
+    },
+    {
+      "nx": 256,
+      "nmu": 32,
+      "nphi": 32,
+      "nw": 128,
+      "amplitude": 5e-05,
+      "wall_seconds": 24.858120291999995,
+      "values": {
+        "kernel_linear": 0.8062841073855348,
+        "kernel_transport": 0.8062635107749145,
+        "relative_transport_error": 2.5545103061741514e-05
+      },
+      "resource_receipt": "       24.85 real        20.80 user         0.22 sys\n             1818624  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                 292  page reclaims\n                   3  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   0  voluntary context switches\n               74361  involuntary context switches\n        209357388782  instructions retired\n         67982372565  cycles elapsed\n             1098040  peak memory footprint\n"
+    }
+  ],
+  "total_wall_seconds": 64.512069209
+}

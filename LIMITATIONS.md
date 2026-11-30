@@ -1,3 +1,7 @@
+> **Direction updated 30 November 2026.** The active project is the low-temperature Nb3Sn–insulator–clean-Nb coupled magnetic-stability calculation. See [the canonical plan](research/SRF_RESEARCH_PLAN.md) and current campaign state. The earlier material below is historical evidence, not an instruction to resume the parked SCDFT campaign.
+
+Current model limitations: ideal planar geometry, specular surfaces, weak-coupling and simplified Fermi surface initially; no demonstrated nonlinear or finite-k stability reproduction yet. Generic multilayer optimization is prior art. Small ideal-field gains may be overturned by strong coupling, scattering or interfaces; no RF-gradient prediction follows.
+
 # Known limitations
 
 ## Inputs are not yet interaction-equivalent

@@ -12332,3 +12332,11 @@ Still need explain~2.9pp near-Tc shifted discrepancy and current/gap/grid physic
 limits; fullgoal incomplete. Next existing coefficient-correlation decomposition,
 not more indiscriminate response refinement or2K certification. Public summaries/
 code only; rawthirdpartydata keptlocal; unrelatedappsuntouched,alljobs terminal.
+
+## 2026-11-30 — authorized scientific pivot
+
+User requested active direction documents be rewritten before execution. Updated the active mandate, specification, roadmap, prompt, state and acceptance gates; marked earlier findings historical without changing their measurements. Preserved pre-pivot active documents in research/archive/20261130_PRE_SRF_*. New question: low-T coupled Nb3Sn–insulator–clean-Nb stability including nonlocal substrate and finite-k modes. Prior art and bounded novelty claim are in research/SRF_RESEARCH_PLAN.md. Native budgets are retained, not reset. No physical stack result or completed stability solver is claimed.
+
+### First execution under the new direction
+
+Implemented isolated streaming periodic Riccati transport and independent clean nonlocal Fourier kernel. Five runs completed in 64.512069209 s including compile; finest same-quadrature transport discrepancy 2.55453e-5 relative. Resource receipts, limits and initial failed tail check are in research/srf/TRANSPORT_QUALIFICATION_001.md. Conservatively charged 70 s including focused native qualification: remaining 223.0361753772 s. Four focused tests passed, Python byte compilation passed, existing committed moment replay passed and git diff --check passed. Broader historical suite was not repeated locally for this isolated path; existing CI runs it on push. Decision: continue to bare-Nb self-consistency, not a coating sweep. No full stability cost estimate is justified yet.

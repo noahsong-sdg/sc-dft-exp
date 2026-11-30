@@ -1,3 +1,5 @@
+> **Direction updated 30 November 2026.** The active project is the low-temperature Nb3Sn–insulator–clean-Nb coupled magnetic-stability calculation. See [the canonical plan](SRF_RESEARCH_PLAN.md) and current campaign state. The earlier material below is historical evidence, not an instruction to resume the parked SCDFT campaign.
+
 # Superconducting response on a laptop: evidence and decision
 
 Final bounded campaign report, 27 November 2026. All registered native controls

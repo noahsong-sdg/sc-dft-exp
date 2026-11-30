@@ -1,22 +1,6 @@
 # Active mandate
 
-The user has explicitly started the fourteen-day campaign. Read
-[TWO_WEEK_CAMPAIGN.md](TWO_WEEK_CAMPAIGN.md) and
-[research/TWO_WEEK_ACCEPTANCE.md](research/TWO_WEEK_ACCEPTANCE.md).
-The previous twelve-hour audit is historical; its completion is not completion
-of the current reliable-response objective. Keep the active goal intact.
-
-# Start here
-
-The reusable fourteen-day campaign prompt is
-[TWO_WEEK_GOAL_PROMPT.md](TWO_WEEK_GOAL_PROMPT.md). Use it when that campaign is
-started; writing the prompt does not itself schedule continuous execution.
-
-Read [CAMPAIGN_STATE.md](CAMPAIGN_STATE.md) first for the compact current state.
-Read [PROJECT_SPEC.md](PROJECT_SPEC.md) and [RESEARCH_LEDGER.md](RESEARCH_LEDGER.md)
-before continuing research. They hold the user's autonomous research mandate,
-resource limits, acceptance gates, and restart state. README benchmark snapshots
-are historical unless freshly verified.
+The user authorized the 30 November 2026 scientific pivot and execution. Read CAMPAIGN_STATE.md, research/SRF_RESEARCH_PLAN.md, PROJECT_SPEC.md and research/TWO_WEEK_ACCEPTANCE.md. The active objective is low-temperature coupled Nb3Sn–insulator–clean-Nb magnetic stability on this Mac. Old SCDFT campaign records are historical; do not resume them automatically or reset their budgets. TWO_WEEK_GOAL_PROMPT.md is the reusable execution prompt, not a scheduler.
 
 Separate verified evidence from inference. Trace execution paths and root causes
 before code changes. Make the smallest coherent fix; preserve unrelated work.

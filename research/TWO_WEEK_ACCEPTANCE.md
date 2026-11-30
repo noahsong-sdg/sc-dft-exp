@@ -1,46 +1,12 @@
-# Active scientific acceptance gates
+# Acceptance gates for the active scientific goal
 
-Objective: reliable superconducting response calculations on this laptop, with
-public progress. This is not closed by the previous bounded diagnostic audit.
+Canonical scope: [SRF research plan](SRF_RESEARCH_PLAN.md). These supersede the parked SCDFT response campaign's acceptance gates, preserved in the archive.
 
-## Prospective material case
+1. **Transport:** independent weak-field nonlocal kernel, local and zero-temperature limits; consistent energy/length/current units; zero-field bulk solution; angular, frequency and depth controls. Passing this is only component qualification.
+2. **Bare substrate:** converged nonlinear Maxwell–Eilenberger profiles and coupled linearized stability, minimizing over in-plane wave number. Reproduce Kubo 2026's clean-Nb benchmark with documented conventions and resolved numerical uncertainty. Do not substitute a local depairing criterion for finite-k stability.
+3. **Interface/coating:** correct electromagnetic matching and no pair transport across an ideal insulator; controlled coating scattering regime; relevant dirty-limit and near-Tc references. Demonstrate that coupled perturbations, rather than independent bulk thresholds, determine stability.
+4. **Scientific comparison:** at one stated low temperature, compare the best resolved stack thickness against both semi-infinite bulk controls under consistent models. Report field, enhancement, unstable mode and wave number. Resolve depth, domain, angle, Matsubara and k-search sensitivity separately; report observed changes without inventing rigorous error bounds.
+5. **Physical interpretation:** distinguish weak-coupling ideal-model findings from real Nb/Nb3Sn and RF performance. Assess strong coupling and scattering where they could overturn the sign of the advantage. An unresolved small advantage is not an engineering recommendation.
+6. **Reproduction/cost:** public rights-safe inputs, pinned sources/code and exact commands, actual representative wall time, peak memory, setup/storage and failures. Show that the complete calculation fits the authorized laptop budget, or explicitly report that feasibility remains unproven.
 
-Primary observable: the static, transverse long-wavelength screening stiffness
-and penetration depth of clean, nonmagnetic bulk niobium, including the normalized
-temperature dependence. Initial temperature targets are 2, 4 and 8.05 K. The
-retained 8.05 K stationary problem is a reproduction anchor, not an authorized
-substitute for the other temperatures or their Z/kernel contexts.
-
-The scientific decision is whether a finite-temperature anisotropic gap changes
-the normalized response enough to distinguish it from a justified isotropic or
-constant-gap approximation using the same microscopic inputs. Report a physical
-length only after current normalization and functional assumptions are qualified.
-This is an intended beneficiary/use case for method/material researchers, not
-verified demand or novelty.
-
-Prospective numerical target: at most 1% relative numerical uncertainty in each
-accepted stiffness and normalized ratio, with separately allocated solver,
-conditioning, energy/electronic/response-grid, interpolation and derivative
-contributions. This is a chosen resolution target, not an achieved bound. An
-observed grid difference alone is insufficient. A claimed distinction must exceed
-the combined justified uncertainties; a null distinction is allowed. Experimental
-sample/model discrepancy is separate and must not be absorbed by fitting a factor.
-
-## Requirement-to-evidence map
-
-| Gate | Evidence required | Current status |
-|---|---|---|
-| Public source-only native path | Fresh custom modules/executable from inspectable licensed source; pinned public QE/SCTK; no historical objects/modules; full recipe and cost | Source-only checkpoint driver built; fresh own-array initialization and complete ordered full residual runtime qualified at8.05K; physical response path remains open |
-| Compatible reusable inputs | Public acquisition or rights-cleared release; geometry, temperature, kernel, Z, Coulomb and band contexts verified; reconstruction/invalidation tested | Fresh Mac geometry exported from pinned public band/phonon data; all26 original Coulomb bodies freshly acquired and independently matched to retained hashes (PUBLIC_GAP_COULOMB_ACQUISITION002.md); compatible full cold-start Z/kernel/basis workflow and rights/physical interpretation remain incomplete |
-| Converged equilibrium gap | Independent full residual, conditioning/error transport, basis/setup and relevant grid controls at each accepted temperature | Fresh8.05K base and actual inverse-corrected point pass both original full residual thresholds with complete source/state lineage; correction lowers max residual3.97x and negative step fails max; compressed inverse diagnostic has0.4807 unrelated one-probe defect; full-space conditioning/error transport and4K remain open; fresh2K rank58 passes both original full-residual thresholds with independent complete controls (FRESH_STATIONARITY_2K.md), without a conditioned solution-error bound; see FRESH_STATIONARITY_805K.md, INVERSE_MATERIAL_805K.md and CORRECTION_ACTION_805K.md |
-| Correct response functional | Derivation of small-Q response and units, normal-state cancellation and zero-gap/zero-Q limits, consistent treatment of mass/vertex and SCDFT approximations | Incomplete |
-| Directional/state mapping | Qualified Q0-to-directional layout or independently derived linear-response route; no silent gap remapping | Incomplete |
-| Numerical reliability | Registered 1% target met by evidence covering all relevant contributions; independent formulation/analytic checks; held-out controls | Incomplete; imposed-gap grid diagnostics are not this evidence |
-| Physical interpretation | Reference with matched conventions/approximations and sample conditions; uncertainty/mismatch explained; no tuned normalization | Incomplete |
-| Laptop accessibility | Fresh accepted-result wall/memory/storage/setup costs, reuse boundaries and failures, usable resource limits | Fresh source-build and8.05K full-residual guarded wall/RSS recorded; whole accepted-response setup/runtime/storage and energy costs remain open |
-| Scientific decision | Report distinguishability or lack of it under the accepted uncertainty budget and its validation domain | Not achieved |
-| Public reproduction | Runnable source/input procedure, tests, figures, environment and verified public artifacts | Partial; earlier diagnostic path only |
-
-The active goal remains incomplete while any necessary gate is missing. A source
-build, a passing fixture, public documentation or an honest negative checkpoint
-is progress, not a replacement for the requested physical result.
+Success is a validated scientific answer or a justified stop/revise decision with a concrete blocking result. A stop decision does not mean the original scientific calculation was achieved.

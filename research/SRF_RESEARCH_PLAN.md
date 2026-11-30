@@ -1,0 +1,41 @@
+# Scientific direction — 30 November 2026
+
+## Question and intended contribution
+
+At approximately 2 K, can an ideal Nb3Sn–insulator–clean-Nb stack sustain a higher quasistatic superheating field than either bulk material alone when the substrate's nonlocal response and coupled finite-wave-number instabilities are included? Which coating thickness, if any, has a defensible advantage?
+
+The goal is a publicly reproducible, resource-measured microscopic stability calculation that resolves this question. A negative result is useful if it rules out a proposed ideal-field advantage with quantified numerical and model uncertainty. This is not a prediction of actual RF cavity gradient, heating, losses, defects, or manufacturability. The original commodity-hardware reproducibility goal remains; the scientific observable changes from zero-field stiffness to finite-field Meissner stability.
+
+## Why this question, and the novelty boundary
+
+Kubo's November 2026 clean low-kappa niobium calculation explicitly identifies the low-temperature multilayer problem with nonlocal clean substrate as undeveloped. Generic coating optimization is already established: dirty-limit microscopic calculations (Kubo 2021) and finite-k coupled GL stability near Tc (Gurevich et al. 2023) are prior art. The proposed contribution is their low-temperature, clean-substrate microscopic intersection. This is a bounded literature finding, not proof that no unpublished competitor exists.
+
+Primary sources checked:
+
+- Kubo 2026, clean low-kappa nonlocal Eilenberger stability, including supplementary equations: https://arxiv.org/html/2606.10420v3 and https://journals.aps.org/prab/abstract/10.1103/2hv4-v8wf . Bare Nb benchmark: kappa_GL=0.7, T/Tc=0.2, Bsh approximately 1.45 Bc(0), or 290 mT for Bc(0)=200 mT.
+- Kubo 2021, dirty-limit microscopic layered optimization: https://arxiv.org/abs/2006.12003 . This already covers the fully diffusive version.
+- Gurevich et al. 2023, coupled multilayer GL stability: https://www.frontiersin.org/journals/electronic-materials/articles/10.3389/femat.2023.1246016/full . This already covers finite-k layer coupling near Tc.
+- Nonhomogeneous impurities 2026: https://arxiv.org/html/2609.06236v1 . Its extreme-type-II local treatment omits the transport gradient central to the proposed clean substrate.
+- Paudel and Gurevich 2026, strong-coupling superheating field: https://arxiv.org/abs/2608.29842 . Material corrections may be comparable to a small stack advantage.
+
+## Shortest defensible route
+
+1. **Qualify the nonlocal transport path.** Implement streaming Matsubara/trajectory averages, reproduce an independent clean weak-field kernel and its local and zero-temperature limits, then nonlinear bare-Nb gap and Maxwell profiles. Measure wall time, peak memory and discretization sensitivity. This gate is necessary but is not the scientific result.
+2. **Reproduce a published stability threshold.** Implement the linearized coupled perturbation problem, minimize the instability field over in-plane wave number, and reproduce Kubo's clean-Nb reference. A maximum screening current or a turning point alone does not qualify a finite-k stability threshold.
+3. **Add one ideal insulating interface and coating.** Match magnetic field and electromagnetic boundary conditions; forbid pair transport across the insulator. Choose and document the coating's clean/dirty regime. First reproduce the relevant known dirty and near-Tc limits. Do not infer multilayer stability from two independent bulk thresholds.
+4. **Answer the question with a bounded thickness search.** Compare stack and both semi-infinite bulk controls at the same temperature and consistent material conventions. Refine only thicknesses close to the optimum. Report the advantage against each control, instability wave number and mode localization, and separate discretization error from material uncertainty.
+5. **Decide whether to expand.** Continue only if an advantage is resolved or a useful exclusion can be established at reasonable laptop cost. Otherwise revise the model, pivot, or stop. Strong-coupling, scattering, realistic interfaces and defects are subsequent sensitivity work, not silently assumed solved.
+
+## Model and acceptance boundaries
+
+Start with isotropic weak-coupling quasiclassics, planar specular surfaces and an ideal insulating barrier. Resolve depth, Fermi-surface angle, Matsubara frequency, domain extent and perturbation wave number independently. Document energy, length, field and current units and the mapping from kappa_GL to the transport convention. Check normal/zero-gap and zero-field limits where applicable, gauge/current consistency and bulk asymptotics. Weak-coupling spherical-Fermi-surface agreement does not establish material-level accuracy for Nb3Sn. An advantage smaller than plausible strong-coupling or scattering corrections remains model-dependent.
+
+Completion requires a coupled finite-k instability result, independently matched reference limits, quantified numerical sensitivity, explicit model limitations, public reproducible inputs/code/results and measured representative Mac cost. A kernel test, nonlinear profile, provisional plot, or passing suite is not completion.
+
+## Resources and execution
+
+Preserve Brave and unrelated workloads. Use single-threaded jobs and streaming arrays; admit at most one heavy job after 120 seconds of normal memory pressure. Keep the inherited 3 GiB process-group cap, 1.5 GiB disk reserve, 256 MiB file cap and 16 MiB console cap. Existing native-study accounting is retained: 41,706.9638246228 / 42,000 seconds, leaving 293.0361753772 seconds; historical 11,357.646588292 seconds remain separately recorded. This pivot does not reset that ledger or authorize expensive full-scale work. Initial lightweight pilots must record actual costs and count runtime conservatively against the remaining allowance. Publish a new cost/value decision before any proposed expansion; obtain authorization if that expansion exceeds existing limits. No paid compute, outreach, browser disruption or unobserved background execution.
+
+## Previous work
+
+The SCDFT/SCTK benchmarks and niobium anisotropic-versus-isotropic stiffness study are parked, unfinished. Their evidence remains valid within its stated limits. The near-Tc exploratory anisotropy contrast survived the tested response-grid/interpolation controls, but shift dependence and upstream uncertainties prevented a material-accuracy claim. Those artifacts are historical evidence, not prerequisites or instructions to resume the former campaign. Pre-pivot active documents are preserved in research/archive/20261130_PRE_SRF_*.
