@@ -10903,3 +10903,8 @@ Both saved analyses terminal0:72.27s/~92.13MiB then74.98s/~88.92MiB;512records/6
 ## Exact symmetric spectral enclosure001 locally qualified
 
 Traced loss of correlations to frozen Gershgorin absolute row sums. New separate helper uses exact midpoint, symmetric interval error row norm and exact shifted-positive-definiteness bisection via fraction-free Bareiss/Sylvester. No point eigensolver/PSD assumption/material adoption. Seven focused tests PASS0.047s, exact known8D Walsh spectrum and all3x3/2x2 symmetric corners via independent principal minors, singular/indefinite/underflow/permutation/64row/domain controls. First4D test premise was tight Gershgorin; corrected fixture to known loose8D Walsh without algorithm change. Full77599 terminal0:1044tests229.225s/outer229.49s/201310208B;711Pythoncompile doraise/moment/diff PASS, separate typecheck not configured. Additional unguarded costs; native ledger unchanged38898.21034712298/cap41000. No material evaluated with new helper, no owned study job. Next exact public source CI then prospective bounded saved-covariance validation. Goal incomplete.
+
+
+## Saved projected spectral pilot001 prospectively admitted
+
+Exactf1ee59f CI46378457543 SUCCESS1044tests182.734s/moment. Four wrapper fixture controls pass. Staging85458 terminal0:8.99s/44777472B outer,3776pins.337receipts rehashed; ledger38898.21034712298/cap41000 unchanged. ONE90s saved32x32 spectral enclosure only; no kernels/fullnorm/physical adoption/retry/fullpass. Exact executed/prospective recipes in admission. Verify public bytes before launch. Extra costs outside guarded ledger; goal incomplete.
