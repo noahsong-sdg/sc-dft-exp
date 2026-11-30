@@ -6,7 +6,12 @@ Read [current state](CAMPAIGN_STATE.md) and
 an actually reliable, reproducible material response on the laptop; it is **not
 yet achieved**. Progress and negative controls will remain public here.
 
-Latest: [actual2K velocity refinement changes response by+8.476%](research/VELOCITY_2K_RESULT001.md)
+Latest: the [paired kernel workspace and point-row reuse pilot](research/DIRECT_REUSE_PILOT_RESULT001.md)
+preserves all7,818,806 projection entries bit for bit, but shows no meaningful
+practical speedup:32.90s versus30.89s overall, about988MiB peak process memory.
+This optimization round is closed. Conditioning and physical response remain open.
+
+Earlier: [actual2K velocity refinement changes response by+8.476%](research/VELOCITY_2K_RESULT001.md)
 at the same gap/state. The two-grid spread remains only0.0194%; it cannot
 establish1%accuracy. The saved-data replay used0.91guarded seconds/162.53MiB,
 with complete independent persisted replay and no new kernels.

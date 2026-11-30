@@ -12076,3 +12076,13 @@ whole10.99s/RSS44777472B/0swaps. Freshrootnative-direct-reuse-build-v1-001,
 phase direct-reuse-v1,3187pins/publicmanifest. Notlaunched; publish/downloadverify
 manifest first. Ledger348/new41661.403493497986s/42000 unchanged. Buildonly
 admission; no materialpilot/fullrun/retry/capincrease.
+
+## 2026-11-30 paired workspace/locality pilot
+
+Fresh19-object/902-bitwise-check build accepted; paired64LEFT pilot guard32.8978s
+PASS/~988MiB. All7818806 G entries matchbaselinebitwise plusindependentcontrols;
+separate persisted3983bindings pass. Whole runtimehigher than30.8854s baseline;
+no practical speedup established. Optimizationroundclosed. Full350threceipt
+charge published/downloadverified BEFOREreadback; new41706.7020919146/42000s.
+See research/DIRECT_REUSE_PILOT_RESULT001.md for exactcosts/scope/failedpreflight
+correction. No fullrun/retry/capincrease admitted; scientificgoal incomplete.

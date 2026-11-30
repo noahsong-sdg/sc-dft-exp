@@ -10,13 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Paired material pilot terminal PASS. Session44546 terminal0; launcher40200/guard40519/
-scopedcaffeinate40520 absent;watchcompleted. Guard32.89781391667202s,individualpeak
-1035583488B; wholelauncher160.623687416s. WHOLEreceipt350 charged: new41706.7020919146/
-42000s;remaining293.2979080853984s;historical11357.646588291973s.
-NEXT publish/download verify charge BEFORE numerical readback or adoption. Exact
-/tmp/sc-direct-reuse-pilot-001-readback.py then separate -accept.py, both timed.
-No retry/fullrun/capincrease admitted. Goal incomplete.
+Paired material pilot ACCEPTED; optimization round closed without practical speedup.
+Read research/DIRECT_REUSE_PILOT_RESULT001.md. ALL7818806 G entries bitwise match,
+kernels/weights/ordered summaries/independentcontrols pass; separate persisted
+recheck3983pins. Wholeguard32.8978s vsbaseline30.8854s; kernelCPU.430281 vs.454156,
+direct+summary.207455 vs.203630; peak1035583488B (~988MiB). Singlepair only.
+Charge8cad10f downloaded before readback; fullcosts report. Session44546terminal0,
+all scoped processes gone. New41706.7020919146/42000s;remaining293.2979080853984s;
+350receipts,historical11357.646588291973s,total53064.348680206574s.
+NEXT saved-evidence decision on conditioning/physical acceptance gaps; no another
+optimization round/build/fullrun/retry/capincrease admitted. Partial64LEFT scope
+only, no accepted norm/root/physicalresponse. Goal active/incomplete.
 
 Paired candidate BUILD ACCEPTED. Read research/DIRECT_REUSE_BUILD_RESULT001.md.
 19 fresh objects,902 bitwise cache checks,exact source/plan/library closure,

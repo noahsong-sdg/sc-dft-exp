@@ -1,0 +1,50 @@
+{
+  "pins": 3983,
+  "cost": {
+    "wall_s": 26.28520775027573,
+    "process_peak_rss_bytes": 210862080,
+    "additional_unguarded_cost": true
+  },
+  "measured": {
+    "left_complete_columns": 64,
+    "right_partial_output_rows": 64,
+    "right_input_columns_complete": false,
+    "selected_g_controls": 18,
+    "all_summary_entries_checked": true,
+    "full_space_norm_certified": false,
+    "provenance_and_guard_checked": false,
+    "kernel_cpu_s": 0.4302810000000008,
+    "direct_and_summary_cpu_s": 0.20745500000000305,
+    "native_weight_error_bound": {
+      "all_native_weights_compared": 134807,
+      "native_points_outside_reference_intervals": 3448,
+      "maximum_absolute_error_upper": 6.938893903907228e-18,
+      "maximum_relative_error_upper": 4.428254511642619e-16,
+      "reference_zero_lower_count": 0,
+      "interval_provenance_required": true,
+      "kernel_error_enclosed": false,
+      "physical_response_verified": false
+    },
+    "all_paired_projection_entries_bitwise_equal": 7818806
+  },
+  "charge_publication_commit": "8cad10f01bda347440d4c1eae935900f24ab97c8",
+  "charge_public_bytes_verified_before_readback": true,
+  "readback_whole_cost": {
+    "wall_s": 28.05,
+    "maximum_resident_set_bytes": 210747392,
+    "swaps": 0,
+    "additional_unguarded_cost": true
+  },
+  "recheck_whole_cost": {
+    "wall_s": 29.75,
+    "maximum_resident_set_bytes": 210862080,
+    "swaps": 0,
+    "additional_unguarded_cost": true
+  },
+  "accounting_whole_cost": {
+    "wall_s": 0.16,
+    "maximum_resident_set_bytes": 31342592,
+    "swaps": 0,
+    "additional_unguarded_cost": true
+  }
+}

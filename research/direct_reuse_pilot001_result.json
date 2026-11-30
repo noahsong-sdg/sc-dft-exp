@@ -1,0 +1,125 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "acb9ceefc79698f0970b185212641d43808a1e32f5accaafc97ce3b5258c7f0d",
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-native.x",
+      "-in",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/native.in"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002",
+    "wall_s": 32.89781391667202,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 1035583488,
+    "sampled_peak_group_rss_bytes": 906002432,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 60.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "fingerprint": "a0fa50d68592d41015fc8e76ce2fc1fe0b45e57516f4385cd735abad1df934d9",
+  "verified_input_count": 3967,
+  "measured": {
+    "left_complete_columns": 64,
+    "right_partial_output_rows": 64,
+    "right_input_columns_complete": false,
+    "selected_g_controls": 18,
+    "all_summary_entries_checked": true,
+    "full_space_norm_certified": false,
+    "provenance_and_guard_checked": false,
+    "kernel_cpu_s": 0.4302810000000008,
+    "direct_and_summary_cpu_s": 0.20745500000000305,
+    "native_weight_error_bound": {
+      "all_native_weights_compared": 134807,
+      "native_points_outside_reference_intervals": 3448,
+      "maximum_absolute_error_upper": 6.938893903907228e-18,
+      "maximum_relative_error_upper": 4.428254511642619e-16,
+      "reference_zero_lower_count": 0,
+      "interval_provenance_required": true,
+      "kernel_error_enclosed": false,
+      "physical_response_verified": false
+    },
+    "all_paired_projection_entries_bitwise_equal": 7818806
+  },
+  "outputs": {
+    "direct-g.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-g.bin",
+      "bytes": 62550448,
+      "sha256": "d6ce18bcd1a4740c5f1cc73f5b4397da89233ab69b5538fa3defda270f4407dc"
+    },
+    "direct-amax.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-amax.bin",
+      "bytes": 1078456,
+      "sha256": "db1c1917b3d79fea279435240a638b49791a2bda7d03178bbfd756759a040ed9"
+    },
+    "direct-summary.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-summary.bin",
+      "bytes": 48,
+      "sha256": "93f42aa22beb1bbc5f315388e6a7ec14d5359a8d94c3a8098c7c88ab41d66f89"
+    },
+    "direct-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-checkpoint.meta",
+      "bytes": 6552,
+      "sha256": "1161623a76b0014a0bdc367180cefd85065d0bf00683490702769d8f7f5917ec"
+    },
+    "direct-progress.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-progress.txt",
+      "bytes": 154,
+      "sha256": "caef79c7216a156e233f57fdf1cca658450d41cc5943187872eadb427860521e"
+    },
+    "direct-weights.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-weights.bin",
+      "bytes": 1078456,
+      "sha256": "542db749232afe1750366d41eda932a00f85f4d8ea5631b7126bdb2d01a2455b"
+    },
+    "direct-column-square.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-column-square.bin",
+      "bytes": 1078456,
+      "sha256": "56877eec11ed2a59ca0b4b865b002a287d745255fe457849e4d40c9aea72de15"
+    },
+    "direct-kernel-1.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-kernel-1.bin",
+      "bytes": 34785280,
+      "sha256": "80b28970c86826dcc4320ef577145f1981026af141caee381d2b70b7a99003d9"
+    },
+    "direct-kernel-2.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-kernel-2.bin",
+      "bytes": 34785280,
+      "sha256": "9c2b2126acfa55c76aceb0f30a2f8e4d3a187c49282df09cff0e941a5fd074e3"
+    },
+    "direct-right-kernels.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/direct-right-kernels.bin",
+      "bytes": 3209616,
+      "sha256": "3f9edd00af6e34bc70c84ffd168e4597484f392943f95b9a62215e8439c7661c"
+    }
+  },
+  "independent_kernel_evaluation": false,
+  "full_space_norm_certified": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "post_guard_readback_cost": {
+    "wall_s": 27.986273124814034,
+    "process_peak_rss_bytes": 210747392,
+    "additional_unguarded_cost": true
+  },
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "0b8d9a2ae03288db48b31f6ae899387a8cabc250",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46461440391"
+  },
+  "source_commit": "0b8d9a2ae03288db48b31f6ae899387a8cabc250",
+  "readback_sha256": "8dbc31188ed14fec361578803f68fba6d749da906e39bb75776fed1fff333697",
+  "independent_persisted_recheck": true,
+  "post_guard_recheck_cost": {
+    "wall_s": 26.28520775027573,
+    "process_peak_rss_bytes": 210862080,
+    "additional_unguarded_cost": true
+  },
+  "guarded_native_total_before_s": 41673.80427799793,
+  "guarded_native_total_after_s": 41706.7020919146,
+  "guarded_native_cap_s": 42000
+}
