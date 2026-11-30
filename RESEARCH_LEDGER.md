@@ -11401,3 +11401,10 @@ Audit12.63s/129957888B/zero swaps, validation0.000416s/28262400B additional;
 failed0015.79s/131039232B preserved. Correctedrecipe publicbytes verifiedaed0d4e
 beforeexecution. Bothhandles terminal; no newkernels/receipts/cap/source edits.
 Fullgoal incomplete; Brave/Docker/OrbStack untouched.
+
+## Prospective state-dependent metric screen
+
+STATE_METRIC_ADMISSION001.md tests one positive state weight for PRIOR Bnew,
+using complete saved Y and exact selected original-U rows. General norm lower
+witness, no reciprocal-kernel assumption. No new kernels; publish/download
+verify before saved audit. Forecast180s/<128MiB; guardedledger unchanged.

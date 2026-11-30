@@ -1,0 +1,23 @@
+{
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/state-metric-001/analyze-prospective.py",
+    "bytes": 3860,
+    "sha256": "3f3987b47b43d3947cde290128fc7a1c4a8dbfb112c280a322e6b41b1a45310d"
+  },
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_result.json",
+    "bytes": 273532,
+    "sha256": "40a5ae4ff07463b379c61b3b18b233277b93192988af2b142d45ef788dcd41a3"
+  },
+  "parent_manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_manifest.json",
+    "bytes": 3075149,
+    "sha256": "75b9fa128dbf346481fc6216df86eea45a7888e545d5164922153cc5c8156271"
+  },
+  "state": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+    "bytes": 5392280,
+    "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+  },
+  "beta": 78943.75620101669
+}
