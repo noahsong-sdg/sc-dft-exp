@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Sparse96-direction pilot implementation locally qualified: new
+expanded_moment_basis/tile/pilot.py,8focused testsPASS (real48-basis and
+96-row native fixture), final1078tests234.75s/no skips,729compile
+doraise/moment/diffPASS. Six source/test identities unchanged across gate.
+Explicit completed/successful parent CI check included. All341receipts
+reconciled40794.46045278991/cap41000; headroom205.5395472100936s.
+Need exact public sourceCI then fresh source-qualified stage and public
+prospective manifest/admission before ONE180s/512columns/384controls pilot.
+No material pilot/fullpass/retry/capincrease admitted. Future recipes drafted
+/tmp/sc-dft-expanded-moment001-{stage,launch,account,readback,accept}.py,
+not executed. Goal incomplete.
+
+
 Basis expansion screen accepted:24/32/48directions PER SIDE have positive
 near-unit Gram bounds;48+48=96total, worstcondition1.0000549545498272.
 Full58perside remains uncertified (not rank-failure proof). Existing accepted

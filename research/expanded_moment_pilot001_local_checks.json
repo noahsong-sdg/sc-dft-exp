@@ -1,0 +1,72 @@
+{
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_basis.py",
+      "bytes": 4894,
+      "sha256": "75d1ae7b43d6a3e64c6b68f94edbcc7b87ab704f9382e2a984e74ca880d8dfa8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_tile.py",
+      "bytes": 5040,
+      "sha256": "e95d1420008124cdc2eac170e2997eb8ab40ae49bce6011278e0da15b096742c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_pilot.py",
+      "bytes": 9177,
+      "sha256": "151b8fd9a74ce8094685923f36d40e02631c028b02f5ba6c7f69f5d50749dce2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_expanded_moment_basis.py",
+      "bytes": 5623,
+      "sha256": "32fed61d5d20bf476dc2819906b076e173125cb8f8045d71108630a30d2ab7c0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_expanded_moment_tile.py",
+      "bytes": 5143,
+      "sha256": "00830875d96226f415ab6e1f9a9006c2bdd4e38436018401f09bf71eb7ed0783"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_expanded_moment_pilot.py",
+      "bytes": 3928,
+      "sha256": "17a88cd987592a85a871be2f6cc164c885d78cdb94f43795ccef60b03c96ad69"
+    }
+  ],
+  "focused_tests": {
+    "core_count": 3,
+    "core_wall_s": 0.681,
+    "owner_count": 2,
+    "owner_wall_s": 0.454,
+    "basis_count": 3,
+    "basis_final_wall_s": 1.378,
+    "all_passed": true
+  },
+  "final_gate": {
+    "command": "python3.13 research/macos_research_checks_v2.py",
+    "tests": 1078,
+    "wall_s": 234.75,
+    "outer_wall_s": 234.96,
+    "outer_peak_rss_bytes": 198721536,
+    "exit": 0,
+    "skips": 0
+  },
+  "python_compile": {
+    "files": 729,
+    "doraise": true,
+    "passed": true
+  },
+  "moment_replay": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check_passed": true,
+  "separate_typecheck": "not configured",
+  "earlier_pre_final_ci_binding_suite": {
+    "tests": 1078,
+    "wall_s": 221.912,
+    "outer_wall_s": 222.16,
+    "outer_peak_rss_bytes": 173916160,
+    "additional_cost_not_final_source_qualification": true
+  },
+  "all_checks_and_planning_additional_cost": true,
+  "material_run_admitted": false
+}
