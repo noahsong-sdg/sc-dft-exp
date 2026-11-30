@@ -1,0 +1,38 @@
+{
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_point_full001_result.json",
+    "bytes": 8657,
+    "sha256": "e040e17c893ea6a185e7534b582d1f64a7ad6bcc3dfb35da6e1f8b180479e4c1"
+  },
+  "points": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/basis-point-full-001/native-basis-points.bin",
+    "bytes": 62550448,
+    "sha256": "361b6ce4c0a551ef7f306902426e98242e0ffcf27128967b5b7978c584df5b09"
+  },
+  "all_entries_checked": 7818806,
+  "blocks": [
+    {
+      "side": 1,
+      "states": 66867,
+      "point_maxima_match": true,
+      "minimal_outward_formation_errors_match": true
+    },
+    {
+      "side": 2,
+      "states": 67940,
+      "point_maxima_match": true,
+      "minimal_outward_formation_errors_match": true
+    }
+  ],
+  "complete_progress_records_checked": 1054,
+  "serialization_midpoints_global_maxima_and_minimal_outward_errors_pass": true,
+  "source_helper_not_called": true,
+  "complete_source_basis_formation_independently_repeated": false,
+  "full_state_coverage": true,
+  "material_operator_certified": false,
+  "cost": {
+    "wall_s": 54.536373833194375,
+    "peak_rss_bytes": 33521664,
+    "additional_unguarded_cost": true
+  }
+}

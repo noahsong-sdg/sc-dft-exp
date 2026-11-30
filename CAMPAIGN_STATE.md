@@ -10,6 +10,29 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Complete point-factor materialfile QUALIFIED, all134807states/7818806entries.
+Read research/BASIS_POINT_FULL_RESULT001.md + basis_point_full001_result/
+validationJSON. Localraw/basis-point-full-001/native-basis-points.bin62550448B,
+sha361b6ce4c0a551ef7f306902426e98242e0ffcf27128967b5b7978c584df5b09.
+Layoutdirection-fast points(58,134807), leftthenright counts66867/67940;
+NOTlegacy U(n,58), samebytes cannotqualify layoutsubstitution. All116pointmax/
+minimaloutwardformationerrors globallyverified. Largesterrors6.9388939e-18.
+Producer128tiles, independent71chunks EVERYentry midpoint/membership/max/error,
+all1054progress/endings/pinsPASS. Doesnotrepeatalloriginal U*Ssourceformation;
+qualifiedparent/controlscopepreserved. Pilot44544entriesPASS. Fullconversion
+48.72s/31.55MiB (conversiononly39.6978s), independent54.59s/31.97MiB;
+pilot8.52s/33.98MiB +.34s/28.72MiB; zeroswaps. Extraunguardedcost, no newkernel/
+nativehelper/guard/cap. Handles83267/65347/34085terminal0, no liveownedjob.
+Sourcef1a7db0/CI46438834410qualifiedunchanged;1096suite not repeatedfordata.
+NEXT dedicated native directG producer must bindNEWlayout/counts/hash, explicit
+formationerrors, true regeneratedkernel/state/normalization/maxima/coverage and
+independentcontrols; then wholecost/value admission. NOTlaunched/admitted.
+Guard346/41616.82373191463/cap42000s,383.176268sremain; unchangedold991.452s
+nativepass doesnotfit supportedforecast. No capincrease. Localbinarynotpublic
+rights-clearedcoldstart. Fullgoal/root/physicalresponse incomplete; unrelateduntouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Direct intervalbasis -> nativepoint helper sourcequalified. Read research/
 NATIVE_BASIS_POINTS001.md + native_basis_points001_local_checks/public_ciJSON.
 point_tile computes exactmidpoint thenpoint, explicit outward max formationerror
