@@ -10541,3 +10541,12 @@ research/SUMMARY_TILE_MATERIAL_RESULT001.md includesexactrecipe and scope/cost;
 summary_tile_material001_result/validation.json persistfullclosure/evidence.
 0kernels/nativeledger/capchanges. Next bothorientation columnproof/densefixture,
 then samepilot/fullstreamowner/costgate. Actualscientificgoal remains incomplete.
+
+### Bounded both-orientation BA/E column proof001 source
+
+ExplicitchosenBnew, correctsame/oppositesideterms, mathematicalD distinctD0,
+signedblocksum beforefloor. Independentunequal2+3state/rank2 denseexactBA/E
+norms verify BOTHorientations/arbitrarynoninversepreconditioners.2focusedPASS
+0.373s; full1015PASS209.376s;702compile/moment/diffPASS. SourceCIafterpush;
+actualsavedpilotpending. research/JOINT_COLUMN_TILE_PROOF001.md.0kernels/
+nativeledger/capchanges, allchecksadditionaloverhead; scientificgoal incomplete.

@@ -3313,3 +3313,21 @@ capchanges, native36004.44660149794s/36500unchanged, allvalidationcostextra.
 No ownedjob/watch/unrelatedprocesschanges. Next bounded corrected/preconditioned
 columnproof BOTHinputorientations, exactunequalblockdensefixtures, samepilot
 replay; then one-timeclosure streamedfullproof/costadmission. Fullgoal incomplete.
+
+## Both-orientation bounded column proof001 qualified locally
+
+joint_column_tile_proof.py implements explicit Bnew=T*B0 BA and corrected E
+columns, ONE input-side tile; opposite-sideH/G/raw, same-sideCembedD0 subtraction,
+N_sV on BOTHblocks; W0 appliedtofreshrawP, mathematicalD!=chosenD0. Matrixinterval
+transport+exactscalarintervalscaling, signedblocknormsretained; nonnegativefloor
+onlyaftercombinedsum. No loaders/hashes/provenance/coverage inference.
+Independent2+3state/rank2 denseexactBA/Efixture (Q!=U, arbitrarynoninverseWs/W0,
+D!=D0) verifies everyblock/combinednorm forBOTHorientations.2focusedPASS0.373s;
+full1015PASS209.376s;702compile/moment/diffPASS. Prioractualsummarypublication
+CI46355857982SUCCESS; newsourceCIafterpush. No materialreplay frompendingCI.
+Detailsresearch/JOINT_COLUMN_TILE_PROOF001.md. Next actual64LEFTinputreplay
+comparebothBA/Ewithacceptedreports, price64/256boundedproofwork (256couldbe
+explicitreplicatedpilotcolumnsforperformance, nevernewphysicalcoverage). Actual
+RIGHTmaterial/fullinputcoverage stillrequirescomplete-nativepass.0newmaterial
+kernels/guard/nativeledger/capchange,36004.44660149794s/36500unchanged. Allchecks
+costextra; no ownedjob/watch, Brave/Docker/OrbStack untouched. Goal incomplete.
