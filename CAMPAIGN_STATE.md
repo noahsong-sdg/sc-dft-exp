@@ -12,8 +12,8 @@ historical, not completion of this objective.
 
 Latest checkpoint: corrected conservative-factor saved pilot002 accepted;
 complete factor scan is practical and pilot widening remains bounded (last
-section below). Complete native001 guard/quiet watcher is live: session89640,
-guard80452, scopedcaffeinate80764. Native ledger before terminal receipt
+section below). Complete native001 is running: session89640, guard80452,
+scopedcaffeinate80764, native88172. Native ledger before terminal receipt
 36004.44660149794s/cap41000. See latest launch entry.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -3480,3 +3480,15 @@ conditionalonacceptedcompleteparent later; no proofwatcher/jobstarted.
 Next observe exactguard/watch/progress toterminal, chargefullreceipt first,
 thenqualifiedownerreadback and independentpersistedrecheck beforeacceptance.
 Scientificgoal remains incomplete.
+
+## Complete native001 running after successful normal-pressure window
+
+Exactsession89640/guard80452/scopedcaffeinate80764 remainlive; nativechild88172
+observed with expectedcommand andparent80452. Watchphase running, pressure1.
+Progress 5152/66867LEFT rows at snapshot; partial only, no terminalreceipt
+or scientificacceptance. NativeRSS1298284544B below3GiB. Snapshot public
+native_joint_full001_running_observation001.json. Source/pins untouched.
+Keep followingSAMEhandles; neverrestart onobservationtimeout. Nativeledgerbefore
+terminal36004.44660149794s/cap41000, historical11357.646588291973s separate.
+Next terminalreceipt firstcharge, completequalifiedreadback, independentpersisted
+recheck; onlyacceptedfullparent can admitreserved3000proof. Goal incomplete.
