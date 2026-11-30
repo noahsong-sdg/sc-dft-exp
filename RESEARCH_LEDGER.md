@@ -11005,3 +11005,8 @@ Exact public manifest/admission bytes verified atc893ce1. Session23837 live,120c
 ## Complete moment pass001 terminal accounting before numerical readback
 
 Same session23837 terminal0; observed launcher10637/guard10954/helper10955/child15870 all gone. GuardPASS413.85597495827824s/600, individual84492288B/sampledgroup84951040B (~81MiB), normal pressure passed. All341terminal receipts reconciled and whole charge:40380.60447783163->40794.46045278991/cap41000,remaining205.5395472100936; historical11357.646588291973 separate,combined52152.10704108188. Accounting0.20s/40288256B extra; no numerical adoption. Publish charge before both persisted readbacks. Separate early-floor helper has3focused exact-control testsPASS0.001s but no full qualification/material use yet; no running pinned source changed. Goal incomplete.
+
+
+## Complete moment first persisted replay passed
+
+Session51220 terminal0,134807columns/33792exact controls agree; rawreadback338513B SHA0a2f6cf8b0925dd663da274b62cef7d3d423c83378bb0ff7be6f989af31294ed. Internal400.01798012526706s/outer400.10s,85999616B RSS, extra unguarded. Separate persisted recheck/standard accepted-parent closure launched same prospective recipe in95399; no material adoption until terminal success. Independent small floor helper now4focused testsPASS0.001s, adds explicit Frobenius obstruction with operator norm0.75<1; not yet fullgate/publicCI/material-qualified. Full owned source/pins unchanged; guarded ledger40794.46045278991/cap41000 unchanged. Goal incomplete.

@@ -10,6 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Complete moment first replay51220 terminal0/PASS134807columns/33792exact
+controls;400.10s outer/85999616B (~82MiB) additional unguarded cost. Rawreadback
+SHA0a2f6cf8b0925dd663da274b62cef7d3d423c83378bb0ff7be6f989af31294ed.
+Separate persisted acceptance/recheck LIVE session95399, exact recipe
+/tmp/sc-dft-inverse-moment-full001-accept.py, log
+/tmp/sc-dft-moment-full001-accept.log. Poll SAME95399; do not rerun blindly
+(result requires absent output). Standard accepted-parent closure runs at end.
+No full numerical/physical adoption yet. After terminal success publish result
+and qualification report; then complete full gate/publicCI for separate
+inverse_irreducible_floor helper (4focused testsPASS, no material use yet).
+
+
 Complete moment pass001 guard terminalPASS413.85597495827824s/600,
 individual84492288B, sampledgroup84951040B (~81MiB). Session23837 terminal0;
 actual10637/10954/10955/15870 all gone. Whole341receipt charge BEFORE readback:
