@@ -1,0 +1,53 @@
+{
+  "recipe": {
+    "path": "/tmp/sc-dft-basis-screen001.py",
+    "bytes": 3785,
+    "sha256": "66f58b375e9b9bed4ae90564390f14f072ba723081c3542cb5d0e2260b0818a4"
+  },
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "815af9c4ae2bcb35d2a71004dbf07f94623edde3",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46402074973"
+  },
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full001_manifest.json",
+      "bytes": 3069477,
+      "sha256": "4341ed7a4ddbe0c2fdb6196f1d857baedb26a8002653cdc34e22d37bf1050f09"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full001_result.json",
+      "bytes": 340587,
+      "sha256": "9b7c17ac8251e3366a055ae23666179a3b861cf19321736b7fe6a6415a2cf5c0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_gram_selection001_result.json",
+      "bytes": 228634,
+      "sha256": "12dbec23ab15b3280ffa24f0569212aaa0124fa366ba3e938b8aacd642c7173f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_gram_enclosure.py",
+      "bytes": 2889,
+      "sha256": "160bb4c0f940c4a5d673904de0e84ba01376bbef13a6b26068a64f7fbbc79ed0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_projected_gram_enclosure.py",
+      "bytes": 2772,
+      "sha256": "161c3e79ccfdb274c0f0846897beb44f0ec027b4c5f36ba164cd9636a4abcd2e"
+    }
+  ],
+  "candidate_widths_per_side": [
+    16,
+    24,
+    32,
+    48,
+    58
+  ],
+  "new_kernel_evaluations_admitted": 0,
+  "new_moments_admitted": 0,
+  "new_guard_allocation_s": 0,
+  "guarded_native_total_s": 40794.46045278991,
+  "guarded_native_cap_s": 41000,
+  "analysis_cost_additional_unguarded": true
+}
