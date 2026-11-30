@@ -1,0 +1,13 @@
+{
+  "source_commit": "42fdf8b10662295708193d7ec7ce2cbc8f450d4b",
+  "run": 46458236983,
+  "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46458236983",
+  "status": "completed",
+  "conclusion": "success",
+  "tests": 1120,
+  "skipped": 10,
+  "seconds": 262.404,
+  "new_workspace_bitwise_test_ran": true,
+  "moment_refinement_pass": true,
+  "log_sha256": "f51ed152de2a48bd707ce5c8e385e35b1019e3afa388971cc0755fb93d036fd4"
+}

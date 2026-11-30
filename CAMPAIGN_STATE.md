@@ -10,6 +10,24 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct projection locality CANDIDATE ready; no moreoptimizationround beforemeasurement.
+Read research/DIRECT_PROJECTION_REUSE001.md + direct_projection_reuse_v1.f90.
+LEFTjouter scans31,524,160B RIGHTpointarray upto32times; candidate iouter/jinner
+reusesrowacrossindependentLEFTcols, preservingeachscalar's ascendingRIGHTsumorder.
+ZeroallactiveLEFTGcolumnsfirst; no scratch/reductiontree/normalizationchange.
+Nativeold/newfullbytes+independentPython fulloutputsPASS ranks1/58/64,tiles/tails/
+RIGHT257 +6invalidboundaries. Focused1PASS1.057s. Full1121PASS221.172s/whole221.30s/
+RSS180371456B/0swaps;751py_compilePASS/momentPASS. ExactsourceCIpendingpublication.
+Scratchcandidate42fdf8b CI46458236983 SUCCESS1120tests262.404s/10skips, workspace
+bitwisetest1708pairs ran/momentPASS; publicCIrecord kel_workspace001_public_ci.json.
+NEXT afterexactCI price ONEfreshsourcebuild selectingBOTHcandidates, existing
+cache/independentcontrols, then boundedcontrolledmeasurement ifbudgetfits. DoNOT
+beginanotheroptimizationroundwithouttimingevidence; nofullsweep/capincrease admitted.
+No materialbuild/run thisturn; ledger348/new41661.403493497986s/42000;
+remaining338.59650650201365s unchanged. Candidatechangesnumericalkernelpathonly;
+conditioning/current/functional/4K/grids/1%/publiccoldstart stillopen. Goalnotachieved.
+Alllocalhandles terminal; unrelatedapps/processes untouched.
+
 Kernel path traced; reusable scratch CANDIDATE implemented, NOTmaterialadopted.
 Read research/KERNEL_COST_WORKSPACE001.md + portable_gap/cached_kel_workspace_v1.f90.
 Actualacceptedcached_kel.o hotfunction0xc4 hasunconditionalmallocrelocs0x130/0x164

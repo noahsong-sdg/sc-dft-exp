@@ -12033,3 +12033,19 @@ kel_workspace001_assembly_check.json. Local1120PASS225.568s (whole225.89s/
 RSS185303040B/0swaps),750py_compile(doraise)PASS,momentPASS,diffPASS; no separate
 typecheck. PublicexactCIpending. See KERNEL_COST_WORKSPACE001.md. No newmaterial
 build/run/budgetcharge. Ledger348/new41661.403493497986s/42000 unchanged.
+
+
+### Direct LEFT projection locality candidate (2026-11-30)
+
+Executionpathscans31,524,160B RIGHTpointfactors onceforeachLEFTinputcolumn(up32).
+Versioned direct_projection_reuse_v1.f90 interchangesindependentLEFTcolumns and
+RIGHTstates whilepreservingeachscalarreduction's ascendingRIGHTorder; zerosactive
+LEFTcolumns first. No newallocation/normalization/tree change. Fullbytesmatchold
+nativeandindependentPython acrossranks1/58/64,multitiles/tails/RIGHT257; sixstale
+boundariesreject. Focused1PASS1.057s; full1121PASS221.172s (whole221.30s/
+RSS180371456B/0swaps),751py_compile(doraise)PASS,momentPASS,diffPASS; no separate
+typecheck. ExactsourceCIpending. Scratch42fdf8b CI46458236983SUCCESS1120tests
+262.404s/10skips/newworkspacebitwisetest ran/momentPASS. No newmaterialrun or
+charge; remaining338.59650650201365s. Next ONEfreshsourcebuild/controlledtiming
+selectingbothcandidates afterCIandpricedadmission, no moreoptimizationround
+beforemeasurement. Reliablephysicalresponse remainsunproved.
