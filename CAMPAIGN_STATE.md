@@ -1,3 +1,5 @@
+> **Checkpoint 009 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46535410947) passed at `8d080a1`: 1,194 tests in 257.844 s, required native compiler checks and moment replay. This does not certify the physical enhancement.
+
 > **Checkpoint 009:** matched 64-frequency comparison and neighboring modes retain an **11.61–11.79% apparent separation**: sampled stack bracket 2.82426–2.82890 versus crossed bulk point 2.53048. Lower stack state retains positive signs at all tested layer waves and coupled k=0. Not a certified enhancement. [Results and limits](research/srf/MATCHED_MODES_009.md). New phase **402/1,200 s**, **798 s remain**; no scientific job running.
 
 > **Checkpoint 008 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46532914392) passed at `b616f97`: 1,194 tests in 209.621 s, required native compiler checks and moment replay. Scientific cutoff sensitivity and incomplete controls remain open.
