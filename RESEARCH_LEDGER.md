@@ -11137,3 +11137,25 @@ The physical campaign remains incomplete: no accepted operator-norm/error-radius
 ## Bound the next metric shortcut using existing saved columns
 
 Read conditioning target, randomized-feasibility/streamed norm routes, functional identifiability and compact-defect decomposition. Prior particular gap-thermal infinity weighting already failed selected rows; don't repeat it. Cheap0.04809s/41304064B point-only B=I column-max envelope130.652756 confirms no free certificate from that loose envelope, not actual norm failure. A more discriminating exact cross-block lower witness for the PRIOR fixed Bnew uses saved projected rows2/18 and opposite-side columns only; product of both norm-square lower bounds excludes all constant-two-side Euclidean scalings if>1, with no same-side upper-term omission. Public prospective manifest/admission and two copied independent stream recipes prepared, not executed; no kernels/guard allocation/capincrease. Download/byte-verify before execution. Actual physical goal incomplete.
+
+## Constant two-side metric excluded; physical-path review002
+
+BLOCK_BALANCE_RESULT001.md and block_balance001_result/validation.json publish
+successful exact saved-column audit and independent rational replay. Prospective
+admission/manifest/recipes/parent downloaded-byte verified atc83f70c00695a2bf1a2c8c813ada1b424e702c36.
+Cross norm-square lowers3.713935623584228/3.723725058021176 imply every positive
+constant two-side Euclidean scaling has norm>1.9. Main9.13s/40779776B external,
+independent0.41s/39190528B additional; all handles terminal0. Zero kernels/new
+receipts.343 receipts41425.66046037292/cap42000 unchanged, historical11357.646588291973 separate.
+Stop this fixed-inverse scalar-metric shortcut only; other metrics/inverses and
+physical equilibrium remain open. Data/docs only, no source changes after the
+qualified393f7ae source gate. JSON result hashes and exact witness independently
+validated; publication diff checks required.
+
+RESPONSE_PATH_REVIEW002.md traces the current/curvature/selector paths and
+cross-checks existing lattice,2K cache, relative-selector material, derivative,
+coefficient and functional evidence. Next inventory corrected directional cache
+compatibility with actual temperature-bound Q0 gap; differing state counts
+require explicit symmetry/cell mapping, no energy-only transfer. Existing
+synthetic controls need no repeat. No native allocation/cap increase or unrelated
+process changes. Physical goal incomplete; review/model/publication costs extra.

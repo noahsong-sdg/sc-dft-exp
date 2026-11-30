@@ -6,6 +6,12 @@ Read [current state](CAMPAIGN_STATE.md) and
 an actually reliable, reproducible material response on the laptop; it is **not
 yet achieved**. Progress and negative controls will remain public here.
 
+Latest: an [exact saved-data audit](research/BLOCK_BALANCE_RESULT001.md) rules
+out every constant two-side Euclidean scaling for the prior corrected inverse
+(norm>1.9). The audit used38.9MiB and no new kernels. A
+[response-path review](research/RESPONSE_PATH_REVIEW002.md) identifies corrected
+directional-cache/state mapping as the next material qualification checkpoint.
+
 Latest: the [enlarged96-direction family also has a rigorous Frobenius
 obstruction](research/EXPANDED_FLOOR_RESULT001.md): squared-defect floor13.5819>1.
 Coefficient fitting for that certificate stops. The [complete moments](research/EXPANDED_MOMENT_FULL_RESULT001.md)

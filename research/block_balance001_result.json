@@ -1,0 +1,64 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/block_balance001_manifest.json",
+    "bytes": 1601,
+    "sha256": "ca88be0133bc112afe00798809ffe070daa49205fcd5cbacad08055dd15e9850"
+  },
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_manifest.json",
+      "bytes": 3075149,
+      "sha256": "75b9fa128dbf346481fc6216df86eea45a7888e545d5164922153cc5c8156271"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_result.json",
+      "bytes": 273532,
+      "sha256": "40a5ae4ff07463b379c61b3b18b233277b93192988af2b142d45ef788dcd41a3"
+    }
+  ],
+  "columns": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-full-001/projected-columns.bin",
+    "bytes": 69021184,
+    "sha256": "d5704c6a1e50e4343f5e5c2bf05513e53fe78577924d40204770b95622927c33"
+  },
+  "selected_output_rows": [
+    2,
+    18
+  ],
+  "cross_input_counts_by_output": [
+    67940,
+    66867
+  ],
+  "gram_eigenvalue_upper": 1.0000002347904218,
+  "cross_projected_row_square_lower_exact": [
+    {
+      "numerator": "1389548612923967158974544302653956160329925695769365",
+      "denominator": "374144419156711147060143317175368453031918731001856"
+    },
+    {
+      "numerator": "348302819011302451581174769923408756493488008208379",
+      "denominator": "93536104789177786765035829293842113257979682750464"
+    }
+  ],
+  "cross_operator_square_lower": [
+    3.713935623584228,
+    3.723725058021176
+  ],
+  "weighted_operator_fourth_power_lower": 13.829675145418092,
+  "exact_product": {
+    "numerator": "483983699034662900051516630808159494301393275484564940098708384972739723577781182686567547833644509335",
+    "denominator": "34996028029986766132895275330789782570918162701660853475845869484321513536719926754513561542612484096"
+  },
+  "all_positive_block_scalar_euclidean_scalings_excluded": true,
+  "weighted_operator_exceeds_19_over_10_for_every_scaling": true,
+  "general_state_weights_excluded": false,
+  "other_inverses_excluded": false,
+  "equilibrium_nonexistence_proved": false,
+  "physical_response_verified": false,
+  "proof": "For cross blocks F=E01,G=E10, selected row energies imply ||F||2^2>=l0/b and ||G||2^2>=l1/b. For every t>0, ||diag(I,tI)^-1 E diag(I,tI)||2 >=max(t||F||2,||G||2/t), whose fourth power is >=l0*l1/b^2. No same-side term is omitted from an upper bound.",
+  "cost": {
+    "wall_s": 9.044124458916485,
+    "peak_rss_bytes": 39993344,
+    "additional_unguarded_cost": true
+  }
+}

@@ -10,21 +10,23 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Exact enlarged96-direction Frobenius floor13.581917126336846>1 excludes EVERY
-coefficient K in this48-per-side family; stop its Frobenius-certificate fitting.
-Independent exact rational replayPASS, actual96diagonals/R/a bound to accepted
-complete134807column/101376control result. Audit85.04s/95.7MiB and scalar replay
-0.15s/41.5MiB additional, no new producer/kernels. See
-research/EXPANDED_FLOOR_RESULT001.md. This is NOT operator-norm failure or
-absence-of-equilibrium proof. Full58Gram eligibility remains uncertified.
-343receipts unchanged41425.66046037292/cap42000,574.3395396270789s remaining;
-historical11357.646588291973 separate. No live owned analysis/producer.
-NEXT download/byte-verify BLOCK_BALANCE_ADMISSION001.md and block_balance001_manifest.json
-and both copied scripts, then exact saved cross-block balancing audit/replay.
-Rows2/18 fixed from prior covariance; test all positive constant-two-side
-Euclidean weights for PRIOR Bnew, not96family coefficients. No audit run yet.
-Cheap column-max point envelope130.65 is too loose; not an operator failure. Do not fit/retighten this failed96family Frobenius certificate.
-No retry/capincrease admitted. Actual response goal incomplete.
+Exact saved cross-block audit and independent replay PASS: for PRIOR fixed
+Bnew, every positive constant two-side Euclidean scaling has norm>1.9.
+See research/BLOCK_BALANCE_RESULT001.md and result/validation JSON. Main9.13s/
+38.9MiB, independent0.41s/37.4MiB additional, no new kernels/guarded receipts.
+Stop that scalar-metric route; general metrics/other inverses remain open.
+The96-direction Frobenius floor13.581917126336846>1 independently stops fitting
+that family's Frobenius certificate. Neither proves no equilibrium.
+343 receipts unchanged41425.66046037292/cap42000;574.3395396270789s remaining,
+historical11357.646588291973 separate. No live owned process or new run admitted.
+
+NEXT read-only corrected-directional cache/state-map inventory, following
+research/RESPONSE_PATH_REVIEW002.md. Existing2K diagnostic uses the deliberately
+full48 tiny-Q selector cache. Corrected relative-selector geometry has different
+counts62850/64662 versus66867/67940: require full band/cell/side/gap symmetry
+mapping, not a silent energy-only transfer. Existing lattice normalization and
+selector controls do not close current-functional or physical response gates.
+No cap increase/retry; leave unrelated processes alone. Goal remains incomplete.
 
 
 Basis expansion screen accepted:24/32/48directions PER SIDE have positive
