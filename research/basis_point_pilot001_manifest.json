@@ -1,0 +1,74 @@
+{
+  "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/basis-point-pilot-001",
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/basis-point-pilot-001/run-prospective.py",
+    "bytes": 2799,
+    "sha256": "662346a42d0f4acd751e606c0eccb86794033abab7bfbb519cdedb012cb9e944"
+  },
+  "parent_manifest": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_manifest.json",
+  "parent_result": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_result.json",
+  "ranges": [
+    [
+      0,
+      0,
+      128
+    ],
+    [
+      0,
+      33433,
+      33561
+    ],
+    [
+      0,
+      66739,
+      66867
+    ],
+    [
+      1,
+      66867,
+      66995
+    ],
+    [
+      1,
+      100837,
+      100965
+    ],
+    [
+      1,
+      134679,
+      134807
+    ]
+  ],
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_manifest.json",
+      "bytes": 878861,
+      "sha256": "524942b6b87efc536e1ba36bdd413a26a9a3ba605b7886eedffb3f590f76f3bd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_result.json",
+      "bytes": 703313,
+      "sha256": "ac52a0ddd26a12d860f67d71c9d044a306d430501038671896e4a14978771994"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_basis_points.py",
+      "bytes": 2108,
+      "sha256": "df097000fd62b0a65e6654156426a75f8d4e6af26fa1915fa934cc92fddc42bd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_native_basis_points.py",
+      "bytes": 3107,
+      "sha256": "9535c706d64317d628c4c8946a69de851e4f0ed59b0cf32d6f7bfa3703da363b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_basis_points001_local_checks.json",
+      "bytes": 1448,
+      "sha256": "e5756012622cb200c93f8d9c6eb3e7983302e65e147d85ccffef81a3e74f3986"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_basis_points001_public_ci.json",
+      "bytes": 2902,
+      "sha256": "15e0ea758408976fe7b75e05ed24fb7e1a554a708122ff848ed5e3d09089d77b"
+    }
+  ]
+}
