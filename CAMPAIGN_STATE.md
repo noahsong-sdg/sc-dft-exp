@@ -3238,3 +3238,23 @@ then execute fresh savedproofpilot and measure boundtightness/end-to-endcost.
 No newmaterialkernels/guard/capincrease; native36004.44660149794s/36500unchanged.
 Extra checks/publicationoverhead. Brave/Docker/OrbStack untouched; no ownedjob.
 Fullnorm/conditionedgap/physicalobjective remain incomplete.
+
+## Saved native interval transport pilot001 accepted
+
+Exactsourceb32f843CI46342266734SUCCESS; admissiona01a150publicbeforelaunch.
+Freshraw/interval-transport-pilot-001, session22006terminal0/noownedjob/watcher.
+Same64LEFTinputs/all134807outputs,3634parentpins;7nativeproducts/21exactendpoint
+controls,6signedoracleoverlaps/all64frozenoverlaps;64persistedsignedsums and
+exactFrob endpoint rechecked. RestrictedFrobupper0.10630653867468697 versus
+old0.10630665663911741 (slightlytighter), maxwidth2.7302080097364387e-8 versus
+3.3022843154211987e-8. Actual14.255516625s/74563584B (~71.11MiB), compile
+0.074937292s separate, outer14.365780458s; persistedpostcheck0.004486625s extra.
+Observedwallratio2.16661576 vsold30.886s, notisolatedcausalspeedup. Peak~3.67MiB
+higherthanold, lowabsolutememory notmemoryreduction. Allsavedvalidationcostextra;
+0kernels/nativeledgerchange/capchange. Fullpipelinecost NOTestablished.
+Public research/interval_transport_defect_pilot001_result/validation.json,
+research/INTERVAL_TRANSPORT_PILOT_RESULT001.md. No codechangefromqualifiedb32;
+1010gate/698compile/moment/sourceCIapply, diffcheckPASS. Next isolate fixed
+hashing/oracleoverhead versus percolumn scalar/enclosuretransport and measure
+full-pipeline scalability before fullpass prospectivevalue/costadmission.
+Brave/Docker/OrbStack untouched; fullscientificobjective remains incomplete.

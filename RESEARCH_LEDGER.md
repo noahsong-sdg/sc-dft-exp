@@ -10495,3 +10495,16 @@ normloop; exactscalaroracle preserved.512corners/directdense/signed tests3PASS
 next exactsourceCI, freshcompile, pilotcomparison incltightness and totalcost.
 research/INTERVAL_TILE_TRANSPORT001.md.0materialkernels/nativeledgerchange,
 no fullpass admission/capincrease/physicalclaim; allvalidationcostextra.
+
+### Saved interval transport pilot001 comparison accepted
+
+Sourceb32CI46342266734SUCCESS; publicadmissiona01a150; freshroot/session22006
+terminal0. Same64inputs/134807outputs,3634pins;21exactnativeendpointcontrols,
+6signedoracleoverlaps/64frozenoverlaps+64persistedsum/FrobchecksPASS.
+RestrictedFrob0.10630653867468697 vsold0.10630665663911741; maxintervalwidth
+2.7302080097364387e-8 vs3.3022843154211987e-8. Actual14.255516625s/74563584B,
+compile0.074937292s separate, post0.004486625s extra. Observedwallratio2.1666,
+notisolatedspeedup; memory~3.67MiBhigher, no memoryreductionclaim.
+research/INTERVAL_TRANSPORT_PILOT_RESULT001.md and interval_transport_defect_
+pilot001_result/validation.json.0kernels/nativeledger/capchanges. Next separate
+fixed/variable certificationcost; fullproof budgetfit and scientifictarget open.

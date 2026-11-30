@@ -1,0 +1,87 @@
+{
+  "pilot": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/interval_transport_defect_pilot001_result.json",
+    "bytes": 18970,
+    "sha256": "43ac6c7ae0447c5a80d10972f9b62af0f32c26851d906b42b1be9a1667da0890"
+  },
+  "reference": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/corrected_defect_column001_result.json",
+    "bytes": 16946,
+    "sha256": "f8fc6f69ccb5e35b3e5387e71587599807e9605fc2af6fcb933b1b8ebec75eb8"
+  },
+  "build": {
+    "source_ci": {
+      "conclusion": "success",
+      "headSha": "b32f843bd34002602a9a5fd67a3c1ff96f27da1a",
+      "status": "completed",
+      "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46342266734"
+    },
+    "compile_command": [
+      "/usr/bin/cc",
+      "-std=c11",
+      "-O2",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-frounding-math",
+      "/Users/noahs/Developer/sc-dft-exp/research/interval_tile_product.c",
+      "-lm",
+      "-o",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/interval-transport-pilot-001/interval-tile-product.x"
+    ],
+    "compile_wall_s": 0.07493729190900922,
+    "compiler_version": "Apple clang version 17.0.0 (clang-1700.6.3.2)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+    "source": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/interval_tile_product.c",
+      "bytes": 3267,
+      "sha256": "a0a7503f212d73bc2abf3f08d18869056be76a6ea6c18e9ac2a6efbc722ed6a7"
+    },
+    "executable": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/interval-transport-pilot-001/interval-tile-product.x",
+      "bytes": 34184,
+      "sha256": "6c820b7dfe1b8ac898c4303052ec3a55f3ae6525718a4b0508716e3441bd01d8"
+    },
+    "proof_command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/interval_transport_pilot_recipe001.py",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/interval-transport-pilot-001/interval-tile-product.x",
+      "46342266734"
+    ],
+    "new_native_kernel_calls": 0
+  },
+  "terminal": {
+    "exit": 0,
+    "wall_s": 14.365780457854271,
+    "compile_wall_s": 0.07493729190900922,
+    "child_highwater_including_compile_bytes": 74563584,
+    "source_ci": {
+      "conclusion": "success",
+      "headSha": "b32f843bd34002602a9a5fd67a3c1ff96f27da1a",
+      "status": "completed",
+      "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46342266734"
+    },
+    "executable": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/interval-transport-pilot-001/interval-tile-product.x",
+      "bytes": 34184,
+      "sha256": "6c820b7dfe1b8ac898c4303052ec3a55f3ae6525718a4b0508716e3441bd01d8"
+    },
+    "new_native_kernel_calls": 0
+  },
+  "independent_persisted_column_checks": 64,
+  "exact_native_transport_endpoint_controls": 21,
+  "signed_oracle_overlap_controls": 6,
+  "frobenius_upper_old": 0.10630665663911741,
+  "frobenius_upper_new": 0.10630653867468697,
+  "relative_upper_change": -1.1096617481554105e-06,
+  "column_norm_upper_old": 0.03455144508533463,
+  "column_norm_upper_new": 0.03455143609103804,
+  "max_combined_interval_width_old": 3.3022843154211987e-08,
+  "max_combined_interval_width_new": 2.7302080097364387e-08,
+  "old_wall_s": 30.88622700003907,
+  "new_wall_s": 14.255516625009477,
+  "observed_end_to_end_ratio": 2.166615760936587,
+  "same_load_isolated_timing": false,
+  "full_analysis_cost_established": false,
+  "full_space_norm_certified": false,
+  "physical_response_verified": false,
+  "independent_postcheck_wall_s": 0.004486624617129564
+}
