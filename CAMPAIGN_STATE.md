@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Fresh pairedcandidate BUILD STAGED, notlaunched. Owner0b8d9a2 CI46461440391SUCCESS:
+1130tests204.630s/10platformskips/all9newowner testsran/momentPASS. Exactstage
+recipe /tmp/sc-direct-reuse-build-001-stage.py(sourceSHA/runargs) session60658
+terminal0; preflight6.940873708s/34013184B, whole10.99s/RSS44777472B/0swaps.
+Rootraw/native-direct-reuse-build-v1-001, phase direct-reuse-v1,3187pins, public
+manifestdirect_reuse_build001_manifest.json. Admission/budgetaudit0b8d9a2 already
+publicdownloadbyteverified. NEXT publish/downloadmanifest+admissionBEFORE ONE
+scoped60buildguard,120normalquiet/20minceiling/3GiB. Launcherrecipe /tmp/sc-direct-
+reuse-build-001-launch.py(publicationSHAarg); no watchstarted. Followactualhandles.
+ChargeWHOLEreceipt via -charge.py(publicadmissionsecondblock) andpublish BEFORE
+-accept.py(thirdblock). Ledger348/new41661.403493497986/42000,338.59650650201365s
+remain. Buildonly, no materialpilot/fullrun/capincrease/retryadmitted. Goalnotachieved.
+
 Pairedcandidate OWNERS READY, notbuilt/launched. Read research/DIRECT_REUSE_OWNERS001.md,
 DIRECT_REUSE_BUILD_ADMISSION001.md. temperature_direct_reuse_build_v1.py +3newmake
 fragments phase direct-reuse-v1 selectscratch/localitysources,19freshcompiles,

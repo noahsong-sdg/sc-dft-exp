@@ -12065,3 +12065,14 @@ ran/momentPASS. Budgetaudit rehashes348receipts: new41661.403493497986/42000,
 historical11357.646588291973s. ONE60sbuildfits338.59650650201365sremaining;
 no materialpilot/capincrease/fullsweep/retryadmitted. Audit0.15s/RSS27131904B/0swaps
 extraunguarded. See DIRECT_REUSE_BUILD_ADMISSION001.md. No native launch yet.
+
+
+### Pairedcandidate fresh build staged after source CI (2026-11-30)
+
+Owner0b8d9a2CI46461440391SUCCESS1130tests204.630s/10platformskips, allnine new
+build/pilotowner testsran/momentPASS. Publicadmission/budgetaudit0b8d9a2 downloaded
+byteverified. Exactstagingrecipe60658terminal0: preflight6.940873708s/34013184B,
+whole10.99s/RSS44777472B/0swaps. Freshrootnative-direct-reuse-build-v1-001,
+phase direct-reuse-v1,3187pins/publicmanifest. Notlaunched; publish/downloadverify
+manifest first. Ledger348/new41661.403493497986s/42000 unchanged. Buildonly
+admission; no materialpilot/fullrun/retry/capincrease.
