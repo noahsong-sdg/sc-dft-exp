@@ -1,0 +1,17 @@
+{
+  "phase_cap_seconds": 1200,
+  "previous_phase_charge_seconds": 965,
+  "measured_science_seconds": 207.42213879099998,
+  "development_and_test_allowance_seconds": 20,
+  "charge_increment_seconds": 228,
+  "total_phase_charge_seconds": 1193,
+  "remaining_seconds": 7,
+  "older_phase_remaining_seconds": 5,
+  "older_remainder_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 45444.9638246228,
+  "cumulative_native_charge_seconds": 45672.9638246228,
+  "receipt_sha256": "414accbac5f803230f29f4f866c102dd77288b9c256a9e953930f81743aa62c3",
+  "max_rss_bytes": 195788800,
+  "swaps": 0,
+  "timer": "      207.60 real       194.70 user         2.80 sys\n           195788800  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               24639  page reclaims\n                4380  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                1062  voluntary context switches\n              255721  involuntary context switches\n       1432888918519  instructions retired\n        594885483872  cycles elapsed\n            20594976  peak memory footprint\n"
+}

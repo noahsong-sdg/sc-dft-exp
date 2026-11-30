@@ -1,3 +1,5 @@
+> **Checkpoint011:** bare-Nb zero-wave sign change narrowed to Qs1.5125–1.51875, fields ~1.4380 Bc(T), consistent with the primary figure’s approximate scale. The finite-wave control timed out: reference gate remains open; no certified enhancement. [Results and costs](research/srf/REFERENCE_NB_011.md). Phase **1193/1200s**, **7s remain**, older5s separate; no scientific job running.
+
 # sc-dft-exp
 
 Public, commodity-hardware superconductivity research.

@@ -1,0 +1,24 @@
+test_stale_receipts_survive_without_seed_inputs (research.test_srf_matched_grid.MatchedGridReceiptTests) ... test_bare_reference_profile_and_turning_operator (research.test_srf_stability.StabilityTests) ... ok
+test_cell_against_independent_runge_kutta (research.test_srf_stability.StabilityTests) ... ok
+test_invalid_profile_boundary (research.test_srf_stability.StabilityTests) ... ok
+test_newton_reuses_accepted_linearization (research.test_srf_stability.StabilityTests) ... ok
+test_nonuniform_derivatives_and_bulk (research.test_srf_stability.StabilityTests) ... ok
+test_normal_film_has_no_supercurrent (research.test_srf_stability.StabilityTests) ... ok
+test_signature_and_stale_accelerate_flags (research.test_srf_stability.StabilityTests) ... ok
+test_stack_jacobian_and_interface (research.test_srf_stability.StabilityTests) ... ok
+test_tangent_against_numeric_profiles_including_film (research.test_srf_stability.StabilityTests) ... ok
+test_uniform_stack_preserves_published_background (research.test_srf_stability.StabilityTests) ... ok
+test_warm_probe_preserves_stale_receipt (research.test_srf_stability.StabilityTests) ... ok
+
+======================================================================
+FAIL: test_stale_receipts_survive_without_seed_inputs (research.test_srf_matched_grid.MatchedGridReceiptTests) (script='nb_reference_011.py', args=[])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/noahs/Developer/sc-dft-exp/research/test_srf_matched_grid.py", line 39, in test_stale_receipts_survive_without_seed_inputs
+    self.assertIn('Existing receipt retained',result.stderr)
+AssertionError: 'Existing receipt retained' not found in 'Traceback (most recent call last):\n  File "/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/tmp515n7st4/nb_reference_011.py", line 12, in <module>\n    from bcs_reference import free_energy_field_ratio\nModuleNotFoundError: No module named \'bcs_reference\'\n'
+
+----------------------------------------------------------------------
+Ran 12 tests in 8.877s
+
+FAILED (failures=1)

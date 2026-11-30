@@ -1,3 +1,5 @@
+> **Checkpoint011:** bare-Nb zero-wave sign change narrowed to Qs1.5125–1.51875, fields ~1.4380 Bc(T), consistent with the primary figure’s approximate scale. The finite-wave control timed out: reference gate remains open; no certified enhancement. [Results and costs](research/srf/REFERENCE_NB_011.md). Phase **1193/1200s**, **7s remain**, older5s separate; no scientific job running.
+
 > **Checkpoint 010 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46538288072) passed at `c5cfb1b`: 1,194 tests in 303.955 s, required native compiler checks and moment replay. Scientific reference qualification remains open.
 
 > **Checkpoint 010:** matched128-frequency selected-point separation remains **11.60%**; coating signs stay positive and bulk sign negative. A separate 50% domain extension preserves those tested signs and changes fields by less than0.00002%. Observed controls, not a certified enhancement. [Evidence and next reference gate](research/srf/CUTOFF_DOMAIN_010.md). Phase **965/1,200s**, **235s remain**; no scientific job running.
