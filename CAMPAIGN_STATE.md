@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: uniform occupation-curvature inputs001 (last section below);
+Latest checkpoint: columnwise nonlinear bound / joint-column algebra001 (last section below);
 no native study active. Current native total35966.87766783158s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -2813,3 +2813,39 @@ watcher or Brave/Docker/OrbStack changes. NextpriceconservativeK withsaved
 factors/maxima, qualifyoldCformation, thenifneededjointq0/ell pass withfresh
 controls beforeadmission. No capincrease/fullrun/root/physical acceptance;
 4K/grids/current/reference/coldstart remainopen; actualgoal incomplete.
+
+
+### Columnwise nonlinear bound and joint corrected-column algebra001
+
+Previous turn was progress: actual all-state occupation curvature weights and
+proof published. SourceCI46329709436 and resultCI46329832679 now SUCCESS.
+New COLUMN_CURVATURE_BOUND001.md: for fixedM=BnewA and completecolumn bounds
+s_j>=||M[:,j]||2², K<=max_j ell_j*sqrt(s_j) by triangle/Cauchy-Schwarz. This
+avoids the Frobenius simultaneous-column overestimate; exact1024identicalcolumn
+fixture32foldtightening is NOT measuredNb/runtime/physicalimprovement. Separate
+column_curvature_bound.py takesexactbinary64 upperendpoints, rationalmax/
+outwardsquare/sqrt;3focusedPASS0.002s, full958PASS169.983s/675compile/moment/diff.
+No production solver/frozen sources changed; materialcompletecoverage/formation/
+truekernel errors remain callerrequirements. This supersedes the earlier
+proposal to use a global ell-weighted Frobenius sum as the first K estimate.
+
+JOINT_COLUMN_ALGEBRA001.md / joint_column_algebra001_result.json: traced
+compact_defect_state.actions and block_resolvent.f90; defineexplicitstored
+B0=I+U V,V=W0 Q^T D0;T_s=I+U_s W_s C_s D0_s;Bnew=T B0. Fresh P=V A and
+H_s=C_s D0_s A_s give N_s=I+W_s C_s D0_s U_s,L_s=W_sH_s+N_sP;
+(BnewA)_s=A_s+U_sL_s. Correcteddefect=(A_s D)+U_s[L_s D-W_sCembed_sD0-N_sV].
+StoredD0 neednot equal mathematicalD. NO inverse orU=AQ assumption. Explicit
+storedC can defineT withoutclaiming oldprojectionformationexact; freshP needed
+toavoid thathistoricalformationshortcut. IndependentexactFractionunequal2/3
+block/rank2 signedasymmetricfixture passed directBnewA/defect and10columnnorm
+identities despiteD0!=D/arbitrarynoninverseW. Cost.0014784159138798714s/17629184B;
+notmaterial/floating-errorqualification. Fullrecipepublic.
+
+Next coherentimplementation: samekernelpass rawCOLUMNsquares/G/H/freshQ^TD0A,
+withfirst64controls preserved; frozenW0 multiplication/errorclosure then
+completecorrectedcolumnintervals. Sumdefectcolumnsforq0/projectedqualification,
+maxellweightedBnewAcolumnsforK. Priceaddedcontractions on savedtile FIRST; do
+notdoublekernelpass, reuseoldP asfreshP, oradmitfullrunwithoutcompleteerrors/
+CI/cost/value decision. Native35966.87766783158s/cap36500 unchanged;533.122332s
+headroom. No ownedstudy/watcher, capincrease, or unrelatedprocesschanges.
+Physicalcurrent/eta/q0/K/4K/grid/reference/coldstart stillopen; goalincomplete.

@@ -1,0 +1,16 @@
+{
+  "scope": "Exact rational asymmetric two-block fixture only; no Nb operator certificate",
+  "blocks": 2,
+  "states": 5,
+  "rank": 2,
+  "block_column_norm_identities": 10,
+  "direct_BnewA_identity_pass": true,
+  "direct_corrected_defect_identity_pass": true,
+  "D0_differs_from_D": true,
+  "no_inverse_or_U_equals_AQ_assumed": true,
+  "full_space_material_norm_certified": false,
+  "physical_response_verified": false,
+  "wall_s": 0.0014784159138798714,
+  "process_peak_rss_bytes": 17629184,
+  "new_native_kernel_calls": 0
+}
