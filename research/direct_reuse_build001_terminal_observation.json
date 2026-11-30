@@ -1,0 +1,36 @@
+{
+  "launcher_pid": 21512,
+  "guard_pid": 21837,
+  "scoped_caffeinate_pid": 21838,
+  "command": [
+    "/opt/homebrew/opt/python@3.13/bin/python3.13",
+    "/Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py",
+    "build",
+    "60",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-build-v1-001",
+    "/opt/homebrew/opt/python@3.13/bin/python3.13",
+    "/Users/noahs/Developer/sc-dft-exp/research/temperature_direct_reuse_build_v1.py"
+  ],
+  "root": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-build-v1-001",
+  "launch_helper": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/scoped_guard_launch.py",
+    "bytes": 385,
+    "sha256": "12e5a34a8ab17b38cc0991b51043b934bf48f74a4c47dfbe6950a8f7356a7313"
+  },
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-build-v1-001/run-manifest.json",
+    "bytes": 735491,
+    "sha256": "795a39edb9e08c0572258a3fd7d731066a65d0d5111bf070329c0e237fb91e2f"
+  },
+  "publication_commit": "3b4fa3940521d4fa39bd3feeb66d2e141371e88f",
+  "public_manifest_download_byte_verified_before_launch": true,
+  "guard_exit": 0,
+  "scoped_caffeinate_exit": 0,
+  "whole_launcher_wall_s": 139.27060041716322,
+  "watch": {
+    "pid": 21837,
+    "phase": "completed"
+  },
+  "owned_processes_ps_exit": 1,
+  "owned_processes_remaining": ""
+}
