@@ -1,0 +1,32 @@
+{
+  "full_command": "/opt/homebrew/opt/python@3.13/bin/python3.13 research/macos_research_checks_v2.py",
+  "full_tests": 1087,
+  "full_wall_s": 247.239,
+  "external_wall_s": 247.52,
+  "external_peak_rss_bytes": 189497344,
+  "full_exit": 0,
+  "full_skips": 0,
+  "focused_tests": 3,
+  "focused_wall_s": 0.031,
+  "focused_exit": 0,
+  "earlier_sleep_based_control_wall_s": 0.676,
+  "compile_files": 735,
+  "compile_mode": "py_compile.compile(doraise=True), research/*.py",
+  "moment_exit": 0,
+  "diff_exit": 0,
+  "separate_typecheck": "not configured",
+  "source": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/scoped_guard_launch.py",
+      "bytes": 385,
+      "sha256": "12e5a34a8ab17b38cc0991b51043b934bf48f74a4c47dfbe6950a8f7356a7313"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_scoped_guard_launch.py",
+      "bytes": 2552,
+      "sha256": "c670ca690f4a572a16caa6f6d80d60130ef35278245b80b3b7bcecf2de437912"
+    }
+  ],
+  "guarded_ledger_unchanged_s": 41426.57375133131,
+  "scope": "Source qualification/tests additional to guarded receipts; no material replay yet"
+}

@@ -11327,3 +11327,21 @@ Next qualify existing32fourth-order cache at actual2K state for one bounded
 saved replay to separate order/spacing. No further run admitted yet. Derivative
 convergence, gapconditioning,4K/current/independentreference/coldstart remainopen;
 actualgoal incomplete. Unrelated apps/processes untouched.
+
+## Guard ownership root-cause fix qualified locally
+
+SCOPED_GUARD_LAUNCH001.md: Popen(caffeinate command) execs guard under samePID,
+forking assertion child; substringmatching also matches assertion arguments.
+Small13line scoped_guard_launch.py starts known guarddirectly then separate
+caffeinate-i-w-guardPID. Assertion spawn failure terminates/reaps onlyownedguard
+inquietgate. No numerical/guard policy changes or unrelated refactor. Three
+regressions including REAL Mac PID/name/scoped-lifetime controlPASS.031s; fresh
+file handoff avoids sleep timing. Final1087PASS247.239s/no skips,735compile/
+moment/diffPASS; external247.52s/189497344B. Public exactCI needed beforeuse.
+All source/tests costs extra, not nativeledger. Guarded41426.57375133131/cap42000
+unchanged. No new material run yet.
+
+32fourth-cache preflight: strict actual2K assignmentPASS.124728s/132759552B.
+Bitwise raw/averaged xi0/dx0/DOS/curvature and assigned xi/dk/d2xq/band/cell
+indices match original; onlyvelocity differs. Extra .099703s/130809856B.
+This prepares order/spacing isolation, not a newresponse or continuumclaim.

@@ -1,0 +1,19 @@
+{
+  "unchanged_fields": [
+    "xi0",
+    "dx0",
+    "dos",
+    "curvature",
+    "xi",
+    "dk",
+    "d2xq",
+    "kindx",
+    "bindx"
+  ],
+  "moments_and_assignment_bitwise_equal_except_velocity": true,
+  "cost": {
+    "wall_s": 0.0997030409052968,
+    "peak_rss_bytes": 130809856,
+    "additional_unguarded_cost": true
+  }
+}
