@@ -10713,3 +10713,18 @@ and standardacceptedparent interface before scientifically accepting summaries.
 Eachsavedanalysis time-wrapped, costs extra; no norm/root/physics claim.
 Follow sameguard toterminal, neverrestartonpolltimeout. Ledgerbeforeterminal
 36004.44660149794s/cap41000; conditional3000proof stillnotlaunched. Goalactive.
+
+### Complete native001 guard terminal PASS; charge before scientific readback
+
+Session89640terminal0, guard80452/scopedcaffeinate80764/native88172 observedgone.
+Rootwatchcompleted, nativecomplete marker66867/66867 andfinalprogress present.
+GuardPASS991.4521369165741s, individual/grouppeak1298415616B (~1.209GiB),
+noerror. Publicnative_joint_full001_guard_receipt.json duplicatesexactreceipt;
+terminal_accounting.json hashchecksall335receipts inclold334, newtotal
+36995.898738414515s/cap41000; remaining4004.101261585485s.
+Historical11357.646588291973s, combined48353.54532670649s.3000proof
+reservationfits, but noacceptedfullparent/prooflaunchyet. Guardcharge recorded
+FIRST; accountingouter0.30s/31555584B additional, wrapper/console IDs preserved.
+No norm/root/physicalacceptance fromPASS. Next published qualifiedreadback then
+separatepersistedrecheck; timed savedanalyses after guardtermination only.
+Unrelatedwork untouched. Fullscientificgoal remainsactive/incomplete.

@@ -1,0 +1,21 @@
+{
+  "exit": 0,
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/accounting-recipe.py",
+    "bytes": 2486,
+    "sha256": "3f4011f24940172a99b95e773db3ae045b6d708bcb88db7bdfa1ccbc7b6f89b8"
+  },
+  "console": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/accounting-console.log",
+    "bytes": 1854,
+    "sha256": "3da5771c5f8c302ecdea4b830185667c7bc0b1893e1070639ef4002f5876abac"
+  },
+  "accounting": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_terminal_accounting.json",
+    "bytes": 1077,
+    "sha256": "fb198921cae6d3537f3df45821aa29da79d7399302518ed6a39f9ca3c401c624"
+  },
+  "outer_wall_s": 0.3,
+  "outer_peak_rss_bytes": 31555584,
+  "excluded_from_guarded_native_total": true
+}

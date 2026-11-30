@@ -1,0 +1,31 @@
+{
+  "observed_at_utc": "2026-11-30T06:23:32.360377+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_manifest.json",
+    "bytes": 857794,
+    "sha256": "4aef956e9b5e895585848813c75deba1b27ab9a8fef7cf2ef6a9721fee0e39ff"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/results/material/receipt.json",
+    "bytes": 665,
+    "sha256": "1fbb9f44617db81a90d6cd68e03562ce91120cc80db7ac3d2b48c66aee919246"
+  },
+  "watch_snapshot": {
+    "pid": 80452,
+    "phase": "completed"
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 991.4521369165741,
+  "new_guarded_before_s": 36004.44660149794,
+  "new_guarded_after_s": 36995.898738414515,
+  "all_terminal_receipt_count": 335,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 48353.54532670649,
+  "new_guarded_cap_s": 41000,
+  "remaining_new_guarded_s": 4004.101261585485,
+  "conditional_proof_reservation_s": 3000,
+  "proof_reservation_fits": true,
+  "scientific_acceptance": false
+}
