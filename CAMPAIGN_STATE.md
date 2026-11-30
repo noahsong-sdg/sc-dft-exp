@@ -10,6 +10,20 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct selected late-basis norm screen001 PASS with independent exact replay:
+directions16/49/56/57/58 per side squarednorms near1; final58=1.017934863/1.080341176.
+Oldfull58Gram±1e18 is not selected-vector scale evidence. DirectU*S avoids prior
+Gram-interval amplification. NOT fullGram/rank/orthogonality/contractivity proof;
+all48/96family exclusions unchanged. Read research/DIRECT_BASIS_RESULT001.md.
+Both exact readers agree ALL10norms; accepted16control and before/afterpinsPASS.
+Main22.52s/43.25MiB, validator68.95s/48.11MiB/zero swaps; bothhandles terminal0.
+No newkernel/receipt/cap/source change; guardedledger unchanged. Next coherent
+source slice: outwarddirectU*S columns then full58Gram via existing<=64interval
+product, with formation/rounding included and selected exactnorm regressions.
+Qualify cancellation/neardependence/stale/layout/subnormal cases before use.
+No fullGram or moments run admitted; Gramalone would not establish contraction.
+Goal incomplete. Brave/Docker/OrbStack untouched.
+
 State-dependent conditioning metric001 EXCLUDED for PRIOR fixedBnew: natural
 positive stored H=(1+Z)*dk*D*w gives full-space norm>7.8, via accepted complete
 Y=Z^T E and exact original-U selected rows2/18. Squared lower61.51647 onrow2;

@@ -11420,3 +11420,14 @@ No newkernel/receipt/cap/source edits. Stop this candidate only; othermetrics/
 inverses/multistep/rootexistence open. Next needs crediblefullnormupper path,
 no newnative action admitted. Goal incomplete. Public prospectivebytechecks
 ff9efb7 main and0ab3c76 validator; reports/results public.
+
+## Direct late-basis exact norms001 accepted
+
+All10selected norms exactmain/inpendentFraction replay match. Direction58
+squarednorms1.017934863/1.080341176, othersnear1; oldGram±1e18 doesnotprove
+vector-scale/rankfailure. Directformation avoids prior intervalamplification;
+not fullGram/orthogonality/inverse or effect on96familyfloor. Main22.52s/45350912B,
+validator68.95s/50446336B, zero swaps/bothhandles terminal0. Prospective bytes
+verifiedf1eb3af/57d4663 before execution; no newsource/nativekernel/receipt/cap.
+Next directoutwardformation plus full58Gram arithmetic, sourcequalification and
+prospectivevalue/budget gate beforematerialrun. Actualgoal incomplete.
