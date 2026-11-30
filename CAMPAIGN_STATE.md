@@ -2686,3 +2686,31 @@ acceptance. No accepted response/conditioned equilibrium/physical length.
 Replay001 watcher verified live: guard55949 and scopedcaffeinate55950,
 launcher session87584. phase waiting/pressure1/normal0 at initial observation.
 Public admission45deaf3 preceded launch. No response outcome yet.
+
+
+### Actual fixed-support2K response replay001 accepted as diagnostic
+
+COMPACT_RESPONSE_2K_RESULT001.md / compact_response_2k001_result.json public:
+raw-second+native single-state branch[.008147144891834011,.008145565267962675]
+codeunits; signed gridspread/mean.00019390560021550945 (0.01939056%). Not a
+continuum bound. Averaging fractions[2.457796200790529e-10,2.1408850611864152e-10],
+computed-coefficient/64eps model, not formal total-response interval. Negative
+mean-velocity closure~-9.37e-8 differs qualitatively from second moments;
+retain proper second moments. No physical penetration depth or normalized curve.
+
+GuardPASS.9128098329529166s/169951232B (~162.08MiB) individual; sampledgroup
+2555904B misses childpeak, notsimultaneousmaximum. Forecast<20s/<256MiB met.
+No kernels; whole guard charged35965.964857998624 ->35966.87766783158s/cap36500,
+remaining533.122332168422s. Historical11357.646588s separate; combined47324.52425583158s.
+Postvalidation3.3434329996816814s/31326208B additional; secondpreflight13.62684s/
+86786048B additional. Failedfirst/staging/tests/quiet/serialization/publication
+additional notfullytimed. No totalcost/energy/speedup/memorysaving claim.
+
+All3670pins/manifest/command/source/receipt/watch/JSON/finite/count/beta/
+outputhash/control checks PASS; constantmaxerror3.5214886562329184e-16.
+Source93ff59a/CI46326431439 SUCCESS;945localtests/667compile/moment/diffPASS.
+Admission45deaf3 preceded launch, ownership1a3c1bb public duringwait. Launcher87584
+terminal0; guard55949/caffeinate55950 gone; no owned study/watcher. Unrelated
+processes untouched. Conditioned equilibrium/derivative/kernel/currentfunctional/
+4K/grids/isotropicreference/coldstart remainopen. Goal incomplete. Next
+observable-error transport and4K/grid value review; no new allocation admitted.
