@@ -10485,3 +10485,13 @@ costextra;0newmaterialkernels/nativeledgerchange. Full1007PASS205.319s;
 research/INTERVAL_TILE_PRODUCT001.md and interval_tile_fixture001_result.json.
 Fullpipelinecost, intervaltightness, fullnorm/root/physicaltargetunproved;
 next compare acceleratedtransport with exact acceptedpilot before fulladmission.
+
+### Interval proof transport001 source — material comparison pending
+
+Native intervalproductwrapper+signed Gram*L regrouping eliminates Python rank²
+normloop; exactscalaroracle preserved.512corners/directdense/signed tests3PASS
+0.206s; full1010PASS205.400s;698compile/moment/diffPASS. PrimitivepublicCI
+46341721304SUCCESS. Prepared exactsavedpilotrecipe, not run or timed yet;
+next exactsourceCI, freshcompile, pilotcomparison incltightness and totalcost.
+research/INTERVAL_TILE_TRANSPORT001.md.0materialkernels/nativeledgerchange,
+no fullpass admission/capincrease/physicalclaim; allvalidationcostextra.

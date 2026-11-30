@@ -3219,3 +3219,22 @@ Details research/INTERVAL_TILE_PRODUCT001.md, interval_tile_fixture001_result.js
 Next exactpilot-vs-nativeinterval transport containment/tightness+pipelinecost;
 then prospective completepass value/budgetdecision. No ownedjob/watcher,
 Brave/Docker/OrbStack changes. Fullscientificobjective remains incomplete.
+
+## Interval transport001 source ready; actual saved pilot not yet launched
+
+interval_tile_transport.py validates bounded nativeprotocol and regroups signed
+percolumnGram expressions through Gram*L, leaving only ranklinear exactFraction
+scalar accumulation. Existing exactoracle/scientificloaders unchanged. Three
+independenttests:512rank2polynomialcorners/directdensecolumnnorm/signednegative,
+invalid/staleprotocol; focused3PASS0.206s. Firsttestdiscoveryduplicated2imported
+TestCases, unusedimportremoved. Final1010PASS205.400s;698compile/moment/diffPASS.
+Prepared immutable interval_transport_pilot_recipe001.py: sameacceptedcontexts/
+64LEFTinputs/all134807outputs, exactendpointspotchecks on every nativeproduct,
+6signedoraclechecks/all64frozenintervaloverlaps, timing/RSS/hashes; no overwrite.
+Caller must verify successful exactsourceCI and fresh strictcompiledexe before
+invocation(executablepath,CIrunID). Actualpilotresult DOES NOT exist yet.
+PriorprimitiveCI46341721304SUCCESS. NewsourceCIafterpush; next followthatCI,
+then execute fresh savedproofpilot and measure boundtightness/end-to-endcost.
+No newmaterialkernels/guard/capincrease; native36004.44660149794s/36500unchanged.
+Extra checks/publicationoverhead. Brave/Docker/OrbStack untouched; no ownedjob.
+Fullnorm/conditionedgap/physicalobjective remain incomplete.
