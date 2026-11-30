@@ -10440,3 +10440,9 @@ research/NATIVE_JOINT_BUILD_V4_ADMISSION001.md. No full material/physics claim.
 Admission0dfb861 public before launch. Session50088/guard59067/caffeinate59379
 verified live, phasewaiting/pressure1/normal0.120quiet then60s/3GiBbuild only.
 Same handle to terminal; unrelated processes untouched; no retry/cap increase.
+
+### v4build terminal guard and full charge, acceptance pending
+
+Session50088 terminal0/watchcompleted;PASS11.97550266655162s/60. Individual
+133169152B/group97730560B. Newnative36004.44660149794s/36500;
+495.5533985020593sremain. Independentpersisted/source/902cache/link/plan recheck pending.

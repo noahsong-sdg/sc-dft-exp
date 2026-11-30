@@ -3146,3 +3146,12 @@ normal_seconds0 at first observation. Fresh native-cross-build-v4-001;120quiet
 then at most60build,3GiB. Follow this exact handle/root; never restart on poll
 expiration. No material sweep or cap increase. Guarded total unchanged until
 terminal receipt; record and charge any terminal attempt before accepting result.
+
+## v4build guard terminalPASS; charge recorded before scientific acceptance
+
+Sole session50088 terminal0; watcher59067phasecompleted. GuardPASS11.97550266655162s/60;
+individualpeak133169152B, sampledgroup97730560B.
+Entireguard charged: new native35992.47109883139s -> 36004.44660149794s/cap36500;
+headroom495.5533985020593s. No retry/cap increase; historical separate.
+Persisted build/source/plan/output/cache/link recheck still pending, executable
+not accepted merely from guardPASS. Next exactindependent postcheck recipe.
