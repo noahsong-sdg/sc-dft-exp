@@ -10699,3 +10699,17 @@ Keep followingSAMEhandles; neverrestart onobservationtimeout. Nativeledgerbefore
 terminal36004.44660149794s/cap41000, historical11357.646588291973s separate.
 Next terminalreceipt firstcharge, completequalifiedreadback, independentpersisted
 recheck; onlyacceptedfullparent can admitreserved3000proof. Goal incomplete.
+
+### Complete native001 live follow-up and prospective readback recipes
+
+Verifiedsame session89640/guard80452/caffeinate80764/native88172 stilllive.
+Progress 30752/66867LEFTrows, pressure1, observedRSS1170636800B,
+no terminalreceipt/completecoverage/acceptance. Snapshot002 retains process and
+progress evidence. No source/pinnedinput changes or extraheavyjob.
+NATIVE_JOINT_FULL_READBACK_RECIPES001.md publishes three syntax-compiled, not
+executed wrappers: chargeALLterminalguardwall FIRST inclFAIL; onlyonPASS run
+qualifiedowneranalyze; separately rerunonpersistedoutputs/matchallcorefields
+and standardacceptedparent interface before scientifically accepting summaries.
+Eachsavedanalysis time-wrapped, costs extra; no norm/root/physics claim.
+Follow sameguard toterminal, neverrestartonpolltimeout. Ledgerbeforeterminal
+36004.44660149794s/cap41000; conditional3000proof stillnotlaunched. Goalactive.

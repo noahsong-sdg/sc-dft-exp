@@ -1,0 +1,17 @@
+{
+  "observed_at_utc": "2026-11-30T06:14:18.043397+00:00",
+  "session_id": 89640,
+  "guard_pid": 80452,
+  "caffeinate_pid": 80764,
+  "native_pid": 88172,
+  "phase": "running",
+  "pressure": "1",
+  "process_snapshot": "80452 46153 80452  15552 10:09 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py material 1500 /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001 /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-native.x -in /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/native.in\n80764 80452 80452   1904 10:09 /usr/bin/caffeinate -dims /opt/homebrew/opt/python@3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py material 1500 /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001 /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-native.x -in /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/native.in\n88172 80452 88172 1143200 08:00 /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-native.x -in /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/native.in\n",
+  "native_observed_rss_bytes": 1170636800,
+  "completed_left_rows": 30752,
+  "total_left_rows": 66867,
+  "progress_line": "       30752       66867   242.87404499999911        190.92347500000068     ",
+  "terminal_receipt_present": false,
+  "complete_input_coverage": false,
+  "scientific_acceptance": false
+}
