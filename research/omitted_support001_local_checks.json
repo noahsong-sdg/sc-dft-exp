@@ -1,0 +1,36 @@
+{
+  "full_command": "/opt/homebrew/opt/python@3.13/bin/python3.13 research/macos_research_checks_v2.py",
+  "full_tests": 1084,
+  "full_wall_s": 242.042,
+  "external_wall_s": 242.35,
+  "external_peak_rss_bytes": 216956928,
+  "full_exit": 0,
+  "full_skips": 0,
+  "focused_tests": 3,
+  "focused_wall_s": 0.003,
+  "focused_exit": 0,
+  "compile_files": 733,
+  "compile_mode": "py_compile.compile(doraise=True), research/*.py",
+  "moment_command": "/opt/homebrew/opt/python@3.13/bin/python3.13 research/moment_refinement.py",
+  "moment_exit": 0,
+  "diff_check_exit": 0,
+  "separate_typecheck": "not configured",
+  "source_files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/omitted_moment_support.py",
+      "bytes": 2934,
+      "sha256": "f44985cf1fe8e6af5b5266a46032c70a776f667315ebd35b7eb139e133784309"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_omitted_moment_support.py",
+      "bytes": 3052,
+      "sha256": "0139d3de1d23cf82a4128570daf79bd8b3998e9598e4f57ec256ecb160a774a7"
+    }
+  ],
+  "preflight": {
+    "checked": 3670,
+    "wall_s": 4.795243000146002,
+    "peak_rss_bytes": 31162368
+  },
+  "scope": "Tests/build/preflight additional to guarded native ledger; no material application yet"
+}

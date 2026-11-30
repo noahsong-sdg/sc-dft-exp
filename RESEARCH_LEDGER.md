@@ -11188,3 +11188,23 @@ Corrected geometry root has assignments/scalar controls but no full cell-moment
 pair. Inventory0.00765775004401803s/19628032B (~18.7MiB), no numerical contraction
 or native job. All hashes matched. This avoids a speculative new export while
 preserving the distinction between pre-selector data and selector-defined support.
+
+## Uniform missing-support bound: source qualification001
+
+Trace: raw moment exporter precedes symmetry averaging; old anisotropic reader
+restricts response to resolved averaged-DOS support. New isolated helper
+omitted_moment_support.py encloses missing raw second/curvature contributions
+for ANY finite real gaps, without gap assignment. Thermal min(beta,4beta2^-n),
+curvature4 (zero atxi0), exact absolute sums/normalization/outward endpoints.
+No frozen reader/source modified. Proof and branch boundary in
+research/OMITTED_MOMENT_SUPPORT_PROTOCOL001.md. Planning-only envelope suggests
+<0.05%of observed2K scale; not accepted until sourceCI and independent actual
+replay. No material audit/native run yet.
+
+Focused3testsPASS.003s including60independent80digit coefficient comparisons,
+native threshold/one-node cell/signed sum/shape/tails/domain cases. Final local
+1084testsPASS242.042s/no skips, outer242.35s/216956928B;733py_compile doraise,
+moment_refinement and diffPASS. No separate typecheck. Original3670parent pins
+preflightPASS4.795243s/31162368B. Tests/build/preflight/model/publication cost
+additional, not zero.343guarded receipts41425.66046037292/cap42000 unchanged.
+Public exact-sourceCI required before prospective saved-data audit. Goal incomplete.
