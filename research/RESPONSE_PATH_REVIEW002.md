@@ -74,3 +74,32 @@ reference or rights-cleared public cold start yet. No heavy process was launched
 Brave, Docker, OrbStack and unrelated processes remain untouched. Guarded ledger
 unchanged41425.66046037292/42000s; source reading/model/publication are additional
 workflow costs. The two-week scientific goal remains active and incomplete.
+
+## Follow-up source inventory: try raw reuse before another export
+
+The hash-verified exporter velocity_moment_probe.f90 saves raw DOS/first/second/
+curvature moments at line116 BEFORE symm_dosk at119–120. Its directional fields
+come from calc_d_xi_q and the fine-grid loop; the selector is applied afterwards.
+The existing2K reader already contracts these raw second moments on declared
+resolved support. Thus a full48 cache label alone does NOT show that its raw
+moments suffer the selector cancellation. A corrected native export is not yet
+shown necessary. The earlier recommendation to map a corrected directional cache
+must first test this cheaper existing-raw route, rather than infer failure from
+its averaged layout. Physical qualification is still open.
+
+The actual reader uses averaged DOS to select closed resolved support; outside
+it, discarded support is not reconstructed. Its combined result adds the native
+single-state branch unchanged. Those two boundaries prevent claiming that simply
+choosing raw_second removes every selector dependence. Next bound the missing
+raw-moment contribution independently of unknown gaps and compare the single-
+state derivative path; only then decide whether another export is needed. Reuse
+existing energy-aware coefficient bounds with absolute signed moment sums and
+explicit beta/Q/volume. A tiny omitted contribution would qualify this support
+operation only, not equilibrium conditioning, vertex physics or continuum error.
+
+The read-only directional_cache_inventory001.json binds the qualified exporter/
+geometry sources and four existing raw/averaged cache files to accepted hashes.
+Corrected geometry root has assignments/scalar controls but no full cell-moment
+pair. Inventory0.00765775004401803s/19628032B (~18.7MiB), no numerical contraction
+or native job. All hashes matched. This avoids a speculative new export while
+preserving the distinction between pre-selector data and selector-defined support.

@@ -1,0 +1,81 @@
+{
+  "scope": "Read-only source/hash/directory inventory; no new numerical response, map or physical qualification",
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/velocity_moment_probe.f90",
+      "bytes": 6990,
+      "sha256": "4c6e761324eefeb1c7212144a130d0bde804412dd643e20c394a028ac34a2e15"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-unshifted-001/current_geometry.f90",
+      "bytes": 11359,
+      "sha256": "747c0b9c28ec6589c0460375484ebf7a404aa65543380cecd6a05334016a7005"
+    }
+  ],
+  "moment_cache": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-raw.txt",
+      "bytes": 277,
+      "sha256": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-raw.bin",
+      "bytes": 6555200,
+      "sha256": "11378f1c63ba6198a2f482e5b2d0b9af08d773b313c03e07d0c72ffceff6d643"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-averaged.txt",
+      "bytes": 282,
+      "sha256": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-averaged.bin",
+      "bytes": 6555200,
+      "sha256": "095901131e129193ac1d3b4bb0afebfc056b8cbd81db5cd6c68c4d061709d680"
+    }
+  ],
+  "corrected_geometry_files": [
+    {
+      "name": "campaign_launch_watch.json",
+      "bytes": 177
+    },
+    {
+      "name": "matdyn0",
+      "bytes": 1916
+    },
+    {
+      "name": "native.in",
+      "bytes": 434
+    },
+    {
+      "name": "response-assignment.bin",
+      "bytes": 5174560
+    },
+    {
+      "name": "response-assignment.txt",
+      "bytes": 205
+    },
+    {
+      "name": "response-symmetry.txt",
+      "bytes": 5388
+    },
+    {
+      "name": "velocity-moment-probe.x",
+      "bytes": 7660696
+    },
+    {
+      "name": "velocity-moments.txt",
+      "bytes": 924
+    }
+  ],
+  "corrected_root_has_cell_moment_pair": false,
+  "raw_dump_precedes_symmetry_in_qualified_exporter": true,
+  "raw_reuse_qualified": false,
+  "single_state_and_discarded_support_still_open": true,
+  "new_native_calls": 0,
+  "cost": {
+    "wall_s": 0.00765775004401803,
+    "peak_rss_bytes": 19628032,
+    "additional_unguarded_cost": true
+  }
+}

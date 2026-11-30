@@ -9,8 +9,8 @@ yet achieved**. Progress and negative controls will remain public here.
 Latest: an [exact saved-data audit](research/BLOCK_BALANCE_RESULT001.md) rules
 out every constant two-side Euclidean scaling for the prior corrected inverse
 (norm>1.9). The audit used38.9MiB and no new kernels. A
-[response-path review](research/RESPONSE_PATH_REVIEW002.md) identifies corrected
-directional-cache/state mapping as the next material qualification checkpoint.
+[response-path review](research/RESPONSE_PATH_REVIEW002.md) identifies raw-cache support and single-state
+qualification as the next checkpoint; pre-selector raw moments may avoid a new export.
 
 Latest: the [enlarged96-direction family also has a rigorous Frobenius
 obstruction](research/EXPANDED_FLOOR_RESULT001.md): squared-defect floor13.5819>1.

@@ -20,13 +20,16 @@ that family's Frobenius certificate. Neither proves no equilibrium.
 343 receipts unchanged41425.66046037292/cap42000;574.3395396270789s remaining,
 historical11357.646588291973 separate. No live owned process or new run admitted.
 
-NEXT read-only corrected-directional cache/state-map inventory, following
-research/RESPONSE_PATH_REVIEW002.md. Existing2K diagnostic uses the deliberately
-full48 tiny-Q selector cache. Corrected relative-selector geometry has different
-counts62850/64662 versus66867/67940: require full band/cell/side/gap symmetry
-mapping, not a silent energy-only transfer. Existing lattice normalization and
-selector controls do not close current-functional or physical response gates.
+NEXT audit missing raw-moment support and single-state selector dependence;
+see research/RESPONSE_PATH_REVIEW002.md follow-up and directional_cache_inventory001.json.
+Hash-verified exporter saves raw moments BEFORE symm_dosk, and2K already uses
+raw second moments on resolved support. Do not infer that raw data is invalid
+from full48 cache label or launch a corrected export prematurely. Averaged-DOS
+support selection/discarded support/unchanged single-state branch remain open.
+Corrected geometry exists but has no full cell-moment pair. Read-only inventory
+0.00766s/18.7MiB; no new numerical contraction. Source/hash checks PASS.
 No cap increase/retry; leave unrelated processes alone. Goal remains incomplete.
+
 
 
 Basis expansion screen accepted:24/32/48directions PER SIDE have positive
