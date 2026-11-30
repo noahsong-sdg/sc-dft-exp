@@ -1,0 +1,12 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/summary_tile_material001_result.json",
+    "bytes": 840016,
+    "sha256": "5d40c48358c1ff057af55a4cc73b4740c5f5e1c64a187c24bce6b21dcdb4822c"
+  },
+  "persisted_shape_scope_and_timing_checks": true,
+  "all_3641_pins_independently_rechecked": true,
+  "source_and_recorded_recipe_unchanged": true,
+  "independent_postcheck_wall_s": 6.808818333316594,
+  "new_material_kernel_calls": 0
+}

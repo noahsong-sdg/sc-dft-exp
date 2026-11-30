@@ -10529,3 +10529,15 @@ Syntheticrank58 H/G/rawP/rawformation:64cols0.226827209s,256cols0.890546916s,
 research/JOINT_SUMMARY_TILE_ENCLOSURE001.md. SourceCIafterpush, actualmaterial
 endpointreplaypending.0kernels/nativeledger/capchanges, allvalidationcostextra.
 Nextactualfrozenpilot then bothorientation proofowner/fullcostadmission.
+
+### Bounded summary material replay001 accepted, actual endpoints preserved
+
+Source9aa4CI46351803622green/publicadmissionc9b0d31. Actual64LEFTinputs/
+67940RIGHToutputs; H/G/rawP11136intervalpairs+64squarepairs+64Aerrorvalues
+binaryequal frozen scalarreports.3641pins/finalclosure/independentpostcheckPASS.
+Arithmetic0.233150875s,total28.807696042s,53444608Bpeak; fixedvalidationdominates;
+postcheck6.808818333s extra. Cachedfactorbounds reused/hashbound, no freshscan.
+research/SUMMARY_TILE_MATERIAL_RESULT001.md includesexactrecipe and scope/cost;
+summary_tile_material001_result/validation.json persistfullclosure/evidence.
+0kernels/nativeledger/capchanges. Next bothorientation columnproof/densefixture,
+then samepilot/fullstreamowner/costgate. Actualscientificgoal remains incomplete.

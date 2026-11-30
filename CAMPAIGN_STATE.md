@@ -3294,3 +3294,22 @@ pilotONCE, requireendpointidentitywithfrozenH/G/rawP/rawreports; then bothorient
 fullprooftransport/streamowner/costgate.0materialkernels/guard/capchange,
 native36004.44660149794s/36500unchanged. Allchecks/fixturesoverheadextra;
 no ownedjob/watch, Brave/Docker/OrbStack untouched. Scientificgoal incomplete.
+
+## Actual bounded summary material replay001 accepted
+
+Source9aa4CI46351803622SUCCESS; publicadmissionc9b0d31. Freshraw/summary-tile-
+material-001, session30666terminal0. Actual64LEFTinputs/67940completeRIGHToutputs,
+H/G/rawP3712pairsEACH/all64squarepairs/all64Aerrorfloats binary64byte-equal frozen
+scalarreports. QualifiedcachedCD0/QD0factorbounds hashbound, notnewfullscans;
+originalUmax acceptedGram.3641pins validated/revalidated; independentpostcheck
+fullclosure/scope/timings/source/recipecorrect,6.808818333s extra.
+Total28.807696042s/53444608B (~50.97MiB); validation20.981469209s, load0.150677458s,
+arithmetic0.233150875s, compare0.002602625s, finalclosure6.726315458s. Notisolated
+comparison with priorproofpilot(parentsetsdiffer), notfullpipelineforecast.
+Public summary_tile_material001_result/validation.json and SUMMARY_TILE_MATERIAL_
+RESULT001.md withexactexecutedrecipe. No scientificcodechangefromqualified9aa;
+1013gate/700compile/moment/sourceCIapply; diffcheckPASS.0kernels/nativeledger/
+capchanges, native36004.44660149794s/36500unchanged, allvalidationcostextra.
+No ownedjob/watch/unrelatedprocesschanges. Next bounded corrected/preconditioned
+columnproof BOTHinputorientations, exactunequalblockdensefixtures, samepilot
+replay; then one-timeclosure streamedfullproof/costadmission. Fullgoal incomplete.
