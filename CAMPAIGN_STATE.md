@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: both block-N all-rounding enclosures001 (last section below);
+Latest checkpoint: complete-output corrected first64 LEFT columns001 (last section below);
 no native study active. Current native total35992.47109883124s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -3028,3 +3028,15 @@ checks/publication/model extra. Native35992.47109883124s/cap36500 unchanged;
 watcher/unrelatedchanges/capincrease. Nextbothoutputblock correctedfirst64
 columnbounds usingfreshP/H/G/raw/Gram+Ns. Missinginputcoverage/truekernel/D/
 residual/K/q0/root/current/4K/grids/reference/coldstart remainopen; goalincomplete.
+
+## Corrected pilot columns001: complete output, partial input
+
+Both output-block squared intervals now cover134807states for first64LEFT
+inputs. Restricted nonlinear bound1450.7479409779855; maximum column norm upper
+0.06125395504651476. Not full K/q0/root/physical certification.3634parentpins
+checked; zero new kernels,22.427686s/51740672B saved analysis; failed earlier
+serialization attempt costs extra. Native unchanged35992.47109883124s/cap36500.
+No owned study/watcher; Brave/Docker/OrbStack untouched. See
+research/CORRECTED_COLUMN_RESULT001.md and corrected_column001_result.json.
+Next: price complementary input coverage and corrected defect; no full sweep
+or cap increase admitted. Goal remains incomplete.

@@ -10362,3 +10362,12 @@ checks/publication/model extra. Native35992.47109883124s/cap36500 unchanged;
 watcher/unrelatedchanges/capincrease. Nextbothoutputblock correctedfirst64
 columnbounds usingfreshP/H/G/raw/Gram+Ns. Missinginputcoverage/truekernel/D/
 residual/K/q0/root/current/4K/grids/reference/coldstart remainopen; goalincomplete.
+
+### Corrected pilot columns001 — complete output, restricted input
+
+First64LEFT columns of chosen Bnew*A enclosed across both output blocks.
+Restricted nonlinear bound1450.7479409779855, not global K. Saved analysis
+22.427686166018248s/51740672B; earlier serialization-failed attempt extra,
+not separately measured.3634mergedpins checked, no native calls/cap change.
+Source/result prerequisite CI46333695257/46333913982PASS. Exact recipe and
+limits: research/CORRECTED_COLUMN_RESULT001.md. Goal incomplete.
