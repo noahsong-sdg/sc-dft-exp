@@ -1,0 +1,31 @@
+{
+  "observed_at_utc": "2026-11-30T17:18:54.432200+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_tile001_manifest.json",
+    "bytes": 4816,
+    "sha256": "beed23b10602fa474df576973535b0e7dccc23cd1edd42852356e79de56814f3"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-tile-001/results/columns/receipt.json",
+    "bytes": 630,
+    "sha256": "1ea50c13b4b193237788168b219479d24548409f3f18a4a687c95e1edc50ac82"
+  },
+  "watch": {
+    "pid": 46470,
+    "phase": "completed"
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 0.26173270819708705,
+  "whole_launcher_s": 120.41009508399293,
+  "new_guarded_before_s": 41706.7020919146,
+  "new_guarded_after_s": 41706.9638246228,
+  "all_terminal_receipt_count": 351,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 53064.61041291477,
+  "new_guarded_cap_s": 42000,
+  "remaining_new_guarded_s": 293.0361753772013,
+  "scientific_acceptance": false,
+  "pre_guard_launcher_import_failure": "Wrong function name; no watcher, command or receipt created; corrected to launch before first actual guard"
+}
