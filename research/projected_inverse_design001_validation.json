@@ -1,0 +1,16 @@
+{
+  "exact_nonsymmetric_unequal_side_fixtures": 8,
+  "per_column_norm_identities": 224,
+  "nonorthogonal_Galerkin_identities": 8,
+  "incorrect_identity_Gram_rejected": 8,
+  "material_inverse_qualified": false,
+  "full_space_norm_certified": false,
+  "new_native_kernel_calls": 0,
+  "public_recipe_commit": "27e6227dbec8ccc184f71833e940b7fee211cc81",
+  "public_recipe_download_byte_verified_before_execution": true,
+  "whole_process_cost": {
+    "wall_s": 0.08,
+    "maximum_resident_set_bytes": 18284544,
+    "swaps": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "independent_scalar_enclosure_replay": true,
+  "complete_input_columns": 134807,
+  "blocks": [
+    {
+      "input_side": 0,
+      "all_enclosure_endpoints_equal": true,
+      "all_curvature_bounds_rederived": true,
+      "maximizing_column": 16467
+    },
+    {
+      "input_side": 1,
+      "all_enclosure_endpoints_equal": true,
+      "all_curvature_bounds_rederived": true,
+      "maximizing_column": 118348
+    }
+  ],
+  "formula_scope": "Exact stored kernels and state; original scalar-enclosure premises retained",
+  "new_inverse_K_certified": false,
+  "conditioned_equilibrium_verified": false,
+  "cost": {
+    "wall_s": 5.936582916881889,
+    "process_peak_rss_bytes": 49364992,
+    "additional_unguarded_cost": true
+  },
+  "public_recipe_commit": "6222f2a2d902328c856d35c10c422315ff6f0622",
+  "public_recipe_download_byte_verified_before_execution": true,
+  "whole_process_cost": {
+    "wall_s": 5.99,
+    "maximum_resident_set_bytes": 49364992,
+    "swaps": 0
+  }
+}

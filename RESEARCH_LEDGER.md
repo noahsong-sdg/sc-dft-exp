@@ -12095,3 +12095,12 @@ Decimal endpointsPASS. Notactualeta/root/newinverseK. Currentfixedinverse norm>1
 is alreadyexcluded. Replacementinverse needs explicit fullspace/nonlineartransport
 before more kernels. No newguard;350receipts/new41706.7020919146s unchanged.
 See research/CONDITIONING_NEXT_GATE_RESULT001.md for exact costs and limitations.
+
+## 2026-11-30 complete A nonlinear pricing and replacement inverse design
+
+All134807columns yield C_A4598.870481885312 for K_B<=||B||2*C_A. Independent
+all269614endpoints and everyell exactreplayPASS. No B norm/eta/root supplied.
+Explicitnonorthogonal inverse/BA/defect formulas pass224exact column identities
+and8Galerkin/8negativeGram controls. See A_CURVATURE_BUDGET_RESULT001.md and
+PROJECTED_INVERSE_DESIGN001.md. No newnativeguard/build/cap increase;350ledger
+unchanged. Nextsavedcolumn intervalprototype before fullpass. Goalincomplete.

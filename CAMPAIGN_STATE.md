@@ -10,6 +10,21 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Complete saved-A curvature budget ACCEPTED and replacement-inverse algebra qualified.
+Read research/A_CURVATURE_BUDGET_RESULT001.md and PROJECTED_INVERSE_DESIGN001.md.
+All134807column enclosures independently replay;269614endpoints bitwise match,
+all ell rederived. C_A4598.870481885312 yields K_B<=||B||2*C_A only when B norm
+independently bounded. No newB/norm/root implied; oldK/eta cannottransfer.
+New design gives percolumnBA/defect formulas from directV=Z^TA, actualGramH,
+formationboundedZ and trueDintervals;224exactfixture norms/8Galerkin/8negative
+Gram controlsPASS. Sources unchanged0b8d9a2, exactsuccessfulCI46461440391 rechecked.
+Primary17.15s/49.67MiB,independent5.99s/47.08MiB,algebra.08s/17.44MiB extra.
+NEXT explicitblock-composed interval prototype on SAVED COMPLETE materialcolumns,
+originalcolumncontrols, measurewidth/cost BEFORE full116projection admission.
+Native64boundary notsilentlywidened; no newKfit/fullrun/capincrease admitted.
+350receipts,new41706.7020919146/42000s unchanged;293.2979080853984s remain.
+No ownedjob/watch; Brave/Docker/OrbStack untouched. Scientificgoal incomplete.
+
 Saved conditioning next-gate replay ACCEPTED as planning arithmetic only.
 Read research/CONDITIONING_NEXT_GATE_RESULT001.md. Existing completefixedinverse
 storedkernelK6576.8774 was already available; do NOT recompute it. Combine with
