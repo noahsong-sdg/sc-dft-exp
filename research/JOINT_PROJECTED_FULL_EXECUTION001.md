@@ -11,7 +11,7 @@ R=Path('/Users/noahs/Developer/sc-dft-exp/research');sys.path.insert(0,str(R))
 from inverse_material_run import identity
 mp=R/'joint_projected_full001_manifest.json';m=json.loads(mp.read_text());root=Path(m['cwd']);receipt_path=root/'results/projected/receipt.json';receipt=json.loads(receipt_path.read_text());watch=json.loads((root/'campaign_launch_watch.json').read_text())
 assert watch['pid']==30525 and watch['phase'] in ('completed','failed')
-processes=subprocess.run(['ps','-p','30206,30525,30526','-o','pid=,args='],text=True,capture_output=True)
+processes=subprocess.run(['ps','-p','30206,30525,30526,34918','-o','pid=,args='],text=True,capture_output=True)
 assert not processes.stdout.strip(),'Owned guard/caffeinate/native PID still exists; inspect exact command before accounting'
 assert receipt['command']==m['command'] and receipt['cwd']==m['cwd'] and receipt['guard_source_sha256']==m['guard_source_sha256']
 assert receipt['continuous_deadline_s']==1950 and receipt['status'] in ('PASS','FAIL') and math.isfinite(receipt['wall_s']) and receipt['wall_s']>=0
@@ -24,3 +24,5 @@ record=dict(observed_at_utc=datetime.datetime.now(datetime.timezone.utc).isoform
 out=R/'joint_projected_full001_terminal_accounting.json';assert not out.exists();out.write_text(json.dumps(record,indent=2)+'\n');print(json.dumps(record,indent=2))
 
 ```
+
+Quiet gate passed; actual native child34918 observed live under guard30525, beginning context verification. No projected tile completion yet at this observation. Accounting now checks that child too.

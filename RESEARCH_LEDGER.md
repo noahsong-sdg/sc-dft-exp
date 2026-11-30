@@ -10934,3 +10934,6 @@ Exactbd427e7 CI46380941733 SUCCESS1050tests258.260s/moment;18source bytes unchan
 
 
 Complete projected full001 public7c9be60 manifest/admission bytes verified before launch. Sole session1949, launcher30206/guard30525/caffeinate30526 live waiting atpressure1;120continuous quiet seconds required. Exact prospective accounting recipe published; track same handle only, no restart on timeout. Ledger unchanged38905.829676414374/cap41000 until full terminal charge. No new kernels/norm/physical acceptance.
+
+
+Complete projected full001 quiet gate passed; same session1949/guard30525, actual child34918 verified live under guard (about40MiB initial RSS), beginning context verification. No completed tile at this observation. Source/pins unchanged; terminal charge and numerical acceptance still pending. Prospective accounting updated to require child34918 gone too.
