@@ -1,0 +1,19 @@
+{
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/direct-gram-001/spectral-validate-prospective.py",
+    "bytes": 2539,
+    "sha256": "ba02a49b1729e02537872232f0a85e4f06ff1951a5e15fc524ed566c10052210"
+  },
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_spectral.json",
+      "bytes": 2226,
+      "sha256": "c94185835f2e31bee49d9fa558f6e717a7ed63f2511dffad79a3a33292dadfe7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_result.json",
+      "bytes": 703313,
+      "sha256": "ac52a0ddd26a12d860f67d71c9d044a306d430501038671896e4a14978771994"
+    }
+  ]
+}

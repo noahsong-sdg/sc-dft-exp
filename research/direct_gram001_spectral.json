@@ -1,0 +1,71 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_spectral_manifest.json",
+    "bytes": 1574,
+    "sha256": "dc4ae48af5f81cf42bef61587bb49317ff2b760dd06177069c3591952f73a4c0"
+  },
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_result.json",
+    "bytes": 703313,
+    "sha256": "ac52a0ddd26a12d860f67d71c9d044a306d430501038671896e4a14978771994"
+  },
+  "blocks": [
+    {
+      "side": 1,
+      "gram_lower_certified": 0.125,
+      "gram_upper": 2.2275328299901727,
+      "condition_upper": 17.82026263992138,
+      "midpoint_perturbation_radius_upper": 1.6451067379419327e-13,
+      "tests": [
+        {
+          "proposed_lower": 0.5,
+          "shifted_midpoint_strictly_positive": false
+        },
+        {
+          "proposed_lower": 0.25,
+          "shifted_midpoint_strictly_positive": false
+        },
+        {
+          "proposed_lower": 0.125,
+          "shifted_midpoint_strictly_positive": true
+        }
+      ],
+      "positive_lower_bound": true
+    },
+    {
+      "side": 2,
+      "gram_lower_certified": 0.0625,
+      "gram_upper": 2.4494535904804606,
+      "condition_upper": 39.19125744768737,
+      "midpoint_perturbation_radius_upper": 1.6239951617096245e-13,
+      "tests": [
+        {
+          "proposed_lower": 0.5,
+          "shifted_midpoint_strictly_positive": false
+        },
+        {
+          "proposed_lower": 0.25,
+          "shifted_midpoint_strictly_positive": false
+        },
+        {
+          "proposed_lower": 0.125,
+          "shifted_midpoint_strictly_positive": false
+        },
+        {
+          "proposed_lower": 0.0625,
+          "shifted_midpoint_strictly_positive": true
+        }
+      ],
+      "positive_lower_bound": true
+    }
+  ],
+  "proof": "Exact M-(radius+a)I SPD by fraction-free Sylvester => lambda_min(G)>a for every symmetric G in intervals, since ||G-M||2<=max absolute row-radius sum. Failed tests are inconclusive for the proposed bound.",
+  "full_basis_gram_positive": true,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 1.2501114998012781,
+    "peak_rss_bytes": 32751616,
+    "additional_unguarded_cost": true
+  }
+}
