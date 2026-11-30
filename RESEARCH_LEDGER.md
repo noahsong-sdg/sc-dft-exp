@@ -11375,3 +11375,11 @@ No continuum/conditioned-gap/physical acceptance. Both handles terminal0/allowne
 PIDs gone; explicit scoped ownership works. 345receipts/41427.595098789316s, no
 newkernels/capincrease/retry. Brave/Docker/OrbStack untouched. Next conditioning
 and curvature/current uncertainty, no further run admitted. Goal incomplete.
+
+## Prospective saved curvature leverage screen
+
+CURVATURE_2K_ADMISSION001.md/manifest bind existing accepted actual2K32fourth
+cache/state. Separate signed/absolute velocity-curvature terms with exact
+rational sums of evaluated binary64 coefficients; reconstruct accepted total.
+Conditional perturbation requirement only, no actual derivative-error claim.
+No new kernels/guard/cap; publish and byteverify before execution.
