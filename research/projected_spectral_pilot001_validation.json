@@ -1,0 +1,20 @@
+{
+  "result_source_commit": "f1ee59fc283a9778e6f51cf58a41465a0f52a630",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "f1ee59fc283a9778e6f51cf58a41465a0f52a630",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46378457543"
+  },
+  "accepted_parent_pin_count": 3783,
+  "independent_persisted_recheck": true,
+  "selected_spectral_square_upper": 0.2787429152792885,
+  "old_selected_spectral_square_upper": 0.42241791322743893,
+  "selected_trace_square_lower": 0.39683400695966653,
+  "interval_error_norm_upper": 1.0158370435087108e-05,
+  "selected_improvement_demonstrated": true,
+  "coverage": "512/134807 input columns;32projected rows",
+  "complete_projected_pass_admitted": false,
+  "full_space_norm_certified": false,
+  "physical_response_verified": false
+}

@@ -1,0 +1,93 @@
+{
+  "measured": {
+    "spectral": {
+      "eigenvalue_upper": 0.2787429152792885,
+      "gershgorin_upper": 0.42241791322743893,
+      "midpoint_eigenvalue_upper": 0.2787327569088534,
+      "interval_error_norm_upper": 1.0158370435087108e-05,
+      "successful_shift_tests": 18,
+      "steps": 40,
+      "input_enclosures_required": true,
+      "full_space_norm_certified": false,
+      "physical_response_verified": false
+    },
+    "selected_trace_lower": 0.39683400695966653,
+    "parent_result": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_pilot001_result.json",
+      "bytes": 193652,
+      "sha256": "783047db0137616fb15912357cb3d01e46ebeb37fa071456c1356c4d07614854"
+    },
+    "selected_columns": 512,
+    "projected_rows": 32,
+    "full_input_coverage": false,
+    "full_space_norm_certified": false,
+    "physical_response_verified": false,
+    "terminal_guard_pass": false,
+    "inputs_unchanged": true,
+    "manifest_sha256": "f6ccc9e5c904f86806cda498155f26aaa5d45edcd76deebda215f7efde8342c9",
+    "run_cost": {
+      "wall_s": 7.489381708204746,
+      "process_peak_rss_bytes": 33013760
+    }
+  },
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "f6ccc9e5c904f86806cda498155f26aaa5d45edcd76deebda215f7efde8342c9",
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-spectral-pilot-001/spectral-run.py",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-spectral-pilot-001/run-manifest.json"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-spectral-pilot-001",
+    "wall_s": 7.619329291395843,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 33013760,
+    "sampled_peak_group_rss_bytes": 33013760,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 90.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "outputs": {
+    "spectral-result.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-spectral-pilot-001/spectral-result.json",
+      "bytes": 1065,
+      "sha256": "59678ba971f47ce5b2e9ba4418f7867271b4b47dac91c32ce487b1cd023f73da"
+    }
+  },
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "f1ee59fc283a9778e6f51cf58a41465a0f52a630",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46378457543"
+  },
+  "source_commit": "f1ee59fc283a9778e6f51cf58a41465a0f52a630",
+  "readback_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-spectral-pilot-001/readback-recipe.py",
+    "bytes": 2841,
+    "sha256": "1548d5dedefab0f27481a7a5aba790c24c5fb6b5935d5eb689806557c851c012"
+  },
+  "readback_cost": {
+    "wall_s": 4.898996958043426,
+    "process_peak_rss_bytes": 33177600,
+    "additional_unguarded_cost": true
+  },
+  "full_input_coverage": false,
+  "full_space_norm_certified": false,
+  "physical_response_verified": false,
+  "readback_sha256": "b9b01736619a836b852b77f20714977c6786fe581a568451bcb4e59ddbf25a84",
+  "independent_persisted_recheck": true,
+  "acceptance_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-spectral-pilot-001/acceptance-recipe.py",
+    "bytes": 2064,
+    "sha256": "8e240e8a4a6cd6a608d5f3b26f3d513269c090234ba99c0ef8457fae7f08c507"
+  },
+  "acceptance_cost": {
+    "wall_s": 4.491683708038181,
+    "process_peak_rss_bytes": 33259520,
+    "additional_unguarded_cost": true
+  }
+}

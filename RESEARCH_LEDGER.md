@@ -10916,3 +10916,8 @@ Saved spectral pilot001 publica47171f bytes verified before launch; sole session
 ## Saved spectral pilot001 terminal charge before analysis
 
 Session72404 terminal0; watcher84740 completed; launcher84413/guard84740/caffeinate84741 gone, no active owned native child. Guard PASS7.619329291395843s/90, peak33013760B.338receipts rehashed/reconciled; new38905.829676414374s/cap41000, remaining2094.1703235856257s, historical11357.646588291973s separate, combined50263.47626470635s. Accounting0.11s/31457280B additional. Public terminal charge precedes readback/recheck; no numerical/globalnorm/physical acceptance.
+
+
+## Exact saved spectral pilot001 accepted; selected gap now demonstrated
+
+Sharp selected spectral-square upper0.2787429152792885 <trace lower0.39683400695966653, old Gershgorin0.42241791322743893. Interval uncertainty norm upper1.0158370435087108e-5. Two saved analyses95950/44865 terminal0,4.95s/7.99s outer,33177600B/35274752B; standard3783-pin accepted-parent validation PASS. No complete norm/physical adoption;512partial columns only. Ledger unchanged38905.829676414374/cap41000 after prior fullcharge,2094.1703235856257s remain. Next complete-pass value/margin/source/coverage decision; no admission/retry/capincrease. Full scientific objective remains incomplete.

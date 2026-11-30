@@ -20,15 +20,15 @@ New ledger38905.829676414374s/cap41000; remaining2094.1703235856257s;
 historical11357.646588291973s separate, combined50263.47626470635s.
 Projected pilot001 accepted after both saved analyses and standard parent check.
 512 saved columns/32rows/64exact controls; guard73.508564s/~102.20MiB peak.
-No owned job active. Partial spectral upper0.4224179132 exceeds trace lower
-0.3968340070; current Gershgorin does not demonstrate improvement. New separate exact symmetric spectral enclosure locally qualified:1044tests,
-711Pythoncompile/moment/diff pass. Exact public CI46378457543 PASS1044tests.
-Saved spectral pilot001 staged3776pins,8.99s/~42.70MiB; ONE90s admission/
-manifest public before launch. Guard PASS7.619329s/~31.49MiB, terminal
-charged before saved analyses. All owned processes gone; numerical acceptance
-pending readback and separate recheck.
-Next apply a tighter bound to saved covariance before deciding full-pass value.
-No full run admitted. See research/JOINT_PROJECTED_PILOT_RESULT001.md.
+Saved spectral pilot001 accepted: exact selected spectral-square upper
+0.2787429152792885 < selected trace lower0.39683400695966653; old Gershgorin
+upper0.42241791322743893. Guard7.619329s/~31.49MiB, both saved rechecks and
+standard3783-pin accepted-parent validation pass. Exactf1ee59f CI46378457543 PASS.
+No owned job active. Next assess ONE complete projected pass from measured
+1387.31s linear max-tile forecast versus2094.17s remaining, with conservative
+whole-guard margin and explicit value decision. Needs complete-coverage owner/
+tests/sourceCI/fresh admission; no full pass admitted yet. Partial covariance
+cannot establish a full norm. See research/PROJECTED_SPECTRAL_PILOT_RESULT001.md.
 Complete norm, kernel construction, eta/root and physical goal remain open.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
