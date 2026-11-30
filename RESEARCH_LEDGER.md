@@ -10266,3 +10266,34 @@ OrbStack/unrelatedcaffeinatedrunobservedactive,pressure1/disk49GiB; untouched.
 Joint001 ownership: guard88411/scopedcaffeinate88722/launcher64053 confirmedlive,
 watcherwaiting/pressure1/normal0s in freshroot. Admission49531eb publicbefore
 launch. No native receipt yet; follow samehandle, preserve/charge any failure.
+
+
+### Joint collector001 accepted; observed added cost50.34%, no new kernels
+
+JOINT_PROJECTION_RESULT001.md / joint_projection001_result.json. Exactsource
+32f1f58 CI46331665335 SUCCESS; admission49531eb/ownershipe21c3f8 publicbefore
+native. GuardPASS25.593430999666452s/90, individual789069824B (~752.52MiB),
+sampledgroup818577408B (~780.66MiB).8ordered64-row repeats frozenwall1.919622/
+CPU1.911192 versus jointwall2.885953/CPU2.882144;ratio1.5033965020196682.
+50.34%ADDEDcollectorcost forfreshQD0*A/columns, NOTspeedup/fullnativeforecast.
+Timers excludechecks/copies/setup/writes, wholereceiptcharged. Matchingactual
+weights; no kernel calls. No isolatedCPU/statisticalCI/equivalentmemoryimprovement.
+
+3612acceptedpins; independentpersistedrecheckPASS.18signed H/G/pdotcontrols
+each; all134807visited-outputcolumnsquares+bothweightedraws/unusedzeros,
+frozenbits andindependentonefactorp/scalars. maxerror/tol H.0001139941,
+G.0001805509,p.0001311157,columns.0003922389. JointH/G/amax SHAalsoexactmatch
+ORIGINALnativev2pilot, notmerelytwonewvariants. Buildstrict/nearestgradual/
+arm64/noAccelerate, manifest/root/command/receipts/watch/outputhasheschecked.
+2K/rank58/allRIGHToutputs/first64LEFTinputs;oppositeorientationincomplete.
+No truekernel/derivative/fullnorm/K/root/physicalacceptance.
+
+Native35966.87766783158->35992.47109883124s/cap36500;507.5289011687564sleft;
+historical11357.646588s separate. Staging7.82064541708678s/31178752B andpostcheck
+14.760536167304963s/290832384B extra;serialization/finalacceptedreplay/publication/
+quiet/source/model additional. Guard88411/caffeinate88722 gone; launcher64053
+terminal0/watchcompleted. No ownedstudy/watcher or unrelatedchanges. Source
+966PASS172.937s/680compile/moment/diff;resultdoc-onlydiffcheck. Nextsavedinterval
+qualificationofcorrectedBnewA first64columns withfreshP/W0/Ns/Gram andactual
+formationerrors, thencompleteproducer/cost/valuebeforeadmission. No fullsweep/
+retry/capincrease. Actualphysical/current/reference/4K/grid/coldstartgoalopen.
