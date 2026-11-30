@@ -10777,3 +10777,11 @@ job session81027/guard72846/scopedcaff72847. No receipt/no acceptance;
 ledger unchanged36995.898738414515s pending full terminal charge.
 No new kernels; unrelated work untouched. Next follow SAME session to terminal,
 charge first, then published saved readback recipes; no automatic retry.
+
+
+Proof001 quarter checkpoint (verified wait): 35072/134807 complete,
+last tile wall 465.0792812500149s; exact proof PID79154 confirmed live under
+guard72846/session81027. Sampled proof RSS 84721664B; pressure1.
+No terminal receipt, ledger remains provisional before36995.898738414515s/cap41000.
+Follow SAME handle; no restart/extra run. Zero new kernels. Numerical/physical
+acceptance remains false. See running_observation002.json.
