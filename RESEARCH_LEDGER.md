@@ -10795,3 +10795,19 @@ session81027; current sampled RSS 68468736B, pressure1.
 No terminal receipt or norm acceptance. New ledger36995.898738414515s/cap41000
 pending full terminal charge. Follow same session; no retry/new kernels.
 See joint_proof_stream001_running_observation003.json.
+
+
+## Complete proof001 terminal charge, before saved acceptance
+
+Exact session81027 terminal0; watcher completed, guard PASS/errornull/exit0,
+1828.8030447084457s/3000. Individual peak98435072B; sampled group100302848B
+(~95.66MiB). All134807 columns/528 tiles produced; final coverage is not yet
+accepted. Guard72846/proof79154/scopedcaff72847/launcher72514 observed gone.
+Published exact accounting recipe49a3ecb executed unchanged, terminal0; outer
+0.19s/39976960B additional. All336 terminal receipts reconciled,334 archived
+prior IDs rehashed. New36995.898738414515 ->38824.70178312296s/cap41000,
+remaining2175.2982168770395s. Historical11357.646588291973s separate;
+combined50182.34837141493s. No automatic extra run/retry/cap increase.
+Public terminal_accounting/guard_receipt/accounting_execution JSON.
+Next run qualified saved analyze then separate persisted rerun/acceptance;
+zero new kernels. No numerical source/input edits. Goal remains incomplete.

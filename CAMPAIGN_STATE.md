@@ -10,14 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: corrected conservative-factor saved pilot002 accepted;
-complete factor scan is practical and pilot widening remains bounded (last
-section below). Complete native001 is an accepted numerical-data parent after independent
-persisted recheck. Complete stored-kernel proof001 is RUNNING after public admission208d825.
-Exact session81027, guard72846, scoped caffeinate72847, proof79154; follow these
-to terminal without restart. No receipt yet. See latest running observation and
-research/JOINT_PROOF_STREAM_ADMISSION001.md. Zero new kernel calls; normal pressure.
-New native ledger36995.898738414515s/cap41000; see latest acceptance entry.
+Latest checkpoint: complete proof001 guard PASS/exit0; all134807 columns in528
+tiles. Exact session81027 terminal0; guard72846/proof79154/scopedcaff72847/launcher72514
+observed gone. Full guard1828.8030447084457s charged BEFORE saved readbacks.
+New ledger38824.70178312296s/cap41000; remaining2175.2982168770395s;
+historical11357.646588291973s separate, combined50182.34837141493s.
+No owned job is active. Scientific proof acceptance is pending qualified saved
+readback and independent persisted recheck, per published recipes49a3ecb.
+No new kernels/retry/extra-run admission. Goal remains incomplete.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 

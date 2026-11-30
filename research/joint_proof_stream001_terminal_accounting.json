@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-11-30T07:08:29.617276+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream001_manifest.json",
+    "bytes": 3005999,
+    "sha256": "04e5235bb815e4f32b2b8bf73b426fc7649d0bd595b70ef8e55faf474a39537d"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/results/proof/receipt.json",
+    "bytes": 750,
+    "sha256": "7388d35f0ceea4b152a9090e44353705260a6b7a00dad2bcb4564f3e55c0926f"
+  },
+  "watch_snapshot": {
+    "pid": 72846,
+    "phase": "completed"
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 1828.8030447084457,
+  "new_guarded_before_s": 36995.898738414515,
+  "new_guarded_after_s": 38824.70178312296,
+  "all_terminal_receipt_count": 336,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 50182.34837141493,
+  "new_guarded_cap_s": 41000,
+  "remaining_new_guarded_s": 2175.2982168770395,
+  "scientific_acceptance": false
+}

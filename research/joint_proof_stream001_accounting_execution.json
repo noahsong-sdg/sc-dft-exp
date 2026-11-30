@@ -1,0 +1,24 @@
+{
+  "session": 81027,
+  "terminal_exit": 0,
+  "owned_pids_observed_gone": [
+    72514,
+    72846,
+    72847,
+    79154
+  ],
+  "accounting_recipe": {
+    "path": "/tmp/sc-dft-joint-proof001-account.py",
+    "bytes": 2466,
+    "sha256": "b471ad600f27a0f786a6b381588938906fbbb90f3841d823bea3a1c8a6580c59"
+  },
+  "accounting_log": {
+    "path": "/tmp/sc-dft-joint-proof001-account.log",
+    "bytes": 1779,
+    "sha256": "a4fc8a5382329bf01604c24571c36c7db3388e0eca760c22343a0b095c266d4c"
+  },
+  "outer_wall_s": 0.19,
+  "outer_maximum_resident_set_size_bytes": 39976960,
+  "excluded_from_guarded_native_total": true,
+  "scientific_acceptance": false
+}
