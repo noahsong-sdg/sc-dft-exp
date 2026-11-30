@@ -11240,3 +11240,26 @@ frozen readers untouched. Prospective EOF warning corrected before execution.
 Next qualify existing finer-velocity cache at actual2K state/beta before bounded
 saved replay; do not import8.05K derivative percentages. No native allocation,
 retry/cap increase or unrelated process changes. Physical goal incomplete.
+
+## Prospective actual2K finer-velocity replay001
+
+Preflight3670original2K/2548native-refinement/35scientific-cache pins PASS;
+strict assignment and134807actual compact states/beta match. Initial temporary
+preflight compared two active counts to three padded fields; corrected to
+counts+[max(counts)] before any guard/output. Failed cost additional/not fully
+timed; successful6.784084666s/128565248B. Stage4702pins7.900973459s/31506432B.
+Native parent qualifies unchanged DOS/curvature/support/symmetries and changed
+velocity only; use existing finer64fourth cache on original32nodes. No bands,
+kernels or gap interpolation. Existing unchanged v3 reader/sourcefdf992e exact
+CI46420431136SUCCESS and local1084/733compile/moment gates.
+
+Public exact launch/account/accept recipes in VELOCITY_2K_ADMISSION001.md and
+velocity_2k001_manifest.json beforeexecution; download-byte verify beforelaunch.
+One20s guard/quiet120/3GiB/scopedcaffeinate-i, forecast<3s/<256MiB from existing
+0.913/1.028s replays.41425.66046037292/cap42000 leaves574.3395396270789s;
+no cap increase/retry. Reconcile all343prior receipts and account344th whole
+receipt BEFORE numerical stdout, publish accounting first; independent full
+saved rerun equals guardoutput then before/after4702pins/context/nativecontrols.
+Compare actual2K response/spread and recompute omitted envelope; do not import
+8.05K derivative percentages or claim continuum1%error from two stencils.
+Goal incomplete; unrelated processes untouched. No replay launched atpublication.
