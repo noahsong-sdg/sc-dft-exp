@@ -24,15 +24,18 @@ Saved spectral pilot001 accepted: exact selected spectral-square upper
 0.2787429152792885 < selected trace lower0.39683400695966653; old Gershgorin
 upper0.42241791322743893. Guard7.619329s/~31.49MiB, both saved rechecks and
 standard3783-pin accepted-parent validation pass. Exactf1ee59f CI46378457543 PASS.
-Complete projected full001 guard PASS1409.3939762921073s/1950,
-all134807columns/528tiles completed, individual peak104660992B (~99.81MiB),
-sampled group106430464B (~101.50MiB). Session1949 terminal0; all owned PIDs
-30206/30525/30526/34918 gone.339receipts reconciled; entire terminal guard
-charged FIRST. Numerical acceptance still false pending both saved analyses.
-Next run published saved readback, then separate persisted recheck and standard
-parent validation. Exactbd427e7 sourceCI46380941733 PASS1050tests.
-No owned study job active. No retry/extension/cap increase admitted. Complete
-norm result, kernel construction, eta/root and physical goal remain open.
+Complete projected full001 ACCEPTED after both persisted analyses/standard parent
+validation.134807columns/528tiles/16896exactcontrols; guard1409.393976s (~23.49min),
+individual peak99.81MiB. Upper improves6.2333->4.626749916. Exact covariance
+row18/Gram witness proves CURRENT chosen2K stored-kernel E norm>1.9: this fixed
+one-step unweighted Euclidean contraction route is RULED OUT, not just loose.
+Stop tightening this same certificate/basis/radius. Not solver divergence or
+physical nonexistence; different metric/inverse or response-error method remains
+possible. No extra run/cap increase/retry admitted; no owned study job active.
+See research/JOINT_PROJECTED_FULL_RESULT001.md and norm_witness/validation JSON.
+Next derive/price a justified alternative and close current/functional/reference
+mapping before more heavy allocation. Kernel construction, eta/root, other
+temperatures/1%/public cold start and actual physical goal remain open.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 

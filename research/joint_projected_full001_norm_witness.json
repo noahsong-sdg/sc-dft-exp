@@ -1,0 +1,27 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_result.json",
+    "bytes": 273532,
+    "sha256": "40a5ae4ff07463b379c61b3b18b233277b93192988af2b142d45ef788dcd41a3"
+  },
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_manifest.json",
+    "bytes": 3075149,
+    "sha256": "75b9fa128dbf346481fc6216df86eea45a7888e545d5164922153cc5c8156271"
+  },
+  "row_zero_based": 18,
+  "covariance_diagonal_lower": 3.723725932258308,
+  "basis_gram_eigenvalue_upper": 1.0000002347904218,
+  "norm_square_lower": 3.7237250579633305,
+  "norm_exceeds_exact_rational": "19/10",
+  "exact_inequality_verified": true,
+  "derivation": "Y=Z^T E; (YY^T)_ii=||E^T z_i||^2 <= ||E||_2^2 ||z_i||^2 <= ||E||_2^2 b",
+  "scope": "Chosen2K stored-kernel E=I-Bnew J at g0, one-step unweighted Euclidean contraction criterion only",
+  "kernel_construction_error_enclosed": false,
+  "physical_response_verified": false,
+  "publication_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-full-001/publication-recipe.py",
+    "bytes": 10832,
+    "sha256": "b7e46dfa6e5599c2923b50a466a532c63aee8536c4f8ce69defb8407db7e1f7a"
+  }
+}

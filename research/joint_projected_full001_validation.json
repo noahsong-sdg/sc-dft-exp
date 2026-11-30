@@ -1,0 +1,27 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_result.json",
+    "bytes": 273532,
+    "sha256": "40a5ae4ff07463b379c61b3b18b233277b93192988af2b142d45ef788dcd41a3"
+  },
+  "accepted_parent_pins": 3801,
+  "persisted_column_checks": 134807,
+  "exact_entry_controls": 16896,
+  "complete_input_coverage": true,
+  "stored_kernel_operator_upper": 4.62674991600159,
+  "chosen_one_step_euclidean_contraction_ruled_out": true,
+  "norm_witness": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_norm_witness.json",
+    "bytes": 1216,
+    "sha256": "a0080fb7ec216d2bf759eecff5b50c7cf6ef1c98794eef7fc73a235bce7d4c90"
+  },
+  "new_guarded_total_s": 40315.22365270648,
+  "remaining_new_guarded_s": 684.7763472935185,
+  "full_space_norm_certified": false,
+  "physical_response_verified": false,
+  "publication_cost": {
+    "wall_s": 0.017073709052056074,
+    "peak_rss_bytes": 41402368,
+    "additional_unguarded_cost": true
+  }
+}

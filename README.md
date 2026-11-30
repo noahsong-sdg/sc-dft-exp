@@ -21,20 +21,20 @@ in991.45guarded seconds at1.209GiB peak RAM, with full coverage, retained kernel
 controls and a separate persisted-data recheck. This accepts data for the next
 proof; it does not yet establish a global norm or solution-error radius.
 
-The [complete saved-summary bound](research/JOINT_PROOF_STREAM_RESULT001.md)
-now covers all134807columns, with two persisted-data checks and no new kernels.
-It completed in30.48minutes at about95.66MiB sampled group peak RAM. Its full
-Frobenius operator upper bound6.2333 is too loose to certify contraction; this
-is not proof that the true operator norm exceeds1. The next evidence gate is a
-bounded projected-norm pilot using the saved summaries and stable selected
-bases, retaining both output sides and all omitted-direction error. It needs
-independent tests, measured value, source CI and a separate public admission.
+The [complete projected bound](research/JOINT_PROJECTED_FULL_RESULT001.md)
+now covers all134807columns with two persisted-data checks and no new kernels.
+The guard took23.49minutes at99.81MiB individual peak RAM. Its upper improves
+6.2333->4.6267, but a rigorously enclosed covariance row proves the CURRENT
+chosen stored-kernel operator norm exceeds1.9. This rules out the fixed one-step
+unweighted Euclidean contraction certificate; more precision or a smaller radius
+cannot rescue it. It does not prove solver divergence, absence of a root or
+physical nonexistence. A different metric/inverse or error method is needed.
 Earlier [layout](research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md),
 [four-column](research/TEMPERATURE_BLOCKED_PROJECTION_RESULT001.md) and
 [combined-summary](research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md)
 measurements are saved-contraction comparisons, not whole-workflow speedups.
 
-Current guarded native total is38824.70178312296s under the41000s ceiling;
+Current guarded native total is40315.22365270648s under the41000s ceiling;
 historical11357.646588291973s is separate. Both ledgers are included in the
 original sixteen-hour policy check. Preparation, tests, readbacks, model,
 publication and quiet waits are additional. No accepted whole-response cost

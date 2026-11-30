@@ -10948,3 +10948,8 @@ Complete projected full001 live progress002: 73011/134807columns, 286/528tiles; 
 ## Complete projected full001 terminal charge before numerical acceptance
 
 Session1949 terminal0; guard PASS1409.3939762921073s/1950; all134807columns/528tiles completed. Individual peak104660992B (~99.81MiB), sampled group106430464B (~101.50MiB); normal pressure throughout guard checks. Watcher30525 completed and PIDs30206/30525/30526/34918 gone.339receipt identities rehashed/reconciled. New38905.829676414374->40315.22365270648s/cap41000, remaining684.7763472935185s; historical11357.646588291973s separate; combined51672.870240998454s. Accounting0.23s/40583168B extra. Full terminal charge public BEFORE saved numerical readback/recheck. No numerical/root/physical acceptance yet; goal incomplete.
+
+
+## Complete projected full001 accepted; fixed one-step Euclidean certificate ruled out
+
+Both saved analyses1122/78571 terminal0, 266.02s/268.54s outer; all134807records/16896exact controls/covariance/spectral/error/identities agree, standard accepted-parent check3801pins PASS. Upper6.2333->4.62674991600159. Accepted covariance row18 lower3.723725932258308 divided by Gram upper1.0000002347904218 proves ||E||>1.9 via exact rational inequality. Stop this fixed one-step unweighted Euclidean certificate route; not physical nonexistence or solver divergence. No extra run/capincrease/retry admitted. Guard1409.393976s/~99.81MiB charged earlier; ledger40315.22365270648/cap41000 unchanged, remaining684.7763472935185s, historical11357.646588291973s separate. All staging/analyses/tests/wait/model/publication extra. Next justified alternative metric/inverse/error method plus physical current bridge, full objective incomplete.
