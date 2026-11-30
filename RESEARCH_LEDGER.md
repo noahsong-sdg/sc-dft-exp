@@ -10785,3 +10785,13 @@ guard72846/session81027. Sampled proof RSS 84721664B; pressure1.
 No terminal receipt, ledger remains provisional before36995.898738414515s/cap41000.
 Follow SAME handle; no restart/extra run. Zero new kernels. Numerical/physical
 acceptance remains false. See running_observation002.json.
+
+
+Proof001 boundary/midpoint checkpoint (verified wait): 71219/134807
+complete; all66867LEFT followed by RIGHT first66867 with exact ordered256-column
+prefix including LEFT remainder. 279 completed tiles independently checked for
+coverage/order/monotone progress time. Exact PID79154 remains live under72846,
+session81027; current sampled RSS 68468736B, pressure1.
+No terminal receipt or norm acceptance. New ledger36995.898738414515s/cap41000
+pending full terminal charge. Follow same session; no retry/new kernels.
+See joint_proof_stream001_running_observation003.json.

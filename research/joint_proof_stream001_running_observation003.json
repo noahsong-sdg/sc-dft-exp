@@ -1,0 +1,32 @@
+{
+  "observed_at_utc": "2026-11-30T06:54:23.214721+00:00",
+  "session": 81027,
+  "guard_pid": 72846,
+  "scoped_caffeinate_pid": 72847,
+  "proof_pid": 79154,
+  "watch": {
+    "pid": 72846,
+    "phase": "running"
+  },
+  "last_completed_tile": {
+    "side": 1,
+    "first": 70963,
+    "last": 71219,
+    "completed": 71219,
+    "wall_s": 933.4088402078487
+  },
+  "ordered_complete_prefix_tiles": 279,
+  "all_LEFT_columns_completed": 66867,
+  "first_RIGHT_tile": {
+    "side": 1,
+    "first": 66867,
+    "last": 67123,
+    "completed": 67123,
+    "wall_s": 880.780425874982
+  },
+  "process_snapshot": "79154 72846  66864 16:38 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream.py /Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/run-manifest.json",
+  "pressure": "1",
+  "terminal_receipt_exists": false,
+  "kernel_calls": 0,
+  "scientific_acceptance": false
+}
