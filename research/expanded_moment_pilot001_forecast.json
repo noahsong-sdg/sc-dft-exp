@@ -1,0 +1,22 @@
+{
+  "source_result": "expanded_moment_pilot001_result.json",
+  "tiles_per_side": [
+    262,
+    266
+  ],
+  "measured_tile_s": [
+    1.064660707488656,
+    0.8552720011211932
+  ],
+  "linear_engine_estimate_s": 506.44345766026527,
+  "safety_engine_multiplier": 1.3,
+  "context_cleanup_allowance_s": 100,
+  "forecast_before_separate_aggregation_control_s": 758.3764949583449,
+  "remaining_current_cap_s": 126.75738579360768,
+  "fits_current_guard_budget": false,
+  "full_pass_admitted": false,
+  "sparse_column_file_bytes": 207063552,
+  "dense_column_file_bytes": 414127104,
+  "guard_per_file_cap_bytes": 268435456,
+  "limits": "Two first tiles only; forecast is not guarantee. Need sparse persisted views and streamed tile records, measured serialization control, source qualification and fresh conditional value/budget admission before any full pass. No norm/physics acceptance. Readbacks/stage/tests/quiet/model/publication additional."
+}

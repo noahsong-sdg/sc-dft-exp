@@ -6,11 +6,13 @@ Read [current state](CAMPAIGN_STATE.md) and
 an actually reliable, reproducible material response on the laptop; it is **not
 yet achieved**. Progress and negative controls will remain public here.
 
-Latest: the [fixed32-direction inverse family has a rigorous Frobenius-certificate
-obstruction](research/INVERSE_IRREDUCIBLE_FLOOR_RESULT001.md), so coefficient fitting
-for that certificate stops. This does not exclude a different basis, a spectral
-norm certificate or an equilibrium. Complete moments and both replay checks are public;
-reliable physical response remains open.
+Latest: the [sparse96-direction pilot](research/EXPANDED_MOMENT_PILOT_RESULT001.md)
+passes both persisted checks:512columns/384exact controls,78.78guarded seconds
+and94.1MiB peak RAM. A complete-pass forecast exceeds the current remaining
+budget; no full run or cap increase is admitted yet. This investigates a larger
+certified basis after the [fixed32-direction family was rigorously excluded
+for its Frobenius certificate](research/INVERSE_IRREDUCIBLE_FLOOR_RESULT001.md).
+Neither result is an accepted physical response.
 
 Current checkpoint: both the fresh2K and8.05K niobium candidates pass the
 registered full stationary-residual thresholds. These are residual gates,

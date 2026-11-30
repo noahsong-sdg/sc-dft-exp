@@ -10,14 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Sparse96-direction pilot001 terminal guardPASS78.7821614164859s,
-98713600B individual/97779712B sampled group. Launch56502 terminal0;
-launcher95276/guard95595/caffeinate95596/child99389 all gone.342receipts
-reconciled40873.24261420639/cap41000,126.75738579360768s remaining;
-historical11357.646588291973 separate. Whole terminal cost published before
-numerical acceptance. NEXT two independent saved analyses/standard closure,
-then measured full-pass forecast and scientific-value decision. Pilot not yet
-numerically accepted. No fullpass/retry/capincrease admitted. Goal incomplete.
+Sparse96-direction pilot001 numerically accepted after two independent saved
+replays and standard closure3805pins:512columns/96rows/384controls. Guard78.7822s,
+94.1MiB; readbacks82.68s/107.7MiB and88.59s/111.8MiB additional. See
+research/EXPANDED_MOMENT_PILOT_RESULT001.md. Whole342ndreceipt already public;
+new40873.24261420639/cap41000,remaining126.75738579360768s. No fullpass/retry/
+capincrease admitted. NEXT qualify full owner with sparse207063552Bviews
+(dense414127104B violates256MiBfilecap), streamed tile receipts, exact replay
+controls and measured aggregation/serialization forecast, then separate
+conditional value/budget decision. Goal incomplete.
 
 
 Basis expansion screen accepted:24/32/48directions PER SIDE have positive
