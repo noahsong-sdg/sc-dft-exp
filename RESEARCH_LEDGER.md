@@ -11000,3 +11000,8 @@ Source224efe0 CI46396679376 SUCCESS1066tests183.829s/9platform skips, all3new co
 ## Complete moment pass001 launched from public admission
 
 Exact public manifest/admission bytes verified atc893ce1. Session23837 live,120continuous normal-pressure seconds passed; actual launcher10637/guard10954/scopedhelper10955/child15870 observed. Same run only,600s whole guard; no restart/retry. Input-chain verification then528streamed tiles. No numerical adoption, no ledger change until terminal receipt; whole charge must precede both persisted analyses. Public launch observation records processes, source/admission identity and evidence boundary.
+
+
+## Complete moment pass001 terminal accounting before numerical readback
+
+Same session23837 terminal0; observed launcher10637/guard10954/helper10955/child15870 all gone. GuardPASS413.85597495827824s/600, individual84492288B/sampledgroup84951040B (~81MiB), normal pressure passed. All341terminal receipts reconciled and whole charge:40380.60447783163->40794.46045278991/cap41000,remaining205.5395472100936; historical11357.646588291973 separate,combined52152.10704108188. Accounting0.20s/40288256B extra; no numerical adoption. Publish charge before both persisted readbacks. Separate early-floor helper has3focused exact-control testsPASS0.001s but no full qualification/material use yet; no running pinned source changed. Goal incomplete.

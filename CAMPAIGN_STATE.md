@@ -10,14 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Complete moment pass001 LIVE session23837, public bytes verified at
-c893ce1a43689adbb59eb61ca52c88228449070e. Observed actual launcher10637,
-guard10954,helper10955,child15870; quiet120s passed, watchrunning. Do NOT
-restart or accept yet. Poll same23837 to terminal; verify4PIDs gone, run
-/tmp/sc-dft-inverse-moment-full001-account.py and publish ENTIRE charge
-BEFORE readback/accept prospective recipes. Current40380.60447783163/cap41000
-until terminal receipt charged; no retry/capincrease. Goal incomplete.
-
+Complete moment pass001 guard terminalPASS413.85597495827824s/600,
+individual84492288B, sampledgroup84951040B (~81MiB). Session23837 terminal0;
+actual10637/10954/10955/15870 all gone. Whole341receipt charge BEFORE readback:
+new40794.46045278991/cap41000,remaining205.5395472100936s;
+historical11357.646588291973s separate. No numerical acceptance yet. Next
+both prospective saved analyses and standard parent closure, no retry.
+Uncommitted separate inverse_irreducible_floor helper/docs/3tests: focusedPASS,
+not applied to material; full source gate/publicCI still required before use.
+Running full-moment pinned source remains unchanged.
 
 Complete moment pass001 STAGED after exact224efe0 sourceCI46396679376
 SUCCESS1066tests183.829s/9platform skips; all3new tests ranPASS; momentPASS.
