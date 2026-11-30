@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Nonlinear saved-residual weight enclosure primitive implemented; qualificationLIVE.
+Read research/NONLINEAR_WEIGHT_ENCLOSURE001.md. Roottraced nonlinear-weights.bin
+->temperature_residual_apply DGEMV/checkpoints->inverse_inputs normalization/
+subtraction->inverse-correction->blockresolvent. Existingweightreadbacktolerance
+isnotrigorouserror. New37linePython encloses exact dk/2*gap/E*tanh(betaE/2),
+sharedsqrt/tanhintervals,exactFraction/outward,odd/zero/occupationboundary.
+4focusedPASS.003s/8scales/extreme/subnormal/domain.762compile/momentPASS.
+Fullsuiteexec67150 LIVE;logs /tmp/sc-nonlinear-weight-001-full-time.log.
+NEXT full+exactCI,thenALLsavedactiveweightintervals/independentcontrols,parent
+/state/microscopiccompatibilitypins and originalDGEMV/normalization/Berrorprice.
+No kernelregeneration/nativeguard/capexpansion/materialadmission.351ledger
+unchanged41706.9638246228/42000s,293.0361753772013sremain;goalactive/incomplete.
+
 Streamed E arithmetic driver QUALIFIED; local and exactCI PASS.
 Read research/STREAMED_E_ACTION001.md +source/localchecks/publicCIJSON.
 Sourcef15ae07/CI46483230020SUCCESS1150tests232.741s/10platformskips;all5new
