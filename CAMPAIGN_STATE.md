@@ -18,16 +18,11 @@ See research/JOINT_PROOF_STREAM_RESULT001.md and result/validation JSON.
 Guard1828.8030447084457s, sampled group peak100302848B (~95.66MiB).
 New ledger38824.70178312296s/cap41000; remaining2175.2982168770395s;
 historical11357.646588291973s separate, combined50182.34837141493s.
-No owned material job active. Projected core9daeef6 publicCI46373348205 PASS.
-New joint_projected_pilot.py binds accepted proof and selected basis,512selected
-BOTH-input columns,64exact entry controls and saved covariance recheck. Full
-local1036tests plus final six focused (added rank-two layout control),708compile/
-moment/diff pass; public DRIVER source CI pending publication. Conditional ONE
-180s pilot value decision and336-receipt budget audit are public; cap unchanged.
-Next verify exact driverCI/source, reconcile ledger, stage fresh root, publish
-manifest/admission before any watcher/launch. No automatic retry/full pass/cap
-increase. See JOINT_PROJECTED_PILOT001.md and VALUE_DECISION001.md. Complete norm,
-kernel construction, eta/root and physical scientific goal remain open.
+No owned material job active. Driver c00737d public CI46375400696 passed1037 tests.
+Fresh projected pilot staged3758pins,71.92s/~70.42MiB,512saved columns;
+public admission/manifest precede launch. ONE180s guard only, unchanged cap;
+no automatic retry/full pass. Next verify public bytes and launch exact command.
+Complete norm, kernel construction, eta/root and physical goal remain open.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 
