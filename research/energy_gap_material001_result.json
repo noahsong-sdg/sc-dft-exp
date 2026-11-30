@@ -1,0 +1,76 @@
+{
+  "scope": "Energy-dependent global-in-gap sensitivity of exact stored-moment functional; no supplied gap radius/evaluation/physical error",
+  "temperature_kelvin": 2,
+  "beta": 78943.75620101669,
+  "grids": [
+    {
+      "grid": 1,
+      "resolved_states": 54579,
+      "single_states": 12288,
+      "energy_gap_lipschitz_upper": 703.0538105328429,
+      "previous_global_upper": 37349883.62937227,
+      "bound_upper_size_ratio": 53125.21327644164,
+      "observed_response_scale": 0.008147144891834011,
+      "sufficient_gap_radius_lower_Ry_by_fraction": {
+        "1/100": 1.1588223788530935e-07,
+        "1/400": 2.8970559471327338e-08
+      }
+    },
+    {
+      "grid": 2,
+      "resolved_states": 55652,
+      "single_states": 12288,
+      "energy_gap_lipschitz_upper": 702.9913044044857,
+      "previous_global_upper": 38856697.9534462,
+      "bound_upper_size_ratio": 55273.36925790609,
+      "observed_response_scale": 0.008145565267962675,
+      "sufficient_gap_radius_lower_Ry_by_fraction": {
+        "1/100": 1.158700714635852e-07,
+        "1/400": 2.89675178658963e-08
+      }
+    }
+  ],
+  "proposed_accuracy_fractions": "1/100 and1/400 of OBSERVED response scale, gap-error alone; not adopted whole-result budgets",
+  "checked_input_identities": 3670,
+  "conditioned_gap_error_bounded": false,
+  "response_evaluation_error_enclosed": false,
+  "physical_response_verified": false,
+  "source": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/energy_moment_gap_transport.py",
+      "bytes": 1925,
+      "sha256": "ee36399e3bb0a42eb0deee6d87355f1f43a9a3c7d7e0e213c73e04903b25ed57"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/anisotropic_moment_analysis.py",
+      "bytes": 14673,
+      "sha256": "39a1667baa84b63a1b09ae1f873eb08bb72f0624fd1049203abca483569f6833"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/block_frobenius_enclosure.py",
+      "bytes": 3320,
+      "sha256": "9119402d1287e90b35eb2b0c63c0dd95f96ad6fa694249ca836506b027f9e3f3"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_response_2k001_manifest.json",
+      "bytes": 847197,
+      "sha256": "8f3a51c7106a5bc37a2c4a94ce12a2d9c295149b9437aeb9c4975feaf32d8ecb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_response_2k001_result.json",
+      "bytes": 13660,
+      "sha256": "a751120cd35c40efe6166f4caecdc54b41198f1bc189e3aafb984001525dcdab"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/moment_gap_material001_result.json",
+      "bytes": 3234,
+      "sha256": "caa29e42c47c4b1f294f8fcce5cabb00ae24e82a21c1bd4f55803d95c8b1c0a0"
+    }
+  ],
+  "wall_s": 10.47977504087612,
+  "process_peak_rss_bytes": 118882304,
+  "new_native_kernel_calls": 0,
+  "guarded_native_total_unchanged": true
+}

@@ -2735,3 +2735,28 @@ chasing it. Next rigorously energy-dependent sensitivity before newallocation.
 8.838888291735202s/116490240B savedanalysis; serialization/checks/publication
 additional; zero nativecalls, total35966.87766783158s/cap36500 unchanged.
 No study/watcher or unrelated changes. All scientific/physical gates stayopen.
+
+
+### Energy-aware finite-gap sensitivity: actual4.7-order bound improvement
+
+Sourcec1c5899/ENERGY_MOMENT_GAP_TRANSPORT001.md retains native xi and proves
+uniform-in-gap thermal/curvature bounds, rationalfloor/min/outward endpoints,
+positive tails, signed moments and separate native single-state branch. No
+state omission/localgap assumption. FourfocusedPASS0.022s/240independentDecimal
+perturbations; full952PASS169.758s/671compile/moment/diffPASS. SourceCI46328245820
+pending at analysis. Priorglobal source/result CI46327681445/46327794230 SUCCESS.
+
+ENERGY_GAP_MATERIAL_RESULT001.md / energy_gap_material001_result.json: Lupper
+[703.0538105328429,702.9913044044857], downfrom[37349883.62937227,38856697.9534462],
+ratios53125.21327644164/55273.36925790609. Sufficient gap∞ radii1%ofOBSERVED
+response[1.1588223788530935e-07,1.158700714635852e-07]Ry; quarter%
+[2.8970559471327338e-08,2.89675178658963e-08]. Exactdownwardradius checks PASS.
+These are sufficient, not necessary or actualgap/error certificates; illustrative
+fractions do not adopt whole-responsebudgets.4.7orders BOUND tightening, not
+measured compute saving/speedup or physical improvement. All3670pins and same
+resolved/single support checked.10.47977504087612s/118882304B analysis; serialization/
+checks/publication extra; zero kernels/native ledgerunchanged35966.87766783158s/
+36500. No owned study/watcher or unrelated changes. Next quantify complete
+conditioning/nonlinear error transport value against~2.90e-8Ry target before
+admission; no automatic fullsweep/capincrease. Otherphysical/4K/grid/reference/
+coldstart gates open; actual scientific goal incomplete.
