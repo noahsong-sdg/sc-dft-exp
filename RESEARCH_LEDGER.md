@@ -10975,3 +10975,8 @@ New bounded arithmetic/owner closure reuses frozen native G/raw-column enclosure
 ## Alternative-inverse moment pilot001 source-qualified and staged
 
 Exact28c4dfd/CI46393159492SUCCESS precedes fresh stage.339receipts unchanged/rehashed, new40315.22365270648/cap41000, historical11357.646588291973 separate. One180s saved-data pilot/512partial columns/32rows/128exactcontrols, no kernels or globalfit/physicaladoption. Exact staged manifest/admission and all execution/account/readback/recheck recipes public beforelaunch; verify public bytes first. Stage cost inmanifest extra, sourcechecks/wait/model/readbacks/publication alsoextra. Whole terminal guard charged before numerical acceptance. No capincrease/retry/fullrunadmission; actual scientific goal incomplete.
+
+
+## Moment pilot001 terminal charge before numerical readback
+
+Exact publica4693e1 manifest/admission bytes matched before sole guarded launch.120s quiet gate passed, actual PIDs50114/50912/50917/55989 observed live then gone; session98522 terminal0. GuardPASS65.38082512514666s/180; individualpeak84426752B, sampledgroup83378176B.340terminal receipts reconciled. Whole charge40315.22365270648->40380.60447783163/cap41000; remaining619.3955221683718s, historical11357.646588291973 separate. Publish charge FIRST, before numerical readback/acceptance. Staging71.47s/74186752B and source/wait/model/publication/readbacks extra. No new kernels or scientific acceptance; full goal incomplete.

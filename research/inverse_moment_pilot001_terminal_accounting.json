@@ -1,0 +1,35 @@
+{
+  "observed_at_utc": "2026-11-30T09:53:34.426951+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_pilot001_manifest.json",
+    "bytes": 3069454,
+    "sha256": "a8eaf5921b6e321470eb64c0dd6650b43621ca797880cfb16fdc20461c45bdc6"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-pilot-001/results/moment/receipt.json",
+    "bytes": 753,
+    "sha256": "348394051ad16cbb140343643f3f0f253ac53395fbf39a3b9725def751796d84"
+  },
+  "watch_snapshot": {
+    "pid": 50912,
+    "phase": "completed"
+  },
+  "observed_processes": {
+    "launcher": 50114,
+    "guard": 50912,
+    "caffeinate": 50917,
+    "child": 55989
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 65.38082512514666,
+  "new_guarded_before_s": 40315.22365270648,
+  "new_guarded_after_s": 40380.60447783163,
+  "all_terminal_receipt_count": 340,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 51738.2510661236,
+  "new_guarded_cap_s": 41000,
+  "remaining_new_guarded_s": 619.3955221683718,
+  "scientific_acceptance": false
+}
