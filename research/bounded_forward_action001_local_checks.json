@@ -1,0 +1,36 @@
+{
+  "focused": {
+    "command": "python3.13 -m unittest discover -s research -p test_bounded_forward_action_v1.py -v",
+    "tests": 5,
+    "wall_s": 0.61,
+    "result": "PASS"
+  },
+  "full": {
+    "command": "python3.13 research/macos_research_checks_v2.py",
+    "tests": 1140,
+    "test_wall_s": 290.352,
+    "whole_wall_s": 290.68,
+    "maximum_resident_set_bytes": 179666944,
+    "swaps": 0,
+    "result": "PASS"
+  },
+  "python_compile": {
+    "command": "py_compile.compile(path,doraise=True) for sorted research/*.py",
+    "files": 758,
+    "result": "PASS"
+  },
+  "moment": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0,
+    "result": "PASS"
+  },
+  "standalone_build": "Actual strict native Fortran module compiled and executed in focused/full suite; no separate application build configured",
+  "separate_typecheck": "not configured",
+  "all_five_new_tests_ran": true,
+  "production_non_test_lines": 56,
+  "material_use_qualified": false,
+  "exact_source_CI_pending": true,
+  "new_native_kernel_calls": 0,
+  "guarded_native_total_unchanged_s": 41706.9638246228,
+  "all_checks_additional_workflow_cost": true
+}
