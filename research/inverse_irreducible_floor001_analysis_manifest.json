@@ -1,0 +1,58 @@
+{
+  "source_commit": "815af9c4ae2bcb35d2a71004dbf07f94623edde3",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "815af9c4ae2bcb35d2a71004dbf07f94623edde3",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46402074973"
+  },
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full001_manifest.json",
+      "bytes": 3069477,
+      "sha256": "4341ed7a4ddbe0c2fdb6196f1d857baedb26a8002653cdc34e22d37bf1050f09"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full001_result.json",
+      "bytes": 340587,
+      "sha256": "9b7c17ac8251e3366a055ae23666179a3b861cf19321736b7fe6a6415a2cf5c0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full001_validation.json",
+      "bytes": 1159,
+      "sha256": "af9c70a8668d3655c502b3920e17ff9948bc56081bb817b9ed71ef2560a59403"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_irreducible_floor.py",
+      "bytes": 1884,
+      "sha256": "4cded440f18aaba7848fa30fc5470ce0d2b6f147892bf84df4c0ea60ae61726f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_inverse_irreducible_floor.py",
+      "bytes": 2956,
+      "sha256": "8dd3515b2c91963356848d11cb53a71b1cf0754e26aee5828bee2a58d6bcc37c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/INVERSE_IRREDUCIBLE_FLOOR001.md",
+      "bytes": 3046,
+      "sha256": "6ffefcbd067e68d00a027d36ab47ed9696fb967e9bdaa2735a9be65670bbff99"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_irreducible_floor001_local_checks.json",
+      "bytes": 1095,
+      "sha256": "d3e2b613fcafd2f6057e0ea19ed6451059fad7e5bcc62ea4d3456f84ed5de23d"
+    }
+  ],
+  "recipe": {
+    "path": "/tmp/sc-dft-floor001-analyze.py",
+    "bytes": 3891,
+    "sha256": "76cbe49f37895bb3db42ce5796b0df462395cad02527ecbaa038d4a9397a99bf"
+  },
+  "saved_analysis_only": true,
+  "new_kernels_admitted": 0,
+  "full_producer_retry_admitted": false,
+  "guarded_native_total_s": 40794.46045278991,
+  "guarded_native_cap_s": 41000,
+  "new_guard_allocation_s": 0,
+  "all_analysis_model_publication_cost_additional": true
+}

@@ -10,6 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Early inverse floor source815af9c exact publicCI46402074973 SUCCESS.
+Prospective saved-analysis manifest and INVERSE_IRREDUCIBLE_FLOOR_ADMISSION001.md
+now concrete; verify public recipe/manifest/accepted result bytes before running
+/tmp/sc-dft-floor001-analyze.py with exact source/CI args. No kernel/producer
+rerun, capincrease or new guard allocation; this is explicitly additional
+unguarded saved analysis with actual cost recorded. No material audit run yet.
+
+
 Early inverse-family Frobenius floor helper locally qualified:4focused tests
 PASS0.001s,1070tests232.598s/no skips,723compile/moment/diffPASS. Requires
 exact public sourceCI then a prospective published saved-data recipe before

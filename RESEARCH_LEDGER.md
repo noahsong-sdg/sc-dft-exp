@@ -11020,3 +11020,8 @@ Second95399 terminal0 and standard parent closurePASS3779pins; all134807columns/
 ## Early inverse-family Frobenius floor helper locally qualified
 
 Conditional lower R-trace(C)/a from actual H>=aI>0, complete C>=0 and orthogonal complement; exact rational endpoints/outward output.4focused testsPASS0.001s, including nonorthogonal/nonsymmetric exact model, complement comparison, boundary/invalid domains and explicit operator norm0.75 despite excluded Frobenius certificate.1070tests232.598s/no skips,232.87s outer/203718656B;723compile doraise/moment/diffPASS, no separate typecheck. No material application yet; next exact publicCI then concrete public saved-analysis recipe. All checks/planning/model/publication extra; guard ledger40794.46045278991/cap41000 unchanged, no capincrease. Goal incomplete.
+
+
+## Early inverse floor exact public CI passed; prospective saved audit
+
+Source815af9c CI46402074973SUCCESS. Publish exact recipe/manifest before saved analysis of accepted full moments and actual reconstructed Gram. Recipe verifies qualified source, standard accepted parent, complete134807columns/33792controls, exact transforms/Gram, before/after input pins and independent rational scalar witness. No kernels, full producer rerun, new guard allocation or cap increase. This audit is additional unguarded cost and will record actual timing/RSS; guarded ledger40794.46045278991/cap41000 unchanged. Download public bytes before execution. No material result yet; goal incomplete.
