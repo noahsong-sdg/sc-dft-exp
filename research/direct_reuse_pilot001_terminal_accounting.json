@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-11-30T16:39:58.817946+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_reuse_pilot001_manifest.json",
+    "bytes": 915480,
+    "sha256": "acb9ceefc79698f0970b185212641d43808a1e32f5accaafc97ce3b5258c7f0d"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-pilot-v1-002/results/material/receipt.json",
+    "bytes": 696,
+    "sha256": "1ff9e1c36e9ffca665554ef3714825038f6496e040cf0289a49df3be0920be05"
+  },
+  "watch": {
+    "pid": 40519,
+    "phase": "completed"
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 32.89781391667202,
+  "new_guarded_before_s": 41673.80427799793,
+  "new_guarded_after_s": 41706.7020919146,
+  "all_terminal_receipt_count": 350,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 53064.348680206574,
+  "new_guarded_cap_s": 42000,
+  "remaining_new_guarded_s": 293.2979080853984,
+  "scientific_acceptance": false
+}
