@@ -1,0 +1,94 @@
+{
+  "conclusion": "success",
+  "headSha": "6c8039ea1e6f0f50b906b14a7ee56da93f773651",
+  "jobs": [
+    {
+      "completedAt": "2026-11-30T18:06:48Z",
+      "conclusion": "success",
+      "databaseId": 142064156300,
+      "name": "offline-regressions",
+      "startedAt": "2026-11-30T18:02:36Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-30T18:02:39Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-30T18:02:37Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:02:45Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "number": 2,
+          "startedAt": "2026-11-30T18:02:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:03:19Z",
+          "conclusion": "success",
+          "name": "Install BLAS and LAPACK for native application fixtures",
+          "number": 3,
+          "startedAt": "2026-11-30T18:02:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:03:20Z",
+          "conclusion": "success",
+          "name": "Require native fixture compiler",
+          "number": 4,
+          "startedAt": "2026-11-30T18:03:19Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:06:45Z",
+          "conclusion": "success",
+          "name": "Run offline regression suite",
+          "number": 5,
+          "startedAt": "2026-11-30T18:03:20Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:06:45Z",
+          "conclusion": "success",
+          "name": "Replay committed moment refinement",
+          "number": 6,
+          "startedAt": "2026-11-30T18:06:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:06:45Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "number": 12,
+          "startedAt": "2026-11-30T18:06:45Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:06:45Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 13,
+          "startedAt": "2026-11-30T18:06:45Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46479926420/job/142064156300"
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46479926420",
+  "tests": 1145,
+  "platform_skips": 10,
+  "new_native_fixture_tests_ran": 5,
+  "new_native_fixture_lines": [
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:03:28.0085166Z test_actual_rank64_and_rhs138_boundaries (test_bounded_frozen_inverse_v1.FrozenInverseTest.test_actual_rank64_and_rhs138_boundaries) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:03:28.0121781Z test_dense_noninverse_nonsymmetric_factors_and_block_order (test_bounded_frozen_inverse_v1.FrozenInverseTest.test_dense_noninverse_nonsymmetric_factors_and_block_order) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:03:28.0269804Z test_nonfinite_negative_diagonal_and_overflow_never_publish (test_bounded_frozen_inverse_v1.FrozenInverseTest.test_nonfinite_negative_diagonal_and_overflow_never_publish) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:03:28.0398553Z test_shapes_and_empty_or_oversize_domains_reject (test_bounded_frozen_inverse_v1.FrozenInverseTest.test_shapes_and_empty_or_oversize_domains_reject) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:03:28.0406568Z test_zero_diagonal_is_exact_identity (test_bounded_frozen_inverse_v1.FrozenInverseTest.test_zero_diagonal_is_exact_identity) ... ok"
+  ],
+  "material_run_admitted": false
+}
