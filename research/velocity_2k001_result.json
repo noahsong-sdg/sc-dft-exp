@@ -1,0 +1,342 @@
+{
+  "result": {
+    "grids": [
+      {
+        "raw_second": 0.00883769978509273,
+        "averaged_second": 0.008837699785090178,
+        "averaged_mean_squared": -9.590319320380096e-08,
+        "coefficient_range_bound": 2.126908109538582e-12,
+        "raw_absolute_term_sum": 0.00884365394934063,
+        "observed_replay_allowance": 2.168912334309541e-18,
+        "roundoff_scale": 0.01769461469002676,
+        "floating_roundoff_allowance": 2.514555986014494e-16,
+        "averaging_absolute_bound": 2.1271617340495176e-12,
+        "retained_resolved_states": 54579,
+        "averaging_difference": -2.5517782331618832e-15,
+        "averaging_bound_over_raw_response": 2.4069178471502e-10,
+        "raw_cancellation_ratio": 1.000673723298221,
+        "unchanged_single_state_branch_response": 2.1657235863092122e-09,
+        "combined_raw_second": 0.008837701950816316,
+        "combined_averaged_second": 0.008837701950813764,
+        "combined_averaged_mean_squared": -9.373746961749175e-08,
+        "averaging_bound_over_combined_response": 2.406917257322801e-10
+      },
+      {
+        "raw_second": 0.00883598003160222,
+        "averaged_second": 0.008835980031597386,
+        "averaged_mean_squared": -9.864195818492459e-08,
+        "coefficient_range_bound": 1.8586244500435285e-12,
+        "raw_absolute_term_sum": 0.008841064497632523,
+        "observed_replay_allowance": 2.2211427720203504e-18,
+        "roundoff_scale": 0.017690477130333875,
+        "floating_roundoff_allowance": 2.5139680034177836e-16,
+        "averaging_absolute_bound": 1.8588780679866425e-12,
+        "retained_resolved_states": 55652,
+        "averaging_difference": -4.8329396040713846e-15,
+        "averaging_bound_over_raw_response": 2.1037599240132892e-10,
+        "raw_cancellation_ratio": 1.0005754275147882,
+        "unchanged_single_state_branch_response": 5.149697221363414e-09,
+        "combined_raw_second": 0.00883598518129944,
+        "combined_averaged_second": 0.008835985181294607,
+        "combined_averaged_mean_squared": -9.349226096356117e-08,
+        "averaging_bound_over_combined_response": 2.1037586979217543e-10
+      }
+    ],
+    "averaging_replay_max_absolute_errors": {
+      "dos": 2.220446049250313e-16,
+      "first": 2.662405555120915e-30,
+      "second": 5.0222536961401444e-42,
+      "curvature": 3.4438311059246704e-41
+    },
+    "averaging_replay_reference_scales": {
+      "dos": 0.3220548358875283,
+      "first": 7.743368135664122e-15,
+      "second": 6.267778345556545e-27,
+      "curvature": 1.5277207744844465e-25
+    },
+    "averaging_replay_relative_tolerance": 1e-12,
+    "scope": "Temperature-bound compact-state replay of unchanged response-cache arithmetic.\n\nCaller owns accepted state/source/cache provenance; no equilibrium certificate.\n",
+    "dimensions": [
+      100,
+      6,
+      7,
+      512,
+      2
+    ],
+    "qnorm": 1.4213149536207327e-12,
+    "volume": 122.17535992426924,
+    "beta": 78943.75620101669,
+    "omitted_native_states": [
+      12288,
+      12288
+    ],
+    "cached_constant_control_max_absolute_error": 2.983724378680108e-16,
+    "constant_gap_native_controls": {
+      "sha256": "f3721d6c6a1d33a2026e57c96a2191692db3c847eefa05fa85bded8f8facb024",
+      "dimensions": [
+        100,
+        6,
+        7,
+        32768,
+        512
+      ],
+      "qnorm": 1.4213149536207327e-12,
+      "volume": 122.17535992426924,
+      "native_control_max_absolute_errors": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "negative_fine_weights": 1164403,
+      "negative_fine_weight_absolute_sum": 42.86565944990891,
+      "fine_weight_absolute_sum": 801.6763201504745,
+      "cases": [
+        {
+          "temperature_kelvin": 2,
+          "imposed_gap_mev": 1.5,
+          "mean_squared_active": [
+            -1.5838590630946606e-07,
+            -1.5841649183047032e-07
+          ],
+          "second_moment_active": [
+            0.008835262441706836,
+            0.008835254127358968
+          ],
+          "second_moment_all": [
+            0.008835164120815649,
+            0.008835164120815576
+          ],
+          "fine_grid_reference": 0.008835164120815414,
+          "direct_reference_max_absolute_error": 2.3418766925686896e-16
+        },
+        {
+          "temperature_kelvin": 4,
+          "imposed_gap_mev": 1.5,
+          "mean_squared_active": [
+            -1.5542205069404963e-07,
+            -1.554519411951863e-07
+          ],
+          "second_moment_active": [
+            0.008214570697165476,
+            0.008214562963595974
+          ],
+          "second_moment_all": [
+            0.008214479280411913,
+            0.008214479280411838
+          ],
+          "fine_grid_reference": 0.008214479280411476,
+          "direct_reference_max_absolute_error": 4.371503159461554e-16
+        },
+        {
+          "temperature_kelvin": 8,
+          "imposed_gap_mev": 1.5,
+          "mean_squared_active": [
+            -1.4743638949451923e-07,
+            -1.4746437458795173e-07
+          ],
+          "second_moment_active": [
+            0.0051299414905543374,
+            0.005129936647836501
+          ],
+          "second_moment_all": [
+            0.00512988438949999,
+            0.005129884389500095
+          ],
+          "fine_grid_reference": 0.00512988438949978,
+          "direct_reference_max_absolute_error": 3.148523108897905e-16
+        }
+      ],
+      "scope": "Matched-energy constant-gap closure diagnostic; not a converged material response"
+    },
+    "assignment": {
+      "dimensions": [
+        66867,
+        67940,
+        67940,
+        100,
+        512,
+        1,
+        26
+      ],
+      "native_counts": [
+        66867,
+        67940,
+        67940,
+        100,
+        512,
+        26,
+        32768
+      ],
+      "shape_matches": true,
+      "mapping_compatible": true,
+      "differences": {
+        "xi0": {
+          "max_absolute_difference": 0.0,
+          "entries_beyond_64eps_relative": 0
+        },
+        "dx0": {
+          "max_absolute_difference": 0.0,
+          "entries_beyond_64eps_relative": 0
+        },
+        "xi": {
+          "max_absolute_difference": 0.0,
+          "entries_beyond_64eps_relative": 0
+        },
+        "dk": {
+          "max_absolute_difference": 0.0,
+          "entries_beyond_64eps_relative": 0
+        },
+        "kindx": {
+          "mismatches": 0
+        },
+        "bindx": {
+          "mismatches": 0
+        }
+      },
+      "qnorm": 1.4213149536207327e-12,
+      "volume": 122.17535992426924,
+      "tolerance": "64eps elementwise relative; zeros exact; indices exact",
+      "gap_transfer_verified": false,
+      "physical_response_verified": false,
+      "sha256": {
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/response-assignment.txt": "11059fa33166bf168df8fb5914c334fa5b62876a5804c4db263a2dce39ca9328",
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/response-assignment.bin": "bb128649e82047d2659e3a709dce41f212692cfc041006d4798ad25061f687ed",
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+      },
+      "scope": "Compare exported response assignment with a gap's initialized native layout."
+    },
+    "compact_state_readback": {
+      "beta": 78943.75620101669,
+      "counts": [
+        66867,
+        67940,
+        67940
+      ],
+      "rank": 58,
+      "matched_active_states": 134807,
+      "gap_interpolated": false,
+      "operator_sha256": "544c531434730c9516cd384e441c2a45882c65d6136eb8092c2803633e63d102",
+      "candidate_sha256": "82270b732c35e26e6967682e8c0d9f3c4824fb6701946cc5e9a75308f50e33e4",
+      "state_sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975",
+      "metadata_sha256": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223",
+      "accepted_provenance_required": true,
+      "conditioned_gap_error_bounded": false
+    },
+    "sha256": {
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-raw.txt": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-raw.bin": "161f6b4e94e8e6cb1191c32465e725002bd98d726f2b108bfe16354d589da6f6",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-averaged.txt": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-averaged.bin": "8b526742f55e01151660cac7906e8453eaf1b12bb7dde9328aaa385a594fc8e8",
+      "/Users/noahs/Developer/sc-dft-exp/research/nested_velocity_refine64_001_cache_manifest.json": "c85f0d9b9594be8ae466fc29bfb60384633f03f32b7ec8b053388791b20509b5",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/results/response/receipt.json": "469ac1cfceb11b472cf0296224f4eb340f3ba2af995a69b4215a370bdfefa65d",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/results/response/console.log": "7ad9aac2b1fe5a1c18b36cc5989a3d2fb1e42ebf727e4f3e019aea7dcca2be9c",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/response-symmetry.txt": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/velocity-moments.txt": "f3721d6c6a1d33a2026e57c96a2191692db3c847eefa05fa85bded8f8facb024",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.meta": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223"
+    },
+    "bound_scope": "Change of moments on native resolved support; native single-state contribution held identical in combined totals; discarded DOS support not reconstructed",
+    "terminal_receipt": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/velocity-moment-probe.x",
+        "-in",
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/native.in"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001",
+      "wall_s": 36.38840987533331,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 207536128,
+      "sampled_peak_group_rss_bytes": 202588160,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 90.0,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "bound_is_formal_interval_certificate": false,
+    "roundoff_scope": "Triangle bound on computed coefficients with measured cache replay error and 64eps contraction allowance; not interval-certified transcendental functions",
+    "gap_modified": false,
+    "conditioned_gap_error_bounded": false,
+    "physical_response_verified": false
+  },
+  "comparison": [
+    {
+      "grid": 1,
+      "baseline_response": 0.008147144891834011,
+      "refined_response": 0.008837701950816316,
+      "relative_change": 0.08476062082490499,
+      "omitted_support": {
+        "omitted_entries": 47821,
+        "nonzero_omitted_moment_entries": 4666,
+        "single_cell_band_pairs": 0,
+        "absolute_response_upper": 2.8998126121753055e-06,
+        "exact_upper_numerator": "9442744367226205963513292219132467513311089471656737177973994714563587744169585126441378894562607924750921980097184496046996922489063240610966821788288562687858054169523485409003463689120425487400239595196234434006396980278071291523217701364868543846776089694733902315939548174234192215277381285749982853497163870423699299340785613779347342539853595271772642118481888024984994000213857487",
+        "exact_upper_denominator": "3256329159884126490801211650898162794429500118994081819205457186936453080481541205294018316277605498313550431626355895056461306587002067780038698364213261129156899651595461563237571058217032907639511356957812632902960731343398114801329578834647448191819810676645057311156221513969690080801249438807231903722536233447028960726462468391831321545576920721939039118547603575569519133430915688038400"
+      }
+    },
+    {
+      "grid": 2,
+      "baseline_response": 0.008145565267962675,
+      "refined_response": 0.00883598518129944,
+      "relative_change": 0.08476022112943538,
+      "omitted_support": {
+        "omitted_entries": 46748,
+        "nonzero_omitted_moment_entries": 3300,
+        "single_cell_band_pairs": 0,
+        "absolute_response_upper": 3.687348684870716e-06,
+        "exact_upper_numerator": "3001805261301224163136711182625882428882016917876924926413660136125528685687017300006127602291813759306285882229604282068853262010771166936465681195468441427233390529565863279281962822615023712244088347188842153709779848472726066746569216275225630549400103982123303470823276961654880457310932710212988812939839662380569723531996442655309312127083621323673763919570171548573141965963815651",
+        "exact_upper_denominator": "814082289971031622700302912724540698607375029748520454801364296734113270120385301323504579069401374578387607906588973764115326646750516945009674591053315282289224912898865390809392764554258226909877839239453158225740182835849528700332394708661862047954952669161264327789055378492422520200312359701807975930634058361757240181615617097957830386394230180484759779636900893892379783357728922009600"
+      }
+    }
+  ],
+  "signed_grid_difference_over_mean": 0.00019427406449404696,
+  "independent_persisted_full_replay_matches": true,
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/velocity_2k001_manifest.json",
+    "bytes": 1091699,
+    "sha256": "c66845fa37135cc1f593fe79bb614f7c13e293f9bea00478e22b2f63d77720bc"
+  },
+  "raw_json": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/velocity-2k-001/results/response/console.log",
+    "bytes": 10854,
+    "sha256": "9eb8948b3eb0186e9c432ccaed3ee12ca6b1a87a21dc9813ac2bc05b062ff3ff"
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/anisotropic_moment_analysis_v3.py",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001",
+      "/Users/noahs/Developer/sc-dft-exp/research/nested_velocity_refine64_001_cache_manifest.json"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/velocity-2k-001",
+    "wall_s": 0.9132909583859146,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 170426368,
+    "sampled_peak_group_rss_bytes": 1114112,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 20.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "watch": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/velocity-2k-001/campaign_launch_watch.json",
+    "bytes": 37,
+    "sha256": "30a2d98a5cba331c90ebef97156f63d0bb820f9d0e12db03bb2b5cd42b5e6dd9"
+  },
+  "checked_input_identities": 4702,
+  "new_native_kernel_calls": 0,
+  "derivative_convergence_bounded": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 9.54815020877868,
+    "peak_rss_bytes": 173752320,
+    "additional_unguarded_cost": true
+  }
+}

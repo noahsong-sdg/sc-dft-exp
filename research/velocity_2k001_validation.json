@@ -1,0 +1,17 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/velocity_2k001_result.json",
+    "bytes": 15995,
+    "sha256": "3d8192a15bedc52d1f732818a8ea404a16ca3b21340d82be456d6b8446871ce2"
+  },
+  "guarded_json_and_full_saved_replay_match": true,
+  "reported_comparisons_and_exact_support_endpoint_checks": true,
+  "conditioned_gap_error_bounded": false,
+  "derivative_convergence_bounded": false,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 0.0009983750060200691,
+    "peak_rss_bytes": 21561344,
+    "additional_unguarded_cost": true
+  }
+}

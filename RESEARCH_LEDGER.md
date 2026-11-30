@@ -11294,3 +11294,36 @@ scientific_acceptance=false; no numericalstdout inspected yet. Publishthis
 account first, THEN original public accept recipe independent savedrerun/context/
 4702pin checks. All quiet/staging/readbacks/tests/model/publication additional.
 No retry/cap increase; actual physical goal incomplete.
+
+## Actual2K same-state velocity sensitivity001 accepted
+
+VELOCITY_2K_RESULT001.md / velocity_2k001_result/validation.json: independent
+full saved v3 replay equals guarded JSON,4702pins before/after,134807actual2K
+states/beta unchanged, geometry/support/DOS/curvature acceptedparent unchanged.
+Finer64fourth velocities on32nodes give0.008837701950816316/0.00883598518129944,
++8.476062/+8.476022%vsoriginal32second. Pairedspread still0.0194274%; this small
+correlated spread cannot establish1%accuracy. Do not declare fine values true
+or continuumerror bounded from mixed stencil/spacing comparison. Refined omitted
+raw-support bounds2.8998126121753055e-6/3.687348684870716e-6 use accepted exact
+uniform-gap helper; cachedband singleexceptions0. Nativeconstantcontrol2.98e-16.
+
+Source unchanged fdf992e/CI46420431136/local1084+733compile/moment gates. Guard
+66875 terminal0 .913290958s/170426368B, whole344threceipt published08ee764before
+readback; new41426.57375133131/cap42000, historical11357.646588291973 separate.
+Savedfullreplay+support9.548150209s internally/9.61externally/173752320B extra.
+Metadata validation cost separately recorded. Successfulpreflight6.7841s/128565248B,
+stage7.901s/31506432B; failedtemporary-shapeassertion cost extra/not fullytimed.
+Quiet/tests/CI/source/model/publication additional; no kernels/retry/cap increase.
+
+Original launcher labels execPID as caffeinate and first matches assertionchild's
+arguments before actualnumerical38180. Liveps parent-chain qualifies actual
+34084/34428/34429/38180, allgone; preserve original logs/records. Publicdf9002e
+concreteaccount substitute byteverified BEFORE accounting, original rejected-role
+recipe not run. Runtime source/4702pins unchanged. Future launcher should spawn
+guarddirectly and scopedcaffeinate-i-w-knownPID, identify numerical child by
+parent/session invariant rather than substring. No production refactor here.
+
+Next qualify existing32fourth-order cache at actual2K state for one bounded
+saved replay to separate order/spacing. No further run admitted yet. Derivative
+convergence, gapconditioning,4K/current/independentreference/coldstart remainopen;
+actualgoal incomplete. Unrelated apps/processes untouched.

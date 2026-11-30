@@ -17,7 +17,7 @@ See research/BLOCK_BALANCE_RESULT001.md and result/validation JSON. Main9.13s/
 Stop that scalar-metric route; general metrics/other inverses remain open.
 The96-direction Frobenius floor13.581917126336846>1 independently stops fitting
 that family's Frobenius certificate. Neither proves no equilibrium.
-343 receipts unchanged41425.66046037292/cap42000;574.3395396270789s remaining,
+344 receipts charged41426.57375133131/cap42000;573.426248668693s remaining,
 historical11357.646588291973 separate. No live owned process or new run admitted.
 
 Omitted raw support now rigorously bounded for arbitrary finite missing gaps:
@@ -31,15 +31,24 @@ all12288single states/grid use separate other-band interpolation. Raw exporter
 precedes selector. Avoid another export solely for this omitted-support issue.
 This is exact STORED functional support error, not moment construction, physical
 current/grid/conditioned gap or full numerical1%acceptance. No missing gaps assigned.
-NEXT audit same-support finer-velocity cache for actual2K state/beta, then one
-bounded saved-data replay if qualified; don't import8.05K derivative percentages.
-2K finer-velocity replay66875 terminalPASS0.9132909583859146s/170426368B
-individual peak, all actual ownedPIDs34084/34428/34429/38180 gone. All344receipts
-reconciled and charged BEFORE numerical stdout. Read velocity_2k001_terminal_accounting.json.
-Caffeinate fork/exec roles qualified in VELOCITY_2K_OWNERSHIP001.md; original
-labelled observations preserved. NEXT independent saved full replay/numerical
-readback using public accept-prospective.py after accounting publication.
-No numerical acceptance yet; no native allocation/cap increase/retry.
+Actual2K finer64fourth velocity replay ACCEPTED as fixed-state diagnostic:
+responses0.008837701950816316/0.00883598518129944, +8.476062/+8.476022%relative
+original32second-order at SAME2K state/beta/support/DOS/curvature. Pairedspread
+remains0.0194274%, so small two-grid spread cannot justify1%accuracy. Finer
+values are not declared exact; order and spacing both changed. No continuum
+error, physical response or conditioned gap radius. Read research/VELOCITY_2K_RESULT001.md.
+Guard66875 terminal0 .913290958s/162.53MiB; full persisted replay equals guarded
+JSON,4702pins unchanged, nativecontrolmax2.98e-16. Savedaccept9.61s/165.70MiB extra.
+Refined omitted-support uppers2.8998126121753055e-6/3.687348684870716e-6, arbitrary
+missing gaps; stored functional only. Account published08ee764before numerics;
+344receipts41426.57375133131/cap42000, remaining573.426248668693s. ActualPIDs
+34084/34428/34429/38180 allgone; caffeinate fork/exec observation qualified,
+original labelled logs retained. No native kernels/retry/cap increase.
+NEXT actual2K replay on existing32fourth-order cache to separate stencil order
+from mesh spacing, with strict parent closure before admission. Do not import
+8.05K percentages or run finer bands/kernels yet. Future owned launch: guard
+Popen directly plus scopedcaffeinate-i-w-knownPID; don't infer exec roles or
+match child by argument substrings. No numerical replay currently admitted.
 All owned handles terminal. Actual scientific goal remains incomplete.
 
 

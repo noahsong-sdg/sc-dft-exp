@@ -6,7 +6,12 @@ Read [current state](CAMPAIGN_STATE.md) and
 an actually reliable, reproducible material response on the laptop; it is **not
 yet achieved**. Progress and negative controls will remain public here.
 
-Latest: [omitted raw-moment support is bounded](research/OMITTED_SUPPORT_RESULT001.md)
+Latest: [actual2K velocity refinement changes response by+8.476%](research/VELOCITY_2K_RESULT001.md)
+at the same gap/state. The two-grid spread remains only0.0194%; it cannot
+establish1%accuracy. The saved-data replay used0.91guarded seconds/162.53MiB,
+with complete independent persisted replay and no new kernels.
+
+Previously, [omitted raw-moment support is bounded](research/OMITTED_SUPPORT_RESULT001.md)
 at <=0.035431%/0.045100% of the observed2K response scale for arbitrary missing
 gaps, independently verified without new kernels. Raw moments precede symmetry
 selection; another export is unnecessary solely for this support contribution.
@@ -15,7 +20,7 @@ Physical current and complete numerical accuracy remain open.
 An [exact saved-data audit](research/BLOCK_BALANCE_RESULT001.md) also excludes
 every constant two-side Euclidean scaling for the prior corrected inverse.
 
-Latest: the [enlarged96-direction family also has a rigorous Frobenius
+Earlier, the [enlarged96-direction family also has a rigorous Frobenius
 obstruction](research/EXPANDED_FLOOR_RESULT001.md): squared-defect floor13.5819>1.
 Coefficient fitting for that certificate stops. The [complete moments](research/EXPANDED_MOMENT_FULL_RESULT001.md)
 passed both saved-data checks at552.42guarded seconds/92.6MiB peak RAM;
@@ -50,7 +55,7 @@ Earlier [layout](research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md),
 [combined-summary](research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md)
 measurements are saved-contraction comparisons, not whole-workflow speedups.
 
-Current guarded native total is41425.66046037292s under the42000s ceiling;
+Current guarded native total is41426.57375133131s under the42000s ceiling;
 historical11357.646588291973s is separate. Both ledgers are included in the
 original sixteen-hour policy check. Preparation, tests, readbacks, model,
 publication and quiet waits are additional. No accepted whole-response cost
