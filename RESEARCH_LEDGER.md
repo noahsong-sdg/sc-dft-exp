@@ -11987,3 +11987,14 @@ Stage exact published recipe session86283terminal0: preflight14.906999416s/
 40452096B, whole18.79s/RSS43892736B/0swaps. Manifest3888pins, root
 raw/native-direct-pilot-v1-001. Materialpilot notlaunched; manifestpublication
 anddownloadbyteverification required first. No scientific adoption.
+
+
+### Direct pilot terminal guard and whole charge before acceptance (2026-11-30)
+
+Session27842terminal0, guardPASS30.885444208513945s/60s, maxindividual1035796480B
+(~987.81MiB), sampledgroup906264576B. Launcher157.125992083s includes quiet/setup;
+scopedcaffeinate exit0. Watchcompleted; launcher99371/guard99685/caff99686/
+native4070 observed psabsent. Exact prospective accounting charges WHOLE receipt:
+348receipts/new41661.403493497986s/cap42000, remaining338.59650650201365s; historical
+11357.646588291973s separate; combined53019.05008178996s. No numericaloutput yet
+read/accepted. Publish charge then separate readback/persisted qualification.

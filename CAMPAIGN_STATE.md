@@ -10,6 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct material pilot GUARD TERMINAL PASS, charge BEFORE numericalacceptance.
+Session27842terminal0; launcher99371/guard99685/scopedcaff99686/native4070 psabsent.
+Watchcompleted. Guard30.885444208513945s, individual1035796480B (~987.81MiB),
+group906264576B; launcher157.125992083s inclquiet/setup, notextra nativeCPU.
+Exactcharge recipe completed;348receipts/new41661.403493497986s/42000;
+remaining338.59650650201365s, historical11357.646588291973s separate, combined
+53019.05008178996s. Public terminal_accounting/guard_receipt/terminal_observation
+JSON. NEXT publish/downloadverifycharge, THEN /tmp/sc-direct-pilot-001-readback.py
+and separate -accept.py exactprospectiverecipes. No numericaloutputread/acceptance
+yet; rawterminalFalse. No retry/fullrun/capincrease admitted. Source2954092 and
+CI46454226968 qualified; frozen3888pins. No liveownedjob. Goalnotachieved.
+
 Direct material pilot quiet watcher LIVE: SAMEexecsession27842. Launcher99371,
 guard99685/scopedcaffeinate99686 observedexactcommandslive. Root raw/
 native-direct-pilot-v1-001; launchsnapshot direct_projection_pilot001_launch.json.

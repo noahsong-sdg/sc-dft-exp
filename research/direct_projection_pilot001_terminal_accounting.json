@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-11-30T15:55:36.524191+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_projection_pilot001_manifest.json",
+    "bytes": 897164,
+    "sha256": "802353caf3ec142991530efeec476dbe853634669561f580735a8baa8f473edf"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-pilot-v1-001/results/material/receipt.json",
+    "bytes": 679,
+    "sha256": "8fdbee4693ddb145306c15a331676d383a185a95407a59e8a7d952e712bd89bc"
+  },
+  "watch": {
+    "pid": 99685,
+    "phase": "completed"
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 30.885444208513945,
+  "new_guarded_before_s": 41630.51804928947,
+  "new_guarded_after_s": 41661.403493497986,
+  "all_terminal_receipt_count": 348,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 53019.05008178996,
+  "new_guarded_cap_s": 42000,
+  "remaining_new_guarded_s": 338.59650650201365,
+  "scientific_acceptance": false
+}
