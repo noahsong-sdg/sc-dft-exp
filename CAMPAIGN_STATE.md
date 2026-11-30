@@ -2714,3 +2714,24 @@ terminal0; guard55949/caffeinate55950 gone; no owned study/watcher. Unrelated
 processes untouched. Conditioned equilibrium/derivative/kernel/currentfunctional/
 4K/grids/isotropicreference/coldstart remainopen. Goal incomplete. Next
 observable-error transport and4K/grid value review; no new allocation admitted.
+
+
+### Actual signed-moment global gap transport001
+
+Published sourcea19a3d9: exact rational/outward global L for actual signed second
+moments, preserving separate single-state branch and VQ² normalization. Old
+mean-velocity-based helper is not substituted. Focused3PASS0.022s/240independent
+Decimal perturbations; full948PASS170.255s/669compile/moment/diffPASS. Source
+CI46327681445 pending at analysis; priorresponse CI46327222216 SUCCESS.
+
+MOMENT_GAP_MATERIAL_RESULT001.md / moment_gap_material001_result.json: all3670
+replay pins and54579/55652resolved+12288/12288single states checked. Exact
+summary L upper[37349883.62937227,38856697.9534462]; sufficient gap∞ radii for
+1%ofOBSERVED response[2.181303956038842e-12,2.096309181423957e-12]Ry; quarter%
+[5.453259890097105e-13,5.240772953559892e-13]. Roundeddown sufficient radii,
+not necessary accuracy, not actual gap/error/response certificate or tolerance
+allocation. Global bound loses energy suppression; do not spend solver kernels
+chasing it. Next rigorously energy-dependent sensitivity before newallocation.
+8.838888291735202s/116490240B savedanalysis; serialization/checks/publication
+additional; zero nativecalls, total35966.87766783158s/cap36500 unchanged.
+No study/watcher or unrelated changes. All scientific/physical gates stayopen.

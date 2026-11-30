@@ -1,0 +1,84 @@
+{
+  "scope": "Conditional finite-ball gap sensitivity of exact stored-moment functional; no supplied gap radius/evaluation/physical error",
+  "temperature_kelvin": 2,
+  "beta": 78943.75620101669,
+  "grids": [
+    {
+      "grid": 1,
+      "resolved_states": 54579,
+      "single_states": 12288,
+      "exact_second_absolute_sum": [
+        "3265401737779463266277301031237375538566639211295",
+        "883423532389192164791648750371459257913741948437809479060803100646309888"
+      ],
+      "exact_curvature_absolute_sum": [
+        "2824669006722634481566135013408581284970631762633",
+        "55213970774324510299478046898216203619608871777363092441300193790394368"
+      ],
+      "global_gap_lipschitz_upper": 37349883.62937227,
+      "observed_response_scale": 0.008147144891834011,
+      "sufficient_gap_radius_lower_Ry_by_fraction": {
+        "1/100": 2.181303956038842e-12,
+        "1/400": 5.453259890097105e-13
+      }
+    },
+    {
+      "grid": 2,
+      "resolved_states": 55652,
+      "single_states": 12288,
+      "exact_second_absolute_sum": [
+        "6635104898676786691614015760541669398664219539",
+        "1725436586697640946858688965569256363112777243042596638790631055949824"
+      ],
+      "exact_curvature_absolute_sum": [
+        "44831426282850658251825601615106967134795179191",
+        "862718293348820473429344482784628181556388621521298319395315527974912"
+      ],
+      "global_gap_lipschitz_upper": 38856697.9534462,
+      "observed_response_scale": 0.008145565267962675,
+      "sufficient_gap_radius_lower_Ry_by_fraction": {
+        "1/100": 2.096309181423957e-12,
+        "1/400": 5.240772953559892e-13
+      }
+    }
+  ],
+  "proposed_accuracy_fractions": "1/100 and1/400 of OBSERVED response scale, gap-error contribution alone; not adopted whole-result budgets",
+  "checked_input_identities": 3670,
+  "accepted_provenance_required": true,
+  "conditioned_gap_error_bounded": false,
+  "response_evaluation_error_enclosed": false,
+  "physical_response_verified": false,
+  "source": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/moment_response_gap_transport.py",
+      "bytes": 1574,
+      "sha256": "254e2cbd47b27741cfef5939c39a723430590a078f717191830492fde7ad245b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/anisotropic_moment_analysis.py",
+      "bytes": 14673,
+      "sha256": "39a1667baa84b63a1b09ae1f873eb08bb72f0624fd1049203abca483569f6833"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/block_frobenius_enclosure.py",
+      "bytes": 3320,
+      "sha256": "9119402d1287e90b35eb2b0c63c0dd95f96ad6fa694249ca836506b027f9e3f3"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_response_2k001_manifest.json",
+      "bytes": 847197,
+      "sha256": "8f3a51c7106a5bc37a2c4a94ce12a2d9c295149b9437aeb9c4975feaf32d8ecb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_response_2k001_result.json",
+      "bytes": 13660,
+      "sha256": "a751120cd35c40efe6166f4caecdc54b41198f1bc189e3aafb984001525dcdab"
+    }
+  ],
+  "wall_s": 8.838888291735202,
+  "process_peak_rss_bytes": 116490240,
+  "new_native_kernel_calls": 0,
+  "guarded_native_total_unchanged": true
+}
