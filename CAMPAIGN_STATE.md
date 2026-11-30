@@ -3258,3 +3258,21 @@ research/INTERVAL_TRANSPORT_PILOT_RESULT001.md. No codechangefromqualifiedb32;
 hashing/oracleoverhead versus percolumn scalar/enclosuretransport and measure
 full-pipeline scalability before fullpass prospectivevalue/costadmission.
 Brave/Docker/OrbStack untouched; fullscientificobjective remains incomplete.
+
+## Proof profile001 accepted — fixed admission hashing dominates small pilot
+
+Publicadmission62e96aa, acceptednumericb32sourceCI46342266734SUCCESS. Oneexplicit
+outputliteralrelocation+externalcProfile, source/derivedhashesseparatelyrecorded;
+acceptedartifactsunchanged. Session23434terminal0/noownedjobs.15.404385250s/
+78020608Bpeak, extra saveddiagnosticcost.128signedblock+64combinedintervals
+binary64byte-equal acceptedpilot; norms/controlsequal. Postcheck0.002698250s.
+Identity13.01136418scumulative=84.465%;14303calls. Hashown9.738s/readown2.822s.
+Nineproductwrappers0.456s; selectedexactoracle0.75836621s. Outsideidentity2.393s,
+minusselectedoracle1.63465s; instrumentedobservations NOTfullrunforecast.
+Publicresearch/PROOF_PROFILE_RESULT001.md, proof_profile001_result/validation.json,
+interval_transport_defect_profile001_result.json. No numericcodechange/newnative
+kernels/capchange; native36004.44660149794s/36500 unchanged. No globalcache or
+weakenedcheck introduced. Next fullproofowner validates acceptedcontext ONCE,
+processes boundedtiles, rechecksclosure atacceptance; measure complete summary
+H/G/rawP/rawsquare enclosure formation and transport before fullpasscostgate.
+Historicalownersimmutable; Brave/Docker/OrbStack untouched. Fullgoal incomplete.

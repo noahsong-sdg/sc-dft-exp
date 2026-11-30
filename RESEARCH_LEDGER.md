@@ -10508,3 +10508,14 @@ notisolatedspeedup; memory~3.67MiBhigher, no memoryreductionclaim.
 research/INTERVAL_TRANSPORT_PILOT_RESULT001.md and interval_transport_defect_
 pilot001_result/validation.json.0kernels/nativeledger/capchanges. Next separate
 fixed/variable certificationcost; fullproof budgetfit and scientifictarget open.
+
+### Saved proof profile001 — next cost decision refined
+
+Sourceb32CIgreen/publicadmission62e96aa; derivedrecipeONLYexplicitoutputliteral
+relocation/externalcProfile; originalacceptedinputs/source/executableunchanged.
+15.404385250s/78020608B;128block+64combinedintervalsbinaryequal, post0.002698250s.
+Identity13.01136418s/84.465%; nineproductwrappers0.456s, selectedoracle0.75836621s.
+Instrumentednonidentity/nonselectedoracle1.63465s NOTfullforecast. Next avoid
+per-tileparentadmission while preserving before/afterfullclosure; measure complete
+fullsummary enclosures and transport. research/PROOF_PROFILE_RESULT001.md.
+0materialkernels/nativeledger/capchange; allcostextra; scientificgoal incomplete.

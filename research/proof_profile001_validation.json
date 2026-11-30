@@ -1,0 +1,27 @@
+{
+  "profile": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/proof_profile001_result.json",
+    "bytes": 9234,
+    "sha256": "1a2bbaeee9bb926e265bca1a86389acbdffea3404836017547952c05e1d87bc6"
+  },
+  "profiled_replay": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/interval_transport_defect_profile001_result.json",
+    "bytes": 18970,
+    "sha256": "1df59702fc598949d5c0e066d4389a0740001b82350beac02014df793514dea8"
+  },
+  "reference": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/interval_transport_defect_pilot001_result.json",
+    "bytes": 18970,
+    "sha256": "43ac6c7ae0447c5a80d10972f9b62af0f32c26851d906b42b1be9a1667da0890"
+  },
+  "block_and_combined_binary64_bytes_equal": true,
+  "only_explicit_output_literal_changed": true,
+  "source_executable_input_identities_unchanged": true,
+  "profile_identity_cumulative_s": 13.011364180000001,
+  "profile_identity_fraction": 0.8446532574188796,
+  "profile_nonidentity_residual_s": 2.3930210700617494,
+  "profile_selected_exact_oracle_s": 0.75836621,
+  "profile_residual_excluding_identity_and_selected_oracle_s": 1.6346548600617492,
+  "profile_times_instrumented_not_full_run_forecast": true,
+  "postcheck_wall_s": 0.002698249649256468
+}

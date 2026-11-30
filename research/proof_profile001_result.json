@@ -1,0 +1,352 @@
+{
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "b32f843bd34002602a9a5fd67a3c1ff96f27da1a",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46342266734"
+  },
+  "source": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/interval_transport_pilot_recipe001.py",
+    "bytes": 8115,
+    "sha256": "cbf2863868e5a5ec8f3f049c9307215ebf615001318510ecd97d64a5dd91e9c7"
+  },
+  "derived_source": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/proof-profile-001/derived-recipe.py",
+    "bytes": 8117,
+    "sha256": "53b8cb2ca7ab32125fe4e88e7036a929fbd4eddb49e5cf94e591b8d03106a4d1"
+  },
+  "explicit_output_literal_relocation": [
+    "interval_transport_defect_pilot001_result.json",
+    "interval_transport_defect_profile001_result.json"
+  ],
+  "executable": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/interval-transport-pilot-001/interval-tile-product.x",
+    "bytes": 34184,
+    "sha256": "6c820b7dfe1b8ac898c4303052ec3a55f3ae6525718a4b0508716e3441bd01d8"
+  },
+  "profiled_wall_s": 15.40438525006175,
+  "process_peak_rss_bytes": 78020608,
+  "all_block_and_combined_intervals_bitwise_equal": true,
+  "total_calls": 20104433,
+  "primitive_calls": 20104043,
+  "profiled_total_s": 15.404054291999993,
+  "top_cumulative": [
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.exec>",
+      "primitive_calls": 1,
+      "calls": 10,
+      "own_s": 2.7581000000000002e-05,
+      "cumulative_s": 15.40244825
+    },
+    {
+      "file": "interval_transport_pilot_recipe001.py",
+      "line": 1,
+      "function": "<module>",
+      "primitive_calls": 1,
+      "calls": 1,
+      "own_s": 0.02556579,
+      "cumulative_s": 15.40243
+    },
+    {
+      "file": "inverse_material_run.py",
+      "line": 14,
+      "function": "identity",
+      "primitive_calls": 14303,
+      "calls": 14303,
+      "own_s": 0.013868861000000001,
+      "cumulative_s": 13.011364180000001
+    },
+    {
+      "file": "fetch_public_response_inputs.py",
+      "line": 22,
+      "function": "digest",
+      "primitive_calls": 14309,
+      "calls": 14309,
+      "own_s": 0.10248923900000001,
+      "cumulative_s": 12.882343905
+    },
+    {
+      "file": "inverse_material_run.py",
+      "line": 19,
+      "function": "check_pins",
+      "primitive_calls": 4,
+      "calls": 4,
+      "own_s": 0.007968652,
+      "cumulative_s": 12.498124084
+    },
+    {
+      "file": "compact_tile_material.py",
+      "line": 15,
+      "function": "accepted",
+      "primitive_calls": 3,
+      "calls": 3,
+      "own_s": 0.000195204,
+      "cumulative_s": 9.8001315
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'update' of '_hashlib.HASH' objects>",
+      "primitive_calls": 531982,
+      "calls": 531982,
+      "own_s": 9.738197728000001,
+      "cumulative_s": 9.738197728000001
+    },
+    {
+      "file": "fetch_public_response_inputs.py",
+      "line": 25,
+      "function": "<lambda>",
+      "primitive_calls": 546291,
+      "calls": 546291,
+      "own_s": 0.043082735000000004,
+      "cumulative_s": 2.862078271
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'read' of '_io.BufferedReader' objects>",
+      "primitive_calls": 546306,
+      "calls": 546306,
+      "own_s": 2.821541578,
+      "cumulative_s": 2.821541578
+    },
+    {
+      "file": "block_frobenius_enclosure.py",
+      "line": 21,
+      "function": "multiply",
+      "primitive_calls": 88578,
+      "calls": 88578,
+      "own_s": 0.050564432000000006,
+      "cumulative_s": 0.881499644
+    },
+    {
+      "file": "block_frobenius_enclosure.py",
+      "line": 46,
+      "function": "projected_square",
+      "primitive_calls": 6,
+      "calls": 6,
+      "own_s": 0.014873725,
+      "cumulative_s": 0.75836621
+    },
+    {
+      "file": "interval_transport_pilot_recipe001.py",
+      "line": 43,
+      "function": "mm",
+      "primitive_calls": 7,
+      "calls": 7,
+      "own_s": 0.012164099000000001,
+      "cumulative_s": 0.73962225
+    },
+    {
+      "file": "block_frobenius_enclosure.py",
+      "line": 11,
+      "function": "interval",
+      "primitive_calls": 208628,
+      "calls": 208628,
+      "own_s": 0.104202051,
+      "cumulative_s": 0.676252331
+    },
+    {
+      "file": "fractions.py",
+      "line": 308,
+      "function": "from_float",
+      "primitive_calls": 546864,
+      "calls": 546864,
+      "own_s": 0.18685067800000002,
+      "cumulative_s": 0.5175414660000001
+    },
+    {
+      "file": "interval_tile_transport.py",
+      "line": 15,
+      "function": "matrix",
+      "primitive_calls": 35,
+      "calls": 35,
+      "own_s": 0.034425330000000004,
+      "cumulative_s": 0.493425624
+    },
+    {
+      "file": "interval_tile_transport.py",
+      "line": 44,
+      "function": "projected_squares",
+      "primitive_calls": 2,
+      "calls": 2,
+      "own_s": 0.010137986,
+      "cumulative_s": 0.491904999
+    },
+    {
+      "file": "fractions.py",
+      "line": 666,
+      "function": "forward",
+      "primitive_calls": 464843,
+      "calls": 464843,
+      "own_s": 0.07835700400000001,
+      "cumulative_s": 0.48631666300000004
+    },
+    {
+      "file": "fractions.py",
+      "line": 986,
+      "function": "_richcmp",
+      "primitive_calls": 661220,
+      "calls": 661220,
+      "own_s": 0.23333088800000001,
+      "cumulative_s": 0.47252400000000006
+    },
+    {
+      "file": "block_frobenius_enclosure.py",
+      "line": 14,
+      "function": "<genexpr>",
+      "primitive_calls": 625884,
+      "calls": 625884,
+      "own_s": 0.06996463,
+      "cumulative_s": 0.46361851200000004
+    },
+    {
+      "file": "interval_tile_transport.py",
+      "line": 26,
+      "function": "product",
+      "primitive_calls": 9,
+      "calls": 9,
+      "own_s": 0.010948789,
+      "cumulative_s": 0.45561866700000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "primitive_calls": 2790665,
+      "calls": 2790665,
+      "own_s": 0.18860226400000002,
+      "cumulative_s": 0.366695812
+    },
+    {
+      "file": "block_frobenius_enclosure.py",
+      "line": 32,
+      "function": "outward",
+      "primitive_calls": 129413,
+      "calls": 129413,
+      "own_s": 0.062766969,
+      "cumulative_s": 0.343981757
+    },
+    {
+      "file": "fractions.py",
+      "line": 795,
+      "function": "_mul",
+      "primitive_calls": 377304,
+      "calls": 377304,
+      "own_s": 0.12073758400000001,
+      "cumulative_s": 0.29150738800000003
+    },
+    {
+      "file": "fractions.py",
+      "line": 1008,
+      "function": "__lt__",
+      "primitive_calls": 330577,
+      "calls": 330577,
+      "own_s": 0.034934981000000004,
+      "cumulative_s": 0.27400561
+    },
+    {
+      "file": "fractions.py",
+      "line": 1012,
+      "function": "__gt__",
+      "primitive_calls": 330510,
+      "calls": 330510,
+      "own_s": 0.033956985,
+      "cumulative_s": 0.26730148000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.min>",
+      "primitive_calls": 88828,
+      "calls": 88828,
+      "own_s": 0.023634558,
+      "cumulative_s": 0.245348702
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.max>",
+      "primitive_calls": 88749,
+      "calls": 88749,
+      "own_s": 0.023267693000000002,
+      "cumulative_s": 0.238875529
+    },
+    {
+      "file": "fractions.py",
+      "line": 334,
+      "function": "_from_coprime_ints",
+      "primitive_calls": 1049654,
+      "calls": 1049654,
+      "own_s": 0.1586915,
+      "cumulative_s": 0.212899413
+    },
+    {
+      "file": "<frozen abc>",
+      "line": 117,
+      "function": "__instancecheck__",
+      "primitive_calls": 1248814,
+      "calls": 1248814,
+      "own_s": 0.10042861500000001,
+      "cumulative_s": 0.17809354800000002
+    },
+    {
+      "file": "_local.py",
+      "line": 529,
+      "function": "open",
+      "primitive_calls": 14345,
+      "calls": 14345,
+      "own_s": 0.002286443,
+      "cumulative_s": 0.162963074
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _io.open>",
+      "primitive_calls": 14372,
+      "calls": 14372,
+      "own_s": 0.158229596,
+      "cumulative_s": 0.160805882
+    },
+    {
+      "file": "block_frobenius_enclosure.py",
+      "line": 17,
+      "function": "add",
+      "primitive_calls": 51510,
+      "calls": 51510,
+      "own_s": 0.010752752,
+      "cumulative_s": 0.14248987100000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.gcd>",
+      "primitive_calls": 952827,
+      "calls": 952827,
+      "own_s": 0.141816099,
+      "cumulative_s": 0.141816099
+    },
+    {
+      "file": "fractions.py",
+      "line": 763,
+      "function": "_add",
+      "primitive_calls": 103084,
+      "calls": 103084,
+      "own_s": 0.044992135,
+      "cumulative_s": 0.11014188300000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.all>",
+      "primitive_calls": 208693,
+      "calls": 208693,
+      "own_s": 0.045607878000000004,
+      "cumulative_s": 0.105714414
+    }
+  ],
+  "new_native_kernel_calls": 0,
+  "full_analysis_cost_established": false
+}
