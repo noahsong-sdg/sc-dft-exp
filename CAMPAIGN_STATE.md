@@ -1,3 +1,5 @@
+> **Checkpoint 010 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46538288072) passed at `c5cfb1b`: 1,194 tests in 303.955 s, required native compiler checks and moment replay. Scientific reference qualification remains open.
+
 > **Checkpoint 010:** matched128-frequency selected-point separation remains **11.60%**; coating signs stay positive and bulk sign negative. A separate 50% domain extension preserves those tested signs and changes fields by less than0.00002%. Observed controls, not a certified enhancement. [Evidence and next reference gate](research/srf/CUTOFF_DOMAIN_010.md). Phase **965/1,200s**, **235s remain**; no scientific job running.
 
 > **Checkpoint 009 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46535410947) passed at `8d080a1`: 1,194 tests in 257.844 s, required native compiler checks and moment replay. This does not certify the physical enhancement.
