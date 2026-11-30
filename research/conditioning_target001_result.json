@@ -1,0 +1,134 @@
+{
+  "scope": "Measured stored-vector scale and hypothetical conditioning feasibility; not a root or true residual certificate",
+  "count": 134807,
+  "stored_vector_norm2_interval": [
+    1.1907421022376034e-09,
+    1.1907421022376036e-09
+  ],
+  "stored_vector_infinity": 1.8485514741136326e-11,
+  "target_gap_radius_Ry": 2.89675178658963e-08,
+  "zero_K_q0_strict_ceiling_lower": 0.9588938856359703,
+  "nonlinear_feasibility": [
+    {
+      "proposed_q0_upper": 0.25,
+      "nonlinear_K_selfmap_ceiling_lower": 48944054.434885286,
+      "nonlinear_K_contraction_strict_ceiling_lower": 25891068.867967494,
+      "nonnegative_K_compatible_with_stored_point": true
+    },
+    {
+      "proposed_q0_upper": 0.5,
+      "nonlinear_K_selfmap_ceiling_lower": 31683341.856240295,
+      "nonlinear_K_contraction_strict_ceiling_lower": 17260712.578644995,
+      "nonnegative_K_compatible_with_stored_point": true
+    },
+    {
+      "proposed_q0_upper": 0.75,
+      "nonlinear_K_selfmap_ceiling_lower": 14422629.277595297,
+      "nonlinear_K_contraction_strict_ceiling_lower": 8630356.289322497,
+      "nonnegative_K_compatible_with_stored_point": true
+    },
+    {
+      "proposed_q0_upper": 0.9,
+      "nonlinear_K_selfmap_ceiling_lower": 4066201.7304082965,
+      "nonlinear_K_contraction_strict_ceiling_lower": 3452142.5157289985,
+      "nonnegative_K_compatible_with_stored_point": true
+    },
+    {
+      "proposed_q0_upper": 0.95,
+      "nonlinear_K_selfmap_ceiling_lower": 614059.2146793014,
+      "nonlinear_K_contraction_strict_ceiling_lower": 1726071.2578645013,
+      "nonnegative_K_compatible_with_stored_point": true
+    },
+    {
+      "proposed_q0_upper": 0.99,
+      "nonlinear_K_selfmap_ceiling_lower": -2147654.797903901,
+      "nonlinear_K_contraction_strict_ceiling_lower": 345214.2515729002,
+      "nonnegative_K_compatible_with_stored_point": false
+    }
+  ],
+  "hypothetical_examples": [
+    {
+      "HYPOTHETICAL_q0": 0.9,
+      "HYPOTHETICAL_K": 3000000.0,
+      "selfmap_margin_interval": [
+        4.4733404738549373e-10,
+        4.473340473854938e-10
+      ],
+      "contraction_margin_interval": [
+        0.013097446402311072,
+        0.013097446402311074
+      ],
+      "satisfies_if_inputs_were_certified": true
+    },
+    {
+      "HYPOTHETICAL_q0": 0.95,
+      "HYPOTHETICAL_K": 500000.0,
+      "selfmap_margin_interval": [
+        4.78545182294574e-11,
+        4.7854518229457406e-11
+      ],
+      "contraction_margin_interval": [
+        0.03551624106705189,
+        0.035516241067051896
+      ],
+      "satisfies_if_inputs_were_certified": true
+    },
+    {
+      "HYPOTHETICAL_q0": 0.99,
+      "HYPOTHETICAL_K": 0.0,
+      "selfmap_margin_interval": [
+        -9.010669235786404e-10,
+        -9.010669235786403e-10
+      ],
+      "contraction_margin_interval": [
+        0.010000000000000009,
+        0.010000000000000009
+      ],
+      "satisfies_if_inputs_were_certified": false
+    }
+  ],
+  "actual_eta_certified": false,
+  "actual_q0_certified": false,
+  "actual_K_certified": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "checked_resolvent_identities": 3423,
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-block-resolvent-001/corrected-residual.bin",
+      "bytes": 1078456,
+      "sha256": "516548915ff6727ab6dace85bdd56a07c7ee1dd946509b3569ca3c87174720e0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/energy_gap_material001_result.json",
+      "bytes": 2842,
+      "sha256": "a9f5ce1f206d699c2b1cb1a5eb4f5726399e2dc472bc649b9cfede7c62de528c"
+    }
+  ],
+  "wall_s": 7.1916108331643045,
+  "process_peak_rss_bytes": 32931840,
+  "new_native_kernel_calls": 0,
+  "guarded_native_total_unchanged": true,
+  "target_and_resolvent_same_state_and_diagonal": true,
+  "context_inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/compact_response_2k001_manifest.json",
+      "bytes": 847197,
+      "sha256": "8f3a51c7106a5bc37a2c4a94ce12a2d9c295149b9437aeb9c4975feaf32d8ecb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+      "bytes": 5392280,
+      "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-block-spectrum-001/diagonal.bin",
+      "bytes": 1078456,
+      "sha256": "e0a8af098462964f0f91a95706f452ade6c0cc61e46476bac399e9dad14c26ab"
+    }
+  ],
+  "additional_context_check_cost": {
+    "wall_s": 0.018841125071048737,
+    "process_peak_rss_bytes": 44515328
+  }
+}

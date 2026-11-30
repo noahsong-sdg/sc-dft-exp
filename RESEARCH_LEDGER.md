@@ -10098,3 +10098,29 @@ checks/publication extra; zero kernels/native ledgerunchanged35966.87766783158s/
 conditioning/nonlinear error transport value against~2.90e-8Ry target before
 admission; no automatic fullsweep/capincrease. Otherphysical/4K/grid/reference/
 coldstart gates open; actual scientific goal incomplete.
+
+
+### Conditioning target/value review001: no new native allocation
+
+CONDITIONING_TARGET_REVIEW001.md / conditioning_target001_result.json:
+134807stored corrected-BR entries norm2 interval[1.1907421022376034e-09,
+1.1907421022376036e-09]Ry, target r=2.89675178658963e-08Ry. This is the exact
+STORED-vector norm, NOT eta for the true preconditioned residual; its formation
+errors remainopen. All3423resolventpins checked and target/state/count/D matched.
+Planning q0 zero-K ceiling.9588938856359703; hypotheticalq0=.9,K=3e6 haspositive
+selfmap/contraction margins; q0=.99,K0 failsradius. No actualeta/q0/K certificate.
+
+Beforefullpass: qualify completecross/same-side/inverse/trueD/kernel AND oldP/C
+formation closure (or freshcontrolledprojection), no U=AQ/exactinverse shortcuts.
+Nonlinear K can use||BnewA diagell||F with separately provedphi''bound; existing
+D-weighted raw squares do notdirectlymeasureit. Priceconservativefactors/maxima
+first; ifloose collectell-weighted raw summaries in SAMEtilepass, not a second
+kernel sweep. CorrectBnewA lowrankalgebra/provenance required. Nextproducer must
+coverbothq0andK before source/CI/pilot/fulladmission; fullcoveragealoneinsufficient.
+No capincrease/fullrun admitted; old~802sCPUproxy isnotfullwallforecast and
+exceeds533.122sheadroom. Native35966.87766783158s/cap36500unchanged. Analysis
+7.1916108331643045s/32931840B plus contextcheck.018841125071048737s/44515328B;
+serialization/publication extra. Energy source CI46328245820 SUCCESS. No code
+changes; prior952tests/671compile/moment/diff sourcegate applies. Goalincomplete;
+no ownedstudy/watcher or unrelatedprocess changes. Physical/4K/grids/reference/
+coldstart gates remainopen.
