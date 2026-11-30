@@ -16,15 +16,17 @@ kernels. Full Frobenius q0 upper6.233281031966923 is inconclusive for contractio
 K upper6576.877437640801. No root or physical response accepted.
 See research/JOINT_PROOF_STREAM_RESULT001.md and result/validation JSON.
 Guard1828.8030447084457s, sampled group peak100302848B (~95.66MiB).
-New ledger38898.21034712298s/cap41000; remaining2101.7896528770216s;
-historical11357.646588291973s separate, combined50255.85693541495s.
+New ledger38905.829676414374s/cap41000; remaining2094.1703235856257s;
+historical11357.646588291973s separate, combined50263.47626470635s.
 Projected pilot001 accepted after both saved analyses and standard parent check.
 512 saved columns/32rows/64exact controls; guard73.508564s/~102.20MiB peak.
 No owned job active. Partial spectral upper0.4224179132 exceeds trace lower
 0.3968340070; current Gershgorin does not demonstrate improvement. New separate exact symmetric spectral enclosure locally qualified:1044tests,
 711Pythoncompile/moment/diff pass. Exact public CI46378457543 PASS1044tests.
 Saved spectral pilot001 staged3776pins,8.99s/~42.70MiB; ONE90s admission/
-manifest public before launch. Ledger unchanged; no watcher active yet.
+manifest public before launch. Guard PASS7.619329s/~31.49MiB, terminal
+charged before saved analyses. All owned processes gone; numerical acceptance
+pending readback and separate recheck.
 Next apply a tighter bound to saved covariance before deciding full-pass value.
 No full run admitted. See research/JOINT_PROJECTED_PILOT_RESULT001.md.
 Complete norm, kernel construction, eta/root and physical goal remain open.

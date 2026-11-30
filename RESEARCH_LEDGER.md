@@ -10911,3 +10911,8 @@ Exactf1ee59f CI46378457543 SUCCESS1044tests182.734s/moment. Four wrapper fixture
 
 
 Saved spectral pilot001 publica47171f bytes verified before launch; sole session72404, launcher84413/guard84740/caffeinate84741 waiting atpressure1. Whole-terminal accounting recipe published. Ledger unchanged until terminal charge; no new kernels/globalnorm/physical acceptance.
+
+
+## Saved spectral pilot001 terminal charge before analysis
+
+Session72404 terminal0; watcher84740 completed; launcher84413/guard84740/caffeinate84741 gone, no active owned native child. Guard PASS7.619329291395843s/90, peak33013760B.338receipts rehashed/reconciled; new38905.829676414374s/cap41000, remaining2094.1703235856257s, historical11357.646588291973s separate, combined50263.47626470635s. Accounting0.11s/31457280B additional. Public terminal charge precedes readback/recheck; no numerical/globalnorm/physical acceptance.

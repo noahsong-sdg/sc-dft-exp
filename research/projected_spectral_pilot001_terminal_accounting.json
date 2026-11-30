@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-11-30T08:11:24.793769+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_spectral_pilot001_manifest.json",
+    "bytes": 871487,
+    "sha256": "f6ccc9e5c904f86806cda498155f26aaa5d45edcd76deebda215f7efde8342c9"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-spectral-pilot-001/results/spectral/receipt.json",
+    "bytes": 785,
+    "sha256": "35b0bdba44a3679ef264bd1fb8b25c3cc1096be8193d2c982583bec58c87b062"
+  },
+  "watch_snapshot": {
+    "pid": 84740,
+    "phase": "completed"
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 7.619329291395843,
+  "new_guarded_before_s": 38898.21034712298,
+  "new_guarded_after_s": 38905.829676414374,
+  "all_terminal_receipt_count": 338,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 50263.47626470635,
+  "new_guarded_cap_s": 41000,
+  "remaining_new_guarded_s": 2094.1703235856257,
+  "scientific_acceptance": false
+}
