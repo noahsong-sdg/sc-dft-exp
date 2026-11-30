@@ -1,0 +1,109 @@
+{
+  "scope": "Conditional powered fixed-preconditioner algebra/probability/radius pricing; no material action or statistical certificate",
+  "fixed_preconditioner": "Bnew=T B0 from JOINT_COLUMN_ALGEBRA001, chosen exact stored W0/Ws/C/U/Q/D0; not solve_small inverse",
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream001_manifest.json",
+      "bytes": 3005999,
+      "sha256": "04e5235bb815e4f32b2b8bf73b426fc7649d0bd595b70ef8e55faf474a39537d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream001_result.json",
+      "bytes": 4464,
+      "sha256": "8759c7250c81f9412f0d36b34c304670c317d64d15a960b3569cac54e6edc80e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/conditioning_next_gate001_result.json",
+      "bytes": 3397,
+      "sha256": "9bc91eb75144862e52accea9600b6924487eb11d589f4de1b6fbc7c5994a926c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/JOINT_COLUMN_ALGEBRA001.md",
+      "bytes": 7143,
+      "sha256": "633d62ee24ed241a760fa79b4390ac3f006e588da7888815b852c586f57a68c4"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_tile001_terminal_accounting.json",
+      "bytes": 1188,
+      "sha256": "bd4da3d793af4e09bceaea004cdd08ba9a957918d7db8a07675779b61422d1e1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/POWERED_INVERSE_GATE_ADMISSION001.md",
+      "bytes": 6858,
+      "sha256": "ffb870f2f76d198054c023f95a24d18e0494eec9b27e56069d6b7bdb838fc01f"
+    }
+  ],
+  "old_E_norm_upper": 6.233281031966923,
+  "old_K_upper": 6576.877437640801,
+  "target_radius_Ry": 2.89675178658963e-08,
+  "rows": [
+    {
+      "power": 1,
+      "geometric_sum_upper": 1.0,
+      "K_power_upper": 6576.877437640801,
+      "eta_coarse_proxy_upper": 1.1907421022376036e-09,
+      "self_map_q_ceiling_using_proxy": 0.958798627728632,
+      "strict_contraction_q_ceiling": 0.9998094841853232,
+      "coarse_proxy_radius_feasible": true
+    },
+    {
+      "power": 2,
+      "geometric_sum_upper": 7.233281031966923,
+      "K_power_upper": 47572.40281925843,
+      "eta_coarse_proxy_upper": 8.612972262079678e-09,
+      "self_map_q_ceiling_using_proxy": 0.7019788954585064,
+      "strict_contraction_q_ceiling": 0.9986219455714095,
+      "coarse_proxy_radius_feasible": true
+    },
+    {
+      "power": 3,
+      "geometric_sum_upper": 46.087073455445555,
+      "K_power_upper": 303109.03357601416,
+      "eta_coarse_proxy_upper": 5.48778187323161e-08,
+      "self_map_q_ceiling_using_proxy": -0.898850670335691,
+      "strict_contraction_q_ceiling": 0.9912196836545722,
+      "coarse_proxy_radius_feasible": false
+    },
+    {
+      "power": 4,
+      "geometric_sum_upper": 288.27368078869506,
+      "K_power_upper": 1895940.667044835,
+      "eta_coarse_proxy_upper": 3.4325960868210263e-07,
+      "self_map_q_ceiling_using_proxy": -10.877271238212508,
+      "strict_contraction_q_ceiling": 0.9450793048546994,
+      "coarse_proxy_radius_feasible": false
+    }
+  ],
+  "power3_target_q": 0.8,
+  "power3_actual_eta_upper_required": 5.66633158787706e-09,
+  "power3_strict_contraction_at_target": true,
+  "own_powered_eta_not_measured": true,
+  "own_powered_q_not_measured": true,
+  "sign_probe_factor": 2,
+  "probe_columns_for_each_of_two_fixed_powers": 137,
+  "per_test_failure_exact": {
+    "numerator": "407604777823537266845140461862227744734020941405732485863704255193115917024336071043223825362334034814618566810188269417394137951183889966919692846140333",
+    "denominator": "921377545122446619199598286374089084696513969828232526459034741270904336521520715841339532514076847544303802497745079321233052888165232576308943909041185557531590656"
+  },
+  "two_test_union_failure_at_most": "2^-40 assuming independent uniform signs independent of frozen matrices and valid action enclosures",
+  "two_test_union_failure_upper": 8.847725451554576e-13,
+  "one_probe_matrix_bytes": 147748472,
+  "one_probe_file_under256MiB": true,
+  "conditional16h_remaining_s": 4535.389587085228,
+  "current_native_cap_unchanged_s": 42000,
+  "current_remaining_s": 293.0361753772013,
+  "operator_source_limit_existing_enrichment": 13,
+  "operator_source_limit_extension_admitted": false,
+  "full_material_timing_established": false,
+  "budget_increase_admitted": false,
+  "native_run_admitted": false,
+  "kernel_construction_error_enclosed": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "new_native_calls": 0,
+  "cost": {
+    "wall_s": 5.333781374618411,
+    "peak_rss_bytes": 40714240,
+    "additional_unguarded_saved_analysis": true
+  }
+}
