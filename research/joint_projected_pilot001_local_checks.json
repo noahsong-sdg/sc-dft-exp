@@ -1,0 +1,79 @@
+{
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_pilot.py",
+      "bytes": 15950,
+      "sha256": "571808d37395bbf13ebf9bf66918e514aaf9940e2f59d0bbeedc02d80f4e134d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_joint_projected_pilot.py",
+      "bytes": 15357,
+      "sha256": "7e68aa8b9871ba0ec8c3dc0ecebd3870ef4ba53f5f0653ef2b4ade9f00ec88ae"
+    }
+  ],
+  "core_source_qualification": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_tile001_source_qualification.json",
+    "bytes": 1013,
+    "sha256": "fcc54f997e9f61f20e985d198cfe04ac80e6e0d2432b6b42874136aa7eca863c"
+  },
+  "focused_checks": [
+    {
+      "tests": 5,
+      "wall_s": 0.739,
+      "status": "PASS"
+    },
+    {
+      "tests": 5,
+      "wall_s": 0.663,
+      "status": "PASS"
+    },
+    {
+      "tests": 6,
+      "wall_s": 0.8,
+      "status": "PASS",
+      "log": {
+        "path": "/tmp/sc-dft-joint-projected-pilot001-focused-final.log",
+        "bytes": 1244,
+        "sha256": "a49e5850cef0f48dceddccf88c8edaaf87d5278b971901d83eadd2cddad33152"
+      }
+    }
+  ],
+  "pre_fix_substitution_control": "One expected assertion failure reproduced with old membership check order; no current source mutation or material execution.",
+  "full_gate": {
+    "session": 5674,
+    "terminal_exit": 0,
+    "tests": 1036,
+    "test_wall_s": 230.285,
+    "outer_wall_s": 230.53,
+    "outer_maximum_resident_set_size_bytes": 173752320,
+    "log": {
+      "path": "/tmp/sc-dft-joint-projected-pilot001-fullchecks.log",
+      "bytes": 193971,
+      "sha256": "6d247cd47054d88fa95b97c189ff3449d153bbdfd5af2fdbb4f10372e9840e68"
+    },
+    "scope": "Final production source. Added rank-two test afterward; final focused six pass, no production source changes after this gate."
+  },
+  "python_compile": {
+    "files": 708,
+    "doraise": true,
+    "status": "PASS"
+  },
+  "moment_replay": {
+    "exit": 0,
+    "log": {
+      "path": "/tmp/sc-dft-joint-projected-pilot001-moment-final.log",
+      "bytes": 4769,
+      "sha256": "4e3a11765b4481f0fe372f898bedbc4783c21f6ac6798a3590df9d18ee5138cc"
+    }
+  },
+  "diff_check": "PASS",
+  "separate_typecheck": "not configured",
+  "public_driver_source_ci": "pending publication",
+  "new_material_jobs": 0,
+  "new_kernel_calls": 0,
+  "new_guarded_total_s": 38824.70178312296,
+  "new_guarded_cap_s": 41000,
+  "tests_preparation_model_and_publication_additional": true,
+  "material_norm_certified": false,
+  "physical_response_verified": false
+}

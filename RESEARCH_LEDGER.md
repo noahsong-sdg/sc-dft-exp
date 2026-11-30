@@ -10856,3 +10856,27 @@ exact source CI pending publication; next explicit small BOTH-orientation saved
 pilot owner with provenance/coverage regression tests, measured-value/budget/
 public admission. Actual material projected width/runtime/norm still unknown;
 full scientific objective remains incomplete.
+
+
+## Saved projected pilot owner001 and conditional180s value decision
+
+New243-line owner binds accepted complete proof and independently reconstructed
+selected basis/Gram; fixed first256 EACH input side, full selected covariance,
+exact first-column entry controls and persisted binary/covariance recheck.
+Review fixed report-self-admission: snapshot accepted pins BEFORE report merges;
+valid identical replacement factor at an unaccepted path now rejects. Explicit
+pre-fix negative control reproduced expected assertion failure; no material run.
+Focused5tests0.739s, corrected5tests0.663s; full gate5674terminal0:1036tests
+230.285s/outer230.53s/173752320B. Added independent nonzero rank-two C/Q layout
+control afterward; final6focusedPASS0.800s, production source unchanged. Final
+708Pythoncompile doraise/moment/diffPASS. Public driver CI pending publication;
+core9daeef6/46373348205 completedSUCCESS and exact source bytes rechecked.
+336terminal receipts audited: new38824.70178312296s/cap41000, historical
+11357.646588291973s separate. Conditional ONE180s pilot leaves1995.2982168770395s
+new budget after nominal maximum; combined50362.34837141493s<16h. No capincrease,
+retry/full-pass admission. Audit itself untimed additional overhead, not zero;
+checks/staging/readbacks/model/publication also additional. Public owner/local
+checks/corequalification/budgetaudit/value decision/docs. No actual material
+staging/launch/kernel calls; no owned material job. Next exact successful DRIVER
+CI/source/ledger, fresh staging, then public manifest/admission before one guard.
+Full scientific objective remains incomplete.

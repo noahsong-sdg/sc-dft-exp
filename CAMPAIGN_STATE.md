@@ -18,13 +18,16 @@ See research/JOINT_PROOF_STREAM_RESULT001.md and result/validation JSON.
 Guard1828.8030447084457s, sampled group peak100302848B (~95.66MiB).
 New ledger38824.70178312296s/cap41000; remaining2175.2982168770395s;
 historical11357.646588291973s separate, combined50182.34837141493s.
-No owned job active; all exact sessions terminal0. New joint_projected_tile.py
-implements BOTH signed output projections and full covariance. Six focused exact
-tests and full1031tests/706compile/moment/diff pass; see JOINT_PROJECTED_TILE001.md.
-Public source CI pending publication. Next explicit saved-pilot owner/provenance,
-BOTH-orientation coverage/recheck and measured-value/admission gates before any
-material launch. No automatic extra run/retry/cap increase. Kernel construction,
-eta/root and full goal remain open.
+No owned material job active. Projected core9daeef6 publicCI46373348205 PASS.
+New joint_projected_pilot.py binds accepted proof and selected basis,512selected
+BOTH-input columns,64exact entry controls and saved covariance recheck. Full
+local1036tests plus final six focused (added rank-two layout control),708compile/
+moment/diff pass; public DRIVER source CI pending publication. Conditional ONE
+180s pilot value decision and336-receipt budget audit are public; cap unchanged.
+Next verify exact driverCI/source, reconcile ledger, stage fresh root, publish
+manifest/admission before any watcher/launch. No automatic retry/full pass/cap
+increase. See JOINT_PROJECTED_PILOT001.md and VALUE_DECISION001.md. Complete norm,
+kernel construction, eta/root and physical scientific goal remain open.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 

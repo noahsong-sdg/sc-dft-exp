@@ -1,0 +1,28 @@
+{
+  "source_commit": "9daeef626337a18514ee29ab5ec965c664c698b9",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "9daeef626337a18514ee29ab5ec965c664c698b9",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46373348205"
+  },
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_tile.py",
+      "bytes": 4832,
+      "sha256": "f085efd0cdd74e6bec1db39fa0feae2c4d8f37353bd8561647b27cbbbc2d07e2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_joint_projected_tile.py",
+      "bytes": 9078,
+      "sha256": "79694f1cb16de271dc006eb4d9fc2c6aba0fcec12a31743a9a790a76d768c86c"
+    }
+  ],
+  "local_checks": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_tile001_local_checks.json",
+    "bytes": 1933,
+    "sha256": "9aa3664ad4ed074dd921b724d8c202e673aee42390bcab168f92523725fd94de"
+  },
+  "material_runtime_qualified": false,
+  "physical_response_verified": false
+}
