@@ -10,6 +10,22 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Full116basis coordinate/energy gate qualified; tail20 not computed.
+Read research/FULL_BASIS_GATE_RESULT001.md, full_basis_gate001_result.json and
+full_basis_gate001_validation.json. Fixedinvertiblebinary64Q, actualGramcongruence
+lower>=.9999999999991688; prefix96energyupper71.19626272575324,rawLsquarelower
+84.78013613140422. Complete tail20 energyupper<12.583873405581345 suffices
+for full116family Frobenius exclusion only. No actualtail/norm/root inferred.
+Independent exactcenter/radius all116rows plus12originalGram entries,traceand
+thresholdwitnessPASS. Firstreplay wrongrounded-v-unrounded assertionfailed,
+correctedpublicrecipe002 passes. No weakenedbound/tolerance. Primarywhole12.04s/
+55525376B,replayfailed.61s/28901376B,corrected2.28s/31801344B;zeroswaps.
+NEXT complete savedG tail20 contraction/error-amplification bound via exactS*Q,
+all134807columns andbothorientations, before anotherkernelprojection admission.
+No nativecall/guard/capincrease;351receipts/new41706.9638246228s/42000,
+remaining293.0361753772013s. Source379bd7a unchanged/CIqualified. No livejob.
+Physicalgoal incomplete; Brave/Docker/OrbStack/unrelatedprocesses untouched.
+
 Two-column material interval arithmetic pilot PASS, not a material inverse.
 Read research/PROJECTED_INVERSE_TILE_RESULT001.md and projected_inverse_tile001_result.json.
 Original exactkernel controls6projections/2squares PASS; actual116directions,

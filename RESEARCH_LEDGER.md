@@ -12139,3 +12139,14 @@ for twoLEFTcolumns and diagnosticK. No material inverse/fullnorm/response.
 293.0361753772013s/cap42000. Source379bd7a exactCI remainsqualified; no source
 changes/build. Guard/caffeinate gone. See PROJECTED_INVERSE_TILE_RESULT001.md.
 Next fullbasis remainder/candidate/coverage value-and-cost gate before fullpass.
+
+## 2026-11-30 full116 basis energy threshold
+
+Qualified invertibleQ on actual58directionGrams, commonGram lower
+.9999999999991688. Completeprefix96 energyupper71.19626272575324 gives strict
+missingtail20 upperthreshold12.583873405581345 for familyFrobenius exclusion.
+Tailnotcomputed; no newexclusion/operatornorm/root/physicalresult. Independent
+exactcenter/radius116rows/12congruence entries/trace/witnessPASS. Primary12.04s/
+55525376B; replay001 wrongroundedproofassertionfailed.61s/28901376B, corrected
+publicreplay002 passes2.28s/31801344B;zeroswaps. No native/guard/cap/sourcechange,
+351ledger unchanged. Next complete savedG tail20/errortransport, before fullpass.

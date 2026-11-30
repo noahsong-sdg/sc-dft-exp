@@ -1,0 +1,25 @@
+{
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/full_basis_gate001_result.json",
+    "bytes": 3406,
+    "sha256": "df93925ba8121250d42a46a6ceffb3d7e89df2f568e09b02af366040e532b96f"
+  },
+  "all_input_identities_match": true,
+  "all116_triangular_diagonals_positive": true,
+  "all116_rounded_Gram_Gershgorin_rows_replayed": true,
+  "all116_unrounded_exact_center_radius_rows_replayed": true,
+  "rounded_matrix_bound_not_substituted": true,
+  "selected_exact_original_Gram_congruence_controls": 12,
+  "prefix96_covariance_trace_independently_upper_bounded": true,
+  "exact_threshold_witness_conservative": true,
+  "Gram_helper_not_called": true,
+  "tail_energy_not_computed": true,
+  "family_frobenius_certificate_excluded": false,
+  "physical_response_verified": false,
+  "new_native_calls": 0,
+  "cost": {
+    "wall_s": 2.2509234589524567,
+    "peak_rss_bytes": 31801344,
+    "additional_unguarded_cost": true
+  }
+}
