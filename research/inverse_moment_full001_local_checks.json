@@ -1,0 +1,41 @@
+{
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full.py",
+      "bytes": 13453,
+      "sha256": "b5faa0d2e260946624672ce43b96817251a2b1f19e28af078afa48ba5d6216de"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_inverse_moment_full.py",
+      "bytes": 5324,
+      "sha256": "a826bed2336a18fc7da7acb26ee5416b9a394106b5ecf583c1defe624b275d10"
+    }
+  ],
+  "focused_tests": {
+    "count": 3,
+    "wall_s": 0.48,
+    "passed": true
+  },
+  "final_gate": {
+    "command": "python3.13 research/macos_research_checks_v2.py",
+    "tests": 1066,
+    "wall_s": 229.73,
+    "outer_wall_s": 229.94,
+    "outer_peak_rss_bytes": 172589056,
+    "exit": 0,
+    "skips": 0
+  },
+  "python_compile": {
+    "files": 721,
+    "doraise": true,
+    "passed": true
+  },
+  "moment_replay": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check_passed": true,
+  "separate_typecheck": "not configured",
+  "all_checks_and_planning_additional_cost": true,
+  "material_run_admitted": false
+}

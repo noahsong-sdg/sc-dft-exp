@@ -1,0 +1,10 @@
+{
+  "repeated_partial_tile_control": true,
+  "full_material_moments": false,
+  "tiles": 528,
+  "wall_s": 9.000387292355299,
+  "serialized_tile_bytes": 33641784,
+  "additional_unguarded_cost": true,
+  "outer_wall_s": 9.05,
+  "outer_peak_rss_bytes": 33456128
+}

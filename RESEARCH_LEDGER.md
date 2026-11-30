@@ -10985,3 +10985,8 @@ Exact publica4693e1 manifest/admission bytes matched before sole guarded launch.
 ## Moment pilot001 accepted; measured full-pass decision
 
 Both persisted analyses/standard parent closure PASS512columns/128exact controls. Guard65.38082512514666s/84426752B; readback69.36331233289093s/91471872B, separate recheck72.63451304240152s/89260032B extra. All340receipts already charged before acceptance:40380.60447783163/cap41000. Measured full-engine extrapolation357.199223113s;30%margin+100s allowance=564.358990047s fits619.3955221683718s remaining with55.036532121s headroom. No fullpass/retry/capincrease admitted. See research/INVERSE_MOMENT_PILOT_RESULT001.md and exact prospective recipes. Source/tests unchanged; documentation/data-only publication diff check required. Physical goal incomplete.
+
+
+## Complete low-memory moment owner locally qualified
+
+Traced pilot producer/analyzer retaining all tile matrices; new separate full owner streams one tile JSONL record and running outward C/T/R totals, preserves accepted pilot. Complete disjoint unequal-side ranges/remainders, all-column replay and exact per-tile controls; full coverage does not accept norm/physics. Three focused tests0.480sPASS;1066tests229.730s/no skips, outer229.94s/172589056B;721compile doraise/moment/diffPASS. No separate typecheck.528repeated-partial-tile aggregation/serialization control9.05s/33456128B, not full material data. Revised conservative forecast576.123990047s;600s guard reservation would fit current619.395522168s.340receipts rehashed; no ledger/cap change, no launch/retry admitted. Need exact public source CI, fresh staged manifest and public prospective admission. All analysis/tests/model/publication extra costs. Scientific goal incomplete.

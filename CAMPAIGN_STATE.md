@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Complete moment owner implemented with streamed tile JSONL and running outward
+C/T/R totals: no retained all-tile Python matrix list. Three focused testsPASS;
+full1066tests229.730s/no skips,721compile/moment/diffPASS. Full forecast including
+new aggregation/serialization control576.123990047s; prospective600s fits
+remaining619.395522168s. No full run/retry/capincrease admitted. Need exact
+public sourceCI then source-qualified fresh staging and public admission.
+Protocol research/INVERSE_MOMENT_FULL001.md. No heavy job live.
+
+
 Moment pilot001 accepted partial data: both persisted analyses and standard parent
 closure PASS512columns/128exact controls; guard65.38082512514666s/80.52MiB.
 Read research/INVERSE_MOMENT_PILOT_RESULT001.md and forecast JSON. New guarded
