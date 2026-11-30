@@ -10,6 +10,23 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Pairedcandidate OWNERS READY, notbuilt/launched. Read research/DIRECT_REUSE_OWNERS001.md,
+DIRECT_REUSE_BUILD_ADMISSION001.md. temperature_direct_reuse_build_v1.py +3newmake
+fragments phase direct-reuse-v1 selectscratch/localitysources,19freshcompiles,
+902cache/exactplan/object/console/library closure. Newtemperature_direct_reuse_
+pilot_v1.py binds acceptedoldpilot and hashesALL7818806Gentries plusindependent
+oldcontrols; rawterminalFalse. Fixtureoldbaseline/newcore396entriesmatch +unsampled
+finiteGmutationreject. 9focusedPASS3.428s; full1130PASS246.363s/whole246.51s/
+RSS180371456B/0swaps;755py_compilePASS/momentPASS/3recipeblockscompilePASS;
+exactownerCIpendingpublication. Candidatef244c09CI46459919616SUCCESS1121tests
+263.261s/10skips/newbitwisetestran/momentPASS. Newaudit348receiptsnew41661.403493497986,
+historical11357.646588291973;338.59650650201365sremain/cap42000. ONE60buildadmission
+only, no materialpilot/fullrun/capincrease/retry. NEXT exactownerCIthenstrictclean
+HEADsource staging via admission firstcodeblock(sourceSHA/runargs),publish/download
+manifest+admissionBEFOREscoped60buildguard/120quiet. WHOLEchargepublicationBEFORE
+independentacceptrecipe. Rawbuildname native-direct-build-result.json, rootnative-
+direct-reuse-build-v1-001. No localheavyjob remains; goalnotachieved.
+
 Direct projection locality CANDIDATE ready; no moreoptimizationround beforemeasurement.
 Read research/DIRECT_PROJECTION_REUSE001.md + direct_projection_reuse_v1.f90.
 LEFTjouter scans31,524,160B RIGHTpointarray upto32times; candidate iouter/jinner

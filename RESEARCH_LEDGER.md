@@ -12049,3 +12049,19 @@ typecheck. ExactsourceCIpending. Scratch42fdf8b CI46458236983SUCCESS1120tests
 charge; remaining338.59650650201365s. Next ONEfreshsourcebuild/controlledtiming
 selectingbothcandidates afterCIandpricedadmission, no moreoptimizationround
 beforemeasurement. Reliablephysicalresponse remainsunproved.
+
+
+### Fresh paired-candidate owner qualification (2026-11-30)
+
+Versioned builder/makefragments selectbothworkspace/localitysources under
+direct-reuse-v1 andrequire19freshcompiles/902cachecontrols/exactplan-console-object
+closure/reference libs. Versionedpilot bindsacceptedoldbaseline andcomparesALL
+Gentries byhash, plusindependentexistingcontrols; freshfixture executesnewcore
+againstoldbaseline anddetectsunsampledGcorruption. 9focusedPASS3.428s; full1130
+PASS246.363s (whole246.51s/RSS180371456B/0swaps);755py_compile(doraise)PASS,
+momentPASS,3prospectiverecipeblockscompilePASS,diffPASS; no separate typecheck.
+ExactownerCIpending. f244c09CI46459919616SUCCESS1121tests263.261s/10skips/newtest
+ran/momentPASS. Budgetaudit rehashes348receipts: new41661.403493497986/42000,
+historical11357.646588291973s. ONE60sbuildfits338.59650650201365sremaining;
+no materialpilot/capincrease/fullsweep/retryadmitted. Audit0.15s/RSS27131904B/0swaps
+extraunguarded. See DIRECT_REUSE_BUILD_ADMISSION001.md. No native launch yet.
