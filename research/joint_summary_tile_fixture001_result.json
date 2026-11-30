@@ -1,0 +1,26 @@
+{
+  "scope": "synthetic pure-Python enclosure formation only; no material coverage or full-pipeline forecast",
+  "source": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_summary_tile_enclosure.py",
+    "bytes": 3325,
+    "sha256": "3c67f24a8a7e2cd1d648d8aa7139d8c660ff53f7016196cff2960735877bc185"
+  },
+  "tiles": [
+    {
+      "rank": 58,
+      "columns": 64,
+      "dot_endpoints": 11136,
+      "wall_s": 0.22682720888406038
+    },
+    {
+      "rank": 58,
+      "columns": 256,
+      "dot_endpoints": 44544,
+      "wall_s": 0.8905469160526991
+    }
+  ],
+  "process_peak_rss_bytes": 37666816,
+  "new_material_kernel_calls": 0,
+  "full_analysis_cost_established": false,
+  "physical_response_verified": false
+}

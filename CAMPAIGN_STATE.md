@@ -3276,3 +3276,21 @@ weakenedcheck introduced. Next fullproofowner validates acceptedcontext ONCE,
 processes boundedtiles, rechecksclosure atacceptance; measure complete summary
 H/G/rawP/rawsquare enclosure formation and transport before fullpasscostgate.
 Historicalownersimmutable; Brave/Docker/OrbStack untouched. Fullgoal incomplete.
+
+## Bounded joint summary enclosure001 source qualified locally
+
+New joint_summary_tile_enclosure.py forms H/G/rawP/rawsquare endpoints without
+parentIO: factors exactexistingdotradius into rankwisealpha/beta/underflowconstant,
+percolumn Amax/Aerror; allcoefficientarithmeticexactFraction, outwardonlyatend.
+MandatoryCD0/QD0/Ufactorerrorvectors; no assumedmissingerror/W0/kernel/physical
+qualification. Rank<=64/columns<=256. Threeoracle/regressiontestsPASS0.006s;
+full1013PASS288.004s;700compile/moment/diffPASS. PriorprofileCI46345034345SUCCESS.
+Syntheticrank58 formation64columns0.226827209s/256columns0.890546916s, peak
+37666816B; fixture dot_endpoints countsPAIRS, notindividualfloats. Purearithmetic
+only, no fullpipelineprice/materialadmission. NewsourceCIafterpush.
+Detailsresearch/JOINT_SUMMARY_TILE_ENCLOSURE001.md and joint_summary_tile_fixture001_
+result.json. Next sourceCI then reconstruct actualacceptedfactorbounds/summary
+pilotONCE, requireendpointidentitywithfrozenH/G/rawP/rawreports; then bothorientation
+fullprooftransport/streamowner/costgate.0materialkernels/guard/capchange,
+native36004.44660149794s/36500unchanged. Allchecks/fixturesoverheadextra;
+no ownedjob/watch, Brave/Docker/OrbStack untouched. Scientificgoal incomplete.
