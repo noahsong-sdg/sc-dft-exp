@@ -21,6 +21,8 @@ class MatchedGridReceiptTests(unittest.TestCase):
             ('frequency_lower_008.py',[],'frequency_lower_008.json'),
             ('coating_mode_008.py',[],'coating_mode_008.json'),
             ('coating_retry_008.py',[],'coating_retry_008.json'),
+            ('matched_controls_009.py',[],'matched_controls_009.json'),
+            ('neighbor_modes_009.py',[],'neighbor_modes_009.json'),
         ]:
             with self.subTest(script=script,args=args),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory)

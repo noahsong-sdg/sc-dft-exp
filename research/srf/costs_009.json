@@ -1,0 +1,30 @@
+{
+  "authorization": "User continue approved the explicit proposed twenty-minute extension for matched 64-frequency controls and neighboring modes, stopping early once informative",
+  "phase_cap_seconds": 1200,
+  "measured_science_seconds": 381.55933250000004,
+  "development_and_test_allowance_seconds": 20,
+  "charge_seconds": 402,
+  "remaining_seconds": 798,
+  "previous_phase_remaining_seconds": 5,
+  "previous_remainder_not_added_to_new_cap": true,
+  "previous_cumulative_native_charge_seconds": 44479.9638246228,
+  "cumulative_native_charge_seconds": 44881.9638246228,
+  "stages": [
+    {
+      "receipt": "research/srf/matched_controls_009.json",
+      "sha256": "f2b2b73e03cf477189a8289e181bd3d7537b34d61bcd58cde3957d42f55a7ff0",
+      "wall_seconds": 85.271987958,
+      "max_rss_bytes": 193871872,
+      "swaps": 0,
+      "timer": "       85.41 real        80.15 user         0.94 sys\n           193871872  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               23695  page reclaims\n                4312  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                1013  voluntary context switches\n              172551  involuntary context switches\n        739431624801  instructions retired\n        262309990561  cycles elapsed\n            19218720  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/neighbor_modes_009.json",
+      "sha256": "778dba605a7add1a36828b78a3b039cd58898c62902c42049603eaa9cbc55959",
+      "wall_seconds": 296.287344542,
+      "max_rss_bytes": 191184896,
+      "swaps": 0,
+      "timer": "      296.37 real       281.77 user         1.41 sys\n           191184896  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27272  page reclaims\n                2310  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 243  voluntary context switches\n              261019  involuntary context switches\n       2827533939901  instructions retired\n        954847792565  cycles elapsed\n            22872352  peak memory footprint\n"
+    }
+  ]
+}

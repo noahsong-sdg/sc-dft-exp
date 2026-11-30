@@ -1,0 +1,188 @@
+{
+  "inputs": {
+    "frequency_lower_008.json": "a9246b4653ea07afa05e0d12b1649e6f448580d4d3cf93313ca7a69917c22505",
+    "frequency_control_008.json": "9f9282a7ea5b9973fb51edd6a63319547ae7ac2c494f5100079f49dc17a57760"
+  },
+  "sources": {
+    "neighbor_modes_009.py": "caba32fd79d3aec1d6880985e47047f0ad409ba9af1614210db460ae206a15eb",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "angles": 24,
+  "frequencies": 64,
+  "cells": [
+    36,
+    72
+  ],
+  "trace": [
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 2,
+      "sign": 1,
+      "logabs": -85.76733613686606
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 2.25,
+      "sign": 1,
+      "logabs": -78.92302367353255
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 2.75,
+      "sign": 1,
+      "logabs": -66.1371751118248
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 3,
+      "sign": 1,
+      "logabs": -59.88100952857764
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coupled",
+      "wave": 0,
+      "sign": 1,
+      "logabs": 686.4864741807936
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "substrate",
+      "wave": 0.25,
+      "sign": 1,
+      "logabs": 267.6957075035844
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "substrate",
+      "wave": 0.5,
+      "sign": 1,
+      "logabs": 331.6652194856973
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "substrate",
+      "wave": 1,
+      "sign": 1,
+      "logabs": 406.0263747389219
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "substrate",
+      "wave": 2,
+      "sign": 1,
+      "logabs": 489.0621479692395
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "substrate",
+      "wave": 3,
+      "sign": 1,
+      "logabs": 540.8320484298417
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "substrate",
+      "wave": 4,
+      "sign": 1,
+      "logabs": 578.6847037162738
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 0.5,
+      "sign": 1,
+      "logabs": -161.93558234017954
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 1,
+      "sign": 1,
+      "logabs": -125.71758307010637
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 1.5,
+      "sign": 1,
+      "logabs": -102.54829459399666
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 3.5,
+      "sign": 1,
+      "logabs": -48.7368086658399
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 4,
+      "sign": 1,
+      "logabs": -39.19879408027161
+    },
+    {
+      "qs": 7.5375,
+      "field": 2.824263544903542,
+      "block": "coating",
+      "wave": 5,
+      "sign": 1,
+      "logabs": -23.464686813400018
+    },
+    {
+      "qs": 7.55625,
+      "field": 2.8288980807305295,
+      "block": "coating",
+      "wave": 2,
+      "sign": 1,
+      "logabs": -86.35077428697154
+    },
+    {
+      "qs": 7.55625,
+      "field": 2.8288980807305295,
+      "block": "coating",
+      "wave": 2.25,
+      "sign": 1,
+      "logabs": -80.87519196309121
+    },
+    {
+      "qs": 7.55625,
+      "field": 2.8288980807305295,
+      "block": "coating",
+      "wave": 2.75,
+      "sign": -1,
+      "logabs": -68.47983026814661
+    },
+    {
+      "qs": 7.55625,
+      "field": 2.8288980807305295,
+      "block": "coating",
+      "wave": 3,
+      "sign": 1,
+      "logabs": -60.93029148921848
+    }
+  ],
+  "wall_seconds": 296.287344542
+}

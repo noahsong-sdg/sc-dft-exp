@@ -12396,3 +12396,9 @@ Checkpoint007 final code verification: CI https://github.com/noahsong-sdg/sc-dft
 Explicit proposed ten-minute extension approved by continue: science 574.081755999s plus20s allowance, rounded to595s. Final coating-only retry announced before launch and charged separately to retained15s, closing previous600s phase at600s; no reset. Total additional charge610s; cumulative44479.9638246228s. Three timeout receipts retained, including native overruns; one successful retry. Zero swaps, no unrelated process intervention. See costs_008.json and source/input hashes.
 
 Checkpoint 008 final verification: CI https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46532914392 PASS at b616f97; 1,194 tests in 209.621 s, native compiler checks and moment replay. Source/input hashes PASS for all six receipts. No source or numerical receipt changed by this verification note.
+
+## 30 November — matched-cutoff and neighboring modes checkpoint 009
+
+> **Checkpoint 009:** matched 64-frequency comparison and neighboring modes retain an **11.61–11.79% apparent separation**: sampled stack bracket 2.82426–2.82890 versus crossed bulk point 2.53048. Lower stack state retains positive signs at all tested layer waves and coupled k=0. Not a certified enhancement. [Results and limits](research/srf/MATCHED_MODES_009.md). New phase **402/1,200 s**, **798 s remain**; no scientific job running.
+
+User continue approved explicit proposed20-minute extension, stopping early once informative. Science381.559332500s plus20s overhead allowance, rounded to402s. Cumulative44881.9638246228s; previous5s retained separately, no reset. Both stages completed, zero swaps; no kernel/default change or unrelated workload intervention. Source/input hashes and raw timers: costs_009.json.

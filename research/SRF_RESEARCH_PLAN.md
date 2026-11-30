@@ -81,3 +81,9 @@ Next finish the one interrupted upper-state mode, then bracket the first local c
 > **Checkpoint 008:** finer-grid 32-frequency local crossing: **2.82638–2.82753**. Doubling frequency cutoff changes a mode sign; a single coating-mode 64-frequency bracket is **2.82426–2.82890**, not a full threshold. Higher-cutoff bulk comparison remains incomplete. [Evidence, timeouts and next decision](srf/LOCAL_FREQUENCY_008.md). New phase **595/600 s**, **5 s remain**; prior 15-second remainder consumed separately. No scientific job running.
 
 The next matched controls must use the higher cutoff, saved profiles and only the needed mode blocks. Frequency sensitivity invalidates the earlier narrow root as an accuracy estimate. The material-level goal remains unfinished.
+
+## Matched-cutoff modes checkpoint 009
+
+> **Checkpoint 009:** matched 64-frequency comparison and neighboring modes retain an **11.61–11.79% apparent separation**: sampled stack bracket 2.82426–2.82890 versus crossed bulk point 2.53048. Lower stack state retains positive signs at all tested layer waves and coupled k=0. Not a certified enhancement. [Results and limits](srf/MATCHED_MODES_009.md). New phase **402/1,200 s**, **798 s remain**; no scientific job running.
+
+The previously missing higher-cutoff bulk and lower substrate checks now complete. Focus next on identical-state domain/depth/cutoff controls and independent low-temperature references, not a wider thickness sweep. The validated scientific goal remains open.
