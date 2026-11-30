@@ -1,3 +1,5 @@
+> **Checkpoint 004:** surface-focused microscopic crossing 0.8521–0.8549 Bc(T), overlapping independent finite-kappa GL 0.8515–0.8535. Frequency-cutoff shift at the tested point is 0.012%. The low-temperature enhancement has not yet been retested on matched surface grids. [Reference controls and next computation](research/srf/REFERENCE_004.md). Current phase charge **1,196/1,200 s; 4 s remain**. No scientific job is running. Earlier checkpoint text below is retained history.
+
 # Current campaign state — 30 November 2026
 
 ## Checkpoint 003: coupled calculation executed; validation remains open

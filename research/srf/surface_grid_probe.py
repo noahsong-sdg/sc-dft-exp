@@ -15,7 +15,7 @@ from bcs_reference import free_energy_field_ratio
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--case',choices=['surface','frequency','temperature'],default='surface')
+    parser.add_argument('--case',choices=['surface','frequency','temperature','root'],default='surface')
     case=parser.parse_args().case
     output=Path(__file__).with_name(f'{case}_grid_probe_004.json')
     if output.exists():raise SystemExit('Existing receipt retained.')
@@ -37,7 +37,7 @@ def main():
     frequencies=32 if case=='frequency' else 16
     result=dict(seed_receipt=source.name,seed_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
                 case=case,ratio=ratio,cells=128,grading=6,length=length,angles=8,frequencies=frequencies,
-                waves=[wave*scale for wave in [.04,.06,.08]],trace=[],sources={name:hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
+                waves=[wave*scale for wave in ([.08] if case=='root' else [.04,.06,.08])],trace=[],sources={name:hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
                 for name in ['surface_grid_probe.py','stability.py','response.f90']})
     def timeout(signum,frame):raise TimeoutError('55-second surface-grid control limit reached.')
     signal.signal(signal.SIGALRM,timeout);signal.alarm(55)
@@ -57,7 +57,7 @@ def main():
             result['first_cell']=float(model.x[1])
             result['old_first_cell']=float(old.x[1])
             result['bc_ratio']=free_energy_field_ratio(ratio,model.bulk)
-            for qs in [value*scale for value in [.13,.1325]]:
+            for qs in [value*scale for value in ([.13125,.131875] if case=='root' else [.13,.1325])]:
                 solved=model.solve(qs,seed);seed=solved['state']
                 # Persist the converged state before the more expensive mode checks.
                 row=dict(qs=qs,field=solved['field'],residual=solved['history'][-1],

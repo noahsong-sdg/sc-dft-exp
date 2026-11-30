@@ -80,17 +80,18 @@ class StabilityTests(unittest.TestCase):
         self.assertEqual(profile['field'],0)
 
     def test_stack_jacobian_and_interface(self):
-        model=stability.Stack(self.transport,2,6,8)
-        profile=model.solve(.8)
-        state=profile['state'];direction=np.sin(np.arange(len(state)));eps=1e-6
-        base,jac,_=model.assemble(state,.8)
-        plus=model.assemble(state+eps*direction,.8)[0]
-        minus=model.assemble(state-eps*direction,.8)[0]
-        self.assertLess(np.max(np.abs((plus-minus)/(2*eps)-np.einsum('ij,j->i',jac,direction))),1e-6)
-        self.assertLess(np.max(np.abs(base)),1e-8)
-        self.assertGreater(profile['film']['gap'].min(),0)
-        for wave in [0,.5]:
-            self.assertTrue(all(np.isfinite(m).all() for m in model.matrices(profile,wave)))
+        for grading in [0,2]:
+            model=stability.Stack(self.transport,2,6,8,film_grading=grading,substrate_grading=grading)
+            profile=model.solve(.8)
+            state=profile['state'];direction=np.sin(np.arange(len(state)));eps=1e-6
+            base,jac,_=model.assemble(state,.8)
+            plus=model.assemble(state+eps*direction,.8)[0]
+            minus=model.assemble(state-eps*direction,.8)[0]
+            self.assertLess(np.max(np.abs((plus-minus)/(2*eps)-np.einsum('ij,j->i',jac,direction))),1e-6)
+            self.assertLess(np.max(np.abs(base)),1e-8)
+            self.assertGreater(profile['film']['gap'].min(),0)
+            for wave in [0,.5]:
+                self.assertTrue(all(np.isfinite(m).all() for m in model.matrices(profile,wave)))
 
     def test_signature_and_stale_accelerate_flags(self):
         with warnings.catch_warnings():
@@ -117,6 +118,12 @@ class StabilityTests(unittest.TestCase):
         derivative=(plus['field']-minus['field'])/(2*eps)
         self.assertAlmostEqual(abs(residual[model.cells])*math.pi*model.kappa/math.sqrt(6),
                                abs(derivative),places=6)
+
+    def test_uniform_stack_preserves_published_background(self):
+        transport=stability.Transport(self.library,8,32)
+        model=stability.Stack(transport,3,12,24)
+        profile=model.solve(.5)
+        self.assertAlmostEqual(profile['field'],.19286302362867766,places=9)
 
     def test_normal_film_has_no_supercurrent(self):
         # A film has no superconducting bulk seed imposed at its back surface.

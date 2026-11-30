@@ -1,0 +1,56 @@
+{
+  "stages": [
+    {
+      "receipt": "research/srf/surface_grid_probe_004.json",
+      "sha256": "1eea30edb521450ff52062f92567b215193be073ddf779b51c0c70cf190be49f",
+      "wall_seconds": 13.984376458,
+      "max_rss_bytes": 194330624,
+      "swaps": 0,
+      "timer": "       14.09 real        13.53 user         0.17 sys\n           194330624  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               26203  page reclaims\n                2830  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 561  voluntary context switches\n                3349  involuntary context switches\n        165136488172  instructions retired\n         54434731654  cycles elapsed\n            32063776  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/frequency_grid_probe_004.json",
+      "sha256": "d1da30575edb49a7ba57814600900a12fe0163b4a653573593446885408f18ab",
+      "wall_seconds": 26.498014417,
+      "max_rss_bytes": 192479232,
+      "swaps": 0,
+      "timer": "       26.56 real        26.09 user         0.18 sys\n           192479232  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               28710  page reclaims\n                 503  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 168  voluntary context switches\n               10156  involuntary context switches\n        328973959510  instructions retired\n        109080573677  cycles elapsed\n            32473400  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/temperature_grid_probe_004.json",
+      "sha256": "838089eb1e6c3fc7393b1f33db200e06dadf115cc35b377c2d455453c50ec98e",
+      "wall_seconds": 13.915901,
+      "max_rss_bytes": 190939136,
+      "swaps": 0,
+      "timer": "       13.96 real        13.63 user         0.14 sys\n           190939136  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               28528  page reclaims\n                 309  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                  21  voluntary context switches\n                7224  involuntary context switches\n        165072402536  instructions retired\n         54436042968  cycles elapsed\n            28803384  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/root_grid_probe_004.json",
+      "sha256": "c47593fcf6cafcbaabb46e45e53d31c24677b7a3fa67cd59723fce6672c7a068",
+      "wall_seconds": 10.974931333,
+      "max_rss_bytes": 190529536,
+      "swaps": 0,
+      "timer": "       11.05 real        10.56 user         0.14 sys\n           190529536  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               26057  page reclaims\n                2429  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 142  voluntary context switches\n                9689  involuntary context switches\n        110077412794  instructions retired\n         36584329301  cycles elapsed\n            27115808  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/gl_reference_004.json",
+      "sha256": "03de50339c5a3622608ce3ec08e143ed51e388afb5ec3ac95db8c691ceac0765",
+      "wall_seconds": 0.27154995800000004,
+      "timer": "        0.35 real         0.30 user         0.02 sys\n            33898496  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                2592  page reclaims\n                 163  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                 120  voluntary context switches\n                1254  involuntary context switches\n          2802949148  instructions retired\n          1244358823  cycles elapsed\n            27312416  peak memory footprint\n"
+    }
+  ],
+  "measured_science_seconds": 65.644773166,
+  "development_and_test_allowance_seconds": 18,
+  "charge_seconds": 84,
+  "previous_phase_charge_seconds": 1112,
+  "total_phase_charge_seconds": 1196,
+  "phase_cap_seconds": 1200,
+  "remaining_seconds": 4,
+  "cumulative_native_charge_seconds": 43104.9638246228,
+  "sources": {
+    "research/srf/surface_grid_probe.py": "8671db444d99056bdbc50156ed3b1d76ed250295a864d4e6e4f3994594a3514f",
+    "research/srf/gl_reference.py": "9c787a682388506c70c28d5b2cc9b8bf3aa8cf02fe1aae147aace85559273880",
+    "research/srf/stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "research/srf/response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  }
+}

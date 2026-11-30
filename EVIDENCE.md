@@ -1,3 +1,5 @@
+> **Checkpoint 004 — 30 November:** near-Tc discrepancy greatly reduced with surface-focused nodes; independent GL and microscopic sampled intervals overlap. Matched low-temperature stack/control execution is prepared, not yet run. Fifteen focused checks pass. [Evidence, measured costs, failures and limitations](research/srf/REFERENCE_004.md).
+
 > **Checkpoint 003 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46517740695) passed at `b6d7052`: 1,188 tests, compiler checks and moment replay. This does not close the scientific convergence gate.
 
 > **Checkpoint 003 — 30 November:** linearized transport and coupled ideal-stack scans implemented; three thicknesses compared against both bulk controls. Candidate enhancement remains provisional because an independent near-Tc reference exposes unresolved depth sensitivity. Seventeen focused checks pass. Failures, costs, model boundaries and raw receipts: [STABILITY_003.md](research/srf/STABILITY_003.md).

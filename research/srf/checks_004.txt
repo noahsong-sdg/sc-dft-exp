@@ -1,0 +1,138 @@
+Initial focused checks:
+test_gradient_energy_and_natural_boundary (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_london_and_large_kappa_field_normalization (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_probe_preserves_stale_receipt_before_loading_seed (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_zero_field_bulk_and_positive_hessian (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_bare_reference_profile_and_turning_operator (research.test_srf_stability.StabilityTests) ... ok
+test_cell_against_independent_runge_kutta (research.test_srf_stability.StabilityTests) ... ok
+test_invalid_profile_boundary (research.test_srf_stability.StabilityTests) ... ok
+test_newton_reuses_accepted_linearization (research.test_srf_stability.StabilityTests) ... ok
+test_nonuniform_derivatives_and_bulk (research.test_srf_stability.StabilityTests) ... ok
+test_normal_film_has_no_supercurrent (research.test_srf_stability.StabilityTests) ... ok
+test_signature_and_stale_accelerate_flags (research.test_srf_stability.StabilityTests) ... ok
+test_stack_jacobian_and_interface (research.test_srf_stability.StabilityTests) ... ok
+test_tangent_against_numeric_profiles_including_film (research.test_srf_stability.StabilityTests) ... ok
+test_warm_probe_preserves_stale_receipt (research.test_srf_stability.StabilityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 4.017s
+
+OK
+        4.08 real         2.78 user         0.10 sys
+           117391360  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               29856  page reclaims
+                 353  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   2  signals received
+                  91  voluntary context switches
+                1930  involuntary context switches
+         46678841042  instructions retired
+          7704507869  cycles elapsed
+            25592096  peak memory footprint
+
+Caught seed-alias regression during development:
+test_gradient_energy_and_natural_boundary (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_london_and_large_kappa_field_normalization (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_probe_preserves_stale_receipt_before_loading_seed (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_zero_field_bulk_and_positive_hessian (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_bare_reference_profile_and_turning_operator (research.test_srf_stability.StabilityTests) ... ok
+test_cell_against_independent_runge_kutta (research.test_srf_stability.StabilityTests) ... ok
+test_invalid_profile_boundary (research.test_srf_stability.StabilityTests) ... ok
+test_newton_reuses_accepted_linearization (research.test_srf_stability.StabilityTests) ... ok
+test_nonuniform_derivatives_and_bulk (research.test_srf_stability.StabilityTests) ... ok
+test_normal_film_has_no_supercurrent (research.test_srf_stability.StabilityTests) ... ok
+test_signature_and_stale_accelerate_flags (research.test_srf_stability.StabilityTests) ... ok
+test_stack_jacobian_and_interface (research.test_srf_stability.StabilityTests) ... ERROR
+test_tangent_against_numeric_profiles_including_film (research.test_srf_stability.StabilityTests) ... ok
+test_uniform_stack_preserves_published_background (research.test_srf_stability.StabilityTests) ... ERROR
+test_warm_probe_preserves_stale_receipt (research.test_srf_stability.StabilityTests) ... ok
+
+======================================================================
+ERROR: test_stack_jacobian_and_interface (research.test_srf_stability.StabilityTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/noahs/Developer/sc-dft-exp/research/test_srf_stability.py", line 85, in test_stack_jacobian_and_interface
+    profile=model.solve(.8)
+  File "/Users/noahs/Developer/sc-dft-exp/research/srf/stability.py", line 220, in solve
+    seed=np.r_[np.full(nc+1,self.film.bulk),np.full(self.ns,self.substrate.bulk),potential[1:n]]
+NameError: name 'nc' is not defined
+
+======================================================================
+ERROR: test_uniform_stack_preserves_published_background (research.test_srf_stability.StabilityTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/noahs/Developer/sc-dft-exp/research/test_srf_stability.py", line 125, in test_uniform_stack_preserves_published_background
+    profile=model.solve(.5)
+  File "/Users/noahs/Developer/sc-dft-exp/research/srf/stability.py", line 220, in solve
+    seed=np.r_[np.full(nc+1,self.film.bulk),np.full(self.ns,self.substrate.bulk),potential[1:n]]
+NameError: name 'nc' is not defined
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.942s
+
+FAILED (errors=2)
+        3.00 real         2.70 user         0.10 sys
+           117489664  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               29882  page reclaims
+                 321  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   2  signals received
+                  16  voluntary context switches
+                2331  involuntary context switches
+         45403125393  instructions retired
+          7477988950  cycles elapsed
+            26100024  peak memory footprint
+
+Corrected final focused gate:
+test_gradient_energy_and_natural_boundary (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_london_and_large_kappa_field_normalization (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_probe_preserves_stale_receipt_before_loading_seed (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_zero_field_bulk_and_positive_hessian (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_bare_reference_profile_and_turning_operator (research.test_srf_stability.StabilityTests) ... ok
+test_cell_against_independent_runge_kutta (research.test_srf_stability.StabilityTests) ... ok
+test_invalid_profile_boundary (research.test_srf_stability.StabilityTests) ... ok
+test_newton_reuses_accepted_linearization (research.test_srf_stability.StabilityTests) ... ok
+test_nonuniform_derivatives_and_bulk (research.test_srf_stability.StabilityTests) ... ok
+test_normal_film_has_no_supercurrent (research.test_srf_stability.StabilityTests) ... ok
+test_signature_and_stale_accelerate_flags (research.test_srf_stability.StabilityTests) ... ok
+test_stack_jacobian_and_interface (research.test_srf_stability.StabilityTests) ... ok
+test_tangent_against_numeric_profiles_including_film (research.test_srf_stability.StabilityTests) ... ok
+test_uniform_stack_preserves_published_background (research.test_srf_stability.StabilityTests) ... ok
+test_warm_probe_preserves_stale_receipt (research.test_srf_stability.StabilityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.351s
+
+OK
+        3.42 real         3.12 user         0.12 sys
+           116129792  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               29992  page reclaims
+                 321  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   2  signals received
+                  15  voluntary context switches
+                6719  involuntary context switches
+         60463755347  instructions retired
+         10118226513  cycles elapsed
+            27017528  peak memory footprint

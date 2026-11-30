@@ -156,13 +156,20 @@ class Stack:
     independent phase variations are allowed. Only the k=0 operator shares A.
     """
     def __init__(self,transport,thickness,film_cells=12,substrate_cells=24,
-                 lambda_ratio=120/32,critical_field_ratio=.54/.2,tc_ratio=18/9.25):
+                 lambda_ratio=120/32,critical_field_ratio=.54/.2,tc_ratio=18/9.25,
+                 film_grading=0,substrate_grading=0):
         self.transport=transport;self.nc=film_cells;self.ns=substrate_cells
         self.lambda_ratio=lambda_ratio;self.bc_ratio=critical_field_ratio
         self.xi_ratio=1/(lambda_ratio*critical_field_ratio)
         self.film=Film(transport,film_cells,thickness/self.xi_ratio,
                        .2/tc_ratio,KAPPA*lambda_ratio/self.xi_ratio)
-        self.substrate=HalfSpace(transport,substrate_cells)
+        if film_grading:
+            # Resolve both specular film surfaces, rather than just its outer face.
+            u=np.linspace(0,1,film_cells+1)
+            left=np.expm1(film_grading*2*np.minimum(u,1-u))/(2*math.expm1(film_grading))
+            self.film.x=self.film.length*np.where(u<=.5,left,1-left)
+            self.film.first,self.film.second=difference(self.film.x)
+        self.substrate=HalfSpace(transport,substrate_cells,grading=substrate_grading)
         self.ng=film_cells+1+substrate_cells
         self.np=film_cells+substrate_cells
 
@@ -172,8 +179,8 @@ class Stack:
         potential=np.r_[state[ng:],0.] if fixed_field else np.r_[qs,state[ng:],0.]
         pc=potential[:sc];ps=potential[nc:]
         gc=gaps[:sc];gs=np.r_[gaps[sc:],self.substrate.bulk]
-        rc,jc,jgc,_,jyc,_=self.transport.evaluate(gc,self.xi_ratio*pc,self.film.length,self.film.ratio,film=True)
-        rs,js,jgs,_,jys,_=self.transport.evaluate(gs,ps,self.substrate.length)
+        rc,jc,jgc,_,jyc,_=self.transport.evaluate(gc,self.xi_ratio*pc,self.film.length,self.film.ratio,film=True,coordinates=self.film.x)
+        rs,js,jgs,_,jys,_=self.transport.evaluate(gs,ps,self.substrate.length,coordinates=self.substrate.x)
         count=len(state);mc=np.zeros((3*sc,count));ms=np.zeros((3*ss,count))
         mc[:sc,:sc]=np.eye(sc);ms[:ns,sc:ng]=np.eye(ns)
         offset=0 if fixed_field else 1
@@ -206,11 +213,11 @@ class Stack:
 
     def solve(self,qs,seed=None):
         if seed is None:
-            n=self.np;nc=self.nc
-            x=np.r_[np.linspace(0,self.film.length*self.xi_ratio,nc+1),
-                    self.film.length*self.xi_ratio+np.linspace(0,8,self.ns+1)[1:]]
+            n=self.np
+            x=np.r_[self.film.x*self.xi_ratio,
+                    self.film.length*self.xi_ratio+self.substrate.x[1:]]
             potential=qs*np.exp(-x/(KAPPA*self.lambda_ratio))
-            seed=np.r_[np.full(nc+1,self.film.bulk),np.full(self.ns,self.substrate.bulk),potential[1:n]]
+            seed=np.r_[np.full(self.nc+1,self.film.bulk),np.full(self.ns,self.substrate.bulk),potential[1:n]]
         state,details,history=newton(lambda y:self.assemble(y,qs),seed)
         details.update(state=state,qs=qs,history=history)
         return details
