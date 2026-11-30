@@ -19,6 +19,7 @@ Independent exactdense noninverse/nonsymmetric3/4blockcontrols/actualrank64
 and138RHS/identity/shape/nonfinite/overflow5PASS1.309s. Full1145PASS403.070s
 (whole403.40)/180387840B/zeroswaps;759projectcompile/momentPASS. Initialrawvendor
 Python2recursivecompilefailurepreserved; correctedgit-ownedscopePASS.
+Exactsource6c8039e CI46479926420 is LIVE; follow to terminal, no restart.
 NEXT exactsourcepublicCI, then bounded action-error/materialownership and
 realpartialcostpilot decision. No newmaterialrun/build/guard/capincrease.
 351receiptledgerunchanged41706.9638246228/42000s,remaining293.0361753772013s.
