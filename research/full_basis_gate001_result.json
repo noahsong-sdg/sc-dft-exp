@@ -1,0 +1,86 @@
+{
+  "scope": "Full116 basis Gram qualification and missing20-direction energy threshold only",
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_full001_manifest.json",
+      "bytes": 3182628,
+      "sha256": "ee0437b287c68126ca4e860999cf2eefbfa50f21938b8b2467f2c670d4ada5e3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_full001_result.json",
+      "bytes": 1043400,
+      "sha256": "546e3c7779b5399e28e13f655b1c98c4ef609a7c90e3b7970c486696a55fe6d6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_result.json",
+      "bytes": 703313,
+      "sha256": "ac52a0ddd26a12d860f67d71c9d044a306d430501038671896e4a14978771994"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_point_full001_result.json",
+      "bytes": 8657,
+      "sha256": "e040e17c893ea6a185e7534b582d1f64a7ad6bcc3dfb35da6e1f8b180479e4c1"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_expansion_screen001_result.json",
+      "bytes": 2428247,
+      "sha256": "018ee1c9d87168f529931f9efb2920cf329052bfa913af0a8d791da1a882644b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/FULL_BASIS_GATE_ADMISSION001.md",
+      "bytes": 5758,
+      "sha256": "06d3a0314c56707c499496af6773c70cd59e7667fd5840921395b440f8294100"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_gram_enclosure.py",
+      "bytes": 2889,
+      "sha256": "160bb4c0f940c4a5d673904de0e84ba01376bbef13a6b26068a64f7fbbc79ed0"
+    }
+  ],
+  "transform_payload": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/full-basis-gate-001/basis-transforms.json",
+    "bytes": 434386,
+    "sha256": "a803303b62b27107af497aac552f494b9bc8cb49fa38b67b5dda95751453eff5"
+  },
+  "blocks": [
+    {
+      "side": 1,
+      "full_basis_directions": 58,
+      "transformed_Gram_lower": 0.9999999999994947,
+      "transformed_Gram_upper": 1.000000000000505,
+      "prefix48_projected_energy_upper": 36.10478360240412,
+      "remaining_directions": 10
+    },
+    {
+      "side": 2,
+      "full_basis_directions": 58,
+      "transformed_Gram_lower": 0.9999999999991688,
+      "transformed_Gram_upper": 1.0000000000008338,
+      "prefix48_projected_energy_upper": 35.091479123349124,
+      "remaining_directions": 10
+    }
+  ],
+  "complete_raw_L_square_interval": [
+    84.78013613140422,
+    84.7801361342188
+  ],
+  "common_transformed_Gram_lower": 0.9999999999991688,
+  "prefix96_projected_energy_upper": 71.19626272575324,
+  "strict_tail20_energy_upper_threshold_for_Frobenius_exclusion": 12.583873405581345,
+  "threshold_exact": {
+    "numerator": "996997167236327948147124978489",
+    "denominator": "79228162514264337593543950336"
+  },
+  "proof": "Every K: ||I-(I+ZKZ^T)(I-L)||F^2 >= Rlo-(prefix_energy_upper+tail_energy_upper)/a. Q is fixed invertible binary64; Gram(ZQ)>=aI>0. A tail upper below a*(Rlo-1)-prefix_upper excludes this family Frobenius certificate, not operator norm or roots.",
+  "tail_energy_not_computed": true,
+  "family_frobenius_certificate_excluded": false,
+  "material_inverse_selected": false,
+  "operator_norm_failure_proved": false,
+  "physical_response_verified": false,
+  "new_native_calls": 0,
+  "cost": {
+    "wall_s": 11.876471542287618,
+    "peak_rss_bytes": 55508992,
+    "additional_unguarded_saved_analysis": true
+  }
+}
