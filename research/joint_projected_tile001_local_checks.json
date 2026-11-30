@@ -1,0 +1,65 @@
+{
+  "base_commit_before_slice": "9a69e09a990d28ebfe499a0b1f2981ed17d930f2",
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_tile.py",
+      "bytes": 4832,
+      "sha256": "f085efd0cdd74e6bec1db39fa0feae2c4d8f37353bd8561647b27cbbbc2d07e2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_joint_projected_tile.py",
+      "bytes": 9078,
+      "sha256": "79694f1cb16de271dc006eb4d9fc2c6aba0fcec12a31743a9a790a76d768c86c"
+    }
+  ],
+  "focused_checks": [
+    {
+      "tests": 5,
+      "wall_s": 0.502,
+      "status": "PASS"
+    },
+    {
+      "tests": 6,
+      "wall_s": 0.316,
+      "status": "PASS"
+    }
+  ],
+  "full_gate": {
+    "command": "/opt/homebrew/opt/python@3.13/bin/python3.13 research/macos_research_checks_v2.py",
+    "session": 63536,
+    "terminal_exit": 0,
+    "tests": 1031,
+    "test_wall_s": 232.648,
+    "outer_wall_s": 232.96,
+    "outer_maximum_resident_set_size_bytes": 196853760,
+    "log": {
+      "path": "/tmp/sc-dft-joint-projected-tile001-fullchecks.log",
+      "bytes": 193001,
+      "sha256": "863016a752d76b6d7c97d7ac50a02dad97b56f4cee813ebf6145eef7ee500ac3"
+    }
+  },
+  "python_compile": {
+    "files": 706,
+    "doraise": true,
+    "status": "PASS"
+  },
+  "moment_replay": {
+    "exit": 0,
+    "log": {
+      "path": "/tmp/sc-dft-joint-projected-tile001-moment.log",
+      "bytes": 4769,
+      "sha256": "4e3a11765b4481f0fe372f898bedbc4783c21f6ac6798a3590df9d18ee5138cc"
+    }
+  },
+  "diff_check": "PASS",
+  "separate_typecheck": "not configured",
+  "public_source_ci": "pending source publication",
+  "new_material_jobs": 0,
+  "new_kernel_calls": 0,
+  "new_guarded_native_total_s": 38824.70178312296,
+  "new_guarded_cap_s": 41000,
+  "additional_tests_and_preparation_excluded_from_guarded_ledger": true,
+  "material_norm_certified": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false
+}

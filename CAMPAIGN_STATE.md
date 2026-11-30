@@ -18,10 +18,13 @@ See research/JOINT_PROOF_STREAM_RESULT001.md and result/validation JSON.
 Guard1828.8030447084457s, sampled group peak100302848B (~95.66MiB).
 New ledger38824.70178312296s/cap41000; remaining2175.2982168770395s;
 historical11357.646588291973s separate, combined50182.34837141493s.
-No owned job active; all exact sessions terminal0. Next bounded projected-tile
-algebra/test implementation, then a separately qualified BOTH-orientation saved
-pilot with measured-value/public source-CI/admission gates. No automatic extra
-run/retry/cap increase. Kernel construction, eta/root and full goal remain open.
+No owned job active; all exact sessions terminal0. New joint_projected_tile.py
+implements BOTH signed output projections and full covariance. Six focused exact
+tests and full1031tests/706compile/moment/diff pass; see JOINT_PROJECTED_TILE001.md.
+Public source CI pending publication. Next explicit saved-pilot owner/provenance,
+BOTH-orientation coverage/recheck and measured-value/admission gates before any
+material launch. No automatic extra run/retry/cap increase. Kernel construction,
+eta/root and full goal remain open.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 

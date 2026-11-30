@@ -10833,3 +10833,26 @@ Next implement/test complete joint projected tile algebra; fresh measured saved
 BOTH-orientation pilot admission only after exact public source-CI/budget gates.
 No automatic sweep/retry/extra-run/cap increase. README/current state updated;
 full scientific objective remains incomplete. Publication diffcheck required.
+
+
+## Joint projected arithmetic001: exact dense/covariance controls pass
+
+Traced limitation: frozen complete proof discards column correlations into a
+Frobenius sum. New separate90-line joint_projected_tile.py retains BOTH output
+signed Z projections and full stacked covariance, including cross-side entries;
+no frozen helper/source/accepted result changed. Strict native interval products
+respect≤64 inner dimension and≤256input tiles; exact Fraction piece sums and
+existing symmetry/Gershgorin yield conditional Y norm inputs. No material owner,
+coverage inference or physical/root/norm adoption added.
+Six focusedtestsPASS0.316s; unequal2+3 dense E/Y with Q!=U,D!=D0,noninverseW,
+nonorthogonal transforms; exact all-principal-minor PSD spectral check; signed
+input64corners;137-column64+64+9covariance; maximum64rows/256columns; invalid
+shape/point/symmetry/PSD upper controls; complete Frobenius>1/projected<1fixture.
+Full gate63536terminal0:1031tests232.648s,outer232.96s/196853760B;706Python
+compile doraise,moment,diffPASS. All additional to ledger38824.70178312296s/
+cap41000 unchanged. New kernels/material jobs0; no owned job active.
+JOINT_PROJECTED_TILE001.md/local_checksJSON retain scope and evidence. Public
+exact source CI pending publication; next explicit small BOTH-orientation saved
+pilot owner with provenance/coverage regression tests, measured-value/budget/
+public admission. Actual material projected width/runtime/norm still unknown;
+full scientific objective remains incomplete.
