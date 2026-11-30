@@ -10,8 +10,8 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: fresh version4build admitted/staged (last section below);
-no native study active. Current native total35992.47109883124s/cap36500.
+Latest checkpoint: fresh version4build accepted (last section below);
+no native study active. Current native total36004.44660149794s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 
@@ -3155,3 +3155,19 @@ Entireguard charged: new native35992.47109883139s -> 36004.44660149794s/cap36500
 headroom495.5533985020593s. No retry/cap increase; historical separate.
 Persisted build/source/plan/output/cache/link recheck still pending, executable
 not accepted merely from guardPASS. Next exactindependent postcheck recipe.
+
+## Fresh native joint build v4 result001 accepted
+
+Sole guardPASS11.97550266655162s/60; individual133169152B/group97730560B.
+Session50088terminal0/watchcompleted; guard59067/caffeinate59379gone. Fullcharge
+publicb87e43d before acceptance.19freshcustomcompiles, exactplan/console/objects/
+referenceBLASlinks,902cachechecksPASS; arm64/noAccelerate/historicalobjectsfalse.
+3227acceptedpins independently rechecked; postcheck8.33365858439356s/35160064B
+extra. Source8bb29f4/CI46337970638SUCCESS,997sourcegatePASS.
+Public research/cross_projection_build_v4_001_manifest/result.json and
+research/NATIVE_JOINT_BUILD_V4_RESULT001.md. Newnative36004.44660149794s/cap36500;
+495.5533985020593sheadroom; historicalseparate. No ownedjob/watcher, retry/cap
+increase or Brave/Docker/OrbStack changes. Materialruntime/fullnorm/physicsfalse.
+Next versioned material owner/readback with both complete control orientations,
+actualweights/count-aware aggregate checks; then prospective full-pass value/
+cost/ceiling admission. Actual scientific goal incomplete.

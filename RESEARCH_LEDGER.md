@@ -10446,3 +10446,12 @@ Same handle to terminal; unrelated processes untouched; no retry/cap increase.
 Session50088 terminal0/watchcompleted;PASS11.97550266655162s/60. Individual
 133169152B/group97730560B. Newnative36004.44660149794s/36500;
 495.5533985020593sremain. Independentpersisted/source/902cache/link/plan recheck pending.
+
+### v4joint native source build001 accepted
+
+Guard11.97550266655162s/133169152Bindividual/97730560Bgroup, allchargedbefore
+acceptance; native36004.44660149794s/36500.19freshcompiles/exactplan/console/
+reference links/902cache/arm64/noAcceleratePASS.3227pins independently rechecked;
+post8.33365858439356s/35160064Bextra. Session50088terminal, ownedPIDsgone.
+No material kernels/runtime/fullnorm/physical adoption/capincrease.
+research/NATIVE_JOINT_BUILD_V4_RESULT001.md. Next materialowner/readback/costgate.
