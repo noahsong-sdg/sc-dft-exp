@@ -11468,3 +11468,18 @@ combined52974.4703202066, remaining383.1762680853717s. Actual launcher16441/
 guard16767/assertion16768/numerical19074 allgone, handle90888terminal0.
 Prospective publicbytes/fourrecipes verified4604b4a beforelaunch. Publish
 this accounting BEFORE scientific numerical readback/acceptance. No newkernels.
+
+## Full direct58Gram and exact positivity accepted
+
+All134807states/1054tiles,61132first/61132last source controls,10exactnorms,
+3810pins and persistedfullcovariance replay PASS. Gershgorin alone remains
+inconclusive; exact midpoint/radius Bareiss plus independent rational LDL
+certifies lower>1/8 and>1/16, conditionupper17.8203/39.1913. Full116blockbasis
+qualified, not exactwhitening or contraction/inverse/physicalresponse.
+Guard189.228633s/45875200B, covreplay102.83s/47251456B, spectral1.34s/32768000B,
+LDL2.43s/33308672B; readbacks reportzero swaps, extraunguardedcosts. Allhandles
+terminal0/PIDsgone. 346receipts/new41616.82373191463/cap42000, remaining383.176268s.
+Publicprospectivebytechecks4604b4a(main),139f098(spectral),8e8759b(LDL); whole
+accountinge8a337e BEFOREnumerics. Nativephysicalkernels unchanged/no capincrease.
+Next screen existingcross-projection uncertainty under58S before anothermoment
+pass; no newnativeaction admitted. Actualscientificgoal incomplete.

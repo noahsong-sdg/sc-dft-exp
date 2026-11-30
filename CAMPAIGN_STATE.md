@@ -10,6 +10,30 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+FULL58-per-side Gram QUALIFIED (116-direction block basis): eigenvalue lower
+>0.125/>0.0625, upper2.22753283/2.44945359, conditionupper17.8203/39.1913.
+Read research/DIRECT_GRAM_RESULT001.md and direct_gram001_result/spectral/
+spectral_validation JSON. Complete134807states/1054tiles,61132first and61132last
+exact source-entry controls,10knownnorms,3810pins; saved covariance replay exact.
+Formation NOT independently repeated at every entry; tested exactalgorithm plus
+statedcontrols. DirectGram Gershgorin alone stillinconclusive; existing exact
+Bareiss midpoint perturbation test then independent rational LDL all58positive
+pivots eachside prove lower. No orthonormality assumption/inverse adopted.
+Sourceb7298cd/CI46429703286qualified, sourceunchanged. Gramalone not contraction;
+prior96familyfloor remains, no claim116family succeeds.
+GuardPASS189.228633s/43.75MiB; whole346receipts reconciled/publice8a337ebefore
+readback: new41616.82373191463/cap42000; remaining383.1762680853717s;
+historical11357.646588291973separate. Covariancereplay102.83s/45.06MiB extra,
+spectral1.34s/31.25MiB, LDL2.43s/31.77MiB, zero swaps reported inthese readbacks.
+Allhandles90888/50682/19608/55545terminal0 and allownedPIDs gone. No livejob.
+NEXT cheap saved-input screen: do original cross-projection intervals survive
+full58S, or would similar uncertainty amplification make a new moment pass
+uninformative? Trace before any newproducer/cap allocation. Actualfullspace
+operator/contraction, physicalcurrent/4K/grids/reference/publiccoldstart open.
+No further nativeaction admitted. Brave/Docker/OrbStack untouched.
+
+Previous continuation entries below are historical/superseded where inconsistent:
+
 Direct formation helper source-qualified: research/direct_basis_formation.py
 forms outward enclosures of exact stored U*S with integer superaccumulation,
 no uncertain originalGram intermediate. Finite point/tile protocol boundaries;
