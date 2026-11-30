@@ -10262,3 +10262,7 @@ notmeasurements. Native35966.87766783158s/cap36500 unchanged;90sreservationfits.
 Goal:value/cost ofjointq0/Kcollector, notfullnorm/root/physics. No retry/fullpass/
 capincrease. Atpublication rootstaged, noownedguard/watcher yet; launchingnext.
 OrbStack/unrelatedcaffeinatedrunobservedactive,pressure1/disk49GiB; untouched.
+
+Joint001 ownership: guard88411/scopedcaffeinate88722/launcher64053 confirmedlive,
+watcherwaiting/pressure1/normal0s in freshroot. Admission49531eb publicbefore
+launch. No native receipt yet; follow samehandle, preserve/charge any failure.
