@@ -10634,3 +10634,25 @@ Next prospective combined native1500/proof3000 scientific-value/cost/budget
 decision. Include possible insufficient Frobenius contraction, saved-summary
 projected refinement/eta/physical boundaries, cumulative BOTH ledgers and stop
 plan. Do not infer fullpipeline runtime/completeRIGHTinputs from64LEFTpilot.
+
+### Prospective complete-summary scientific-value budget decision001
+
+Receipt audit native_joint_full001_budget_audit.json hashes all334 terminal
+receipts:79historical11357.646588291973s +255new36004.44660149794s, exactledger
+match inclfailures. NATIVE_JOINT_FULL_VALUE_DECISION001.md prospectively raises
+NEWguardedcap36500->41000 under original measured-value policy; combinedcap
+52357.64658829197s<57600(16h). Reserve ONE1500s fullnative and conditional ONE
+3000s storedproof, worstcombined51862.09318978991s (~14.4061h). Guardwall charged
+fully evenfailed; cleanup usesremainingmargin, noautomaticrun/retry/extension.
+This decision is published BEFOREstaging/launch; separate exactsourceCI and
+publicmanifest/admission stillrequired. No guard/watch/root created yet.
+Value: completeinputnormdata missing, cachedpilot cannotanswer globalquestion;
+newscan0.661s and boundedproof/widthmeasurements remove concreteobstacles.
+CPUproxy~1206 is NOTfullwallforecast;1500native maytimeout; Frobenius q0 may
+exceed1. Savedsummary refinementpossiblewithoutnewkernels, notautomaticbudget
+permission. eta/current/physical/temperatures/grids/1%/coldstart stillopen.
+Pressure1/disk~54GiB checked; unrelated caffeinatedtask remainsuntouched.
+Next stage fresh native-joint-full-001, successfulsourceCI, publishmanifest/
+admission thenONEquietwatcher/guard; existingruntime/resourcepolicy unchanged.
+Numericalsource unchanged from1025gate/704compile/moment/CI7c2996bPASS.
+Decision/audit extraunguardedoverhead; full scientificgoal incomplete.
