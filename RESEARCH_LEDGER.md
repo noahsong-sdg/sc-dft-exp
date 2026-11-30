@@ -10217,3 +10217,36 @@ admission beforetiming/chargingnativeguard. Thenpricejointfullpass, notdouble
 kernelsweep. Native35966.87766783158s/cap36500 unchanged;533.122332sheadroom.
 No ownedstudy/watcher,capincrease,unrelatedprocesschanges. Goalnotachieved;
 eta/q0/K/current/4K/grids/reference/coldstart remainopen.
+
+
+### Joint saved-benchmark source001 qualified locally; no material launch
+
+Previous goal turn was progress: joint collector/pinned-input preflight public.
+Coreecb0a9b CI46330810750 now SUCCESS. Traced frozen benchmark recomputesweights
+andlacksmatchedQ/newoutputs; separate temperature_joint_projection.py owner,
+cross_projection_joint_benchmark.f90 andreadback implementactual-emittedweights
+contract. Acceptednativev2parent pins C/U/Q/state/weights/kernelcontrols; exact
+freshstage/replay,64rows/8repeats,90s/120normal/3GiB limits. Drivernearest/gradual/
+binary64checks; strictflags; CD0/QD0products; oldcollectorversusjoint withbitwise
+H/G/raw/maxima and independent onefactorp/scalarcolumns controls outside timing.
+Timers resetcorrespondingsummaries+collectonly; copies/checks/setup/output excluded,
+wholereceipt additional. No thermalreconstructionfallback or newkernelcall.
+
+Pythonreadback streamsfinite/bitchecks; selectedsignedH/G/pdotfsum controls,
+ALL134807visited-outputcolumnsquares, bothweightedraws, unusedinputzeros and
+protocol/timingchecks. Matchingnativecorruptionneveracceptedwithoutindependent
+controls. Actualownerparentsread-onlypreflight3579pins PASS5.079361834097654s/
+30752768B; no stagednativejob. Fullrecipe/source JOINT_PROJECTION_BENCHMARK001.md.
+Focused8PASS3.364s (core3/newdriver-readback3/owner2); full966PASS172.937s/
+680compile/moment/diffPASS, includingnativebuildfixtures. NewbenchmarksourceCI
+mustbegreenbeforeprospectivepublicadmission/launch; priorcoregreeninsufficient.
+No historicalsource/persistedformat changed; scoped newsource non-test<700lines.
+
+Next: confirmexactnewsourcegreenCI,stagefreshroot/publishmanifest andmeasured-
+valueadmission,120continuousnormal-pressurequietgate,ONE90sbounded savedtile
+benchmark withscopedcaffeinate; independentterminalrecheck andchargewholeguard
+includingbuild/failure. Do notextendfullrun/retry/capautomatically. Native
+35966.87766783158s/cap36500unchanged;533.122332sheadroom,historical11357.646588s
+separate. No ownedstudy/watcher or Brave/Docker/OrbStack/unrelatedchanges.
+Benchmarknotyetmeasured; actualeta/q0/K/root/current/4K/grids/reference/coldstart
+remainopen; fullscientificgoal incomplete.
