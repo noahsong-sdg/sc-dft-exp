@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-11-30T15:24:34.666100+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_projection_build001_manifest.json",
+    "bytes": 734848,
+    "sha256": "981a7caa61d13aef49ef31ffd1224a04e66befef65ab22b98f901127c4b79da5"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-build-v1-001/results/build/receipt.json",
+    "bytes": 622,
+    "sha256": "5bdc6e9c983eb18f5099cb39ddc07ca5180a15b91e112942beb712decb2e2afd"
+  },
+  "watch": {
+    "pid": 9486,
+    "phase": "completed"
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 13.694317374844104,
+  "new_guarded_before_s": 41616.82373191463,
+  "new_guarded_after_s": 41630.51804928947,
+  "all_terminal_receipt_count": 347,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 52988.164637581445,
+  "new_guarded_cap_s": 42000,
+  "remaining_new_guarded_s": 369.4819507105276,
+  "scientific_acceptance": false
+}

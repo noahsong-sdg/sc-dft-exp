@@ -10,6 +10,25 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct native build GUARD TERMINAL PASS, wholecharge before numericalacceptance.
+Session56316terminal0; launcher9172/guard9486/scopedcaffeinate9487/child13985
+observedgone. Watchcompleted. Guard13.694317374844104s/60, individualpeak
+134692864B (~128.45MiB), group91406336B (~87.17MiB). No retry/capincrease.
+Launcher140.127886709s includes120quietwindow/guard/setup, notextra nativeCPU.
+Accounting exactpublishedrecipe rehashedprior346receipts thenchargedwhole347th:
+new41616.82373191463 ->41630.51804928947s/cap42000; remaining369.4819507105276s.
+Historical11357.646588291973s separate; combined52988.164637581445s.
+Public direct_projection_build001_terminal_accounting/guard_receipt/
+terminal_observationJSON. Chargeanalysis .14s/30539776B/0swaps extraunguarded.
+NEXT verifychargepublication, THENexactindependentacceptrecipe /tmp/sc-direct-
+build-001-accept.py (admission thirdcodeblock). Rawbuilddata notyetread/accepted.
+Mustverify3184pins/parent/manifest/actualplan-console/19objects/alloutputs/902cache
+controls/arm64/libraries/noAccelerate + standardacceptedparent. No materialrun/
+fullnorm/root/response accepted; goalactive. Sources3a6c7e8 remainqualified,
+no repeat1114suitefor data. No liveownedjob; unrelatedapps/processes untouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Direct source-build quiet watcher LIVE: follow SAMEexecsession56316. Launcher9172,
 guard9486/scopedcaffeinate9487 observedlivewithexactcommands; snapshot research/
 direct_projection_build001_launch.json includes process evidence/watchwaiting.

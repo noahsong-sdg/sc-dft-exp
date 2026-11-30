@@ -11884,3 +11884,24 @@ Ledger346/new41616.82373191463/cap42000 unchanged untilterminal. PublishWHOLE
 347threceipt chargeBEFORE independentpersistedbuild acceptance. Source/inputpins
 mustremainunchanged; Brave/Docker/OrbStack/unrelatedprocesses untouched.
 Fullgoal active/incomplete; no norm/root/physicalacceptance.
+
+
+## Direct native build terminal guard PASS; charge before acceptance001
+
+Exactsession56316terminal0, watchcompleted; launcher9172/guard9486/scoped
+caffeinate9487 and observedownedbuildchild13985 allabsent byps. WholeguardPASS
+13.694317374844104s/60, individualpeak134692864B (~128.45MiB), sampledgroup
+91406336B (~87.17MiB); guard/caffeinate exits0. Launcher140.127886709s includes
+quietwindow/setup/guard and isnotadditionalnativeCPU. No restart/capincrease.
+
+Executed exactpublishedcharge recipe BEFORE any numericalbuildacceptance:
+rehashed346priorreceipts thenchargedfull347th includingcleanup. Newtotal
+41630.51804928947s/cap42000,369.4819507105276sremaining. Historical
+11357.646588291973s separate; combined52988.164637581445s. Publicaccounting/
+guard_receipt/terminal_observationJSON. Accountingextraunguarded .14s/30539776B,
+0swaps. No rawbuildreadback/architecture/cacheacceptanceclaimyet; next public
+chargeverification then exactindependentpersisted acceptance fromadmission.
+Source3a6c7e8 remainsunchanged/qualified1114suite/745compile/moment/CIPASS;
+data-onlyupdates don'trepeatfullgate. No materialkernel/norm/root/response
+accepted. Fullgoalactive/incomplete, unrelatedprocesses/Brave/Docker/OrbStack
+untouched. No liveownedjob.

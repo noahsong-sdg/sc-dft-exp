@@ -1,0 +1,19 @@
+{
+  "exec_session": 56316,
+  "session_exit": 0,
+  "observed_owned_processes": {
+    "launcher": 9172,
+    "guard": 9486,
+    "caffeinate": 9487,
+    "child": 13985
+  },
+  "all_observed_owned_pids_absent": true,
+  "process_observation_exit": 1,
+  "launcher_wall_s": 140.1278867092915,
+  "includes_quiet_watch_and_guard": true,
+  "caffeinate_exit": 0,
+  "accounting_wall_s": 0.14,
+  "accounting_peak_rss_bytes": 30539776,
+  "accounting_swaps": 0,
+  "scientific_acceptance": false
+}
