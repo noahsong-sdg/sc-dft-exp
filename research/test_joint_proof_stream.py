@@ -135,6 +135,29 @@ class StreamProofTest(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError,'Different complete derivative/N context'):
                         owner.parents(*(['missing']*10))
 
+    def test_N_report_binds_nested_chosen_matrices_and_accepted_parent(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory);rm=dict(cwd=str(root),counts=[2,3]);top=[]
+            for key in ('upath','cpath','diagonal_path'):
+                path=root/key;path.write_text(key);rm[key]=str(path);top.append(identity(path))
+            manifest=root/'manifest.json';result=root/'result.json'
+            manifest.write_text('{}');result.write_text('{}');top.extend(map(identity,(manifest,result)))
+            blocks=[]
+            for side,count in enumerate(rm['counts'],1):
+                paths=[root/f'block-{side}-{label}.bin' for label in ('matrix','inverse')]
+                for path in paths:path.write_text(path.name)
+                blocks.append(dict(side=side,states=count,inputs=list(map(identity,paths))))
+            ns=dict(inputs=top,blocks=blocks)
+            # Frozen report schema has no chosen inverse in top-level inputs.
+            owner.N_context(ns,rm,manifest,result)
+            for change in ('missing-parent','stale-inverse','wrong-order','missing-matrix'):
+                bad=copy.deepcopy(ns)
+                if change=='missing-parent':bad['inputs']=bad['inputs'][:-1]
+                elif change=='stale-inverse':bad['blocks'][1]['inputs'][1]['sha256']='stale'
+                elif change=='wrong-order':bad['blocks'].reverse()
+                else:bad['blocks'][0]['inputs']=bad['blocks'][0]['inputs'][1:]
+                with self.assertRaises(ValueError):owner.N_context(bad,rm,manifest,result)
+
     def test_strict_executable_compile_record_required(self):
         with tempfile.TemporaryDirectory() as directory:
             path=Path(directory)/'compile.json';exe=identity(self.exe);ci={'conclusion':'success'}

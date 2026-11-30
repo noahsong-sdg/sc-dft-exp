@@ -10,8 +10,9 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: full joint material readback source qualified (last section below);
-no native study active. Current native total36004.44660149794s/cap36500.
+Latest checkpoint: saved factor pilot001 rejected an N-report schema mismatch;
+root-cause fix passed the final local gate (last section below). No native study
+active. Current native total36004.44660149794s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 
@@ -3374,3 +3375,27 @@ Next: confirm exact-source publicCI, publicly admit a saved64LEFTinput probe
 of the new conservative factor maxima/error bounds and BA/E widening/cost.
 Do not call the complete engine on partial native summaries. Then assess a
 prospective combined native+proof value/cost reservation within campaign policy.
+
+## Conservative-factor pilot001 stopped at N provenance; root cause corrected
+
+Sourceaf7a70b CI46360889400SUCCESS; publicadmission4b5faa4 also has successful
+CI46361184627. One saved attempt session61505terminal exit1, before complete
+C/Q scan or proof. No scientific result/final closure; no kernels. Frozen N
+report records chosen matrix/inverse identities inside each block's inputs,
+not top-level inputs; new owner and recipe imposed the wrong flattened schema.
+Failure root raw/coarse-factor-material-001/recipe.py and failure-console.log
+preserved; public coarse_factor_material001_failure.json/COARSE_FACTOR_MATERIAL_
+FAILURE001.md. Failed wall/RSS unknown (not serialized), overhead not zero.
+No automatic retry.
+Small root fix N_context verifies top-level U/C/D0 plus exact accepted resolvent
+manifest/result, ordered block counts, nested matrix/inverse identities. Ten
+focused testsPASS1.349s incl stale parent/inverse, wrong order, missing matrix;
+actual frozen-schema provenance-only preflightPASS. Final1,025testsPASS249.817s,
+704py_compile/moment/diffPASS. New corrected-sourceCI after publication.
+All owned handles terminal; no guard/watch/cap increase/unrelated-process change.
+Native36004.44660149794s/cap36500 unchanged; historical separate. Scientific
+objective incomplete and factor widening/cost question still unanswered.
+Next confirm new exact-source publicCI; publicly admit corrected002 recipe/new
+root/result with N_context and outer time/RSS capture; only then run saved64LEFT
+probe. Preserve failed001. Full native1500/proof3000 still cannot fit495.55s
+headroom and require a prospective measured value/cost budget decision.

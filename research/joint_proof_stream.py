@@ -68,6 +68,20 @@ def interval_executable(path,pins):
     return exe
 
 
+def N_context(ns,rm,manifest,result):
+    """Bind N's top-level factors/parent and per-block chosen matrices."""
+    inputs={item['path']:item for item in ns['inputs']}
+    require(inputs,tuple(Path(rm[k]) for k in ('upath','cpath','diagonal_path'))+
+            (Path(manifest).absolute(),Path(result).absolute()))
+    if len(ns['blocks'])!=2:raise ValueError('Two N output blocks required')
+    root=Path(rm['cwd'])
+    for side,block in enumerate(ns['blocks'],1):
+        if block['side']!=side or block['states']!=rm['counts'][side-1]:
+            raise ValueError('Different N output block ordering')
+        require({item['path']:item for item in block['inputs']},
+                (root/f'block-{side}-matrix.bin',root/f'block-{side}-inverse.bin'))
+
+
 def parents(native_manifest,native_result,resolvent_manifest,resolvent_result,gram_manifest,gram_result,
             N_report,derivative_report,curvature_report,executable_report):
     fm,fr,pins=accepted(native_manifest,native_result,'material','native-joint-full-readback.json')
@@ -105,8 +119,7 @@ def parents(native_manifest,native_result,resolvent_manifest,resolvent_result,gr
     wpaths=[str(res/f'block-{i}-inverse.bin') for i in (1,2)]
     required=[Path(rm['diagonal_path']),compact/'compact-w.bin',*(Path(p) for p in wpaths)]
     require(pins,required)
-    n_inputs={item['path']:item for item in ns['inputs']}
-    for path in (fm['upath'],fm['cpath'],rm['diagonal_path'],*wpaths):require(n_inputs,(Path(path),))
+    N_context(ns,rm,resolvent_manifest,resolvent_result)
     weight=fr['measured']['native_weight_error_bound'];n=sum(fm['counts'])
     if weight['all_native_weights_compared']!=n or weight['reference_zero_lower_count']!=0:
         raise ValueError('Incomplete native weight proof')

@@ -1,0 +1,35 @@
+{
+  "status": "FAILED_ADMISSION_CHECK",
+  "exit": 1,
+  "session_id": 61505,
+  "admission_commit": "4b5faa4",
+  "source_commit": "af7a70bae0312c8c7023ff897b458d1fce6ec6cd",
+  "source_ci": {
+    "id": 46360889400,
+    "conclusion": "success",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46360889400"
+  },
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-factor-material-001/recipe.py",
+    "bytes": 10938,
+    "sha256": "673787131bc31e047898721692abd33efddd44d4b2a1d9302d3c8a29ff6217a1"
+  },
+  "console": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-factor-material-001/failure-console.log",
+    "bytes": 648,
+    "sha256": "d3c0fbf5ced55d0d0422f7a518ebb402bd4e8b454bf87b89bf53d010c8851199"
+  },
+  "failure": "Required chosen inverse in top-level N inputs; frozen report records chosen matrices in per-block inputs and accepted resolvent manifest/result in top-level inputs",
+  "complete_factor_scan_started": false,
+  "proof_calculation_started": false,
+  "new_material_kernel_calls": 0,
+  "scientific_result_written": false,
+  "final_closure_rechecked": false,
+  "wall_s": null,
+  "process_peak_rss_bytes": null,
+  "missing_cost_evidence": "Unguarded analysis failed before timing report serialization; wall and RSS were not recorded",
+  "guarded_native_total_s": 36004.44660149794,
+  "native_cap_s": 36500,
+  "automatic_retry": false,
+  "physical_response_verified": false
+}
