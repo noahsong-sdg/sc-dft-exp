@@ -26,8 +26,9 @@ upper0.42241791322743893. Guard7.619329s/~31.49MiB, both saved rechecks and
 standard3783-pin accepted-parent validation pass. Exactf1ee59f CI46378457543 PASS.
 SOLE complete projected guard LIVE session1949, launcher30206/guard30525/
 scopedcaffeinate30526, quiet gate PASSED, actual native child34918 live
-under guard30525. Snapshot progress001: 25344/134807columns,
-99/528tiles completed, pressure1; no terminal receipt yet.
+under guard30525. Snapshot progress002: 73011/134807columns,
+286/528tiles completed; LEFT input side complete, RIGHT underway.
+Pressure1; no terminal receipt or numerical acceptance yet.
 Exactbd427e7 publicCI46380941733 PASS1050tests.
 Fresh complete projected stage3792pins,83.32s/~63.14MiB outer peak.
 Public prospective manifest/admission precede launch; sources unchanged.
