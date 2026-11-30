@@ -3137,3 +3137,12 @@ reserve60s fits; no cap increase. Admission/exactstage+postcheckrecipes
 research/NATIVE_JOINT_BUILD_V4_ADMISSION001.md. No ownedguard/watchstarted yet;
 next launch solewatcher, record liveownership, follow samehandle to terminal,
 chargewholeguard and independently recheck before accepting. Actual goal open.
+
+## Build v4 watcher ownership live
+
+After public admission0dfb861, sole launch session50088: guard PID59067,
+scoped caffeinate child59379 verified live; watch phasewaiting/pressure1/
+normal_seconds0 at first observation. Fresh native-cross-build-v4-001;120quiet
+then at most60build,3GiB. Follow this exact handle/root; never restart on poll
+expiration. No material sweep or cap increase. Guarded total unchanged until
+terminal receipt; record and charge any terminal attempt before accepting result.

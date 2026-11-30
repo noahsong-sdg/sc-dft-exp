@@ -10434,3 +10434,9 @@ v4-001, one60sguard/120quiet/3GiB,19freshcompile/902cache/ref libraries.
 Preflight7.005286625120789s/31408128B extra. Native35992.47109883139s/cap36500
 unchanged; reserve60fits. No guardwatchstarted at publication. Exactrecipes in
 research/NATIVE_JOINT_BUILD_V4_ADMISSION001.md. No full material/physics claim.
+
+### v4build sole watcher started after public admission
+
+Admission0dfb861 public before launch. Session50088/guard59067/caffeinate59379
+verified live, phasewaiting/pressure1/normal0.120quiet then60s/3GiBbuild only.
+Same handle to terminal; unrelated processes untouched; no retry/cap increase.
