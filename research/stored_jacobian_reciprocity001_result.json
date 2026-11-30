@@ -1,0 +1,115 @@
+{
+  "scope": "Saved chosen 2 K stored-kernel Jacobian; planning diagnostic, not a root or physical-response certificate",
+  "parent_manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_manifest.json",
+    "bytes": 857794,
+    "sha256": "4aef956e9b5e895585848813c75deba1b27ab9a8fef7cf2ef6a9721fee0e39ff"
+  },
+  "parent_result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_result.json",
+    "bytes": 7356,
+    "sha256": "2948aeec22f954b21535928ce82df31d3c418596c7b344f2fc94131ec533b556"
+  },
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+      "bytes": 5392280,
+      "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-kernel-1.bin",
+      "bytes": 34785280,
+      "sha256": "80b28970c86826dcc4320ef577145f1981026af141caee381d2b70b7a99003d9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-kernel-2.bin",
+      "bytes": 34785280,
+      "sha256": "9c2b2126acfa55c76aceb0f30a2f8e4d3a187c49282df09cff0e941a5fd074e3"
+    }
+  ],
+  "counts": [
+    66867,
+    67940
+  ],
+  "beta": 78943.75620101669,
+  "state_fields": {
+    "gap": {
+      "minimum": -0.00019042992926924696,
+      "maximum": 0.0002138707939239499,
+      "negative": 66386,
+      "zero": 0
+    },
+    "xi": {
+      "minimum": -3.9948492696724163,
+      "maximum": 3.616052681109023,
+      "negative": 63832,
+      "zero": 1425
+    },
+    "dk": {
+      "minimum": 8.696249089342758e-15,
+      "maximum": 0.002306131988723349,
+      "negative": 0,
+      "zero": 0
+    },
+    "Z": {
+      "minimum": 0.010802872235887318,
+      "maximum": 4.6352311516533105,
+      "negative": 0,
+      "zero": 0
+    },
+    "D0": {
+      "minimum": 7.880864707166704e-05,
+      "maximum": 0.9999999999902272,
+      "negative": 0,
+      "zero": 0
+    }
+  },
+  "retained_pair_count": 4348160,
+  "unequal_orientations": 3240276,
+  "opposite_sign_pairs": 14856,
+  "first_opposite_sign_pair": {
+    "left_zero_based": 7,
+    "right_zero_based": 10819,
+    "k12": -0.0006773314942423482,
+    "k21": 0.0045579746483033305,
+    "state_factors": {
+      "left": {
+        "xi": -0.027868417540347117,
+        "dk": 5.10346392296565e-06,
+        "Z": 0.4521835383257816,
+        "D0": 0.9999883144670765
+      },
+      "right": {
+        "xi": -0.00020286525455700326,
+        "dk": 1.959679762883253e-06,
+        "Z": 1.9285782785706753,
+        "D0": 0.35554581884091685
+      }
+    }
+  },
+  "largest_absolute_difference": 0.043324592371253745,
+  "largest_difference_pair": {
+    "left_zero_based": 37,
+    "right_zero_based": 10851,
+    "k12": -0.5797366035591833,
+    "k21": -0.6230611959304371
+  },
+  "independent_scalar_replay": true,
+  "exact_binary64_product_negative": true,
+  "excludes": "Positive diagonal H satisfying H J = J transpose H for this stored Jacobian",
+  "does_not_exclude": [
+    "Nonsymmetric weighted contraction",
+    "A different approximate inverse",
+    "Multi-step contraction",
+    "Observable-specific error estimates",
+    "Existence or accuracy of an equilibrium"
+  ],
+  "kernel_construction_error_enclosed": false,
+  "physical_response_verified": false,
+  "new_kernel_calls": 0,
+  "cost": {
+    "wall_s": 1.8465797919780016,
+    "peak_rss_bytes": 24952832,
+    "additional_unguarded_saved_data_audit": true
+  }
+}

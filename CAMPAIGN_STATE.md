@@ -10,6 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Saved reciprocity audit001: all134807 dk/D0 positive, derivative interval endpoints
+positive.4348160 retained pairs,14856 opposite-sign orientations; independent
+scalar offsets/exact-rational witness at LEFT7/RIGHT10819. The unpreconditioned
+stored2K Jacobian admits NO positive diagonal self-adjoint metric. This does NOT
+exclude weighted nonsymmetric contraction or a different inverse. Recorded audit
+1.87s/~23.83MiB outer RSS; zero kernels, extra unguarded cost. See
+research/STORED_JACOBIAN_RECIPROCITY001.md. No material allocation/cap increase.
+Current physical/root goals remain incomplete; no owned heavy job.
+
+
 Latest checkpoint: complete proof001 accepted after two saved analyses and
 standard accepted-parent check3748pins. All134807 columns/528tiles, zero new
 kernels. Full Frobenius q0 upper6.233281031966923 is inconclusive for contraction;
