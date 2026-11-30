@@ -10,6 +10,20 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Frozen Bnew=T B0 ordinary application implemented in place; localgatePASS.
+Read research/BOUNDED_FROZEN_INVERSE001.md. New84line native module uses only
+two138x64 scratcharrays141312B, avoids another full148826928B RHS copy.
+Sourceallocation comparison only, notwholeworkflow memorybenchmark. Chosen
+storedW0/Ws useddirectly; no solve/refit/assumedinverse. D0 distinctfromtrueD.
+Independent exactdense noninverse/nonsymmetric3/4blockcontrols/actualrank64
+and138RHS/identity/shape/nonfinite/overflow5PASS1.309s. Full1145PASS403.070s
+(whole403.40)/180387840B/zeroswaps;759projectcompile/momentPASS. Initialrawvendor
+Python2recursivecompilefailurepreserved; correctedgit-ownedscopePASS.
+NEXT exactsourcepublicCI, then bounded action-error/materialownership and
+realpartialcostpilot decision. No newmaterialrun/build/guard/capincrease.
+351receiptledgerunchanged41706.9638246228/42000s,remaining293.0361753772013s.
+Goalactive/incomplete; appsuntouched.
+
 Bounded forwardA arithmetic qualified; local and exactpublicCI PASS.
 CI46477299413 at39e81ff:1140tests/10platformskips,all5newfixtures/momentPASS.
 Synthetic fullstate138RHS partial64LEFT:320.91MiB/zeroswaps,.64151CPU s,

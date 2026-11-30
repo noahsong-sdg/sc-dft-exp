@@ -1,0 +1,18 @@
+{
+  "scope": "Ordinary frozen Bnew arithmetic fixtures only; no material or norm acceptance",
+  "focused_tests": 5,
+  "focused_wall_s": 1.309,
+  "full_tests": 1145,
+  "full_suite_wall_s": 403.07,
+  "whole_full_check_wall_s": 403.4,
+  "full_check_peak_rss_bytes": 180387840,
+  "full_check_swaps": 0,
+  "project_python_compile_count": 759,
+  "project_python_compile_pass": true,
+  "moment_replay_exit": 0,
+  "separate_build_typecheck_configured": false,
+  "native_strict_compile_run_included": true,
+  "initial_recursive_compile_failure": "Ignored vendor Python2 rgb2wkml.py print header; corrected to git-owned/new nonignored files; no source change",
+  "source_sha256": "b7d6261d07ac73aef8f6d922e882657c6314887009b8d07db533d98712117b84",
+  "material_run_admitted": false
+}

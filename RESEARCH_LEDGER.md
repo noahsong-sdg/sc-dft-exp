@@ -12196,3 +12196,15 @@ no material/kernel-generation/fullworkflow timing inferred. Savedsource/exactCI
 record and fixture JSON public.351materialreceipts/41706.9638246228s unchanged.
 Next frozenBnew action without full RHS copy, then error/owner qualification.
 Scientificgoal remains incomplete; unrelatedapps/processes untouched.
+
+## 2026-11-30 in-place chosen frozen preconditioner arithmetic
+
+Traced compact_defect_state.actions/block_resolvent to explicitstoredBnew=T B0;
+new84linebounded_frozen_inverse_v1 usesstoredWdirectly,rank64/RHS138bounded,
+141312Bscratch/nofullRHS copy. D0distinctfromtrueD; no inverseidentityassumed.
+5exactdense/boundary/identity/rejectionfixturesPASS1.309s. Full1145PASS403.070s,
+whole403.40s/RSS180387840B/zeroswaps;759projectpy_compile/momentPASS. Initial
+recursivecompilefailedonignoredvendorPython2, preserved/correctedprojectscope.
+ExactsourceCIrequirednext. Arithmetic/sourceallocation only; noerrorenclosure,
+materialowner,norm/root/physicalresponse orfullworkflowmemoryclaim. No native
+material/guard/capincrease;351ledgerunchanged. Goalstillincomplete.
