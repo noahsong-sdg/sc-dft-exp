@@ -1,19 +1,19 @@
-> **Checkpoint 002 — 30 November:** nonlinear bare-Nb screening profiles converge; refined fixed-Qs field 1.37934 Bc(0) = 1.44161 Bc(T), consistent with the reference's plotted scale. No independently qualified instability threshold yet. Reuse audit found no ready-to-run Mac clean-substrate stability solver. Twelve solves: 124.454 s; conservatively charged 132 s; retained allowance now 91.0361753772 s. Details: research/srf/MEISSNER_002.md.
-
-> **Executed 30 November:** [transport qualification 001](research/srf/TRANSPORT_QUALIFICATION_001.md) passes the tested independent controls. Five-run pilot: 64.512 s, 1.734 MiB maximum numerical-process RSS, zero swaps. Continue to nonlinear bare-Nb reproduction; no stability or coating result yet. Conservatively charged 70 s; retained allowance now 223.0361753772 s.
-
 # Current campaign state — 30 November 2026
 
-## Authorized direction
+## Checkpoint 003: coupled calculation executed; validation remains open
 
-Execute the [low-temperature clean-substrate multilayer stability plan](research/SRF_RESEARCH_PLAN.md). Rewrite the active project direction first, then perform a bounded reproduction pilot. The old SCDFT campaign is parked unfinished; its complete previous state is [archived](research/archive/20261130_PRE_SRF_CAMPAIGN_STATE.md).
+The five requested stages were attempted: analytic linearized transport is implemented; bare-Nb k=0/finite-k scans run; coupled screening and stability run; three thicknesses compared with both bulk controls; decisive refinement and independent reference controls run. **The original validated scientific goal has not been achieved.**
 
-## Current evidence and next gate
+The d=3 xi_Nb candidate has a provisional 13–14% advantage over the bulk-coating control after joint depth/angular refinement. This is not a validated enhancement: the near-Tc single-material reference exposes consequential depth sensitivity. Widening the k scan did not remove the mismatch; doubling depth resolution reduced it. See [checkpoint 003](research/srf/STABILITY_003.md), raw receipts and final decision there.
 
-Prior art identifies a specific low-temperature nonlocal clean-substrate multilayer gap. Nonlinear half-space gap/Maxwell profiles are implemented; the coupled finite-k stability operator is not. A previous fixed-profile Riccati microbenchmark demonstrated only cheap transport updates, not self-consistency or stability.
+Seventeen focused tests passed, including independent cell ODE, reflected-film derivatives, branch tangent, normal-film limit, interface Jacobian and accepted-Newton-evaluation reuse. Passing code tests does not override an unresolved physics reference. The bare-Nb and candidate refinement timeouts are retained as failures, with completed traces.
 
-Periodic weak-field transport and exploratory nonlinear profiles have passed their stated controls. Next: implement linearized transport and qualify k=0/finite-k stability against the reference. Follow the staged acceptance gates; do not jump to a thickness sweep.
+## Current route
 
-## Resources
+Resolve the near-Tc depth/reference gate before further thickness optimization. Then refine the one candidate and matched coating control with isolated depth, frequency, angle and k controls. The old SCDFT campaign remains parked and unfinished; its [previous state](research/archive/20261130_PRE_SRF_CAMPAIGN_STATE.md) is preserved.
 
-Single-threaded, modest-memory pilots only. Preserve unrelated workloads and Brave. The native ledger remains 41,706.9638246228 / 42,000 s before this direction's measured pilots; no reset. Record pilot costs and the remaining allowance below. No claim of a running background job is implied by this document.
+## Resources and execution
+
+The old 91.0361753772-second remainder and historical charges remain recorded. The user's request to do all five was interpreted, explicitly in the current turn, as a separately bounded 1,200-second numerical phase. One scientific job at a time; preserve Brave, Docker and unrelated work. Final accounting and terminal process state are in checkpoint 003. This file does not imply continuous background execution or authorize further compute beyond that phase.
+
+Final checkpoint 003 charge: 1,112 s of the announced 1,200 s phase; 88 s remain. The original legacy remainder is consumed, not available again. Cumulative native charge 43,020.9638246228 s, including 1,020.9638246228 s above the original cap under this bounded extension. See costs_003.json and the final decision in STABILITY_003.md; no scientific job remains running.

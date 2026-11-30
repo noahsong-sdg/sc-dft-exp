@@ -1,0 +1,75 @@
+test_bare_reference_profile_and_turning_operator (research.test_srf_stability.StabilityTests) ... ok
+test_cell_against_independent_runge_kutta (research.test_srf_stability.StabilityTests) ... ok
+test_invalid_profile_boundary (research.test_srf_stability.StabilityTests) ... ok
+test_newton_reuses_accepted_linearization (research.test_srf_stability.StabilityTests) ... ok
+test_nonuniform_derivatives_and_bulk (research.test_srf_stability.StabilityTests) ... ok
+test_normal_film_has_no_supercurrent (research.test_srf_stability.StabilityTests) ... ok
+test_signature_and_stale_accelerate_flags (research.test_srf_stability.StabilityTests) ... ok
+test_stack_jacobian_and_interface (research.test_srf_stability.StabilityTests) ... ok
+test_tangent_against_numeric_profiles_including_film (research.test_srf_stability.StabilityTests) ... ok
+test_existing_stale_receipt_is_preserved (research.test_srf_meissner.MeissnerPilotTests) ... ok
+test_finite_field_time_reversal_and_maxwell (research.test_srf_meissner.MeissnerPilotTests) ... ok
+test_thermodynamic_field_independent_formulations (research.test_srf_meissner.MeissnerPilotTests) ... ok
+test_zero_field_uniform_bulk (research.test_srf_meissner.MeissnerPilotTests) ... ok
+test_angular_reduction_against_direct_quadrature (research.test_srf_transport.NonlocalKernelTests) ... ok
+test_spatial_transport_against_linear_kernel (research.test_srf_transport.NonlocalKernelTests) ... ok
+test_zero_temperature_independent_frequency_integral (research.test_srf_transport.NonlocalKernelTests) ... ok
+test_zero_temperature_local_normalization (research.test_srf_transport.NonlocalKernelTests) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.500s
+
+OK
+        3.57 real         2.86 user         0.19 sys
+           115474432  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               57897  page reclaims
+                2872  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   6  signals received
+                 367  voluntary context switches
+                3655  involuntary context switches
+         46439782874  instructions retired
+          7564885961  cycles elapsed
+            21348640  peak memory footprint
+
+Final expanded coverage and stale receipt regression:
+test_bare_reference_profile_and_turning_operator (research.test_srf_stability.StabilityTests) ... ok
+test_cell_against_independent_runge_kutta (research.test_srf_stability.StabilityTests) ... ok
+test_invalid_profile_boundary (research.test_srf_stability.StabilityTests) ... ok
+test_newton_reuses_accepted_linearization (research.test_srf_stability.StabilityTests) ... ok
+test_nonuniform_derivatives_and_bulk (research.test_srf_stability.StabilityTests) ... ok
+test_normal_film_has_no_supercurrent (research.test_srf_stability.StabilityTests) ... ok
+test_signature_and_stale_accelerate_flags (research.test_srf_stability.StabilityTests) ... ok
+test_stack_jacobian_and_interface (research.test_srf_stability.StabilityTests) ... ok
+test_tangent_against_numeric_profiles_including_film (research.test_srf_stability.StabilityTests) ... ok
+test_warm_probe_preserves_stale_receipt (research.test_srf_stability.StabilityTests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.873s
+
+OK
+        2.94 real         2.52 user         0.10 sys
+           115703808  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               23702  page reclaims
+                2415  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   2  signals received
+                 202  voluntary context switches
+                4907  involuntary context switches
+         46477191170  instructions retired
+          7673222060  cycles elapsed
+            21512480  peak memory footprint

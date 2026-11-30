@@ -1,0 +1,178 @@
+{
+  "stages": [
+    {
+      "receipt": "research/srf/onset_bare_003.json",
+      "sha256": "b7d5b512ba8f73a889fbbc3a6a06a5b6091cead30959c59e9d470935fb522a58",
+      "wall_seconds": 45.830228583,
+      "max_rss_bytes": 193904640,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "Original terminal receipt: 45.97 real, 41.85 user, 0.69 sys; max RSS 193904640 B, zero swaps."
+    },
+    {
+      "receipt": "research/srf/onset_coating_003.json",
+      "sha256": "f51545cb5439615f61d6bb18b520d0c3ca7db6bb06db9ca2e2f6b066b97f559f",
+      "wall_seconds": 33.538047667,
+      "max_rss_bytes": 197836800,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "       33.62 real        30.94 user         0.30 sys\n           197836800  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25917  page reclaims\n                2445  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 192  voluntary context switches\n               51071  involuntary context switches\n        420149957439  instructions retired\n        115164552073  cycles elapsed\n            19267872  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_coating_refined_003.json",
+      "sha256": "c6faca0f2bcc165cdb7e034c4e4228712532029c4040508f50010accbb5dc26b",
+      "wall_seconds": 68.214385083,
+      "max_rss_bytes": 192593920,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "       68.28 real        67.01 user         0.43 sys\n           192593920  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27573  page reclaims\n                 501  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 141  voluntary context switches\n               75528  involuntary context switches\n        862711492892  instructions retired\n        266332700982  cycles elapsed\n            20562208  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_coating_angular_003.json",
+      "sha256": "cdc50f59ca54a56a9b75e3e3275c0d8f95cd1b6af464bd216c9ee059d20a58f1",
+      "wall_seconds": 103.09113520800001,
+      "max_rss_bytes": 193855488,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "      103.14 real       101.96 user         0.49 sys\n           193855488  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27875  page reclaims\n                 287  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                  14  voluntary context switches\n               50683  involuntary context switches\n       1510393531259  instructions retired\n        419568020634  cycles elapsed\n            20087072  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_stack_d2_003.json",
+      "sha256": "4e4872ac95c7f6dea97d9e62fb49aeef7f0ddc3d85720c7872de1cf4188e7323",
+      "wall_seconds": 41.424939416,
+      "max_rss_bytes": 192626688,
+      "swaps": 0,
+      "status": {
+        "type": "RuntimeError",
+        "message": "Newton line search failed: [35.967472322705596, 0.18583425122728592, 0.15883156079140337, 0.1528152478892063, 0.1267096727953534, 0.12361182522215564, 0.12252315252658497, 0.1216845815977936, 0.12037658392792006, 0.11953518685738862, 0.11937830607682831, 0.11927713357138969, 0.11925248509132069, 0.1192453868995953]"
+      },
+      "timer": "       41.50 real        38.16 user         0.38 sys\n           192626688  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27368  page reclaims\n                 500  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 145  voluntary context switches\n               81146  involuntary context switches\n        549924081017  instructions retired\n        138051650136  cycles elapsed\n            19398944  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_stack_d2_smallsteps_003.json",
+      "sha256": "fd7603b297d9db3f875ea7e611592f821a64f10fb149f4bb62a4b8228190ce85",
+      "wall_seconds": 17.627549708,
+      "max_rss_bytes": 192544768,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "       17.68 real        17.16 user         0.16 sys\n           192544768  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27896  page reclaims\n                 308  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                  23  voluntary context switches\n               19491  involuntary context switches\n        282717675024  instructions retired\n         68303653956  cycles elapsed\n            19628320  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_stack_d3_smallsteps_003.json",
+      "sha256": "e735c20f15ef04476fb158f7bc4b2eccb9a164ad00a54c1e32f13c578431f84d",
+      "wall_seconds": 22.036042917000003,
+      "max_rss_bytes": 192593920,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "       22.08 real        21.73 user         0.14 sys\n           192593920  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27966  page reclaims\n                 287  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                  13  voluntary context switches\n               10264  involuntary context switches\n        358388037880  instructions retired\n         85977135965  cycles elapsed\n            19513632  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_stack_d4_smallsteps_003.json",
+      "sha256": "5b189a7ae5a76bc7c100e35a4c286f8b911fd36ebc478521160369c4fb451c0b",
+      "wall_seconds": 15.964040542000001,
+      "max_rss_bytes": 190365696,
+      "swaps": 0,
+      "status": "no_crossing",
+      "timer": "       16.01 real        15.73 user         0.12 sys\n           190365696  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27813  page reclaims\n                 287  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                  12  voluntary context switches\n                4288  involuntary context switches\n        259741323955  instructions retired\n         62147271195  cycles elapsed\n            19628320  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_stack_d4_extended_003.json",
+      "sha256": "7acf31241a129b567efc15a429179ec6ae388f501aec279c3197ed1fe7305b05",
+      "wall_seconds": 17.966349416,
+      "max_rss_bytes": 192528384,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "       18.01 real        17.69 user         0.14 sys\n           192528384  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27997  page reclaims\n                 287  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                  13  voluntary context switches\n                3164  involuntary context switches\n        302667778192  instructions retired\n         72318342359  cycles elapsed\n            19611936  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_bare_refined_003.json",
+      "sha256": "3f64f38141e6cd0bd1634ed7e3fdd88994cd739de79f3de2ba6466b352428fc1",
+      "wall_seconds": 152.410802208,
+      "max_rss_bytes": 192626688,
+      "swaps": 0,
+      "status": {
+        "type": "TimeoutError",
+        "message": "Scientific phase wall limit reached."
+      },
+      "timer": "      152.47 real       149.40 user         1.05 sys\n           192626688  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               28144  page reclaims\n                 287  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                  12  voluntary context switches\n              151368  involuntary context switches\n       2056447548876  instructions retired\n        634927584481  cycles elapsed\n            20873480  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_stack_d3_refined_003.json",
+      "sha256": "003701d08ed18f100d27e894ea91c58ec5047b4c4e51381a5ff63a4b000e6fcc",
+      "wall_seconds": 182.283973,
+      "max_rss_bytes": 194920448,
+      "swaps": 0,
+      "status": {
+        "type": "TimeoutError",
+        "message": "Scientific phase wall limit reached."
+      },
+      "timer": "      182.35 real       178.16 user         1.27 sys\n           194920448  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               26143  page reclaims\n                2270  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                 164  voluntary context switches\n              211698  involuntary context switches\n       2785140879894  instructions retired\n        752696613120  cycles elapsed\n            20660512  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_near_tc_003.json",
+      "sha256": "bb8bc49fd9cce4ff401b1291806f0b80b9786a7de2eef992ec6a8014797ba8e8",
+      "wall_seconds": 23.484967875000002,
+      "max_rss_bytes": 194281472,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "       23.56 real        22.69 user         0.28 sys\n           194281472  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               26212  page reclaims\n                2336  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 317  voluntary context switches\n               30137  involuntary context switches\n        298535271408  instructions retired\n         92029323504  cycles elapsed\n            22921504  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_near_tc_waves_003.json",
+      "sha256": "d3284f6b1b40d7b6839fcd868ddbf9a623225e8df714a2dbc0191c885e6f6237",
+      "wall_seconds": 19.158617916999997,
+      "max_rss_bytes": 194330624,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "       19.22 real        18.83 user         0.15 sys\n           194330624  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27941  page reclaims\n                 558  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 197  voluntary context switches\n                8365  involuntary context switches\n        252152435131  instructions retired\n         77160246574  cycles elapsed\n            20889888  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_near_tc_depth_003.json",
+      "sha256": "77b205240495611efbcf49f5c828238412d09d931b990ffff336ccdd7b9517e2",
+      "wall_seconds": 50.695201125000004,
+      "max_rss_bytes": 192593920,
+      "swaps": 0,
+      "status": "bracketed",
+      "timer": "       50.74 real        50.27 user         0.24 sys\n           192593920  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               28802  page reclaims\n                 287  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                  14  voluntary context switches\n               11984  involuntary context switches\n        644904195065  instructions retired\n        213184467854  cycles elapsed\n            28180792  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/onset_near_tc_depth256_003.json",
+      "sha256": "068845f537d0932817c6c68f21c31a047fa3fc01498707a78c416f48c6a6c93d",
+      "wall_seconds": 134.066588,
+      "max_rss_bytes": 192495616,
+      "swaps": 0,
+      "status": {
+        "type": "TimeoutError",
+        "message": "Scientific phase wall limit reached."
+      },
+      "timer": "      134.11 real       131.72 user         1.00 sys\n           192495616  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               31845  page reclaims\n                 287  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                  13  voluntary context switches\n              150443  involuntary context switches\n       1576260543966  instructions retired\n        562066146498  cycles elapsed\n            67600720  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/near_tc_warm_probe_003.json",
+      "sha256": "bd95a22541f17b4b1b56ffbb37cf2c68a7d24b7d73ef82e5d3a5d608f8964c12",
+      "wall_seconds": 33.194569959,
+      "max_rss_bytes": 64143360,
+      "swaps": 0,
+      "timer": "       33.24 real        32.91 user         0.18 sys\n            64143360  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                4688  page reclaims\n                  21  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   4  voluntary context switches\n               16933  involuntary context switches\n        406477881634  instructions retired\n        142237935779  cycles elapsed\n            56934736  peak memory footprint\n"
+    }
+  ],
+  "measured_science_seconds": 961.9919242490001,
+  "development_test_and_unreceipted_prototype_allowance_seconds": 150,
+  "conservative_phase_charge_seconds": 1112,
+  "phase_cap_seconds": 1200,
+  "phase_remaining_seconds": 88,
+  "prephase_legacy_used_seconds": 41908.9638246228,
+  "legacy_original_cap_seconds": 42000,
+  "cumulative_with_phase_charge_seconds": 43020.9638246228,
+  "legacy_original_remainder_after_phase_seconds": 0,
+  "charged_above_original_cap_seconds": 1020.9638246228,
+  "max_observed_rss_bytes": 197836800,
+  "sources": {
+    "research/srf/response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a",
+    "research/srf/stability.py": "a1a1439a41fc17feeeaa2a5c7e49f63baa944e0c9eb6af5dd68c53638b7d45da",
+    "research/srf/campaign.py": "2cbd9cb599e3632ef5cd3a9ab376a9950369e62fa8e77d9a986edfd0c2289b8d",
+    "research/srf/local_reference.py": "878ebb7be6271daaf49f2ad26225fee8b41564497c5f7376392b71cd49654586",
+    "research/srf/near_tc_warm_probe.py": "3e4f887fad3d4e6034c4b168535f1159afca526c798168c92df83e590d122665"
+  },
+  "source_hash_note": "Final published source hashes; old onset receipts identify captured producer sources where present. The warm-probe receipt predates the evidence-preservation guard; that guard changes no numeric operations."
+}

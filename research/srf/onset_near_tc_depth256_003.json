@@ -1,0 +1,111 @@
+{
+  "arguments": {
+    "output": "research/srf/onset_near_tc_depth256_003.json",
+    "case": "coating",
+    "cells": 256,
+    "film_cells": 12,
+    "angles": 8,
+    "frequencies": 16,
+    "reduced_temperature": 0.98,
+    "kappa": null,
+    "length": 1120.0,
+    "thickness": 2.0,
+    "refine": 2,
+    "qs": ".01,.125,.135,.145",
+    "waves": ".04,.06,.08",
+    "max_seconds": 130
+  },
+  "completed_trace": [
+    {
+      "qs": 0.01,
+      "field": 0.0025608281614086445,
+      "signs": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "singular": [
+        [
+          1.710684929726517e-05
+        ],
+        [
+          2.0892791794293365e-05
+        ],
+        [
+          2.4363888364968316e-05
+        ]
+      ],
+      "nonlinear_residual": 2.0117118798139853e-09
+    },
+    {
+      "qs": 0.125,
+      "field": 0.02843407531899172,
+      "signs": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "singular": [
+        [
+          2.6176361998344264e-06
+        ],
+        [
+          2.2974185135812225e-06
+        ],
+        [
+          2.470089476962955e-06
+        ]
+      ],
+      "nonlinear_residual": 6.946773549178577e-13
+    },
+    {
+      "qs": 0.135,
+      "field": 0.030011055653748134,
+      "signs": [
+        [
+          1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ]
+      ],
+      "singular": [
+        [
+          4.063474114713104e-07
+        ],
+        [
+          4.223488878666401e-07
+        ],
+        [
+          6.056331786988859e-07
+        ]
+      ],
+      "nonlinear_residual": 1.6366931651301292e-12
+    }
+  ],
+  "sources": {
+    "campaign.py": "2cbd9cb599e3632ef5cd3a9ab376a9950369e62fa8e77d9a986edfd0c2289b8d",
+    "stability.py": "a1a1439a41fc17feeeaa2a5c7e49f63baa944e0c9eb6af5dd68c53638b7d45da",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "failure": {
+    "type": "TimeoutError",
+    "message": "Scientific phase wall limit reached."
+  },
+  "total_wall_seconds": 134.066588
+}

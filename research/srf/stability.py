@@ -72,15 +72,16 @@ def difference(coordinates):
 
 def newton(evaluate,state,tolerance=1e-8):
     history=[]
+    evaluated=evaluate(state)
     for _ in range(18):
-        residual,jacobian,details=evaluate(state)
+        residual,jacobian,details=evaluated
         norm=float(np.max(np.abs(residual)));history.append(norm)
         if norm<tolerance:return state,details,history
         step=np.linalg.solve(jacobian,-residual)
         for backtrack in range(14):
             trial=state+step/2**backtrack
-            candidate,_,_=evaluate(trial)
-            if np.max(np.abs(candidate))<norm:break
+            evaluated=evaluate(trial)
+            if np.max(np.abs(evaluated[0]))<norm:break
         else:raise RuntimeError(f'Newton line search failed: {history}')
         state=trial
     raise RuntimeError(f'Newton failed: {history}')

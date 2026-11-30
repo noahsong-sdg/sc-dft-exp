@@ -18,4 +18,4 @@ The route is: independent nonlocal transport controls → published bare-Nb stab
 
 The earlier SCDFT/SCTK benchmarks and niobium stiffness campaign are parked and unfinished. Their methods, findings and public data remain in the repository. The pre-pivot overview is preserved in [the archive](research/archive/20261130_PRE_SRF_README.md). This direction does not claim an actual RF operating gradient or a new result before the calculation is validated.
 
-Latest execution: [bare-Nb nonlinear pilot and normalization audit](research/srf/MEISSNER_002.md), following a [solver-reuse audit](research/srf/SOLVER_REUSE_AUDIT_002.md). Screening profiles are implemented; a qualified coupled instability threshold remains outstanding.
+Latest execution: [coupled stability checkpoint 003](research/srf/STABILITY_003.md). Three thicknesses and both bulk controls have been calculated. A provisional stack advantage survives the tested joint refinement, but an independent near-Tc reference exposes depth sensitivity, so the scientific validation gate remains open. Seventeen focused tests pass; this does not complete the physical calculation.

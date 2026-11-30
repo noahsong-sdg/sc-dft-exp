@@ -34,7 +34,7 @@ Completion requires a coupled finite-k instability result, independently matched
 
 ## Resources and execution
 
-Preserve Brave and unrelated workloads. Use single-threaded jobs and streaming arrays; admit at most one heavy job after 120 seconds of normal memory pressure. Keep the inherited 3 GiB process-group cap, 1.5 GiB disk reserve, 256 MiB file cap and 16 MiB console cap. Existing native-study accounting is retained: 41,706.9638246228 / 42,000 seconds, leaving 291.0361753772 seconds; historical 11,357.646588292 seconds remain separately recorded. This pivot does not reset that ledger or authorize expensive full-scale work. Initial lightweight pilots must record actual costs and count runtime conservatively against the remaining allowance. Publish a new cost/value decision before any proposed expansion; obtain authorization if that expansion exceeds existing limits. No paid compute, outreach, browser disruption or unobserved background execution.
+Preserve Brave and unrelated workloads. Use single-threaded jobs and streaming arrays; admit at most one heavy job after 120 seconds of normal memory pressure. Keep the inherited 3 GiB process-group cap, 1.5 GiB disk reserve, 256 MiB file cap and 16 MiB console cap. Existing native-study accounting is retained: 41,706.9638246228 / 42,000 seconds, leaving 293.0361753772 seconds; historical 11,357.646588292 seconds remain separately recorded. This pivot does not reset that ledger or authorize expensive full-scale work. Initial lightweight pilots must record actual costs and count runtime conservatively against the remaining allowance. Publish a new cost/value decision before any proposed expansion; obtain authorization if that expansion exceeds existing limits. No paid compute, outreach, browser disruption or unobserved background execution.
 
 ## Previous work
 
@@ -43,3 +43,13 @@ The SCDFT/SCTK benchmarks and niobium anisotropic-versus-isotropic stiffness stu
 ## Executed shortcut assessment
 
 [Solver audit](srf/SOLVER_REUSE_AUDIT_002.md): direct Mac reuse was not found; SuperConga requires CUDA/HIP and dirty-limit solvers omit the clean substrate physics. [Nonlinear pilot 002](srf/MEISSNER_002.md) establishes second-to-tens-of-seconds screening solves with MiB memory and resolves the thermodynamic normalization distinction. Next implement linearized transport once for both k=0 and finite-k stability, then a single coupled stack. Current retained compute allowance after conservative pilot charges: 91.0361753772 s. Full stability/stack cost remains unmeasured.
+
+## Current bounded execution extension
+
+The user requested all five remaining steps on 30 November after disclosure of the retained 91.0361753772-second allowance. The announced interpretation caps this phase at 1,200 seconds additional numerical runtime, one scientific job at a time. Preserve the historical ledger and all other resource restrictions; record this extension separately. Preliminary controls and results are in the forthcoming checkpoint 003; none supersedes validation requirements.
+
+## Executed coupled stability checkpoint 003
+
+[Checkpoint 003](srf/STABILITY_003.md) now supersedes the earlier implementation status: both k=0 and finite-k transport/operators, a coupled nonlinear stack and a three-thickness comparison have run. A provisional 13–14% candidate advantage survives joint depth/angular refinement, but the near-Tc independent reference exhibits unresolved depth sensitivity. The critical path is now reference convergence, then isolated controls of the one candidate and matched coating bulk, not a larger thickness sweep. Seventeen focused tests passed. No validated enhancement, 1% accuracy or physical Nb3Sn prediction is claimed.
+
+Final checkpoint 003 charge: 1,112 s of the announced 1,200 s phase; 88 s remain. The original legacy remainder is consumed, not available again. Cumulative native charge 43,020.9638246228 s, including 1,020.9638246228 s above the original cap under this bounded extension. See costs_003.json and the final decision in STABILITY_003.md; no scientific job remains running.

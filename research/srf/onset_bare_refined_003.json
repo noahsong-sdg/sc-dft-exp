@@ -1,0 +1,129 @@
+{
+  "arguments": {
+    "output": "research/srf/onset_bare_refined_003.json",
+    "case": "bare",
+    "cells": 64,
+    "film_cells": 12,
+    "angles": 16,
+    "frequencies": 32,
+    "reduced_temperature": null,
+    "kappa": null,
+    "length": null,
+    "thickness": 2.0,
+    "refine": 3,
+    "qs": ".2,1.5,1.55,1.6,1.65",
+    "waves": "0,.125,.25,.5",
+    "max_seconds": 150
+  },
+  "completed_trace": [
+    {
+      "qs": 0.2,
+      "field": 0.23694069032498574,
+      "signs": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "singular": [
+        [
+          0.43531994212530667
+        ],
+        [
+          0.010090158220187785
+        ],
+        [
+          0.020318619777786477
+        ],
+        [
+          0.03590505688844744
+        ]
+      ],
+      "nonlinear_residual": 5.664654865747223e-13
+    },
+    {
+      "qs": 1.5,
+      "field": 1.3751304911402082,
+      "signs": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "singular": [
+        [
+          0.007795020205488812
+        ],
+        [
+          0.0023482229651644385
+        ],
+        [
+          0.006627293184425241
+        ],
+        [
+          0.019104477809809298
+        ]
+      ],
+      "nonlinear_residual": 2.9687363678476686e-13
+    },
+    {
+      "qs": 1.55,
+      "field": 1.3741022836741437,
+      "signs": [
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          -1
+        ],
+        [
+          1
+        ]
+      ],
+      "singular": [
+        [
+          0.0157594008538075
+        ],
+        [
+          0.0031814321496289096
+        ],
+        [
+          0.003251999817767262
+        ],
+        [
+          0.008485990973386245
+        ]
+      ],
+      "nonlinear_residual": 3.122613279060715e-11
+    }
+  ],
+  "sources": {
+    "campaign.py": "e6d0b867d20ebe5ded474213ad851562bc6c73988c085e466aef98ec7092f612",
+    "stability.py": "3a5821ba8fe3d21c02c540223f89e7fd8faf05137c100e62794b0952c940e884",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "failure": {
+    "type": "TimeoutError",
+    "message": "Scientific phase wall limit reached."
+  },
+  "total_wall_seconds": 152.410802208
+}

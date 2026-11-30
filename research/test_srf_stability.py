@@ -30,27 +30,29 @@ class StabilityTests(unittest.TestCase):
 
     def test_cell_against_independent_runge_kutta(self):
         values=np.array([.2,.03,.9,.4,.35,.6,.5,.3,.8,-1.,1.])
-        output=np.zeros(22)
-        pointer=ctypes.POINTER(ctypes.c_double)
-        self.transport.library.probe(values.ctypes.data_as(pointer),output.ctypes.data_as(pointer))
-        packed=output.view(complex)
-        transfer=packed[1:5].reshape((2,2),order='F');source=packed[5:].reshape((2,3),order='F')
-        v=complex(*values[:2]);d,q,omega,mu,vy,h,k,sgn,rot=values[2:]
-        eta,V,W=.2,-.3,.15;initial=np.array([.07+.02j,-.03+.01j])
-        state=np.r_[v,initial];w=omega+1j*math.pi*vy*q/2
-        def rhs(y):
-            v,c,s=y
-            decay=2*(d*v+w)/(math.pi*mu);beta=rot*k*vy/mu
-            return np.array([(d*(1-v*v)-2*w*v)/(math.pi*mu),
-                -decay*c-beta*s+((1-v*v)*eta-1j*math.pi*vy*V*v)/(math.pi*mu),
-                -decay*s+beta*c-1j*sgn*W*v])
-        step=h/2000
-        for _ in range(2000):
-            a=rhs(state);b=rhs(state+step*a/2);c=rhs(state+step*b/2);e=rhs(state+step*c)
-            state+=step*(a+2*b+2*c+e)/6
-        predicted=np.einsum('ij,j->i',transfer,initial)+np.einsum('ij,j->i',source,[eta,V,W])
-        self.assertLess(abs(packed[0]-state[0]),1e-11)
-        self.assertLess(np.max(np.abs(predicted-state[1:])),1e-11)
+        for normal_sign,rotation in [(-1,1),(1,1),(-1,-1),(1,-1)]:
+            values[-2:]=normal_sign,rotation
+            output=np.zeros(22)
+            pointer=ctypes.POINTER(ctypes.c_double)
+            self.transport.library.probe(values.ctypes.data_as(pointer),output.ctypes.data_as(pointer))
+            packed=output.view(complex)
+            transfer=packed[1:5].reshape((2,2),order='F');source=packed[5:].reshape((2,3),order='F')
+            v=complex(*values[:2]);d,q,omega,mu,vy,h,k,sgn,rot=values[2:]
+            eta,V,W=.2,-.3,.15;initial=np.array([.07+.02j,-.03+.01j])
+            state=np.r_[v,initial];w=omega+1j*math.pi*vy*q/2
+            def rhs(y):
+                v,c,s=y
+                decay=2*(d*v+w)/(math.pi*mu);beta=rot*k*vy/mu
+                return np.array([(d*(1-v*v)-2*w*v)/(math.pi*mu),
+                    -decay*c-beta*s+((1-v*v)*eta-1j*math.pi*vy*V*v)/(math.pi*mu),
+                    -decay*s+beta*c-1j*sgn*W*v])
+            step=h/2000
+            for _ in range(2000):
+                a=rhs(state);b=rhs(state+step*a/2);c=rhs(state+step*b/2);e=rhs(state+step*c)
+                state+=step*(a+2*b+2*c+e)/6
+            predicted=np.einsum('ij,j->i',transfer,initial)+np.einsum('ij,j->i',source,[eta,V,W])
+            self.assertLess(abs(packed[0]-state[0]),1e-11)
+            self.assertLess(np.max(np.abs(predicted-state[1:])),1e-11)
 
     def test_tangent_against_numeric_profiles_including_film(self):
         x=8*np.expm1(2*np.linspace(0,1,13))/math.expm1(2)
@@ -121,6 +123,29 @@ class StabilityTests(unittest.TestCase):
         residual,current,*_=self.transport.evaluate(np.zeros(9),np.full(9,.7),4,film=True)
         self.assertLess(np.max(np.abs(residual)),1e-12)
         self.assertLess(np.max(np.abs(current)),1e-12)
+
+    def test_newton_reuses_accepted_linearization(self):
+        calls=[]
+        def evaluate(state):
+            calls.append(state.copy())
+            return state-2,np.eye(len(state)),{'answer':state.copy()}
+        state,details,history=stability.newton(evaluate,np.zeros(2))
+        np.testing.assert_equal(state,[2,2])
+        np.testing.assert_equal(details['answer'],state)
+        self.assertEqual(history,[2,0])
+        self.assertEqual(len(calls),2)  # Initial and accepted state, no duplicate expensive call.
+
+    def test_warm_probe_preserves_stale_receipt(self):
+        with tempfile.TemporaryDirectory() as directory:
+            script=Path(directory)/'near_tc_warm_probe.py'
+            script.write_bytes((Path(__file__).parent/'srf/near_tc_warm_probe.py').read_bytes())
+            receipt=script.with_name('near_tc_warm_probe_003.json')
+            stale=b'{"old_schema":true,"status":"unfinished"}\n'
+            receipt.write_bytes(stale)
+            result=subprocess.run([sys.executable,str(script)],capture_output=True,text=True)
+            self.assertNotEqual(result.returncode,0)
+            self.assertIn('Existing receipt retained',result.stderr)
+            self.assertEqual(receipt.read_bytes(),stale)
 
     def test_invalid_profile_boundary(self):
         with self.assertRaises(ValueError):self.transport.evaluate(np.ones(5),np.ones(4),8)
