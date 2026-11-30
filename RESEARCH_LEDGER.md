@@ -11363,3 +11363,15 @@ historical11357.646588291973s, combined52785.24168708129s; remaining572.40490121
 Launcher99758/guard179/assertion180/numerical7546 all gone; handle43526 terminal0.
 Public prospective bytes/three recipe blocks verified at e53d04f before run.
 No numerical stdout/readback accepted yet; publish accounting first.
+
+## Actual 2 K stencil diagnostic accepted
+
+STENCIL_2K_RESULT001.md/result/validation: 32fourth vs32second +8.979163/+8.979113%;
+64fourth vs32fourth -0.461649/-0.461639%. Pairedspread0.0194373% cannot certify1%.
+All4716pins stable; original guardedJSON equals complete independent saved replay;
+constantcontrolmax2.9143e-16, sameactual2K context/support. Full audit10.77s/180125696B
+additional, zero swaps; separate exact-endpoint/comparison validation0.001050s.
+No continuum/conditioned-gap/physical acceptance. Both handles terminal0/allowned
+PIDs gone; explicit scoped ownership works. 345receipts/41427.595098789316s, no
+newkernels/capincrease/retry. Brave/Docker/OrbStack untouched. Next conditioning
+and curvature/current uncertainty, no further run admitted. Goal incomplete.

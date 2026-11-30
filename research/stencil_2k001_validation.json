@@ -1,0 +1,16 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/stencil_2k001_result.json",
+    "bytes": 16201,
+    "sha256": "285547d7d634d42a125946324b9d1f3db316eaba2399db2185858e256a09a4d3"
+  },
+  "guard_json_exact_match": true,
+  "comparisons_recomputed": true,
+  "outward_support_endpoints_exact": true,
+  "scientific_acceptance": false,
+  "cost": {
+    "wall_s": 0.0010498338378965855,
+    "peak_rss_bytes": 28246016,
+    "additional_unguarded_cost": true
+  }
+}

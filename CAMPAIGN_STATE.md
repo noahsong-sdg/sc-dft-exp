@@ -10,6 +10,24 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Actual2K stencil isolation accepted as FIXED-STATE DIAGNOSTIC, not physical
+response: 32fourth vs32second +8.979163/+8.979113%; 64fourth vs32fourth
+-0.461649/-0.461639%. Same actual2K state/beta/support/energies/DOS/curvature;
+only velocities differ. Two spacings do NOT establish continuum error or1%.
+Read research/STENCIL_2K_RESULT001.md and result/validation JSON.
+GuardPASS1.021347458s/163.44MiB,345whole receipts reconciled and publicc8d3948
+before acceptance. New41427.595098789316/cap42000,572.4049012106843s remaining;
+historical11357.646588291973 separate. Full saved replay exact,4716pins stable,
+controlmax2.9143e-16; readback10.77s/171.78MiB additional. All owned PIDs gone,
+handles43526/84891terminal0; no live study/watch. Separate known guard plus
+caffeinate-i-w launch source45b8d6d exactCI46424379699SUCCESS; local1087PASS,
+735compile/moment/diffPASS. No new kernels/retries/cap increases.
+Next prioritize conditioning and explicit curvature/current uncertainty, with
+prospective saved-data screens before new native passes. Do not treat the
+small spacing difference as full error budget or infer physical lengths.
+No additional numerical run admitted. Scientific goal remains incomplete.
+
+Previous accepted context (superseded budget/next-action lines below are historical):
 Exact saved cross-block audit and independent replay PASS: for PRIOR fixed
 Bnew, every positive constant two-side Euclidean scaling has norm>1.9.
 See research/BLOCK_BALANCE_RESULT001.md and result/validation JSON. Main9.13s/

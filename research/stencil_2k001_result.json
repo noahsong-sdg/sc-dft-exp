@@ -1,0 +1,346 @@
+{
+  "result": {
+    "grids": [
+      {
+        "raw_second": 0.008878688184552116,
+        "averaged_second": 0.008878688184548695,
+        "averaged_mean_squared": -9.590319320380096e-08,
+        "coefficient_range_bound": 2.1340313293778804e-12,
+        "raw_absolute_term_sum": 0.008884639307733621,
+        "observed_replay_allowance": 2.249373862318602e-18,
+        "roundoff_scale": 0.017776588844923072,
+        "floating_roundoff_allowance": 2.526205214070824e-16,
+        "averaging_absolute_bound": 2.1342861992731498e-12,
+        "retained_resolved_states": 54579,
+        "averaging_difference": -3.4208746946262636e-15,
+        "averaging_bound_over_raw_response": 2.4038305602246055e-10,
+        "raw_cancellation_ratio": 1.0006702705464823,
+        "unchanged_single_state_branch_response": 2.1657235863092122e-09,
+        "combined_raw_second": 0.008878690350275702,
+        "combined_averaged_second": 0.008878690350272282,
+        "combined_averaged_mean_squared": -9.373746961749175e-08,
+        "averaging_bound_over_combined_response": 2.403829973873203e-10
+      },
+      {
+        "raw_second": 0.008876959594689903,
+        "averaged_second": 0.008876959594684469,
+        "averaged_mean_squared": -9.864195818492459e-08,
+        "coefficient_range_bound": 1.8650884621316005e-12,
+        "raw_absolute_term_sum": 0.008882038259133107,
+        "observed_replay_allowance": 2.167692757729481e-18,
+        "roundoff_scale": 0.017772431416163206,
+        "floating_roundoff_allowance": 2.5256144079098712e-16,
+        "averaging_absolute_bound": 1.8653431912651493e-12,
+        "retained_resolved_states": 55652,
+        "averaging_difference": -5.434888650235337e-15,
+        "averaging_bound_over_raw_response": 2.1013311724218914e-10,
+        "raw_cancellation_ratio": 1.00057211755771,
+        "unchanged_single_state_branch_response": 5.149697221363414e-09,
+        "combined_raw_second": 0.008876964744387124,
+        "combined_averaged_second": 0.00887696474438169,
+        "combined_averaged_mean_squared": -9.349226096356117e-08,
+        "averaging_bound_over_combined_response": 2.1013299533994428e-10
+      }
+    ],
+    "averaging_replay_max_absolute_errors": {
+      "dos": 2.220446049250313e-16,
+      "first": 2.2553602613746725e-30,
+      "second": 5.0222536961401444e-42,
+      "curvature": 3.4438311059246704e-41
+    },
+    "averaging_replay_reference_scales": {
+      "dos": 0.3220548358875283,
+      "first": 7.750165692719119e-15,
+      "second": 6.2803694861920036e-27,
+      "curvature": 1.5277207744844465e-25
+    },
+    "averaging_replay_relative_tolerance": 1e-12,
+    "scope": "Temperature-bound compact-state replay of unchanged response-cache arithmetic.\n\nCaller owns accepted state/source/cache provenance; no equilibrium certificate.\n",
+    "dimensions": [
+      100,
+      6,
+      7,
+      512,
+      2
+    ],
+    "qnorm": 1.4213149536207327e-12,
+    "volume": 122.17535992426924,
+    "beta": 78943.75620101669,
+    "omitted_native_states": [
+      12288,
+      12288
+    ],
+    "cached_constant_control_max_absolute_error": 2.914335439641036e-16,
+    "constant_gap_native_controls": {
+      "sha256": "2a59791a0e561c945ee034bdfa5fd85beade38f61eb3ee455c8145c66ae2ced1",
+      "dimensions": [
+        100,
+        6,
+        7,
+        32768,
+        512
+      ],
+      "qnorm": 1.4213149536207327e-12,
+      "volume": 122.17535992426924,
+      "native_control_max_absolute_errors": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "negative_fine_weights": 1164403,
+      "negative_fine_weight_absolute_sum": 42.86565944990891,
+      "fine_weight_absolute_sum": 801.6763201504745,
+      "cases": [
+        {
+          "temperature_kelvin": 2,
+          "imposed_gap_mev": 1.5,
+          "mean_squared_active": [
+            -1.5838590630946606e-07,
+            -1.5841649183047032e-07
+          ],
+          "second_moment_active": [
+            0.008876233885690987,
+            0.008876224314685004
+          ],
+          "second_moment_all": [
+            0.008876134490485911,
+            0.008876134490485823
+          ],
+          "fine_grid_reference": 0.00887613449048529,
+          "direct_reference_max_absolute_error": 6.210310043996969e-16
+        },
+        {
+          "temperature_kelvin": 4,
+          "imposed_gap_mev": 1.5,
+          "mean_squared_active": [
+            -1.5542205069404963e-07,
+            -1.554519411951863e-07
+          ],
+          "second_moment_active": [
+            0.008252661156396182,
+            0.008252652254583872
+          ],
+          "second_moment_all": [
+            0.008252568740912984,
+            0.008252568740912822
+          ],
+          "fine_grid_reference": 0.008252568740912828,
+          "direct_reference_max_absolute_error": 1.5612511283791264e-16
+        },
+        {
+          "temperature_kelvin": 8,
+          "imposed_gap_mev": 1.5,
+          "mean_squared_active": [
+            -1.4743638949451923e-07,
+            -1.4746437458795173e-07
+          ],
+          "second_moment_active": [
+            0.005153724185516206,
+            0.005153718613590179
+          ],
+          "second_moment_all": [
+            0.0051536664610701095,
+            0.0051536664610702465
+          ],
+          "fine_grid_reference": 0.005153666461070597,
+          "direct_reference_max_absolute_error": 4.874572967494828e-16
+        }
+      ],
+      "scope": "Matched-energy constant-gap closure diagnostic; not a converged material response"
+    },
+    "assignment": {
+      "dimensions": [
+        66867,
+        67940,
+        67940,
+        100,
+        512,
+        1,
+        26
+      ],
+      "native_counts": [
+        66867,
+        67940,
+        67940,
+        100,
+        512,
+        26,
+        32768
+      ],
+      "shape_matches": true,
+      "mapping_compatible": true,
+      "differences": {
+        "xi0": {
+          "max_absolute_difference": 0.0,
+          "entries_beyond_64eps_relative": 0
+        },
+        "dx0": {
+          "max_absolute_difference": 0.0,
+          "entries_beyond_64eps_relative": 0
+        },
+        "xi": {
+          "max_absolute_difference": 0.0,
+          "entries_beyond_64eps_relative": 0
+        },
+        "dk": {
+          "max_absolute_difference": 0.0,
+          "entries_beyond_64eps_relative": 0
+        },
+        "kindx": {
+          "mismatches": 0
+        },
+        "bindx": {
+          "mismatches": 0
+        }
+      },
+      "qnorm": 1.4213149536207327e-12,
+      "volume": 122.17535992426924,
+      "tolerance": "64eps elementwise relative; zeros exact; indices exact",
+      "gap_transfer_verified": false,
+      "physical_response_verified": false,
+      "sha256": {
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/response-assignment.txt": "11059fa33166bf168df8fb5914c334fa5b62876a5804c4db263a2dce39ca9328",
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/response-assignment.bin": "2acaaa2dc56a8bb936224d8e4996c7fbe21ad32ee857933e374d38fa444db2b6",
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+      },
+      "scope": "Compare exported response assignment with a gap's initialized native layout."
+    },
+    "compact_state_readback": {
+      "beta": 78943.75620101669,
+      "counts": [
+        66867,
+        67940,
+        67940
+      ],
+      "rank": 58,
+      "matched_active_states": 134807,
+      "gap_interpolated": false,
+      "operator_sha256": "544c531434730c9516cd384e441c2a45882c65d6136eb8092c2803633e63d102",
+      "candidate_sha256": "82270b732c35e26e6967682e8c0d9f3c4824fb6701946cc5e9a75308f50e33e4",
+      "state_sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975",
+      "metadata_sha256": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223",
+      "accepted_provenance_required": true,
+      "conditioned_gap_error_bounded": false
+    },
+    "sha256": {
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/cell-moments-raw.txt": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/cell-moments-raw.bin": "93948d0b6b0eac4d67dad5fb0544004db359685a883d9f0169abf2c8965e0985",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/cell-moments-averaged.txt": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/cell-moments-averaged.bin": "fcf753b74827f2140c26d5425f9eb9f74ebf92694bbc4c8d24201832be75911b",
+      "/Users/noahs/Developer/sc-dft-exp/research/public_fourth_response32_manifest.json": "a87fc033a58aa0a345a60b363e92f15e8a267faf811542b3e92ab0c15ca26486",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/results/response/receipt.json": "68c3580ec1712dc86abe3185b6d35546c7ab16c66c9c7a235962a22689a0dd62",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/results/response/console.log": "e53cbb5d3d274c3b7383ddb18e1a0ae58d16df45a84af4a79fa626bd5342a9b8",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/response-symmetry.txt": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/velocity-moments.txt": "2a59791a0e561c945ee034bdfa5fd85beade38f61eb3ee455c8145c66ae2ced1",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.meta": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223"
+    },
+    "bound_scope": "Change of moments on native resolved support; native single-state contribution held identical in combined totals; discarded DOS support not reconstructed",
+    "terminal_receipt": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/velocity-moment-probe.x",
+        "-in",
+        "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/native.in"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001",
+      "wall_s": 39.61923912493512,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 197935104,
+      "sampled_peak_group_rss_bytes": 194625536,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 120.0,
+      "guard_source_sha256": "2740874650a93797646622838dc00ccb1226538a45feb32dc5c301c2d9f0127b"
+    },
+    "bound_is_formal_interval_certificate": false,
+    "roundoff_scope": "Triangle bound on computed coefficients with measured cache replay error and 64eps contraction allowance; not interval-certified transcendental functions",
+    "gap_modified": false,
+    "conditioned_gap_error_bounded": false,
+    "physical_response_verified": false
+  },
+  "comparison": [
+    {
+      "grid": 1,
+      "baseline_response": 0.008147144891834011,
+      "refined_response": 0.008878690350275702,
+      "relative_change": 0.08979163475721763,
+      "refined64_response": 0.008837701950816316,
+      "relative_64_vs_32_fourth": -0.004616491604317874,
+      "omitted_support": {
+        "omitted_entries": 47821,
+        "nonzero_omitted_moment_entries": 4666,
+        "single_cell_band_pairs": 0,
+        "absolute_response_upper": 2.901875712761725e-06,
+        "exact_upper_numerator": "14932483953502085551595764762215317663150318730501020467783101627718028347028741098166699161350926186460880360319495932241071245636315405658413224577535600610343669461315513559989422504438125336871367272099957180995775166189261924316120099301099355588267338403590078867484216503365981622904554407769019647383553707700588406192559337227721601761485083521900255500543109025337491013715251421",
+        "exact_upper_denominator": "5145804104508249269414260386604504168975012533719042874793808887998345608662188571328819067697944491162153768495969809471938854853534131800554980131102437339902261177829865186350729573478768051578487082600000210019493501382159983883582544331294732945097972427290954763308596960347164572130369483547230662672649850385428481147990073508079125405356121634669098854001151329295042581224163062579200"
+      }
+    },
+    {
+      "grid": 2,
+      "baseline_response": 0.008145565267962675,
+      "refined_response": 0.008876964744387124,
+      "relative_change": 0.08979112589044203,
+      "refined64_response": 0.00883598518129944,
+      "relative_64_vs_32_fourth": -0.004616393583583345,
+      "omitted_support": {
+        "omitted_entries": 46748,
+        "nonzero_omitted_moment_entries": 3300,
+        "single_cell_band_pairs": 0,
+        "absolute_response_upper": 3.6869985196064365e-06,
+        "exact_upper_numerator": "409807557694943384568171640948269147760732703723978678659837805256701198706443705283514619581611972888568149038097697005868950327048177422556698063466054334963999789252103971946473796973386136475696786990725587531607910073884356737113209421785292466507765167887220345274677678076749894419835289805395651787556648693832673080938992112722698927232500378020881794741591661011179648455249369779",
+        "exact_upper_denominator": "111149368657378184219348024350657290049860270728331326095546271980764265147103273140702491862275601009102521399512947884593879264836337246891987570831812646541888841441125088025175758787141389914095320984160004536421059629854655651885382957555966231614116204429484622887465694343498754758015980844620182313729236768325255192796585587774509108755692227308852535246424868712772919754441922151710720"
+      }
+    }
+  ],
+  "signed_grid_difference_over_mean": 0.0001943725398334515,
+  "independent_persisted_full_replay_matches": true,
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/stencil_2k001_manifest.json",
+    "bytes": 1094188,
+    "sha256": "58e6e8434a418bba030bf1ee3ee815f506d047610ef9c0eb968a2dea7f9faf72"
+  },
+  "raw_json": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/stencil-2k-001/results/response/console.log",
+    "bytes": 10854,
+    "sha256": "c48bf242e1e4c9da68329735a9566238cb4e9c0ed7d194687078f8cb6220c213"
+  },
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/anisotropic_moment_analysis_v3.py",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001",
+      "/Users/noahs/Developer/sc-dft-exp/research/public_fourth_response32_manifest.json"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/stencil-2k-001",
+    "wall_s": 1.0213474580086768,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 171376640,
+    "sampled_peak_group_rss_bytes": 294912,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 20.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "watch": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/stencil-2k-001/campaign_launch_watch.json",
+    "bytes": 35,
+    "sha256": "a3d4be31ace097e57ee71de2e43980ce1429a519ad0972711f4cc14e24a98a25"
+  },
+  "checked_input_identities": 4716,
+  "new_native_kernel_calls": 0,
+  "derivative_convergence_bounded": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 10.691075332928449,
+    "peak_rss_bytes": 180125696,
+    "additional_unguarded_cost": true
+  }
+}
