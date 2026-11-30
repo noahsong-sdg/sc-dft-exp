@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: version4 complete sparse-control producer/build source (last section below);
+Latest checkpoint: fresh version4build admitted/staged (last section below);
 no native study active. Current native total35992.47109883124s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -3125,3 +3125,15 @@ stage/publish fresh60sbuild admission,120quietnormal/3GiB/scopedcaffeinate, char
 wholeguard and independently recheck persisted19compiles/902cache/linkclosure.
 Then material owner/readback with complete LEFTandRIGHTcontrols, count-aware
 aggregate diagnostics and full cost/value decision. Actual goal incomplete.
+
+## Fresh version4 native build admission001 public before launch
+
+Exact8bb29f4sourceCI46337970638SUCCESS.3184pin manifest
+research/cross_projection_build_v4_001_manifest.json binds fresh raw/native-cross-
+build-v4-001. One60sguard/120normalquiet/3GiB/scopedcaffeinate,19freshcompiles/
+902cachechecks/referenceBLAS; no material sweep/root/physical acceptance.
+Preflight7.005287s/31408128B extra. New native35992.47109883139s/cap36500,
+reserve60s fits; no cap increase. Admission/exactstage+postcheckrecipes
+research/NATIVE_JOINT_BUILD_V4_ADMISSION001.md. No ownedguard/watchstarted yet;
+next launch solewatcher, record liveownership, follow samehandle to terminal,
+chargewholeguard and independently recheck before accepting. Actual goal open.
