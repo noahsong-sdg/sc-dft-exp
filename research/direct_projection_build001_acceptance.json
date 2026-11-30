@@ -1,0 +1,20 @@
+{
+  "source_commit": "3a6c7e8a95e68c73ed73acb0584237d566981862",
+  "published_charge_commit": "99187f06b36b2f49a8b919df08d11656695e0eec",
+  "published_charge_download_byte_verified_before_acceptance": true,
+  "exact_prospective_recipe_sha256": "ea4c17ebd2fc5bacafd5418ad3647f07cc8c43c73513a7312dc3ee1ed81af602",
+  "session": 94228,
+  "exit": 0,
+  "merged_accepted_parent_pins": 3227,
+  "post_guard_core": {
+    "wall_s": 9.47034191712737,
+    "process_peak_rss_bytes": 31195136,
+    "additional_unguarded_cost": true
+  },
+  "outer_wall_s": 12.28,
+  "outer_peak_rss_bytes": 33488896,
+  "outer_swaps": 0,
+  "source_build_accepted": true,
+  "material_runtime_qualified": false,
+  "full_space_conditioning_verified": false
+}

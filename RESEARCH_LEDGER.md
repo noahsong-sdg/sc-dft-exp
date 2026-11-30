@@ -11905,3 +11905,32 @@ Source3a6c7e8 remainsunchanged/qualified1114suite/745compile/moment/CIPASS;
 data-onlyupdates don'trepeatfullgate. No materialkernel/norm/root/response
 accepted. Fullgoalactive/incomplete, unrelatedprocesses/Brave/Docker/OrbStack
 untouched. No liveownedjob.
+
+
+## Direct source-build accepted001, not material runtime
+
+Whole347threceipt charge99187f0 downloaded-byteverified before executing exact
+published independentacceptance recipe. Session94228terminal0;3184pins+qualified
+parent/manifest/receipt/watch/strictplan/console/19freshobjects/alloutputidentities/
+902cachecontrols/arm64/libraries/noAccelerate PASS. Finalstandardacceptedparent
+3227mergedbindingsPASS. RawbuilderterminalFalse is preserved; publicaccepted
+resultterminalTrue binds receipt/rawhash/sourceCI/actualrecheckcost. Exactrecipe
+bytes matchpublicadmission; acceptanceJSON retains recipeSHA and chargeordering.
+
+Guard13.694317374844104s/134692864Bindividual/91406336Bsampledgroup; no retry or
+capincrease. Postcheckcore9.470341917s/31195136B, whole12.28s/33488896B/0swaps
+inclfinalmergedcheck/serialization, additionalunguarded. Staging11.11s/44056576B,
+accounting.14s/30539776B and120quietwindow/setup alsoexplicit, notzero costs.
+New347receipt total41630.51804928947s/cap42000 leaves369.4819507105276s;
+historical11357.646588291973s separate, combined52988.164637581445s. Allowned
+processes gone, no livejob. Source3a6c7e8 unchangedfrom1114local/publictests,
+745compile/moment/diff gates; no manualfullsuite repeatfordata-onlyupdates.
+
+Report DIRECT_PROJECTION_BUILD_RESULT001.md statesexactreusedpublicQE/reference
+library boundary, freshcustomsourcebuild and fullscientificlimitations. No native
+materialkernel, runtime/norm/root orphysicalresponse accepted. NEXT dedicated
+materialpilotowner/readback onacceptednewexe + exactcompletepointfile/nonzero
+formationerrors +same2Kcontext, wholepilotcost/publicadmission/strictcontrols.
+Historicalv2pilot64LEFT33.830442583s/1170046976B isplanningevidence, notnewdirect
+performance; oldfull991.452sdoesnotfit369.482sheadroom. No pilot/sweep admitted.
+Fullcampaigngoal remainsactive/incomplete. Brave/Docker/OrbStack untouched.

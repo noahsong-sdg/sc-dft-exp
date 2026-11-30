@@ -10,6 +10,34 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct native BUILD ACCEPTED, notmaterialruntime/norm/response. Read research/
+DIRECT_PROJECTION_BUILD_RESULT001.md + direct_projection_build001_result/
+acceptance/terminal_accountingJSON.19freshcustomcompiles/exactplanconsole/source-
+objectlinkclosure/902cachechecks/arm64/noAccelerate/alloutputs/3184pins+parentPASS;
+standardacceptedparent3227bindingsPASS. ReusedpinnedsourcebuiltpublicQE/reference
+libs; notwholeQE/coldstarttiming. Accepted executable raw/native-direct-build-v1-
+001/temperature-direct-projection.x; buildphase direct-v1, rawreadback native-
+direct-build-result.json; publicmanifest direct_projection_build001_manifest.json.
+Source3a6c7e8/CI46448001093 qualified1114tests/745compile/moment/diff; unchanged.
+Guard13.694317374844104s/128.45MiBindividual/87.17MiBgroup; wholecharge99187f0
+published+downloadverified BEFORE exactpersistedacceptrecipe. Session94228terminal0:
+core9.470341917s/31195136B, whole12.28s/33488896B/0swaps inclfinal3227pincheck.
+Staging11.11s/42.02MiB; accounting.14s/29.13MiB; extraunguarded. Allhandles
+56316/94228terminal0, launcher9172/guard9486/scopedcaff9487/child13985gone.
+Ledger347/new41630.51804928947s/cap42000;369.4819507105276sremain, historical
+11357.646588291973s separate/combined52988.164637581445s. No capincrease.
+NEXT new MATERIAL PILOT owner/readback binds thisacceptedbuild + completepoints
+basis_point_full001_result/validation + same2Kstate/kernel/fullparent. Verifyhashes,
+nonzeroformationerrors/nativeweights/actualAmax-squares/rawD/G, savedfirst64LEFT
+andRIGHTcontrols/partialcoverage. Pricewholepilot/readback beforemanifest/sourceCI/
+publicadmission/ONEquietguard. Old64LEFTv2pilot33.8304s/~1.09GiB isplanninganchor
+NOTnewpass/fullforecast. Separatekernel/directCPU/setup/wall needed. Oldfull991.452
+stilldoesnotfitheadroom. No materialpilot/sweep currentlyadmitted; frozenparents
+unchanged, no liveownedjob. Fullscientificgoal incomplete inclroot/functional/
+current/4K/grids/1%/publiccoldstart. Brave/Docker/OrbStack untouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Direct native build GUARD TERMINAL PASS, wholecharge before numericalacceptance.
 Session56316terminal0; launcher9172/guard9486/scopedcaffeinate9487/child13985
 observedgone. Watchcompleted. Guard13.694317374844104s/60, individualpeak
