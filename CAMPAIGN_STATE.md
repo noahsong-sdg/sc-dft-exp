@@ -10,9 +10,9 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: saved factor pilot001 rejected an N-report schema mismatch;
-root-cause fix passed the final local gate (last section below). No native study
-active. Current native total36004.44660149794s/cap36500.
+Latest checkpoint: corrected conservative-factor saved pilot002 accepted;
+complete factor scan is practical and pilot widening remains bounded (last
+section below). No native study active. Native total36004.44660149794s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 
@@ -3399,3 +3399,29 @@ Next confirm new exact-source publicCI; publicly admit corrected002 recipe/new
 root/result with N_context and outer time/RSS capture; only then run saved64LEFT
 probe. Preserve failed001. Full native1500/proof3000 still cannot fit495.55s
 headroom and require a prospective measured value/cost budget decision.
+
+## Conservative-factor material pilot002 accepted; full norms still open
+
+Correctedsource7c2996b/CI46362091409SUCCESS, publicadmission90551ff; fresh
+raw/coarse-factor-material-002/session32166terminal0. BOTH-side C/Q/D0 factor
+scan0.661378625s, SAME64LEFTinputs/all134807outputs. Summary0.147340708s and
+BA/Eproof0.880893375s. All signed/combinedintervals overlap frozenreports.
+E maximumwidth1.1022302757x prioraccelerated (~10.2% wider), restrictedE_F
+0.10630655467700138/maxBAcol0.06125394940537898/restrictedK1450.7476293550367.
+NOTglobalnorm/root/physical. Internal26.520892459s/64372736B; outer26.73s/
+68337664B (~65.17MiB). Parentvalidation19.732602583s/finalclosure3.968716542s.
+Independentpost reconstructs3666pins/sameclosure,128combinedsums,11328overlap/
+widthpairs,3normchecks;19.251065625s internal,19.32s/43991040B outer/session17786
+terminal0. Firstchecker omitted2payload merges and rejected count;15.63s/
+43319296B/session38474terminal1 preserved, no materialrerun. Recordedoutertotal
+61.68s extra; failedmaterial001 unknownwall/RSS remains separate, notzero.
+Public result/execution/validation/postcheck_execution/postcheck_failure001JSON
+and COARSE_FACTOR_MATERIAL_RESULT002.md exactsuccessfulpostcheck; admission002
+contains materialrecipe. Numericalhelpers unchanged7c2996b1025gate/704compile/
+moment/publicCIPASS; result-onlydiffcheck.0kernels/nativeledger/capchanges, no
+ownedjob/watch/unrelatedprocesschanges. Native36004.44660149794s/cap36500;
+historical11357.646588291973s separate; fullgoal incomplete.
+Next prospective combined native1500/proof3000 scientific-value/cost/budget
+decision. Include possible insufficient Frobenius contraction, saved-summary
+projected refinement/eta/physical boundaries, cumulative BOTH ledgers and stop
+plan. Do not infer fullpipeline runtime/completeRIGHTinputs from64LEFTpilot.

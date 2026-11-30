@@ -1,0 +1,35 @@
+{
+  "exit": 0,
+  "session_id": 32166,
+  "command": [
+    "/usr/bin/time",
+    "-l",
+    "/opt/homebrew/opt/python@3.13/bin/python3.13",
+    "/tmp/sc-dft-coarse-factor-pilot-002.py"
+  ],
+  "admission_commit": "90551ff",
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-factor-material-002/recipe.py",
+    "bytes": 10842,
+    "sha256": "558ddafec3adb6dd4ae403666694ea329c8f0e3bb85193a032f8b464fe26042b"
+  },
+  "console": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-factor-material-002/execution-console.log",
+    "bytes": 3797,
+    "sha256": "c14bce7ee6e774172c65e1bedf51c85c87b40a4b2a9a6fdd2d49d3cbfe774ea0"
+  },
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/coarse_factor_material002_result.json",
+    "bytes": 1135244,
+    "sha256": "bbfc9b1a66043e740daea4260527c21d914775f641239957292ec0850a7f924a"
+  },
+  "outer_wall_s": 26.73,
+  "outer_user_s": 18.0,
+  "outer_system_s": 4.94,
+  "outer_peak_rss_bytes": 68337664,
+  "wall_precision_s": 0.01,
+  "scope": "Whole time-wrapped saved analysis, separate from internal Python phase costs; no native guard",
+  "new_material_kernel_calls": 0,
+  "guarded_native_total_s": 36004.44660149794,
+  "native_cap_s": 36500
+}

@@ -1,0 +1,36 @@
+{
+  "prior_verifier_failure": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/coarse_factor_material002_postcheck_failure001.json",
+    "bytes": 841,
+    "sha256": "155a45c1713fe931418083ca497135698fdac445980d72ea11535bf508ac30e0"
+  },
+  "execution": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/coarse_factor_material002_execution.json",
+    "bytes": 1241,
+    "sha256": "a97b537ed8b3839a87a88af099989fb604082d73e110d48c4576a602e06fd10f"
+  },
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/coarse_factor_material002_result.json",
+    "bytes": 1135244,
+    "sha256": "bbfc9b1a66043e740daea4260527c21d914775f641239957292ec0850a7f924a"
+  },
+  "postcheck_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-factor-material-002/postcheck-v2.py",
+    "bytes": 5960,
+    "sha256": "3b1d3ce888c74980bddfdacc5d178899810b221659170aadb4470ac01523c965"
+  },
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "7c2996bf19d8034f9232c880a00405900d127394",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46362091409"
+  },
+  "independently_reconstructed_pins": 3666,
+  "closure_sha256": "0e3cebfac565a535df37c859675a5c3a61262765880393aa06122192a0c11bc2",
+  "persisted_combined_column_sums_checked": 128,
+  "overlap_pairs_and_widths_rechecked": 11328,
+  "squared_Frobenius_column_and_curvature_upper_checks": 3,
+  "independent_kernel_recalculation": false,
+  "physical_response_verified": false,
+  "wall_s": 19.25106562534347
+}

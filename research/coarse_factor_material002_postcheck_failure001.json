@@ -1,0 +1,21 @@
+{
+  "status": "VERIFIER_PIN_COUNT_REJECTED",
+  "exit": 1,
+  "session_id": 38474,
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-factor-material-002/postcheck-v1-failed.py",
+    "bytes": 5733,
+    "sha256": "5c007ddc42649a222aa8db2fecf82417c579a0046aad18397ad25c55f5a36387"
+  },
+  "console": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-factor-material-002/postcheck-v1-failed.log",
+    "bytes": 995,
+    "sha256": "59594a063907da25dca9520f10ced46886e4f394891e8ab002c5058848a0f8ee"
+  },
+  "outer_wall_s": 15.63,
+  "outer_peak_rss_bytes": 43319296,
+  "observed_failure": "Pin count mismatch; verifier omitted explicit derivative/curvature payload merges used by material recipe",
+  "material_analysis_rerun": false,
+  "scientific_acceptance": false,
+  "new_material_kernel_calls": 0
+}

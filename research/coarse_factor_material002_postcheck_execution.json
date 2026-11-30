@@ -1,0 +1,26 @@
+{
+  "exit": 0,
+  "session_id": 17786,
+  "console": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-factor-material-002/postcheck-v2-console.log",
+    "bytes": 2318,
+    "sha256": "4b7dec7ccb0f9c4395dd53731b937ff304579bdea3d6ccf23f67e2d11d76a097"
+  },
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-factor-material-002/postcheck-v2.py",
+    "bytes": 5960,
+    "sha256": "3b1d3ce888c74980bddfdacc5d178899810b221659170aadb4470ac01523c965"
+  },
+  "validation": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/coarse_factor_material002_validation.json",
+    "bytes": 1541,
+    "sha256": "3af1cc57681b3f426a2da76e5857f844a3972917f1f43a74d89a1a55d34ddeff"
+  },
+  "outer_wall_s": 19.32,
+  "outer_user_s": 14.86,
+  "outer_system_s": 4.0,
+  "outer_peak_rss_bytes": 43991040,
+  "wall_precision_s": 0.01,
+  "scope": "Whole successful persisted-result postcheck, extra to material analysis and failed first checker",
+  "new_material_kernel_calls": 0
+}
