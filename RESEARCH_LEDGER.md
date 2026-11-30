@@ -10768,3 +10768,12 @@ Proof001 launch session81027, guard72846, scoped caffeinate72847, launcher72514;
 public admission208d825 verified via GitHub exact bytes before guard. Quiet watcher
 waiting normalpressure. Exact saved accounting/readback recipes published;
 no numerical source/pinned-file changes. No scientific acceptance yet.
+
+
+Proof001 running observation001: completed 5632/134807 columns,
+last tile wall 76.71998374955729s; pressure1(normal). Proof79154 about94MiB
+at first observed tile checkpoint; sampled RSS is not terminal peak. Sole owned
+job session81027/guard72846/scopedcaff72847. No receipt/no acceptance;
+ledger unchanged36995.898738414515s pending full terminal charge.
+No new kernels; unrelated work untouched. Next follow SAME session to terminal,
+charge first, then published saved readback recipes; no automatic retry.

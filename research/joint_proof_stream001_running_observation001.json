@@ -1,0 +1,23 @@
+{
+  "observed_at_utc": "2026-11-30T06:40:06.476222+00:00",
+  "session": 81027,
+  "guard_pid": 72846,
+  "scoped_caffeinate_pid": 72847,
+  "proof_pid": 79154,
+  "watch": {
+    "pid": 72846,
+    "phase": "running"
+  },
+  "pressure": "1",
+  "last_completed_tile": {
+    "side": 0,
+    "first": 5376,
+    "last": 5632,
+    "completed": 5632,
+    "wall_s": 76.71998374955729
+  },
+  "process_snapshot": "72514 46153   7936 04:32 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /tmp/sc-dft-launch-proof001.py\n72846 72514  21168 04:30 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py proof 3000 /Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream.py /Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/run-manifest.json\n72847 72846   1952 04:30 /usr/bin/caffeinate -dims /opt/homebrew/opt/python@3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py proof 3000 /Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream.py /Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/run-manifest.json\n79154 72846  96128 02:21 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream.py /Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/run-manifest.json\n",
+  "terminal_receipt_exists": false,
+  "kernel_calls": 0,
+  "scientific_acceptance": false
+}

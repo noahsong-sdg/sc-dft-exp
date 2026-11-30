@@ -13,8 +13,10 @@ historical, not completion of this objective.
 Latest checkpoint: corrected conservative-factor saved pilot002 accepted;
 complete factor scan is practical and pilot widening remains bounded (last
 section below). Complete native001 is an accepted numerical-data parent after independent
-persisted recheck. Complete stored-kernel proof001 is staged and prospectively admitted; no guard
-has launched at this checkpoint. See research/JOINT_PROOF_STREAM_ADMISSION001.md.
+persisted recheck. Complete stored-kernel proof001 is RUNNING after public admission208d825.
+Exact session81027, guard72846, scoped caffeinate72847, proof79154; follow these
+to terminal without restart. No receipt yet. See latest running observation and
+research/JOINT_PROOF_STREAM_ADMISSION001.md. Zero new kernel calls; normal pressure.
 New native ledger36995.898738414515s/cap41000; see latest acceptance entry.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
