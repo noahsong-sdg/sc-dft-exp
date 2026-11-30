@@ -10,19 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Complete sparse96owner implemented and locally qualified:135production lines;
-1081tests245.641s/no skips,731compile/moment/diffPASS. Three focused testsPASS
-including96-row active-half disk transport, independent dense/scalar controls,
-full unequal-side/remainder coverage and stale/dense/truncated/trailing cases.
-Save207063552B active views rather than414127104B dense zeros; stream528tiles.
-Artificial aggregation/serialization15.9375s/35.4MiB gives779.0953s forecast.
-Fresh342receipts unchanged40873.24261420639/cap41000. Conditional1000s allocation
-and cap42000 documented in research/EXPANDED_MOMENT_FULL_VALUE001.md; activate
-only after exact public sourceCI, source-qualified stage, concrete public
-manifest/admission and downloaded bytes. No complete run/retry admitted yet.
-Prepared /tmp/sc-dft-expanded-full001-{stage,launch,account,readback,accept}.py
-are syntaxchecked but unexecuted. Pilot accepted512columns/384controls;
-see research/EXPANDED_MOMENT_PILOT_RESULT001.md. Goal incomplete.
+Complete sparse96 source393f7ae02333343cebbc0360005cada01863b35a exact publicCI passed, local1081tests/
+731compile/moment/diffPASS; fresh source-qualified stage complete. Concrete
+public manifest/admission activate conditional cap41000->42000 for ONE1000s
+full134807column/528tile/96row/101376control saved-data pass after downloaded
+byte verification. Forecast779.0953s. Guard ledger40873.24261420639before;
+historical11357.646588291973 separate. Save207063552B active views/streamtiles.
+No retry/furthercapincrease/norm/physics accepted. Track same actual PIDs/session
+to terminal and charge entire343rdreceipt BEFORE numerical readback, then two
+independent saved analyses/standard closure and lower-floor test before fit.
+Leave Brave/Docker/OrbStack/unrelated processes alone. Goal incomplete.
 
 
 Basis expansion screen accepted:24/32/48directions PER SIDE have positive

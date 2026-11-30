@@ -8,8 +8,8 @@ yet achieved**. Progress and negative controls will remain public here.
 
 Latest: the [sparse96-direction pilot](research/EXPANDED_MOMENT_PILOT_RESULT001.md)
 passes both persisted checks:512columns/384exact controls,78.78guarded seconds
-and94.1MiB peak RAM. A complete-pass forecast exceeds the current remaining
-budget; no full run or cap increase is admitted yet. This investigates a larger
+and94.1MiB peak RAM. The source-qualified complete pass has a [prospective admission](research/EXPANDED_MOMENT_FULL_ADMISSION001.md)
+for one1,000-second guard; numerical acceptance remains pending. This investigates a larger
 certified basis after the [fixed32-direction family was rigorously excluded
 for its Frobenius certificate](research/INVERSE_IRREDUCIBLE_FLOOR_RESULT001.md).
 Neither result is an accepted physical response.
@@ -42,7 +42,7 @@ Earlier [layout](research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md),
 [combined-summary](research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md)
 measurements are saved-contraction comparisons, not whole-workflow speedups.
 
-Current guarded native total is40873.24261420639s under the41000s ceiling;
+Current guarded native total is40873.24261420639s under the42000s ceiling;
 historical11357.646588291973s is separate. Both ledgers are included in the
 original sixteen-hour policy check. Preparation, tests, readbacks, model,
 publication and quiet waits are additional. No accepted whole-response cost
