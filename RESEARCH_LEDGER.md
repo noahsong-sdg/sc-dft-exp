@@ -10562,3 +10562,25 @@ reconstruct/digest+128sum/Frob/Kchecks10.909913042s extra.0kernels/nativeledger/
 capchanges. research/COLUMN_TILE_MATERIAL_RESULT001.md(exactrecipe), column_tile_
 material001_result/validation.json. Next fullstreamowner/fullpasscostgate;
 scientificgoal incomplete, notfullq0/K/physicalcertificate.
+
+### Complete stored-kernel proof stream qualified locally
+
+`research/joint_proof_stream.py` owns immutable parent validation, one-time C/Q
+factor scans, both input orientations in tiles of at most 256, all-column BA/E
+bounds, exact aggregate accumulation and final context recheck. It rejects
+partial coverage, stale payloads, changed manifests and unqualified interval
+executables. Curvature state/rank and both list/singular source records are
+bound. Terminal analysis independently recomputes persisted-bound aggregates,
+not the underlying kernels. Prospective payload 32 bytes/input; no measured
+full-material peak or physical certificate.
+Nine regressions PASS0.844s, final full1,024PASS226.234s,704py_compile/moment/
+diffPASS. Pre-final full1,020/274.089s and1,022/239.201s are additional overhead.
+Public exact-sourceCI pending publication; no material run admitted from it.
+Details `research/JOINT_PROOF_STREAM001.md`. Native ledger unchanged
+36004.44660149794s/cap36500; remaining495.5533985020593s cannot reserve native
+1500s plus proof3000s. No guard, native sweep, cap increase or unrelated-process
+change. All local test handles terminal; full scientific objective incomplete.
+Next: confirm exact-source publicCI, publicly admit a saved64LEFTinput probe
+of the new conservative factor maxima/error bounds and BA/E widening/cost.
+Do not call the complete engine on partial native summaries. Then assess a
+prospective combined native+proof value/cost reservation within campaign policy.
