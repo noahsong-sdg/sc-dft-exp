@@ -1,6 +1,6 @@
 # Material normal-state band sum-rule diagnostic001
 
-The stored quadrature does not satisfy the periodic normal-band integration-by-parts identity to1%. Independent cache/assignment readers and a separately grouped thermal contraction reproduce all six measured defects within1.735e-18. This is evidence about the diagnostic, NOT a bound on stiffness error or a physical Ward-vertex violation.
+The stored quadrature has a nonzero defect in the periodic normal-band integration-by-parts identity. Independent cache/assignment readers and a separately grouped thermal contraction reproduce all six measured defects within1.735e-18. This is evidence about the diagnostic, NOT a bound on stiffness error or a physical Ward-vertex violation.
 
 For smooth periodic band xi(k), v=dxi/dkx and h=d²xi/dkx²,
 
