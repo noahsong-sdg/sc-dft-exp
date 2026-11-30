@@ -124,4 +124,3 @@ out=dict(result=identity(rp),independent_struct_reader_and_exact_rational_sums=T
  cost=dict(wall_s=time.perf_counter()-start,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,additional_unguarded_cost=True))
 vp=R/'omitted_support001_validation.json';assert not vp.exists();vp.write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))
 ```
-
