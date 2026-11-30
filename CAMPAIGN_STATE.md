@@ -10,7 +10,10 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Bounded forwardA arithmetic implemented; localfinalgatePASS; exactCIpending.
+Bounded forwardA arithmetic qualified; local and exactpublicCI PASS.
+CI46477299413 at39e81ff:1140tests/10platformskips,all5newfixtures/momentPASS.
+Synthetic fullstate138RHS partial64LEFT:320.91MiB/zeroswaps,.64151CPU s,
+whole1.34621s; two148826928B arrays plus34785280B tile. NOTfull/materialcost.
 Read research/BOUNDED_FORWARD_ACTION001.md. New56lineFortranmodule accepts1..138
 RHS in directionfast r-by-n storage, bothindependentplanes,1..32LEFTtiles;
 orderednormalization/reductions, explicitnext/require_complete andfinite/shape/
@@ -18,8 +21,7 @@ stale/thermal/coverageguards. No D/B/P implicitlycomputed. Old13RHSsourcefrozen.
 5focusedtestsPASS.610s:actual138boundary,unequal35/37/tail exactdenseproducts,
 zerooperator,invalid/partial/stale/nonfinite/overflow rejection. Full1140tests
 PASS290.352s (whole290.68s)/179666944B/zeroswaps;758compile/momentPASS.
-No scientificintervalerrors ormaterialowner claimed. NEXT exactpublicCI then
-versionedfrozenBnew=T B0 application andaction-error/ownership/sourcebuildsplit;
+No scientificintervalerrors ormaterialowner claimed. NEXT versionedfrozenBnew=T B0 application andaction-error/ownership/sourcebuildsplit;
 no materialuse untilsourcequalification. Do NOT substitute solve_small B.
 351receiptledgerunchanged41706.9638246228/42000s,remaining293.0361753772013s.
 No nativeguard/materialjob/watch/capincrease. Goalactive/incomplete,appsuntouched.

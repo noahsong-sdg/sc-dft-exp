@@ -1,0 +1,29 @@
+{
+  "scope": "Synthetic full-state-size partial64LEFT action fixture only; no material or complete operator timing",
+  "source_commit": "39e81ffb2a7e25c68983fb4e1ecee7904905f35c",
+  "source_sha256": "8c0c44f396dfe253b02f14089a3a4402cae9abf5ab04c57126b5dfb3d27393c9",
+  "left_states": 66867,
+  "right_states": 67940,
+  "RHS": 138,
+  "complete_LEFT_outputs": 64,
+  "RIGHT_outputs_partial": true,
+  "independent_constant_kernel_controls_pass": true,
+  "trial_array_bytes": 148826928,
+  "action_array_bytes": 148826928,
+  "kernel_tile_bytes": 34785280,
+  "accumulation_cpu_s": 0.6415099999999999,
+  "run_maximum_resident_set_bytes": 336494592,
+  "run_swaps": 0,
+  "whole_compile_run_wall_s": 1.3462137905880809,
+  "compiler": "/opt/homebrew/bin/gfortran",
+  "compiler_flags": [
+    "-O2",
+    "-ffp-contract=off",
+    "-fcheck=all"
+  ],
+  "material_cost_established": false,
+  "whole_workflow_cost_established": false,
+  "material_run_admitted": false,
+  "new_native_kernel_calls": 0,
+  "additional_fixture_cost": true
+}

@@ -52,3 +52,12 @@ moment_refinement.py exit0; native strict compile/run included in fixture suite.
 No separate application build/typecheck configured. Publication whitespace check
 PASS. These are additional workflow costs; no material guard charge. Public
 exact-source CI remains required before material use.
+
+Exact-source GitHub CI46477299413 PASS at39e81ff:1140tests,10platform skips;
+all5newnativefixtures ran, moment replay PASS. Source qualification is arithmetic
+only. Synthetic full-state-size partial64LEFT fixture:138RHS,336494592B peak
+(~320.91MiB),zero swaps,.64151CPU s accumulation,1.34621s wholecompile/run.
+Independent constant-kernel outputs match exactly. Two full RHS arrays use
+148826928B each; one32column kernel tile34785280B. No actual kernel generation,
+B application, full coverage, error enclosure or complete-study timing measured.
+No material run admitted or ledger change.
