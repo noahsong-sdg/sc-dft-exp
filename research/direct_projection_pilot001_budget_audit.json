@@ -1,0 +1,3492 @@
+{
+  "records": [
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/band7-thermal-reconstruction-001/results/thermal/receipt.json",
+        "bytes": 606,
+        "sha256": "28f3c10b2c42c9d84c4e623ceab08cc28688ce124b8b9c6279469703b937c54d"
+      },
+      "campaign": "new",
+      "wall_s": 19.23265704140067,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/both-grid-spectrum-001/results/analysis/receipt.json",
+        "bytes": 602,
+        "sha256": "1934be14e7df793322ef8a26cfbfae2aaecdafc2bc6fe7b9d26eecb5d498074a"
+      },
+      "campaign": "new",
+      "wall_s": 12.107899541966617,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/coarse-interpolation-coefficients-001/results/interpolation/receipt.json",
+        "bytes": 620,
+        "sha256": "3d25f253b0ac9597288680c60c3f3faafe740d96929a05cf98d4ce44f8a9272b"
+      },
+      "campaign": "new",
+      "wall_s": 28.39271654142067,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/compact-P-build-001/results/build/receipt.json",
+        "bytes": 592,
+        "sha256": "69afdaea1d2286680e8f23af2c20f4e4395a0c30f7ce874dc9044aad390fda9c"
+      },
+      "campaign": "new",
+      "wall_s": 3.6561458753421903,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/compact-P-material-001/results/material/receipt.json",
+        "bytes": 670,
+        "sha256": "7c7ddb33ec00ce5e6702a51f76105299a56d22ecd3ecad11ea6466e531d326dd"
+      },
+      "campaign": "new",
+      "wall_s": 30.05208083288744,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/compact-P-segment-001/results/material/receipt.json",
+        "bytes": 669,
+        "sha256": "67dfda483013439ff3349d0a0b6b7878f59247431bfbb23ca49b85c94105e8b7"
+      },
+      "campaign": "new",
+      "wall_s": 506.08344662515447,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/compact-defect-build-001/results/build/receipt.json",
+        "bytes": 602,
+        "sha256": "3d6078955d09ac6ac7be150354de4b40274b3ac38e4b0892fa5dbbf5716b13a2"
+      },
+      "campaign": "new",
+      "wall_s": 3.7740026665851474,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/compact-defect-material-001/results/material/receipt.json",
+        "bytes": 689,
+        "sha256": "361bae0dcb4b7ef6105e2716b4cff131581528c8f43e32f1e93de4ae4b49964a"
+      },
+      "campaign": "new",
+      "wall_s": 29.39738891646266,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/compact-defect-prepare-001/results/prepare/receipt.json",
+        "bytes": 607,
+        "sha256": "3cc944deca6f0fedcc9969308fe925a9364caf016536bf597227aa56174b0abc"
+      },
+      "campaign": "new",
+      "wall_s": 24.014388291630894,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/compact-response-2k-001/results/response/receipt.json",
+        "bytes": 985,
+        "sha256": "5a699efdb329a93aaa755342cbfc271a50267e9c48c7c53e76d6085b39e7cce2"
+      },
+      "campaign": "new",
+      "wall_s": 0.9128098329529166,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/compact-tile-build-001/results/build/receipt.json",
+        "bytes": 598,
+        "sha256": "b25097d09ef8e675cdaeb9f4bc0abd045b49ca8fbc86ba78dbf536d16451325e"
+      },
+      "campaign": "new",
+      "wall_s": 3.6612219577655196,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/compact-tile-material-001/results/material/receipt.json",
+        "bytes": 684,
+        "sha256": "274f549814413ac02fd9b96e86a3bcdc015a814c70246e96b4a5e9f2fd9d6274"
+      },
+      "campaign": "new",
+      "wall_s": 29.737132583279163,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/correction-direction-prepare-001/results/direction/receipt.json",
+        "bytes": 618,
+        "sha256": "5a17ddafe65729514b671ab252becc0a551f824dc5995803bc013792552946dc"
+      },
+      "campaign": "new",
+      "wall_s": 46.14212279161438,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/correction-inverse-action-001/results/inverse/receipt.json",
+        "bytes": 610,
+        "sha256": "65d7d51a46ab7fa9ec8f4d1d1de235044b910fcf055431360ac561ca3a6674d6"
+      },
+      "campaign": "new",
+      "wall_s": 23.520716750063002,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/defect-row-spectrum-001/results/analysis/receipt.json",
+        "bytes": 599,
+        "sha256": "9aad71c64c1421535c552b1619cb77ef654f259eee71824c01deae4e64f83fdf"
+      },
+      "campaign": "new",
+      "wall_s": 6.431358041707426,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/enriched-inverse-001/results/analysis/receipt.json",
+        "bytes": 599,
+        "sha256": "b6185e4f2961b75778cc0a558a2f15fec7de9f1786e43fdeb5544ffd3d632e54"
+      },
+      "campaign": "new",
+      "wall_s": 30.27037683315575,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/enrichment-action-build-001/results/build/receipt.json",
+        "bytes": 608,
+        "sha256": "01bb38fa0e2890a84d3b3eabf25f4b8110e6b0d5e0e8771c223c4624f17253fc"
+      },
+      "campaign": "new",
+      "wall_s": 3.7499855835922062,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/enrichment-action-complete-001/results/material/receipt.json",
+        "bytes": 617,
+        "sha256": "f30af7e99a41aac5647fce82dabe1be2c4d2c16a0a5e3083471d5071cbc15fdc"
+      },
+      "campaign": "new",
+      "wall_s": 507.8289217497222,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/enrichment-action-material-001/results/material/receipt.json",
+        "bytes": 614,
+        "sha256": "da784a25c7a2188c968eb567518821cbc869e2f6e6058996fc07604e7a3111e0"
+      },
+      "campaign": "new",
+      "wall_s": 33.78485658345744,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/expanded-moment-pilot-001/results/moment/receipt.json",
+        "bytes": 755,
+        "sha256": "55a1b3af45ca1957470d63539b03803bef6303b8898d212cc83ba72898d3b2f5"
+      },
+      "campaign": "new",
+      "wall_s": 78.7821614164859,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/failed-inverse-diagnosis-001/results/analysis/receipt.json",
+        "bytes": 610,
+        "sha256": "419fb750a24c0c38391695d750907c9b2bdd486da90734d23ca8970612304667"
+      },
+      "campaign": "new",
+      "wall_s": 44.95085608307272,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fine-response-band7-001/results/weights/receipt.json",
+        "bytes": 681,
+        "sha256": "6fa8827f1b9904516ac61fb54279e433fa1a49aee9ed681bf578c7672e2203dc"
+      },
+      "campaign": "new",
+      "wall_s": 29.927040125243366,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fine-response-slice-001/results/weights/receipt.json",
+        "bytes": 681,
+        "sha256": "460df3c17e22111a80f70005e39e6707c32afe4f6efc8bcb8d538bc88bb46999"
+      },
+      "campaign": "new",
+      "wall_s": 30.300005541648716,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/results/init/receipt.json",
+        "bytes": 869,
+        "sha256": "917736a60ff094ac270999758a441ffd87c5ef8d3f67bcbef1c2e5e957faac81"
+      },
+      "campaign": "new",
+      "wall_s": 84.95933574996889,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/full-nonlinear-001/results/moment/receipt.json",
+        "bytes": 660,
+        "sha256": "b978017d91e25b902118c878bd9b088bdc52a97aa43605ac2387e364eb43243b"
+      },
+      "campaign": "historical",
+      "wall_s": 908.6450716666877,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001/results/moment/receipt.json",
+        "bytes": 751,
+        "sha256": "ff781b7efb6077eab62f8e61a33fbae8d9c4883f34f2806b04db25c894e39032"
+      },
+      "campaign": "new",
+      "wall_s": 413.85597495827824,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-pilot-001/results/moment/receipt.json",
+        "bytes": 753,
+        "sha256": "348394051ad16cbb140343643f3f0f253ac53395fbf39a3b9725def751796d84"
+      },
+      "campaign": "new",
+      "wall_s": 65.38082512514666,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-action-build-001/results/build/receipt.json",
+        "bytes": 604,
+        "sha256": "ab3db870aa655078c199acce37ad8319d91a298be4bd5001a113560543ad9c5e"
+      },
+      "campaign": "new",
+      "wall_s": 3.7897315826267004,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-action-complete-001/results/material/receipt.json",
+        "bytes": 613,
+        "sha256": "2c2694a52a025a5c6e8c5b906e0763f9404cc70317890acea3900f26c1ca95b6"
+      },
+      "campaign": "new",
+      "wall_s": 559.9092055000365,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-action-material-001/results/material/receipt.json",
+        "bytes": 612,
+        "sha256": "6bfb974287e5e7a00b108fec7e0ae5241c18c5b703838463727694e2a413f388"
+      },
+      "campaign": "new",
+      "wall_s": 34.69813733268529,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-inverse-001/results/material/receipt.json",
+        "bytes": 639,
+        "sha256": "2d8078593ffa5797c312de18ac0effc2213abf88b28b5584105617c8e6dce5c1"
+      },
+      "campaign": "new",
+      "wall_s": 646.7322584167123,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-native-context-001/results/prepare/receipt.json",
+        "bytes": 606,
+        "sha256": "bd149fcd617cd6eae9468c8489709d9a6fea936d70983c8945366824a5808af6"
+      },
+      "campaign": "new",
+      "wall_s": 5.823133166413754,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-spectrum-001/results/analysis/receipt.json",
+        "bytes": 599,
+        "sha256": "d1e1ebe30e7da7612809c8a6339a6ed99575cadb6f20aefba0054f149cb0a79f"
+      },
+      "campaign": "new",
+      "wall_s": 7.300137249752879,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterated-trials-001/results/analysis/receipt.json",
+        "bytes": 599,
+        "sha256": "ccdfe1e192fdf97ddb95c93fbb6cd20353c0957d2bde069359394cd28268a069"
+      },
+      "campaign": "new",
+      "wall_s": 12.83519429154694,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-action-build-001/results/build/receipt.json",
+        "bytes": 606,
+        "sha256": "b2db02d2a70e5136ab7bbc0ae6b05ee5af803819710b8f49e114da54b64a71fc"
+      },
+      "campaign": "new",
+      "wall_s": 3.7617899579927325,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-action-complete-001/results/material/receipt.json",
+        "bytes": 615,
+        "sha256": "8928d52430474e91aa9b30cef14f88bfc61453e91f002d094aa24de5542326a9"
+      },
+      "campaign": "new",
+      "wall_s": 503.8569662082009,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-action-material-001/results/material/receipt.json",
+        "bytes": 615,
+        "sha256": "0c5e3cef70fea8c85c7b7c0542f718d57a7ae454c5b3ecdbb3eabaa15e0d1f8c"
+      },
+      "campaign": "new",
+      "wall_s": 34.390211374964565,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/iterative-inverse-001/results/material/receipt.json",
+        "bytes": 601,
+        "sha256": "20c1dd8b14c74f2d48b455d96e17cd9daf728011be7bdd53bc507458747adc03"
+      },
+      "campaign": "new",
+      "wall_s": 37.84685945836827,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-full-001/results/projected/receipt.json",
+        "bytes": 757,
+        "sha256": "6a62485e5ab8e0e774fae14f343db602f2167645e95208761662aae1add7c3e9"
+      },
+      "campaign": "new",
+      "wall_s": 1409.3939762921073,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-pilot-001/results/pilot/receipt.json",
+        "bytes": 758,
+        "sha256": "07f44c69b3ecd03f037c4ee623c55b5457ce04e050d0897821aaeb68a963a7c6"
+      },
+      "campaign": "new",
+      "wall_s": 73.50856400001794,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projection-001/results/projection/receipt.json",
+        "bytes": 607,
+        "sha256": "e396c44540e8ee65c14042c2ac7b44ab3f7812c63f641c4f5ebda12505c9430e"
+      },
+      "campaign": "new",
+      "wall_s": 25.593430999666452,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/results/proof/receipt.json",
+        "bytes": 750,
+        "sha256": "7388d35f0ceea4b152a9090e44353705260a6b7a00dad2bcb4564f3e55c0926f"
+      },
+      "campaign": "new",
+      "wall_s": 1828.8030447084457,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/kernel-orientation-001/results/orientation/receipt.json",
+        "bytes": 602,
+        "sha256": "c226593acb24861647ddc797ec4c3f0f26dcf5875022ee78fcd3d66fe3882416"
+      },
+      "campaign": "new",
+      "wall_s": 0.8111217501573265,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/lattice-current-control-001/results/lattice/receipt.json",
+        "bytes": 607,
+        "sha256": "65755ac4397e99c90e58af7b9d5f49d9011ab830eceaf1125827da015689fbc4"
+      },
+      "campaign": "new",
+      "wall_s": 3.8610933334566653,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/mode-amplitude-001/results/moment/receipt.json",
+        "bytes": 660,
+        "sha256": "c02c81853c3ca13a1829391647f7d64745dd0a8621145c5a4f2b8167d9554009"
+      },
+      "campaign": "historical",
+      "wall_s": 937.5632645003498,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-band-derivative-001/results/analysis/receipt.json",
+        "bytes": 609,
+        "sha256": "4cb2a0bc1e445d3eedc989e41906181a33b23f59118c5bd3dcb667d10d888644"
+      },
+      "campaign": "new",
+      "wall_s": 5.9222021251916885,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-build-001/results/build/receipt.json",
+        "bytes": 614,
+        "sha256": "7b298d2379cddb20510238c210a98889e5357eeb8e336e198ecd1fbe47a456d2"
+      },
+      "campaign": "new",
+      "wall_s": 12.417403583880514,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-build-v2-001/results/build/receipt.json",
+        "bytes": 620,
+        "sha256": "a72ebdf0ef5ffa1cd331d29109d97ba25c432e9b26f919b62376f8f18154dcd5"
+      },
+      "campaign": "new",
+      "wall_s": 14.373353249859065,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-build-v4-001/results/build/receipt.json",
+        "bytes": 619,
+        "sha256": "26d57df4b8514530d7a538eaa272057fd44b698299d769a5337d6ce17cff4534"
+      },
+      "campaign": "new",
+      "wall_s": 11.97550266655162,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-001/results/material/receipt.json",
+        "bytes": 665,
+        "sha256": "1bd3ad2c751b13cac0bea325ed0fc34742f1f528a73320b79cafc1e54ecf0e5a"
+      },
+      "campaign": "new",
+      "wall_s": 32.38228870788589,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/results/material/receipt.json",
+        "bytes": 676,
+        "sha256": "44a9347ed040f65b4508a9bf88277d9a1f20946a228800388859ee7283f905c4"
+      },
+      "campaign": "new",
+      "wall_s": 33.830442583188415,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/results/material/receipt.json",
+        "bytes": 665,
+        "sha256": "1fbb9f44617db81a90d6cd68e03562ce91120cc80db7ac3d2b48c66aee919246"
+      },
+      "campaign": "new",
+      "wall_s": 991.4521369165741,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-001/results/moments/receipt.json",
+        "bytes": 693,
+        "sha256": "6208bf8380ed71a15093dfa5a25a80563f4e4015af4a23566144c8cd30c08b90"
+      },
+      "campaign": "historical",
+      "wall_s": 51.17740395851433,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-002/results/moments/receipt.json",
+        "bytes": 648,
+        "sha256": "3a722becad1040eab1c5e9817c26d1012596681e2d70708d567d4eceb20f0904"
+      },
+      "campaign": "historical",
+      "wall_s": 52.57537258276716,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-current-001/results/moments/receipt.json",
+        "bytes": 672,
+        "sha256": "150e86d858e63f35aaaa4d1dff2b391e4a733fe161797699c1cefd907f88bae5"
+      },
+      "campaign": "historical",
+      "wall_s": 49.53679470857605,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-current-111-001/results/moments/receipt.json",
+        "bytes": 726,
+        "sha256": "3a69cc927fbfbd0204e70271ce5d871f898e538c45b0dee84d423d6fe2b66138"
+      },
+      "campaign": "historical",
+      "wall_s": 6.34211854217574,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-current-111-002/results/moments/receipt.json",
+        "bytes": 684,
+        "sha256": "85bd12a9053af0a696d95871cc88e85c64d55b5788d30bf41c3a76c5171a225d"
+      },
+      "campaign": "historical",
+      "wall_s": 72.55289987521246,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-energy200-001/results/moment/receipt.json",
+        "bytes": 677,
+        "sha256": "0642ea3f7f1170751cd799a7144e33418c41bfa596525333c46de1aedb61df0e"
+      },
+      "campaign": "historical",
+      "wall_s": 77.0204670834355,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-grid16-001/results/moments/receipt.json",
+        "bytes": 706,
+        "sha256": "e0932c9ee4880962b136f4c968b76f6da7910bb034110524dac3719bd0d006ab"
+      },
+      "campaign": "historical",
+      "wall_s": 0.0031924163922667503,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-grid16-002/results/moments/receipt.json",
+        "bytes": 669,
+        "sha256": "7a77ac072c10b1793a8af7d6b837a856624ef22ff957401d5daf1c2e5f93114e"
+      },
+      "campaign": "historical",
+      "wall_s": 50.83500908315182,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-grid32-001/results/moments/receipt.json",
+        "bytes": 671,
+        "sha256": "9c803285fa527d65db41db56a1539848d678587535973a58248fab42ff8ccd56"
+      },
+      "campaign": "historical",
+      "wall_s": 52.832512291613966,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-unshifted-001/results/moments/receipt.json",
+        "bytes": 723,
+        "sha256": "f014f3f34ee52fc630e28717b0c22bc85d84ce3cf8c70d1c766568c3e41e3c05"
+      },
+      "campaign": "historical",
+      "wall_s": 53.69402691628784,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-unshifted-002/results/moments/receipt.json",
+        "bytes": 813,
+        "sha256": "339ea734cacbbd35c9149bf8e16fc8172a32713860d0207028dc8c89adade616"
+      },
+      "campaign": "historical",
+      "wall_s": 0.004446124657988548,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-unshifted-003/results/moments/receipt.json",
+        "bytes": 678,
+        "sha256": "29bbdb4e2d616034114b37e5add7d5a1ff94ab11215da5b6ec0ebc01b7d89a95"
+      },
+      "campaign": "historical",
+      "wall_s": 63.89097979199141,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-unshifted-111-001/results/moments/receipt.json",
+        "bytes": 690,
+        "sha256": "e59d1fdc4176ec34057b89f369e3525fd2e9c4362325a9eccc8e1114bc8fec70"
+      },
+      "campaign": "historical",
+      "wall_s": 60.88876983337104,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-velocity4-011-001/results/moments/receipt.json",
+        "bytes": 690,
+        "sha256": "1143ab7835ce9691be249fa41b9de3a53c297068eee07c8e21c46ededf3f9190"
+      },
+      "campaign": "historical",
+      "wall_s": 64.73807504214346,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-moments-velocity4-111-002/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "bd69baba288441d8c7db0fa514339cf19652c6b8ebfb3acdd75b2b384a367c4d"
+      },
+      "campaign": "historical",
+      "wall_s": 75.92675912519917,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-preparation-001/results/preparation/receipt.json",
+        "bytes": 696,
+        "sha256": "6264ad991e296bca2c37b940b2dd1d95b94f42ebbff6badf453099d140bd3cf3"
+      },
+      "campaign": "historical",
+      "wall_s": 0.0030892500653862953,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-preparation-002/results/preparation/receipt.json",
+        "bytes": 692,
+        "sha256": "2cbc41779f5adbcdcb4922be9d72550854b50f79fd53476f714ab837aabfb032"
+      },
+      "campaign": "historical",
+      "wall_s": 0.8829192081466317,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-preparation-003/results/preparation/receipt.json",
+        "bytes": 705,
+        "sha256": "7f480f92e8b1c8d68379cc66733ade55401b73d6945f2593bb549f08f642dd70"
+      },
+      "campaign": "historical",
+      "wall_s": 24.701156874652952,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-preparation-004/results/preparation/receipt.json",
+        "bytes": 703,
+        "sha256": "7ae792c51c752aa33a46e3243a541f9c9f3b60f2e545204c3b09230cc1cf7e04"
+      },
+      "campaign": "historical",
+      "wall_s": 14.422922958619893,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-preparation-005/results/preparation/receipt.json",
+        "bytes": 659,
+        "sha256": "1542a2dcea6f1fcbfd9aa44502087e6411beceb9578206b2fa7eeec88134c5bb"
+      },
+      "campaign": "historical",
+      "wall_s": 49.78337454190478,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-preparation-006/results/preparation/receipt.json",
+        "bytes": 659,
+        "sha256": "0191adbee27ce311476d1ed4ab466fb5f16d5952b2e4ac4b053409278ef5a256"
+      },
+      "campaign": "historical",
+      "wall_s": 51.63108437508345,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-preparation-007/results/preparation/receipt.json",
+        "bytes": 660,
+        "sha256": "32ae41f232ee48f182f992774007af6557d5717f12f9b180decc4fad951be9cb"
+      },
+      "campaign": "historical",
+      "wall_s": 50.587013417389244,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nb-preparation-archive300-001/results/preparation/receipt.json",
+        "bytes": 692,
+        "sha256": "62c3248ea7e59ac1c45d0446f1c2b808bc84ac4b981ff6c8a9374baac58b831e"
+      },
+      "campaign": "historical",
+      "wall_s": 77.13150433357805,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-mesh-001/results/analysis/receipt.json",
+        "bytes": 620,
+        "sha256": "351d86c5e810db15f247dd4134a9a4ae9030c8eb33e16c0fc0a7e8ba2b4ee2e9"
+      },
+      "campaign": "new",
+      "wall_s": 2.6861802502535284,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-native-mesh-001/results/analysis/receipt.json",
+        "bytes": 602,
+        "sha256": "1a3aaafd68b0316dc0bce8e5efc50ac294890963d539c1c1b82be1ac1d530857"
+      },
+      "campaign": "new",
+      "wall_s": 5.587206999771297,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-build-001/results/build/receipt.json",
+        "bytes": 886,
+        "sha256": "44ef538000adc1d453127b4d8851a381ba62680b0e38da2d23769d71a29f589f"
+      },
+      "campaign": "new",
+      "wall_s": 1.4526352500542998,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/results/response/receipt.json",
+        "bytes": 695,
+        "sha256": "bdb1188721c78a72b347d365f6caf4dd7093a407640fdb0aabe2f58bfbaf93d5"
+      },
+      "campaign": "new",
+      "wall_s": 43.812401708215475,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-prepare32-001/results/prepare/receipt.json",
+        "bytes": 608,
+        "sha256": "92132c3efe6f9557fa1e46bee0c9a7100834dc511cd11c50121409340af9c1f7"
+      },
+      "campaign": "new",
+      "wall_s": 8.031893291510642,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-prepare64-001/results/prepare/receipt.json",
+        "bytes": 608,
+        "sha256": "ff3de5a757ad7b346611ce15649e7d9e2e7fa09d03786417e8a1181f2278824a"
+      },
+      "campaign": "new",
+      "wall_s": 6.883621791377664,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-rank51-replay-001/results/analysis/receipt.json",
+        "bytes": 954,
+        "sha256": "a863293b1512dec008a02f5e55e3396fdd51b788f70be43db281c043138e7d7b"
+      },
+      "campaign": "new",
+      "wall_s": 1.0280572911724448,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/results/response/receipt.json",
+        "bytes": 691,
+        "sha256": "469ac1cfceb11b472cf0296224f4eb340f3ba2af995a69b4215a370bdfefa65d"
+      },
+      "campaign": "new",
+      "wall_s": 36.38840987533331,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nonlinear-map-cross-platform-001/results/moment/receipt.json",
+        "bytes": 701,
+        "sha256": "c3a9e9662ca9e8f04cbca3a3ef021324bc7a2ff169d37874af2b1a6040eccfc5"
+      },
+      "campaign": "historical",
+      "wall_s": 49.182736416812986,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nonlinear-map-pilot-001/results/moment/receipt.json",
+        "bytes": 718,
+        "sha256": "5ee8c9d13e5f6f3e1dd846e48a40ff5527512fc8fd9907e87be3144d181ef7f8"
+      },
+      "campaign": "historical",
+      "wall_s": 68.17454112507403,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nonlinear-map-pilot-002/results/moment/receipt.json",
+        "bytes": 706,
+        "sha256": "29e83ac69b18c91967aff30b1fe21101e1134464febfff32918e72aa3a3ecfa2"
+      },
+      "campaign": "historical",
+      "wall_s": 48.29496137518436,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/offgrid-field-edge-001/results/field/receipt.json",
+        "bytes": 603,
+        "sha256": "8ce376675fb68285f33b2ff8935f20e5bca60058331c66bacb9f975f0158c3cc"
+      },
+      "campaign": "new",
+      "wall_s": 6.570045083295554,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/original-u-gram-001/results/gram/receipt.json",
+        "bytes": 632,
+        "sha256": "9a1589db22248ddea66ecb4e43d3555a5dcfd6049c40df3445f63eda65a7f880"
+      },
+      "campaign": "new",
+      "wall_s": 0.0036793751642107964,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/original-u-gram-002/results/gram/receipt.json",
+        "bytes": 595,
+        "sha256": "69e7780e2190a2e81e00a30df76ae133188e29fafe1e8b0b3f3010ce130ca4a1"
+      },
+      "campaign": "new",
+      "wall_s": 12.967500708065927,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/paired-coefficient-moments-001/results/analysis/receipt.json",
+        "bytes": 947,
+        "sha256": "ce62ff3cce96dfec74653901ac6632268a2b025c4d1244aac9cb7dc8d7da7dea"
+      },
+      "campaign": "new",
+      "wall_s": 1.4157124585472047,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/paired-response-decomposition-001/results/analysis/receipt.json",
+        "bytes": 953,
+        "sha256": "a4df191acfe796f2ab340bfb18aa843bc289ca9f1a6a70946b427009d931a546"
+      },
+      "campaign": "new",
+      "wall_s": 1.2301039998419583,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/phonon-cache-rows-001/results/cache/receipt.json",
+        "bytes": 598,
+        "sha256": "5eb5c8a154ef7db6275f81e42f000a2777ccb3105c76103c19df1f9db0870fbf"
+      },
+      "campaign": "new",
+      "wall_s": 6.586027499753982,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-001/results/basisenrichment/receipt.json",
+        "bytes": 873,
+        "sha256": "64601d7f98fd606ce8b9d670f82b2df439624e079c050963b557b06e835e09c4"
+      },
+      "campaign": "new",
+      "wall_s": 201.3836074587889,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-002/results/basisenrichment/receipt.json",
+        "bytes": 873,
+        "sha256": "ddbd53ddcad6ae59a3c27fd16b7a9692a44f9bdbd8c637cd93155d3aa51e0516"
+      },
+      "campaign": "new",
+      "wall_s": 196.0638966667466,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-003/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "0386b8f14d1250f55491389583a6babf599093966faa8c8709aa2728018d11a8"
+      },
+      "campaign": "new",
+      "wall_s": 193.25243012513965,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-004/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "a7cad0fc336092c811bced46e3f9c71279b734591bcf0c701670e3336ac30ca6"
+      },
+      "campaign": "new",
+      "wall_s": 211.2360454169102,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-005/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "cc7ea7818428bc23781af7eaf358ac6b4bb3a15f437e7de3164c959b93a2dcd4"
+      },
+      "campaign": "new",
+      "wall_s": 186.35140812490135,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-006/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "27624f2d7f390fa4f801ed39715f846e690b38e3da62ae522efc9c207df6a60a"
+      },
+      "campaign": "new",
+      "wall_s": 186.50677374983206,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-007/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "228142de446212a490a4b8318f18dea2276dae2e7f17ca7814f916afcb8256cd"
+      },
+      "campaign": "new",
+      "wall_s": 183.6295938747935,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-008/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "1c6cc218ac7aa90039d772e66b19a1874935f2770886e15d509b3f2f41d23dec"
+      },
+      "campaign": "new",
+      "wall_s": 225.10432020854205,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-009/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "1f4e70bf2a1b0a2572cac3f22a57307d0c4214c68bfade9d2eb88ef1f3262289"
+      },
+      "campaign": "new",
+      "wall_s": 187.48153133364394,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-010/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "8261ed44354de2644158745c6e9bb416c2c179f1dedfb1c316cfc31824557240"
+      },
+      "campaign": "new",
+      "wall_s": 186.80931691639125,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-011/results/basisenrichment/receipt.json",
+        "bytes": 873,
+        "sha256": "06e601a224c0e656676675fc8c9ba95ddf941d7754a5a8dd0f53d1e0c2f23fb3"
+      },
+      "campaign": "new",
+      "wall_s": 184.2318738331087,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-012/results/basisenrichment/receipt.json",
+        "bytes": 876,
+        "sha256": "ba3adcde58d5bbd26a2bbdbb233761a713e547b15f7c2b3a7ed1a62b275a842b"
+      },
+      "campaign": "new",
+      "wall_s": 214.94832987478003,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-013/results/basisenrichment/receipt.json",
+        "bytes": 873,
+        "sha256": "e368d798e9e973620423480e577cb00e42f5befc949e495e16a0ca3cad9145fe"
+      },
+      "campaign": "new",
+      "wall_s": 235.2346882498823,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-014/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "37a0bfe29a15e196053099a4e6d2e4cc66b6365435e3eb346b6e1a8c63b5e04c"
+      },
+      "campaign": "new",
+      "wall_s": 206.29764304170385,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-015/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "7e637d776ad5d7f72a352362d02b763db45048fdd2c9006c379181280c708155"
+      },
+      "campaign": "new",
+      "wall_s": 199.1486850832589,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-016/results/basisenrichment/receipt.json",
+        "bytes": 876,
+        "sha256": "ce2c9fa5e14dcb7de84d356e7a66ecff3e9d2d804565df5f7e5757c9a394620c"
+      },
+      "campaign": "new",
+      "wall_s": 229.18927708314732,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-017/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "90d6e67bba8e2295504f263cf3f84589e381ef9f71d9fb25c7640ca471a9fcec"
+      },
+      "campaign": "new",
+      "wall_s": 203.4827386662364,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-018/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "253ad37b3d0c257ce7c0206af5cf32910ae3c7ebadeeba0712bfbbca3b99b11b"
+      },
+      "campaign": "new",
+      "wall_s": 203.00959145836532,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-019/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "1179ffbb18485cc1f1d79d4c386b499661975d78f74ffb41ea3d2e7e4930a528"
+      },
+      "campaign": "new",
+      "wall_s": 202.41772616654634,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-020/results/basisenrichment/receipt.json",
+        "bytes": 876,
+        "sha256": "32e5097ed6c15ab91edfcaa61b96eae0feb475a3a72eee0784e71fb9b96533f7"
+      },
+      "campaign": "new",
+      "wall_s": 231.75373504124582,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-021/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "8f4bd5c9a9a2a579db8526095e495ee7e08ee52241194ec395fff90ac65c5501"
+      },
+      "campaign": "new",
+      "wall_s": 212.2156986668706,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-022/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "2db257eaae97e2b1ee6eacfaab65dbe6f7c811a3fa30e04f34bb7ec1fc67372c"
+      },
+      "campaign": "new",
+      "wall_s": 214.91488233301789,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-023/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "742b75c28efddf167a16eea2a90a2a7b3014ae44b035fc1a1a71f3410d5e3f9e"
+      },
+      "campaign": "new",
+      "wall_s": 215.32252954132855,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-024/results/basisenrichment/receipt.json",
+        "bytes": 876,
+        "sha256": "bba2eb79898f826e05493287a79318369daf7fc493b048c29e37ace1b666d218"
+      },
+      "campaign": "new",
+      "wall_s": 241.45573329227045,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-025/results/basisenrichment/receipt.json",
+        "bytes": 874,
+        "sha256": "bf0e237843a0feec063866e5c66bd7854ed98dd12612fc96b30913995d155fa4"
+      },
+      "campaign": "new",
+      "wall_s": 215.1442197500728,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-026/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "539dd571f43d2e7c3300f64aec57cb74a7ef51b43f0f575fb661818f73c3214b"
+      },
+      "campaign": "new",
+      "wall_s": 219.73603058373556,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-027/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "0a6fb854f67b36e20806ad9a828defde15bf57a5a1bdd46d49a41ac05f8fdbbf"
+      },
+      "campaign": "new",
+      "wall_s": 219.26768016675487,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-028/results/basisenrichment/receipt.json",
+        "bytes": 876,
+        "sha256": "3e97fc761626e53bd42e4bd9e85a78fb5ac0360505fc29dbf2effd55d0564494"
+      },
+      "campaign": "new",
+      "wall_s": 236.81905095791444,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-029/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "1dc122f2bc869c0e3bdbb9b61f3c53cd98618a2ae13cada3a8fad791fb52df63"
+      },
+      "campaign": "new",
+      "wall_s": 214.10525579145178,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-030/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "37c1a5d4260ac2d791b0801f2654b474722a57734d7f687a75d9664710e22993"
+      },
+      "campaign": "new",
+      "wall_s": 203.19839712511748,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-031/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "cc646fd73dbf2fedefc6b12e3f788e479b3e448885bbc40ebea91e8d48c67d6f"
+      },
+      "campaign": "new",
+      "wall_s": 210.14072208385915,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-032/results/basisenrichment/receipt.json",
+        "bytes": 876,
+        "sha256": "89a6343e387120a9418d50666825afd56142d3db506ca3db25744ea42a7ed61d"
+      },
+      "campaign": "new",
+      "wall_s": 214.71154533326626,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-033/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "44c26124b9d08962eb40496a9ee91cdb8b0bf8967bee6465603571837ab69c7d"
+      },
+      "campaign": "new",
+      "wall_s": 206.47631120868027,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-034/results/basisenrichment/receipt.json",
+        "bytes": 919,
+        "sha256": "193791fed4ac4d316ab401971d4611b3dd51ffc9755d5560f924bdd3c5d1e5de"
+      },
+      "campaign": "new",
+      "wall_s": 198.00121666677296,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-037/results/basisenrichment/receipt.json",
+        "bytes": 918,
+        "sha256": "f91e9bc37d48d1f4dc334b7d724325218bb7f1c3d2e954e880ee082cc0a5b7f6"
+      },
+      "campaign": "new",
+      "wall_s": 80.26087637478486,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-040/results/basisenrichment/receipt.json",
+        "bytes": 919,
+        "sha256": "199f6106253ee85e0566d01a201f71d5e28cab38f7e480cc5b66d84b57d72ac6"
+      },
+      "campaign": "new",
+      "wall_s": 253.38069129176438,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-043/results/basisenrichment/receipt.json",
+        "bytes": 912,
+        "sha256": "f68b616cfc7dd2ac1a2b3ea204b25419d8a788c645b3b77ebd4bb5b179da1266"
+      },
+      "campaign": "new",
+      "wall_s": 350.211029083468,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-046/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "ea13c0808243b6b88a24efa5224a317096939fd3c71b8852ad0871e9d26800d2"
+      },
+      "campaign": "new",
+      "wall_s": 213.62497799983248,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-047/results/basisenrichment/receipt.json",
+        "bytes": 875,
+        "sha256": "72b3b0287e5564d9479c957bc03b995535bf565a19dec6e8a078132afb990d70"
+      },
+      "campaign": "new",
+      "wall_s": 221.03727504145354,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-enrichment-048/results/basisenrichment/receipt.json",
+        "bytes": 876,
+        "sha256": "2f710a9622e857ad40156d65b362fbc4f4c14e76244a3b150aac29a315aeeebd"
+      },
+      "campaign": "new",
+      "wall_s": 432.85833870852366,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-partial-001/results/basispartial/receipt.json",
+        "bytes": 875,
+        "sha256": "b3c992ba392936c00c742fc224810595e82d3e988ad5114ce30ae435d5d8f274"
+      },
+      "campaign": "new",
+      "wall_s": 53.08132941741496,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-production-001/results/basisproduction/receipt.json",
+        "bytes": 906,
+        "sha256": "2c2d89d4f01feb31e9115b4ab96e4ac4346d0a32c5e2de8705110507ce82b588"
+      },
+      "campaign": "new",
+      "wall_s": 2.847260208334774,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-production-002/results/basisproduction/receipt.json",
+        "bytes": 874,
+        "sha256": "728b0a377346da6516811a0573d493faf8505c04321404bd392d6c1b1bc1e65d"
+      },
+      "campaign": "new",
+      "wall_s": 188.4169246251695,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-production-003/results/basisproduction/receipt.json",
+        "bytes": 875,
+        "sha256": "ed95c390a59c748e5384ae5557d9be4493adaee5033739d6250b4c999ce989ef"
+      },
+      "campaign": "new",
+      "wall_s": 186.75682083331048,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-production-004/results/basisproduction/receipt.json",
+        "bytes": 875,
+        "sha256": "7e588a121715f28720953182183f7f11b1cdd8c6a380e845b4e9c111512566f6"
+      },
+      "campaign": "new",
+      "wall_s": 187.53713437495753,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-production-005/results/basisproduction/receipt.json",
+        "bytes": 875,
+        "sha256": "d7d54a339060cf66c4b72f8aba6110c7d121970c3baf6c786e55c7338f211979"
+      },
+      "campaign": "new",
+      "wall_s": 206.1747497501783,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-basis-split-001/results/basissplit/receipt.json",
+        "bytes": 865,
+        "sha256": "c64fea05b395d091b32fef2a9bc60b6fe3ce1770d7fa6ed62f0a762a0845416f"
+      },
+      "campaign": "new",
+      "wall_s": 39.41496695857495,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-checkpoint-build-001/results/build/receipt.json",
+        "bytes": 722,
+        "sha256": "ef053331d50b6a8542d84ee2fc76c425f5152fb75cda489eca4aa38ea69d691d"
+      },
+      "campaign": "new",
+      "wall_s": 7.60056541627273,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-direction-build-001/results/build/receipt.json",
+        "bytes": 719,
+        "sha256": "891551af4fc9429719154c3eca42011e53449ba5aac709e8bea02ffc41f0c7d7"
+      },
+      "campaign": "new",
+      "wall_s": 4.413896750193089,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-gap-001/results/moment/receipt.json",
+        "bytes": 752,
+        "sha256": "19326ed56effb36d3e51304234f396250ad126b17844d78a1dd3869641962953"
+      },
+      "campaign": "new",
+      "wall_s": 268.40038087498397,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-gap-002/results/moment/receipt.json",
+        "bytes": 706,
+        "sha256": "52e32978b7ce3043c0e1d79564d597071a223b46b7158465ccdb51d9bf01b78c"
+      },
+      "campaign": "new",
+      "wall_s": 1200.170438541565,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-gap-003/results/moment/receipt.json",
+        "bytes": 711,
+        "sha256": "3b06a0c8f532aaba09a94a61778f014c4b54fe0db5d99ae0ad7ed5f7113f3119"
+      },
+      "campaign": "new",
+      "wall_s": 905.6194083336741,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-qualify-002/results/moment/receipt.json",
+        "bytes": 689,
+        "sha256": "7b585459874f4b7140d9c639b6daa94f71021d3c87e26fd458af6b3540c2b37c"
+      },
+      "campaign": "new",
+      "wall_s": 67.08678966714069,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-qualify-003/results/moment/receipt.json",
+        "bytes": 688,
+        "sha256": "6f63d392dd9d72639c413811644cd595a65b3ead4cc206eab826ee08bac9e9f1"
+      },
+      "campaign": "new",
+      "wall_s": 38.9851796249859,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-qualify-004/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "03091cd85ca4000e407dc534cbf4f9837b370d56dee0b20797dc47aeabfe7c23"
+      },
+      "campaign": "new",
+      "wall_s": 36.531995916739106,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-qualify-005/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "6d2b59117b688c87d14a04db2dc6decf8d5ea81967684dcebc906cb42c2f5433"
+      },
+      "campaign": "new",
+      "wall_s": 36.779333082959056,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-001/results/moment/receipt.json",
+        "bytes": 689,
+        "sha256": "3c821dcb3e1aa9184ddc20aa153bf9a95c392a72c87c7460e60a4f6c6144ace0"
+      },
+      "campaign": "new",
+      "wall_s": 385.9410115000792,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-002/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "aff2547b7ffb755972e9350d8818d8366058c9d4d12414410f12b5506971660b"
+      },
+      "campaign": "new",
+      "wall_s": 387.73580245813355,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-003/results/moment/receipt.json",
+        "bytes": 689,
+        "sha256": "4f6d8c237c2a7a1a6df5e03793f1b34a525e985fcfcacfbf63a06a88bd94ae7f"
+      },
+      "campaign": "new",
+      "wall_s": 238.7802015002817,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-004/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "bac1003e5b3a2840240b158bab8e5abd48cf52ec3906e5ec1cdda12168aa3262"
+      },
+      "campaign": "new",
+      "wall_s": 197.28403741726652,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-005/results/moment/receipt.json",
+        "bytes": 689,
+        "sha256": "4c4b1a58c1034932d3ec553f1a0d110d0f417f7e477459b41577fb437f233d5b"
+      },
+      "campaign": "new",
+      "wall_s": 198.1404397082515,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-006/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "ff20609cdf5117dab0aa883f76868ec215f599bd0a1bcaaaa84c818079ed1df8"
+      },
+      "campaign": "new",
+      "wall_s": 232.88537691673264,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-007/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "a509f4747f438b1a1d5e3f5d8b9032c5fea14641b540dad57363657f3a86bb2f"
+      },
+      "campaign": "new",
+      "wall_s": 174.08241066662595,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-008/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "d15d058c773e294bc68b740409cadf96cdb760ea605a52639c1315eeb2c0aac8"
+      },
+      "campaign": "new",
+      "wall_s": 172.97991562495008,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-009/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "903d0b7933bd1870eb2d84374c42deb97469d4726b421b3723830451698df826"
+      },
+      "campaign": "new",
+      "wall_s": 173.50374833354726,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-010/results/moment/receipt.json",
+        "bytes": 689,
+        "sha256": "98de86f341abb722cd70fa9b0e5a6858935cb271eeb194ef92cab9f30a77c17c"
+      },
+      "campaign": "new",
+      "wall_s": 172.0183099587448,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-011/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "b9f1aa2d63a211e7874249328c268767e32771b95502dd471635ca73909ab56e"
+      },
+      "campaign": "new",
+      "wall_s": 171.83193412516266,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-012/results/moment/receipt.json",
+        "bytes": 689,
+        "sha256": "e45e6316b8fcf849b256c1ee679fa04d03da7a75859343002c75ad4ffaf683c9"
+      },
+      "campaign": "new",
+      "wall_s": 173.0988738751039,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-013/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "9e99433c9ccd5765cdaa7c098fc4d2f8efe77d548669fa9257c12268efa5a143"
+      },
+      "campaign": "new",
+      "wall_s": 173.25167350005358,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-014/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "87afd39ae9a1331bd903dd9f5df51e6b4c88990ef2cfafbacde813b4169e68ee"
+      },
+      "campaign": "new",
+      "wall_s": 171.67920004203916,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-015/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "b67a414e86b52fbdd948929f38e85a43cb396e7cedd8e69dbbb17872219bc17e"
+      },
+      "campaign": "new",
+      "wall_s": 170.02282962482423,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-map-segment-016/results/moment/receipt.json",
+        "bytes": 690,
+        "sha256": "fa0cdf6c8e9a84a543c0a78d06fcab17d06f03932532728f391dd1ed7c9eba5b"
+      },
+      "campaign": "new",
+      "wall_s": 173.92364558344707,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-step-build-001/results/build/receipt.json",
+        "bytes": 704,
+        "sha256": "79cf2253d0a82d0db9eb5463be0b4d78430634a3cea9cea4d2a44c3c4b93040c"
+      },
+      "campaign": "new",
+      "wall_s": 4.790972708724439,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-step-qualify-001/results/moment/receipt.json",
+        "bytes": 692,
+        "sha256": "d9cdcaab5a58acbaa91c76676fee0eee7b2cc18da94e2db40cf606fe1b092ef1"
+      },
+      "campaign": "new",
+      "wall_s": 36.70167237473652,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-step-segment-001/results/moment/receipt.json",
+        "bytes": 693,
+        "sha256": "eb77cdca5827f05b070cf2beff8acd7a8f510471ffd27ba26ad4a6e78cc6c768"
+      },
+      "campaign": "new",
+      "wall_s": 311.66590004134923,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-full-step-segment-002/results/moment/receipt.json",
+        "bytes": 692,
+        "sha256": "18f6734c32baaadb88253ad6864c73d2779fc4c689b3550c329c7a379de86109"
+      },
+      "campaign": "new",
+      "wall_s": 310.0547899999656,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-gap-cache-001/results/build/receipt.json",
+        "bytes": 685,
+        "sha256": "6c96dd80fdf561a7c5aec723a250420523f43359f00e319dc80dbabb51607f4d"
+      },
+      "campaign": "new",
+      "wall_s": 1.1228038747794926,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-gap-check-001/results/moment/receipt.json",
+        "bytes": 702,
+        "sha256": "40bca76e7ce4a29fbce9f5b9e08a3dc73a42b91b54400f44d598104fbd9cb7f6"
+      },
+      "campaign": "new",
+      "wall_s": 61.246786791365594,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-gap-full-link-001/results/build/receipt.json",
+        "bytes": 695,
+        "sha256": "b255a6d9f8e4ca98505b4b10f98a0dc6b734674750a6df478d1a34e476ab4938"
+      },
+      "campaign": "new",
+      "wall_s": 6.9398727915249765,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-gap-full-link-002/results/build/receipt.json",
+        "bytes": 695,
+        "sha256": "e534c7bf95d775046d617ea9257f1fac3270ace1675d096bb33437edd664ff73"
+      },
+      "campaign": "new",
+      "wall_s": 8.845387125387788,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-gap-operator-001/results/build/receipt.json",
+        "bytes": 692,
+        "sha256": "dc8d4863f1a04b9ec07360f7f6fbcee21539014beeb7419c0be585d712b1b7e5"
+      },
+      "campaign": "new",
+      "wall_s": 3.735527833458036,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-grid-probe-001/results/grid/receipt.json",
+        "bytes": 1145,
+        "sha256": "d6f767c135f0214696e61a808636b36e46c0af9b5200e892a3c91b28200b9c78"
+      },
+      "campaign": "new",
+      "wall_s": 0.5922948750667274,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-inverse-build-001/results/build/receipt.json",
+        "bytes": 707,
+        "sha256": "2134d632fe662acbc512afa5bdb14c65f84ba267605461beec8ed4a3e5cb4323"
+      },
+      "campaign": "new",
+      "wall_s": 1.2207348332740366,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-inverse-material-001/results/inverse/receipt.json",
+        "bytes": 608,
+        "sha256": "47fe0405f8c92175435b468c9b126d10d286c80e990ba22f4466dbbb3fe3e77c"
+      },
+      "campaign": "new",
+      "wall_s": 44.31549504166469,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-occupation-prepare-001/results/occupation/receipt.json",
+        "bytes": 1056,
+        "sha256": "49c1e2248f8c060d94cacd9147bbb1a4a7eb04e09cef8aa1c2f7b69a72810952"
+      },
+      "campaign": "new",
+      "wall_s": 34.4096539998427,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-occupation-prepare-002/results/occupation/receipt.json",
+        "bytes": 1058,
+        "sha256": "7f103d47c88e277a52a136a767434216cc01a30b01b4f683dbf71b693dfff9fe"
+      },
+      "campaign": "new",
+      "wall_s": 25.520065541379154,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-occupation-prepare-003/results/occupation/receipt.json",
+        "bytes": 1058,
+        "sha256": "05330df04f86d727ad18f764367adef27d9b6ffef7cf53159cdbb95b314dddb5"
+      },
+      "campaign": "new",
+      "wall_s": 27.503475583158433,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-reduced-build-001/results/reducedbuild/receipt.json",
+        "bytes": 715,
+        "sha256": "1180493837399e0a24df1a49845a28a99251be2a00bc36006b650f8c71b48887"
+      },
+      "campaign": "new",
+      "wall_s": 0.797260666731745,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-reduced-gap-001/results/reducedgap/receipt.json",
+        "bytes": 577,
+        "sha256": "447b649157687a1c5db248acc77fae89dd957ee382cd98c2568a00c78af168da"
+      },
+      "campaign": "new",
+      "wall_s": 2.003628000151366,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-reduced-gap-002/results/reducedgap/receipt.json",
+        "bytes": 578,
+        "sha256": "fd75c587981cb7e0949a099eb7348a74c39c18af4e1cf2d0cb8e5d95c155c528"
+      },
+      "campaign": "new",
+      "wall_s": 1.6159827504307032,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-reduced-gap-003/results/reducedgap/receipt.json",
+        "bytes": 578,
+        "sha256": "e092ff3c3b36f42ba68d6beecc9029bdc31c091fa4547fca37d7d67f8978c680"
+      },
+      "campaign": "new",
+      "wall_s": 1.4586336254142225,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-reduced-gap-004/results/reducedgap/receipt.json",
+        "bytes": 577,
+        "sha256": "36241608734555077ec0266a4c6de1c3cbb059ffa92c32c9b8a21e6c2c1d492c"
+      },
+      "campaign": "new",
+      "wall_s": 1.473093417007476,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-001/results/basisenrichment/receipt.json",
+        "bytes": 868,
+        "sha256": "e3e72203d933acc0401453cfc6867b76b6347e8c39a8a237d0a6e30e799024e2"
+      },
+      "campaign": "new",
+      "wall_s": 186.68421083362773,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-002/results/basisenrichment/receipt.json",
+        "bytes": 868,
+        "sha256": "814130bfffdf8858a45f2c7c8104e8dedeccdb3ef24407737944338dbec07508"
+      },
+      "campaign": "new",
+      "wall_s": 191.39313975023106,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-003/results/basisenrichment/receipt.json",
+        "bytes": 868,
+        "sha256": "6b42aee92e64e6545471dbd96ba26d722ace1a60e3d3441306e986e9bb0ce5d4"
+      },
+      "campaign": "new",
+      "wall_s": 233.95728916674852,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-004/results/basisenrichment/receipt.json",
+        "bytes": 866,
+        "sha256": "7c404f17f95e42e47f206598429139af2fb13da992ceba8d14e348e3f01e173f"
+      },
+      "campaign": "new",
+      "wall_s": 264.137123583816,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-005/results/basisenrichment/receipt.json",
+        "bytes": 868,
+        "sha256": "1c803d8899f1ae8346d7b5e8e75837ed7bb7749fd47e50ed207b4cd9d2ff9473"
+      },
+      "campaign": "new",
+      "wall_s": 204.3473396669142,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-006/results/basisenrichment/receipt.json",
+        "bytes": 869,
+        "sha256": "9dd38e1740deb828ad8f9201d7a488aec8c2629accbe62992f3f83ef3309a7be"
+      },
+      "campaign": "new",
+      "wall_s": 201.74480979144573,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-007/results/basisenrichment/receipt.json",
+        "bytes": 869,
+        "sha256": "5abed41e5cdc7b262ec5ca2cc8901d1b39e5d8a940136140a5d7ffe748c24555"
+      },
+      "campaign": "new",
+      "wall_s": 203.74481529183686,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-008/results/basisenrichment/receipt.json",
+        "bytes": 870,
+        "sha256": "a831873d0373af49c233f0a6151a204521ae39ae4332e4b061f9d513df4dcdb5"
+      },
+      "campaign": "new",
+      "wall_s": 229.42983570834622,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-009/results/basisenrichment/receipt.json",
+        "bytes": 868,
+        "sha256": "dd422c1c9165790a0440152937001ab101be3f817d5fa7d238a6fb964d3ff9c3"
+      },
+      "campaign": "new",
+      "wall_s": 204.5595442499034,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-010/results/basisenrichment/receipt.json",
+        "bytes": 868,
+        "sha256": "d47f5b7cf21f7e87405f091d15b7fcb5e58d8a487e663827732207c258d86211"
+      },
+      "campaign": "new",
+      "wall_s": 206.3420503749512,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-011/results/basisenrichment/receipt.json",
+        "bytes": 868,
+        "sha256": "da906d621ad81a0ff9edf4a5b44b5cf43b1e894e34d4cc87e9ce1da925332ac2"
+      },
+      "campaign": "new",
+      "wall_s": 203.0824100417085,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-restart-sweep-012/results/basisenrichment/receipt.json",
+        "bytes": 870,
+        "sha256": "5f2ed2353ff10a89a99f84a0798ec1250541850e54c68bf2b51239551651e970"
+      },
+      "campaign": "new",
+      "wall_s": 228.40278262505308,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-build-001/results/zbuild/receipt.json",
+        "bytes": 744,
+        "sha256": "d4aed6b75b444d8b9fb9427e5f032beb0db1dcd9a92a905121e49d8f9a6ab14b"
+      },
+      "campaign": "new",
+      "wall_s": 4.908844249788672,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-oracle-001/results/zoracle/receipt.json",
+        "bytes": 860,
+        "sha256": "8c94a85e425633e75e6aa61bb0551588732be4995537a99bcbdf892c1dfef515"
+      },
+      "campaign": "new",
+      "wall_s": 65.70440083323047,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-partial-001/results/zpartial/receipt.json",
+        "bytes": 858,
+        "sha256": "ea348246ed622ebffaf5747c7f5b2d5fd8b011c73760e688bda44922ba4b5234"
+      },
+      "campaign": "new",
+      "wall_s": 144.21364125004038,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-001/results/zsweep/receipt.json",
+        "bytes": 895,
+        "sha256": "6597f362b9ca98d4b81475a09428b74241189df6baaee914bbdec171c2b65bb7"
+      },
+      "campaign": "new",
+      "wall_s": 630.6157155837864,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-002/results/zsweep/receipt.json",
+        "bytes": 851,
+        "sha256": "b5bfce8178a4aab884a3bd7010b625b5e2a2b0cfe659f0e24c780b0b9f772baf"
+      },
+      "campaign": "new",
+      "wall_s": 172.50140520790592,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-003/results/zsweep/receipt.json",
+        "bytes": 850,
+        "sha256": "9bd2af3c83f46b7b7a8d7f4579944da89eb075f2170fe287d2cdd3c00bb8c9a9"
+      },
+      "campaign": "new",
+      "wall_s": 171.3515182500705,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-004/results/zsweep/receipt.json",
+        "bytes": 851,
+        "sha256": "63d98d9d1ca7fb22079da18f9d7a0b10e6d33f2d59ca0be569a96d5e08702087"
+      },
+      "campaign": "new",
+      "wall_s": 170.07577212480828,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-005/results/zsweep/receipt.json",
+        "bytes": 850,
+        "sha256": "ced764ab0a5d5c73235c8f6767a83d7e343c852ff9e2db7309e8a993ca9703e8"
+      },
+      "campaign": "new",
+      "wall_s": 170.2877814997919,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-006/results/zsweep/receipt.json",
+        "bytes": 850,
+        "sha256": "436a8a9d5c27761b5aa6eb4475af58f62d3d53c81d27339aee2325aa5a0c9b43"
+      },
+      "campaign": "new",
+      "wall_s": 164.6776570836082,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-007/results/zsweep/receipt.json",
+        "bytes": 851,
+        "sha256": "1db149d8455e30ebf53d2ee7d94aeb458531708c438cddbd6b8a48c58818f454"
+      },
+      "campaign": "new",
+      "wall_s": 167.42465395806357,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-008/results/zsweep/receipt.json",
+        "bytes": 851,
+        "sha256": "ac3d6ace33bf25bbf4db38bb7b1899df786c88d4adf94cf75e77e3bd1cbfddf6"
+      },
+      "campaign": "new",
+      "wall_s": 169.96030033379793,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-009/results/zsweep/receipt.json",
+        "bytes": 851,
+        "sha256": "2b42520a9a8b8b0e139f7eb3514f2d8e56d622c41a204eabb2bdc9f9dbcc8c7b"
+      },
+      "campaign": "new",
+      "wall_s": 182.99617408355698,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-z-sweep-qualify-003/results/zsweep/receipt.json",
+        "bytes": 865,
+        "sha256": "3a008d747d9a2fa8df3112bad05a4462519f36cddd384550de72489a96dee26a"
+      },
+      "campaign": "new",
+      "wall_s": 76.07816333277151,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-spectral-pilot-001/results/spectral/receipt.json",
+        "bytes": 785,
+        "sha256": "35b0bdba44a3679ef264bd1fb8b25c3cc1096be8193d2c982583bec58c87b062"
+      },
+      "campaign": "new",
+      "wall_s": 7.619329291395843,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-a2f-build-001/results/build/receipt.json",
+        "bytes": 685,
+        "sha256": "26c3812dc7d74ab7414485b76e64a76281e1ffc174e7f86cddeb7f6d9c57f187"
+      },
+      "campaign": "historical",
+      "wall_s": 0.3776210001669824,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-a2f-regenerated32-001/results/serialize/receipt.json",
+        "bytes": 680,
+        "sha256": "42cef7a5c5ca6f3d57dd0e5818b2db2ec1d98b50a44f4d353966237fcca06540"
+      },
+      "campaign": "historical",
+      "wall_s": 0.8030754583887756,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-a2f-serialize48-001/results/serialize/receipt.json",
+        "bytes": 674,
+        "sha256": "d451b27405c3103b1998814e75f1de811dae3c9b01486355e0d101029ca22d35"
+      },
+      "campaign": "historical",
+      "wall_s": 1.243783333338797,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-a2f-serialize64-001/results/serialize/receipt.json",
+        "bytes": 675,
+        "sha256": "06596d9d814d8fc969ae1a23b4887c4be67d30685f99eb4300012231f7aa59d2"
+      },
+      "campaign": "historical",
+      "wall_s": 1.4731302913278341,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-band-grid48-001/results/bands/receipt.json",
+        "bytes": 657,
+        "sha256": "6879fcc774ab1bf17b54233d1e96f4e5177713ba941b5e0e59d87c611c9084bb"
+      },
+      "campaign": "historical",
+      "wall_s": 359.61547504132614,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-band-grid64-001/results/bands/receipt.json",
+        "bytes": 656,
+        "sha256": "fb35aeea143fc823090da66e4e00ca20d310686f534406728fe715add65de009"
+      },
+      "campaign": "historical",
+      "wall_s": 826.5420493334532,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-band-pilot-001/results/bands/receipt.json",
+        "bytes": 680,
+        "sha256": "e0be3529985798cea45db9e3aeaf4e54dfbd5155b586d5870db478b6e80e8cf7"
+      },
+      "campaign": "historical",
+      "wall_s": 0.47952066641300917,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-band-pilot-002/results/bands/receipt.json",
+        "bytes": 648,
+        "sha256": "eaf8fbf1bb5a7b704948106aabe7aa1596f1085af83c4e3ad4ef6a97c9153e6c"
+      },
+      "campaign": "historical",
+      "wall_s": 1.6948689999990165,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-band-regenerated32-001/results/bands/receipt.json",
+        "bytes": 674,
+        "sha256": "334b919f146d6923aa4ac1985edce38bd384f0a4a85703b79a91263e7e425ab3"
+      },
+      "campaign": "historical",
+      "wall_s": 97.21136887511238,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-capacity-build-001/results/build/receipt.json",
+        "bytes": 847,
+        "sha256": "64d88f165dfa37afc4dc3a545f7837f305b85e4faa347aa5b59bcf9ea16e4ecf"
+      },
+      "campaign": "historical",
+      "wall_s": 265.4853320000693,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-capacity-response-001/results/moment/receipt.json",
+        "bytes": 692,
+        "sha256": "355666f071c724db1686a7027ff810f377d8242def66ac8732f7ad427e672e24"
+      },
+      "campaign": "historical",
+      "wall_s": 35.67154258303344,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-dense-band-001/results/bands/receipt.json",
+        "bytes": 650,
+        "sha256": "42693c78d9bf30891898198b328a40f1840685b93665dba078e4a0ada85f0d95"
+      },
+      "campaign": "historical",
+      "wall_s": 98.94740970851853,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-build-001/results/build/receipt.json",
+        "bytes": 777,
+        "sha256": "6c38d747d50972cc7a0e63e77fe249ce8bbf86c93cfb6266f16bee06006a8008"
+      },
+      "campaign": "historical",
+      "wall_s": 1.6542227920144796,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-regenerated32-001/results/response/receipt.json",
+        "bytes": 702,
+        "sha256": "22c235277c4cd3855fd0670adb4242b47f45badd55dd141ea07949eb35ae8793"
+      },
+      "campaign": "historical",
+      "wall_s": 22.419021625071764,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001/results/response/receipt.json",
+        "bytes": 692,
+        "sha256": "68c3580ec1712dc86abe3185b6d35546c7ab16c66c9c7a235962a22689a0dd62"
+      },
+      "campaign": "historical",
+      "wall_s": 39.61923912493512,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response48-001/results/response/receipt.json",
+        "bytes": 692,
+        "sha256": "899ecbec34b36438473d58c1f851fa117ba0ea24c02677ff48f11ee2a0fa805c"
+      },
+      "campaign": "historical",
+      "wall_s": 227.0405288748443,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-build-001/results/build/receipt.json",
+        "bytes": 910,
+        "sha256": "bb387807212ba90bd82a1f474f0d0869f2998c076a1f605c7ce303f3d4cc377a"
+      },
+      "campaign": "historical",
+      "wall_s": 2.5458020414225757,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response48-001/results/response/receipt.json",
+        "bytes": 716,
+        "sha256": "ba4a94f01b427c1bcad2db674fda87661f80efc032fc3e9e524dd85b9c83020f"
+      },
+      "campaign": "historical",
+      "wall_s": 83.87812324985862,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response64-001/results/response/receipt.json",
+        "bytes": 717,
+        "sha256": "8ff33b357d0857e81c04be42b5c7e0a7d8e5117703a5efb45c6d50cb6bb6667b"
+      },
+      "campaign": "historical",
+      "wall_s": 173.62068166630343,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-mesh-build-001/results/build/receipt.json",
+        "bytes": 791,
+        "sha256": "3cb20bfe6a9e809533e143e169e6ac6ff4bf5d2c952918caa66e174b179bde01"
+      },
+      "campaign": "historical",
+      "wall_s": 2.5102274999953806,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-response32-001/results/response/receipt.json",
+        "bytes": 695,
+        "sha256": "1620c5a1f5d1a1f980ef8e6da891f7281dafa832e64064caf92e8e86361c6ecc"
+      },
+      "campaign": "historical",
+      "wall_s": 27.20584720885381,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-response48-001/results/response/receipt.json",
+        "bytes": 695,
+        "sha256": "0b7eb73964039fc05aa8c33dc3171bd6fa5553e431b2afc58957f04e3b38a0a8"
+      },
+      "campaign": "historical",
+      "wall_s": 85.44850829150528,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-second-response64-001/results/response/receipt.json",
+        "bytes": 717,
+        "sha256": "7f99e7cdc695b88af380b8b6cdd8f085dc513a973e4c8c225391d7469118ec5f"
+      },
+      "campaign": "historical",
+      "wall_s": 172.03256212500855,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-control-001/results/build/receipt.json",
+        "bytes": 723,
+        "sha256": "0f3be3b22ea8f504638773c4077b62ca5d3702fc1c157346d17efcf8a91f1d54"
+      },
+      "campaign": "historical",
+      "wall_s": 16.46410054154694,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-control-002/results/build/receipt.json",
+        "bytes": 843,
+        "sha256": "bbe37b7a4e5723a895e2ba56d1d19d0e27313168141fb3702adaaad79f369c4c"
+      },
+      "campaign": "historical",
+      "wall_s": 281.61665166635066,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-control-003/results/build/receipt.json",
+        "bytes": 843,
+        "sha256": "7c47cd1a4c4678f1424bd47a9b9ce3ce910d258c93109efac70d5608da8c5321"
+      },
+      "campaign": "historical",
+      "wall_s": 248.84720125002787,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-build-control-004/results/build/receipt.json",
+        "bytes": 808,
+        "sha256": "f3e7f443111981d1310923797104baf0bea77e70604d5da4b33c4e379298bae5"
+      },
+      "campaign": "historical",
+      "wall_s": 261.642768249847,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-grid48-001/results/response/receipt.json",
+        "bytes": 726,
+        "sha256": "3ea1b52ec28f576237ecc1a8c6f74321db7e601f3b3b3b68ed8e2569419aa4d0"
+      },
+      "campaign": "historical",
+      "wall_s": 240.1288887085393,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-grid48-retry002/results/response/receipt.json",
+        "bytes": 701,
+        "sha256": "b664e28e905a4b4e976e810c0bc98bcbfa33b429d1e55b541b71a324cd601a5d"
+      },
+      "campaign": "historical",
+      "wall_s": 233.5878112912178,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-response-run-001/results/moment/receipt.json",
+        "bytes": 675,
+        "sha256": "e0ae302c98af7c64182cd14a6f58af7f9627493c353adba06754cb4bfc6243e7"
+      },
+      "campaign": "historical",
+      "wall_s": 33.23541708337143,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/quadrature-audit-001/results/moment/receipt.json",
+        "bytes": 661,
+        "sha256": "4aa3133d661539a46bd3c859f31878b03307982d2e27c8b66e90253b2904570a"
+      },
+      "campaign": "historical",
+      "wall_s": 45.61507270857692,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/rank51-fourth-replay-001/results/analysis/receipt.json",
+        "bytes": 934,
+        "sha256": "8470ebdd696c5588f324e0d206cdb06f3e3cf19bfb5a531365ab6508fe8bcb1c"
+      },
+      "campaign": "new",
+      "wall_s": 1.985196916386485,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/rank51-response-replay-001/results/analysis/receipt.json",
+        "bytes": 927,
+        "sha256": "6a431e3046eeaacd1d93c1193f11d92e8d2a0a3e01b4976eeaf0b4e1e6f4e1a7"
+      },
+      "campaign": "new",
+      "wall_s": 0.8820430827327073,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/reduced-nonlinear-001/results/solve/receipt.json",
+        "bytes": 571,
+        "sha256": "b90bfc04681e0ca8daff3b391a71cc21bd8dfc5496adde5be56aad23cb3973c7"
+      },
+      "campaign": "historical",
+      "wall_s": 1.0715874582529068,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/reduced-nonlinear-002/results/solve/receipt.json",
+        "bytes": 571,
+        "sha256": "310d7a89b7d116d74cec25007d5e79f81536bb00bfdd5bc074de2ae028804b39"
+      },
+      "campaign": "historical",
+      "wall_s": 1.0137972496449947,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/reduced-nonlinear-003/results/solve/receipt.json",
+        "bytes": 569,
+        "sha256": "50ccddea0b11db9fc32049ee8438350d62a8a90f72959ee92ebfaec9442f8432"
+      },
+      "campaign": "historical",
+      "wall_s": 0.90581512497738,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/reduced-nonlinear-004/results/solve/receipt.json",
+        "bytes": 571,
+        "sha256": "110619bd41915d653173409f7880ac6f936b6b5bf2a669154befb45185f70079"
+      },
+      "campaign": "historical",
+      "wall_s": 0.8103665001690388,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/reduced-nonlinear-005/results/solve/receipt.json",
+        "bytes": 571,
+        "sha256": "c17e0a45e2a4edd23634be3e59276268327139718c087d5c33adcfe053b308f5"
+      },
+      "campaign": "historical",
+      "wall_s": 0.7030916665680707,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/reduced-nonlinear-006/results/solve/receipt.json",
+        "bytes": 571,
+        "sha256": "83f69173c5d7ba6e5537a6cee9ab16d35bdba38a8d667920d991f460707558a6"
+      },
+      "campaign": "historical",
+      "wall_s": 0.8934525419026613,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/reduced-nonlinear-007/results/solve/receipt.json",
+        "bytes": 571,
+        "sha256": "c312046a3a8825ecf3e95112a9ee857243ac668a5f5a725670ae215525799d79"
+      },
+      "campaign": "historical",
+      "wall_s": 0.9126869579777122,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/reduced-nonlinear-008/results/solve/receipt.json",
+        "bytes": 573,
+        "sha256": "75555de0e6b5684a07da30cfc9d66051f6a8822fbba04fa00ebdd0fc3b248024"
+      },
+      "campaign": "historical",
+      "wall_s": 1.1151723335497081,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/relative-symmetry-material-001/results/moment/receipt.json",
+        "bytes": 696,
+        "sha256": "fc1e19746e883f3a4b44cdeffc7e01f8ede36af79fe1e27f68b3c6b0655ce341"
+      },
+      "campaign": "historical",
+      "wall_s": 34.68819020781666,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-action-build-001/results/build/receipt.json",
+        "bytes": 604,
+        "sha256": "9b14f8218bbea0272c137e7f936a69bf4eb3346a2734dcdde4eb61a15760e97c"
+      },
+      "campaign": "new",
+      "wall_s": 3.7302835416048765,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-action-complete-001/results/material/receipt.json",
+        "bytes": 614,
+        "sha256": "7fd204d7426de556bfad62cc3600b0f386ffb5d75984a40b63dfe020a4ce7a3b"
+      },
+      "campaign": "new",
+      "wall_s": 507.71250912500545,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-action-material-001/results/material/receipt.json",
+        "bytes": 612,
+        "sha256": "97b7798e136a054a0ea05db10903f9bb2789cace2f4755cb6546078b6c184af7"
+      },
+      "campaign": "new",
+      "wall_s": 35.162074375431985,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-inverse-001/results/material/receipt.json",
+        "bytes": 599,
+        "sha256": "6ee89760caca46c862cf448643b08843f0c6ded0c9addc5078de34f4295d4db6"
+      },
+      "campaign": "new",
+      "wall_s": 34.69732995843515,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/resolved-sensitivity-prepare-001/results/prepare/receipt.json",
+        "bytes": 620,
+        "sha256": "d7863f7344d9616c182eec21e0577b266fa6d7dd3b48fc5b2174e63b8b37ff7f"
+      },
+      "campaign": "new",
+      "wall_s": 21.540965541731566,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/response-assignment-001/results/moment/receipt.json",
+        "bytes": 675,
+        "sha256": "3512783bc314e8fb3ea1b25d9acc6e116e66361aa829f9bef6b1417de118fb77"
+      },
+      "campaign": "historical",
+      "wall_s": 34.92442104173824,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/response-assignment-symmetry-001/results/moment/receipt.json",
+        "bytes": 703,
+        "sha256": "74a7ec4f925887f33a97c14af8376498f2d9f8a58c041197c4b0a2440f4fa62f"
+      },
+      "campaign": "historical",
+      "wall_s": 34.146826333366334,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/results/moment/receipt.json",
+        "bytes": 681,
+        "sha256": "f6fbba2bf3d0af553f5917f9fd994111c7c15b06f85f03bb795ce1f4fd90adaf"
+      },
+      "campaign": "historical",
+      "wall_s": 37.28034854121506,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/response-orbit-001/results/moment/receipt.json",
+        "bytes": 661,
+        "sha256": "05049f2fa8244f51355640e8e8e3751cd6df3aab269b75caf0cc578ec153e459"
+      },
+      "campaign": "historical",
+      "wall_s": 34.946741375140846,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/secant-inverse-action-001/results/secant/receipt.json",
+        "bytes": 600,
+        "sha256": "73d9dbb1eb0bd6a039e3fc4b1930c7ef96edd065e55aab72ec325220a37c1917"
+      },
+      "campaign": "new",
+      "wall_s": 21.248003708198667,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/selected-band-reader-001/results/reader/receipt.json",
+        "bytes": 634,
+        "sha256": "43c47ff04c2fbc2755d70ddf7a60c348c832d644ea50af8f0acafe21b81e451b"
+      },
+      "campaign": "new",
+      "wall_s": 2.134633833076805,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/selected-band-reader-002/results/reader/receipt.json",
+        "bytes": 606,
+        "sha256": "46b635e355417852e54ddb68ad75d22324c4b37c31a18e97eeb623ad553fc510"
+      },
+      "campaign": "new",
+      "wall_s": 4.122381958644837,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/selected-field-rows-001/results/field/receipt.json",
+        "bytes": 605,
+        "sha256": "cf9980fbdefedca772d1ae9ea8f0b8dc918fe623b257e608bf96624b2f0f8797"
+      },
+      "campaign": "new",
+      "wall_s": 5.665778333786875,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/sensitivity-enrichment-001/results/prepare/receipt.json",
+        "bytes": 604,
+        "sha256": "7140b12a6edda83c79dae33acd0f24dd509401e8843f1009cd1785a6d2b64ec6"
+      },
+      "campaign": "new",
+      "wall_s": 10.18311733333394,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/shifted-kernel-geometry-001/results/geometry/receipt.json",
+        "bytes": 610,
+        "sha256": "0222e78d4388572c8f0485deaf76462110e9b08496cd65433770eaeab1d2d01a"
+      },
+      "campaign": "new",
+      "wall_s": 6.314735375344753,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-block-resolvent-001/results/resolvent/receipt.json",
+        "bytes": 615,
+        "sha256": "15141fa70220e885448cac03fc95de372b63c30c15130d3790cd079bcd28a225"
+      },
+      "campaign": "new",
+      "wall_s": 9.426924916449934,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-block-spectrum-001/results/spectrum/receipt.json",
+        "bytes": 615,
+        "sha256": "1f5f39d944f696f25c9e306ff0ddea19dfc4242e86a4062e98ff7dd374131036"
+      },
+      "campaign": "new",
+      "wall_s": 13.951102333609015,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-blocked-projection-001/results/projection/receipt.json",
+        "bytes": 629,
+        "sha256": "cd0a3ea09719f8c0db9bf9dc11ac5ddc482a875e9764f64c4c7dff33fd4c2801"
+      },
+      "campaign": "new",
+      "wall_s": 26.061188583262265,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-candidate-2k-001/results/candidate/receipt.json",
+        "bytes": 644,
+        "sha256": "e5a738c5fa69660ea482d39dc7af3e0d00a9bc2536a02fe20c63aeed9af7aa74"
+      },
+      "campaign": "new",
+      "wall_s": 8.555155666545033,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-candidate-2k-002/results/candidate/receipt.json",
+        "bytes": 614,
+        "sha256": "7d1e2f529719790f8732e066050fe865fbab513b058b7324982c65b4e4c52916"
+      },
+      "campaign": "new",
+      "wall_s": 28.32618866721168,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-combined-projection-001/results/projection/receipt.json",
+        "bytes": 630,
+        "sha256": "40ad4531381a96413c0d077d555a37e78631b8318a2848492190c9de1ead03a8"
+      },
+      "campaign": "new",
+      "wall_s": 32.01856058370322,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-build-001/results/build/receipt.json",
+        "bytes": 615,
+        "sha256": "33a559104af5190432cbfd33281099983e2f470ccc31f766183be424e0d04e24"
+      },
+      "campaign": "new",
+      "wall_s": 11.311216041445732,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-build-002/results/build/receipt.json",
+        "bytes": 624,
+        "sha256": "6a1f59345fd826f328067c71858cbf403c9024e251d56b954a0924b2e2a7225d"
+      },
+      "campaign": "new",
+      "wall_s": 11.296488208230585,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-complete-001/results/material/receipt.json",
+        "bytes": 708,
+        "sha256": "7644421361ccdaa7616edaba44c424cf7eb54e0da9214a567fcd78f3ea69a5f6"
+      },
+      "campaign": "new",
+      "wall_s": 713.8353831251152,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-P-pilot-001/results/material/receipt.json",
+        "bytes": 698,
+        "sha256": "226ce4d9ea7bd47dca3bbf08882ba01439e0acf4593d69134793639128689bc9"
+      },
+      "campaign": "new",
+      "wall_s": 30.647532666567713,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-build-001/results/build/receipt.json",
+        "bytes": 629,
+        "sha256": "1cb4a65c4d09637fb94cb17155f9ff9d1f64250fa0e314dbd8e75d15ee5ab9a7"
+      },
+      "campaign": "new",
+      "wall_s": 11.382214999757707,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-compact-defect-material-001/results/material/receipt.json",
+        "bytes": 726,
+        "sha256": "a181f0517dbffb65ec3698bf2c55ccf12ae5029d7b8e0c04c44373d98bd00add"
+      },
+      "campaign": "new",
+      "wall_s": 29.93012133287266,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-completion-2k-001/results/completion/receipt.json",
+        "bytes": 615,
+        "sha256": "fed0934b00d4839d4260fae022c98f9f12f588553ff6ca767f35b2ee528aed8d"
+      },
+      "campaign": "new",
+      "wall_s": 461.5083309165202,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-cross-projection-001/results/projection/receipt.json",
+        "bytes": 619,
+        "sha256": "fa157342c214ca342200f3fa56a50ef7550c5b727f1039877d6bb2a6d7db5897"
+      },
+      "campaign": "new",
+      "wall_s": 11.192699624691159,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-qualification-001/results/images/receipt.json",
+        "bytes": 620,
+        "sha256": "394bcbbe35c0c192677e49f56586ab084d8d0b333bc1f6a8e24e9b0191bef071"
+      },
+      "campaign": "new",
+      "wall_s": 194.2033952078782,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-001/results/images/receipt.json",
+        "bytes": 615,
+        "sha256": "8e6499a404a1f24fc55b4f9fc0fded0bd3916c203bed404a389de24d292c48e3"
+      },
+      "campaign": "new",
+      "wall_s": 233.83200341649354,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-002/results/images/receipt.json",
+        "bytes": 614,
+        "sha256": "166a66cf65e40ee5260240a75ef264f7f20ba479c9792241600c388437e0cdd1"
+      },
+      "campaign": "new",
+      "wall_s": 236.7277668332681,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-003/results/images/receipt.json",
+        "bytes": 615,
+        "sha256": "0fef8355f2b821d9b015c466a330c59344bf2df9251e2e9cb8591cf76534fcb3"
+      },
+      "campaign": "new",
+      "wall_s": 240.35351199982688,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-004/results/images/receipt.json",
+        "bytes": 615,
+        "sha256": "72250df849aa3e0f19c85ec5adfe807657f332591d7a3bdede8650c474f5f3db"
+      },
+      "campaign": "new",
+      "wall_s": 240.22656624997035,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-005/results/images/receipt.json",
+        "bytes": 615,
+        "sha256": "9da990acb0030cb89ec74c33edb00cd0a8803a8c0302051f810e10107a5e37d0"
+      },
+      "campaign": "new",
+      "wall_s": 238.48177954135463,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-006/results/images/receipt.json",
+        "bytes": 615,
+        "sha256": "67af02f832ecee31194cb2da5c6b579f6d2452d8cc009493c273038e13c61ec1"
+      },
+      "campaign": "new",
+      "wall_s": 239.34330837475136,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-007/results/images/receipt.json",
+        "bytes": 614,
+        "sha256": "6c822ac475343fdb44cf69640958d0b155251d53617e4aeeb798d053027f6624"
+      },
+      "campaign": "new",
+      "wall_s": 239.6208026665263,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-008/results/images/receipt.json",
+        "bytes": 614,
+        "sha256": "18ea17611010f437b0b1fec33ddc6545cadb0ceda5cd8da61469aa2705d38760"
+      },
+      "campaign": "new",
+      "wall_s": 238.4736789171584,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-image-2k-segment-009/results/images/receipt.json",
+        "bytes": 615,
+        "sha256": "85f9bb2ee4c4e423d5025afa03946f491c83aae14ecf3f668cc45e46d7587bce"
+      },
+      "campaign": "new",
+      "wall_s": 108.63128300011158,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/results/inverse/receipt.json",
+        "bytes": 605,
+        "sha256": "1f4ac228c6ec23047ca91332bf99dde6ce732d61431e77ff8021ae133f813a9a"
+      },
+      "campaign": "new",
+      "wall_s": 32.3570946669206,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-mode-2k-001/results/mode/receipt.json",
+        "bytes": 604,
+        "sha256": "487146a7623727f3c47422f2c4369f90106669248650fbe11906cbed543540de"
+      },
+      "campaign": "new",
+      "wall_s": 83.39377904171124,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-action-2k-001/results/residual/receipt.json",
+        "bytes": 629,
+        "sha256": "d1a76e632067de0effc983c245eafdf3c612eb2c944a93581c7537779180bd6a"
+      },
+      "campaign": "new",
+      "wall_s": 519.1397679168731,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-action-2k-002/results/residual/receipt.json",
+        "bytes": 632,
+        "sha256": "dadf084644fe430b568f88047026bc4274f59d9bdb91bfaf1866be9509124f0e"
+      },
+      "campaign": "new",
+      "wall_s": 537.4586354163475,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-action-2k-003/results/residual/receipt.json",
+        "bytes": 632,
+        "sha256": "9e93df72cdba901971e93ae4a3bf6f6477fcab98b846821b95acbde6b6d12abc"
+      },
+      "campaign": "new",
+      "wall_s": 551.5888205836527,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-action-2k-004/results/residual/receipt.json",
+        "bytes": 630,
+        "sha256": "2504e7d830d4c16e3183144463ba89932e50f8885927239f79b5c1ca26314d95"
+      },
+      "campaign": "new",
+      "wall_s": 570.68283683341,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-action-2k-005/results/residual/receipt.json",
+        "bytes": 632,
+        "sha256": "afe1f7812e353692028d5adfbe0f513634a340a40239cb86e2f32fbc8715a5ea"
+      },
+      "campaign": "new",
+      "wall_s": 585.4250757084228,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-candidate-2k-001/results/candidate/receipt.json",
+        "bytes": 635,
+        "sha256": "06ef9b153dcbcba4b375a21cc0939bd0e13e04b1f4144bebe8594cf6ea26cf9d"
+      },
+      "campaign": "new",
+      "wall_s": 27.795425875112414,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-candidate-2k-002/results/candidate/receipt.json",
+        "bytes": 637,
+        "sha256": "b5c4d46b73d7ce93ed2eaa453737c2d191053dd467707f3bc7442ad3b05133ea"
+      },
+      "campaign": "new",
+      "wall_s": 39.79990416672081,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-candidate-2k-003/results/candidate/receipt.json",
+        "bytes": 637,
+        "sha256": "07d29ba3c58c37bdd36b7960d09d56183d953a5f934cad887c7fe3d3dfbf5626"
+      },
+      "campaign": "new",
+      "wall_s": 53.97221749974415,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-candidate-2k-004/results/candidate/receipt.json",
+        "bytes": 637,
+        "sha256": "821d3b1032e64843daa0286de3d3af7e59c5ccdeac25d7a6ef1bdc05887d121c"
+      },
+      "campaign": "new",
+      "wall_s": 68.45707208337262,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-candidate-2k-005/results/candidate/receipt.json",
+        "bytes": 637,
+        "sha256": "c6f74b15d24eadbe1ce99135d0a69fd91b0601a424396c76f989850af484815e"
+      },
+      "campaign": "new",
+      "wall_s": 83.25984154175967,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-candidate-2k-006/results/candidate/receipt.json",
+        "bytes": 637,
+        "sha256": "cf5c54e94be0f157bd64bbc9e70f81f6650b29943942f730b7ff0666a2d597b4"
+      },
+      "campaign": "new",
+      "wall_s": 98.58064866624773,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-candidate-2k-007/results/candidate/receipt.json",
+        "bytes": 638,
+        "sha256": "8496aa8bdcadaaaeb109f3244394df50c1f0936e9c5bad20e44974a0a42ef52a"
+      },
+      "campaign": "new",
+      "wall_s": 114.27242779126391,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-screen-2k-001/results/residual/receipt.json",
+        "bytes": 629,
+        "sha256": "8b36fb212fc3ce8eb3a7a050cc0117a99bb5ef5c69aa134da3f049c6b13332dd"
+      },
+      "campaign": "new",
+      "wall_s": 57.00001724995673,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-screen-2k-002/results/residual/receipt.json",
+        "bytes": 632,
+        "sha256": "e9449bbfa9d064bb0d5882f6e0b804b0cc5a76de3dd630bd33fb7d0bcf670953"
+      },
+      "campaign": "new",
+      "wall_s": 70.25297429133207,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-screen-2k-003/results/residual/receipt.json",
+        "bytes": 632,
+        "sha256": "b9faafef74bde714bdce85e52cc9bba48fd20b8e8e8ed577861ff40ea761b436"
+      },
+      "campaign": "new",
+      "wall_s": 84.81814350001514,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-screen-2k-004/results/residual/receipt.json",
+        "bytes": 632,
+        "sha256": "b7906304a09fac8b03c58a4e5c4fcdb1c25e54f32ff7af4e5544f92f8792b558"
+      },
+      "campaign": "new",
+      "wall_s": 98.97749537462369,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-screen-2k-005/results/residual/receipt.json",
+        "bytes": 633,
+        "sha256": "29fe720cf9dad63c39b1971125c3d57505ba11ff2f4ae07c801a95020b96b060"
+      },
+      "campaign": "new",
+      "wall_s": 113.74790954170749,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-screen-2k-006/results/residual/receipt.json",
+        "bytes": 632,
+        "sha256": "a607942e671144aa2b4c03bceb67a3a81aaa2b20d9633f51e351d783d190c43d"
+      },
+      "campaign": "new",
+      "wall_s": 130.5490723750554,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-screen-2k-007/results/residual/receipt.json",
+        "bytes": 633,
+        "sha256": "218c6a6e951897d15a5c2a22c0c77c2fb1657610fbff5cecff894ee4852229c4"
+      },
+      "campaign": "new",
+      "wall_s": 144.82734412513673,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-validation-2k-001/results/residual/receipt.json",
+        "bytes": 637,
+        "sha256": "0ea54ffc09149e6f3ccec46f26d7d4dbb0b1e006a3e7b14d6c206e59a0a1a2bb"
+      },
+      "campaign": "new",
+      "wall_s": 589.9644571249373,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-validation-2k-002/results/residual/receipt.json",
+        "bytes": 640,
+        "sha256": "a539ea253c84f3a1464e9878b11fc12b11344cb02a2c77a3806deacb2be17761"
+      },
+      "campaign": "new",
+      "wall_s": 612.3035397082567,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-residual-2k-full-001/results/residual/receipt.json",
+        "bytes": 657,
+        "sha256": "4abb024066a83b1d6bc8b33b3feba1e8d074600a6923435f69e4d7e8208ed86a"
+      },
+      "campaign": "new",
+      "wall_s": 307.53488983307034,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-residual-2k-qualification-001/results/residual/receipt.json",
+        "bytes": 657,
+        "sha256": "3a976bbd9a89d60caf1d34261bc803ac6b3637573e1a038c395f1f8b102903a4"
+      },
+      "campaign": "new",
+      "wall_s": 68.96745570842177,
+      "status": "FAIL"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-residual-2k-qualification-002/results/residual/receipt.json",
+        "bytes": 626,
+        "sha256": "41c11d81d3368e4af6e23ad8076909987755cabc625efcb78f5d45176732a16f"
+      },
+      "campaign": "new",
+      "wall_s": 85.6959944171831,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-trial-image-2k-pilot-001/results/trialimage/receipt.json",
+        "bytes": 623,
+        "sha256": "e6b14a19158dc65a26b8dffc8b60f02ded9bae868e556b58221255c150c0959b"
+      },
+      "campaign": "new",
+      "wall_s": 91.0079838335514,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-oracle-001/results/temperatureoracle/receipt.json",
+        "bytes": 612,
+        "sha256": "8a590b5037ebf4723182a13175d1fe16725a19a7b79b6afb62d07316a2291fbe"
+      },
+      "campaign": "new",
+      "wall_s": 71.91640133364126,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-pilot-001/results/temperature/receipt.json",
+        "bytes": 604,
+        "sha256": "093c5eb0c993b06d080fadccbd142f63d113fe65a714f71bd92bd0f4842e679d"
+      },
+      "campaign": "new",
+      "wall_s": 46.84494283283129,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-001/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "4e1b1ed725d0534dfe6b6b6f4197ebf529f7e52d89490f690a315f0bdd1edf98"
+      },
+      "campaign": "new",
+      "wall_s": 106.35187833337113,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-002/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "7af3ca32db4884e154ba743f78fe994fc7d523c07ebb238cd7d196423f931357"
+      },
+      "campaign": "new",
+      "wall_s": 106.27015758305788,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-003/results/temperature/receipt.json",
+        "bytes": 610,
+        "sha256": "42672d4a86bdc68f9836ef502f0e0e5854a97a5db128bf02b830f735d10d0694"
+      },
+      "campaign": "new",
+      "wall_s": 106.8577795829624,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-004/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "2ca089eb65d9459d98469c3eca95651aaf710db1b5fade7c43292e20631c78b9"
+      },
+      "campaign": "new",
+      "wall_s": 108.05131129175425,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-005/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "8d4b6c8429c2a33f0fc37585b7e74a467d3274781e9292fd9d1ee27d2a67894d"
+      },
+      "campaign": "new",
+      "wall_s": 104.90529087465256,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-006/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "835ee7a9f2b22c866af3e202f2b56e1a1776c83558240bcd83ab34e7388fe491"
+      },
+      "campaign": "new",
+      "wall_s": 104.54869562480599,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-007/results/temperature/receipt.json",
+        "bytes": 611,
+        "sha256": "efd93b8c51fa5f228b780ae0100d911de507ae9868744fa7d2d44dbbad01c88e"
+      },
+      "campaign": "new",
+      "wall_s": 105.91939345793799,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-008/results/temperature/receipt.json",
+        "bytes": 610,
+        "sha256": "832649226ade41857ba24329efe67fdce667b23b962294d9fc79575692374591"
+      },
+      "campaign": "new",
+      "wall_s": 125.7594233751297,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-z-2k-segment-009/results/temperature/receipt.json",
+        "bytes": 610,
+        "sha256": "81c17a74154631d6ef710e82aae6c29c860e7f4c23840ce89eef3f2e33301cc3"
+      },
+      "campaign": "new",
+      "wall_s": 64.85739491740242,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/tile-blas-feasibility-001/results/tiles/receipt.json",
+        "bytes": 592,
+        "sha256": "cdb9951b335d0786cf653a78a178377fd33e60b3c77a66a72fb935dab815ca7b"
+      },
+      "campaign": "new",
+      "wall_s": 3.7081837086007,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-native-context-001/results/prepare/receipt.json",
+        "bytes": 604,
+        "sha256": "f705770eda00ab6d947761b95faeb9b80f5b77ed33b34c4915bc2b15aa6a1946"
+      },
+      "campaign": "new",
+      "wall_s": 5.344683083705604,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-spectrum-001/results/analysis/receipt.json",
+        "bytes": 598,
+        "sha256": "3f8b36f6949660c9ea6f648bf94dc69a199008a09aa8b5056d8a2304d1f8ea5a"
+      },
+      "campaign": "new",
+      "wall_s": 6.8599914577789605,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/updated-trials-001/results/prepare/receipt.json",
+        "bytes": 599,
+        "sha256": "150b636c3508e3d8f95953f083ccf8b40c4971042cf27e2ebabdc6251dc6b584"
+      },
+      "campaign": "new",
+      "wall_s": 11.727362958714366,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/verify-reduced-gap-001/results/moment/receipt.json",
+        "bytes": 667,
+        "sha256": "8efa3b5aaaade3779da98bec825e3f6fd381e8a1cf1ccd798e26576d62a3b91b"
+      },
+      "campaign": "historical",
+      "wall_s": 785.6344256247394,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/verify-reduced-gap-002/results/moment/receipt.json",
+        "bytes": 667,
+        "sha256": "af2438355e02f0b01dab0574d69be7c534fc5846daa8be331c4438dfe3800686"
+      },
+      "campaign": "historical",
+      "wall_s": 599.9261316251941,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/verify-reduced-gap-003/results/moment/receipt.json",
+        "bytes": 667,
+        "sha256": "730d66a12ce0f34322b1f761a0675e5940bba2262a0b88acec0f266e9fa39fcb"
+      },
+      "campaign": "historical",
+      "wall_s": 524.8583346251398,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/verify-reduced-gap-004/results/moment/receipt.json",
+        "bytes": 667,
+        "sha256": "ab92a7024e5a2ae7f86f94d7f7eb3217dad70a1a377d49736e8a5ab86ab834c3"
+      },
+      "campaign": "historical",
+      "wall_s": 587.5980042503215,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/verify-reduced-gap-005/results/moment/receipt.json",
+        "bytes": 667,
+        "sha256": "1cef36eec4eb6fbbd0e570c20055a90825ee7ebffe37236fadd0b42a23c0a5c2"
+      },
+      "campaign": "historical",
+      "wall_s": 580.3459606668912,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/verify-reduced-gap-006/results/moment/receipt.json",
+        "bytes": 667,
+        "sha256": "24574c8f18f484342046f85e947942ae4898e883198560469e943bf404098e21"
+      },
+      "campaign": "historical",
+      "wall_s": 513.3892302499153,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/verify-reduced-gap-007/results/moment/receipt.json",
+        "bytes": 669,
+        "sha256": "b519a2320e582b3418e99345bfd225767b22f2a1de1bb982ec3424a21140a78c"
+      },
+      "campaign": "historical",
+      "wall_s": 680.8016832079738,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/weighted-gap-slice-001/results/weighted/receipt.json",
+        "bytes": 600,
+        "sha256": "1fec58b82e1edaf883abe19fbc109b9432c8d5ecf6cc66e026b2839f703dff92"
+      },
+      "campaign": "new",
+      "wall_s": 2.564460708759725,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/z-path-profile-001/results/profile/receipt.json",
+        "bytes": 593,
+        "sha256": "311078d531ebea01c4dc1eb38723b9b104cb24ddcbb75edb2d031edf36f0c410"
+      },
+      "campaign": "new",
+      "wall_s": 3.7430925415828824,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/expanded-moment-full-001/results/moment/receipt.json",
+        "bytes": 754,
+        "sha256": "f40b5427632d9259a19c25e27da48a58df277dbd0a94a10718be1c8103343578"
+      },
+      "campaign": "new",
+      "wall_s": 552.4178461665288,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/velocity-2k-001/results/response/receipt.json",
+        "bytes": 956,
+        "sha256": "c32b84196e154de1be3a8c28f2f96a61942b606f04c61d7942b4cf23dab1f032"
+      },
+      "campaign": "new",
+      "wall_s": 0.9132909583859146,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/stencil-2k-001/results/response/receipt.json",
+        "bytes": 944,
+        "sha256": "27be82947b91453cdd4079ce182eddf73a86fb40c696b9592850c6e2b2ec1ce3"
+      },
+      "campaign": "new",
+      "wall_s": 1.0213474580086768,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/direct-gram-001/results/gram/receipt.json",
+        "bytes": 608,
+        "sha256": "d4eaadd0fe4c3f0fcf99fe4c60ae0f868db52c2cad589d6aea7d4915ee98940b"
+      },
+      "campaign": "new",
+      "wall_s": 189.22863312531263,
+      "status": "PASS"
+    },
+    {
+      "receipt": {
+        "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-build-v1-001/results/build/receipt.json",
+        "bytes": 622,
+        "sha256": "5bdc6e9c983eb18f5099cb39ddc07ca5180a15b91e112942beb712decb2e2afd"
+      },
+      "campaign": "new",
+      "wall_s": 13.694317374844104,
+      "status": "PASS"
+    }
+  ],
+  "terminal_receipts": 347,
+  "totals_s": {
+    "new": 41630.51804928947,
+    "historical": 11357.646588291973
+  },
+  "new_guarded_cap_s": 42000,
+  "reserved_pilot_guard_s": 60,
+  "remaining_before_pilot_s": 369.4819507105276,
+  "worst_new_guarded_after_s": 41690.51804928947,
+  "combined_worst_guarded_after_s": 53048.164637581445,
+  "cumulative_policy_ceiling_s": 57600,
+  "no_cap_increase": true,
+  "no_full_run_admitted": true,
+  "cost": {
+    "wall_s": 0.09814212517812848,
+    "process_peak_rss_bytes": 27279360,
+    "additional_unguarded_cost": true
+  }
+}
