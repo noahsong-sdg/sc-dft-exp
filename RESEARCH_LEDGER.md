@@ -10455,3 +10455,12 @@ reference links/902cache/arm64/noAcceleratePASS.3227pins independently rechecked
 post8.33365858439356s/35160064Bextra. Session50088terminal, ownedPIDsgone.
 No material kernels/runtime/fullnorm/physical adoption/capincrease.
 research/NATIVE_JOINT_BUILD_V4_RESULT001.md. Next materialowner/readback/costgate.
+
+### Full joint material readback001 source
+
+Complete v4metadata/progress, allfinite arrays, complete LEFTpilotbits and
+complete selected BOTHorientation H/G/p/square/max controls; weights/kernel
+overlap/globalweightedmax/count-aware aggregate diagnostics. Not outwardnorm
+or provenance/physicalcertificate.5focusedtestsPASS3.463s;1002fulltestsPASS
+213.900s;692compile/moment/diffPASS. No material guard/capchange.
+research/NATIVE_JOINT_FULL_READBACK001.md. Next owner and scalableproof/costgate.

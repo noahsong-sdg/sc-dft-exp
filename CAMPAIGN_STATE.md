@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: fresh version4build accepted (last section below);
+Latest checkpoint: full joint material readback source qualified (last section below);
 no native study active. Current native total36004.44660149794s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -3171,3 +3171,18 @@ increase or Brave/Docker/OrbStack changes. Materialruntime/fullnorm/physicsfalse
 Next versioned material owner/readback with both complete control orientations,
 actualweights/count-aware aggregate checks; then prospective full-pass value/
 cost/ceiling admission. Actual scientific goal incomplete.
+
+## Full joint readback001 source qualified locally
+
+New native_joint_full_readback.py distinguishes complete v4coverage from partial
+pilotdata, scans allH/G/pfinite, compares first64LEFTpilotbits/weights/kernel
+hashes, reconstructs complete selectedH/G/p and64LEFT+3RIGHTsquares/maxima,
+checks thin/retained overlaps, weightedmaxima/count-aware raw/progress. Diagnostic
+checks are not outwardnorm/physicalcertificates; caller receipt/input provenance
+required.5focusedtestsPASS3.463s;1002fulltestsPASS213.900s;692compile/moment/diff
+PASS. PriorbuildresultCI46339010380SUCCESS. NewsourceCIpendingafterpush; no
+material guard/capincrease. Native36004.44660149794s/cap36500 unchanged.
+Next material owner binds accepted v4build and exact scientific/pilot contexts,
+receipt/pins/complete readback; then price full sweep AND scalable outward
+saved-data/projected-norm proof processing before any fullrun/ceiling admission.
+Details research/NATIVE_JOINT_FULL_READBACK001.md. Goal remains incomplete.
