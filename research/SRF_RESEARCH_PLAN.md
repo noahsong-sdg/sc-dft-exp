@@ -57,3 +57,9 @@ Final checkpoint 003 charge: 1,112 s of the announced 1,200 s phase; 88 s remain
 ## Reference checkpoint 004
 
 [Surface-grid controls](srf/REFERENCE_004.md) greatly reduce the near-Tc discrepancy: microscopic 0.8521–0.8549 Bc(T) overlaps independent finite-kappa GL 0.8515–0.8535. This is a tested consistency check, not a convergence bound or validated low-temperature enhancement. The next decisive test is the prepared surface-focused d=3 stack and matched bulk coating control. Current phase charge1196/1200s,4s remain; cumulative native43104.9638246228s. Further numerical expansion requires authorization under the resource policy above.
+
+## Matched low-temperature checkpoint 005
+
+> **Checkpoint 005:** matched surface-grid and 1.5× depth controls retain an apparent **11.7–12.8%** stack advantage over bulk coating in the ideal clean model. Finer sampled brackets: stack 2.8224–2.8315 versus coating 2.5103–2.5274 Bc,Nb(0). Not a certified error bound or material prediction. [Results, limitations and next test](srf/MATCHED_GRID_005.md). New authorized phase charged **441/600 s**, **159 s remain**; no scientific job running.
+
+The next decisive control is angular order plus local wave-number minimization at retained bracket states, followed by isolated Matsubara and domain controls. No wider thickness sweep yet. Earlier pending-authorization statements above are historical; the current bounded authorization and accounting are in costs_005.json.

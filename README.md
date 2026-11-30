@@ -2,6 +2,8 @@
 
 Public, commodity-hardware superconductivity research.
 
+> **Checkpoint 005:** matched surface-grid and 1.5× depth controls retain an apparent **11.7–12.8%** stack advantage over bulk coating in the ideal clean model. Finer sampled brackets: stack 2.8224–2.8315 versus coating 2.5103–2.5274 Bc,Nb(0). Not a certified error bound or material prediction. [Results, limitations and next test](research/srf/MATCHED_GRID_005.md). New authorized phase charged **441/600 s**, **159 s remain**; no scientific job running.
+
 ## Active question
 
 Can an Nb3Sn–insulator–clean-niobium stack at approximately 2 K sustain a higher **ideal magnetic stability field** than either bulk material alone, once nonlocal clean-Nb response and coupled finite-wave-number instabilities are included?

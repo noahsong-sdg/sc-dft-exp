@@ -1,0 +1,44 @@
+test_bare_reference_profile_and_turning_operator (research.test_srf_stability.StabilityTests) ... ok
+test_cell_against_independent_runge_kutta (research.test_srf_stability.StabilityTests) ... ok
+test_invalid_profile_boundary (research.test_srf_stability.StabilityTests) ... ok
+test_newton_reuses_accepted_linearization (research.test_srf_stability.StabilityTests) ... ok
+test_nonuniform_derivatives_and_bulk (research.test_srf_stability.StabilityTests) ... ok
+test_normal_film_has_no_supercurrent (research.test_srf_stability.StabilityTests) ... ok
+test_signature_and_stale_accelerate_flags (research.test_srf_stability.StabilityTests) ... ok
+test_stack_jacobian_and_interface (research.test_srf_stability.StabilityTests) ... ok
+test_tangent_against_numeric_profiles_including_film (research.test_srf_stability.StabilityTests) ... ok
+test_uniform_stack_preserves_published_background (research.test_srf_stability.StabilityTests) ... ok
+test_warm_probe_preserves_stale_receipt (research.test_srf_stability.StabilityTests) ... ok
+test_gradient_energy_and_natural_boundary (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_london_and_large_kappa_field_normalization (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_probe_preserves_stale_receipt_before_loading_seed (research.test_srf_gl_reference.GLReferenceTests) ... ok
+test_zero_field_bulk_and_positive_hessian (research.test_srf_gl_reference.GLReferenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.742s
+
+OK
+        3.84 real         3.10 user         0.25 sys
+           115638272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               25686  page reclaims
+                4565  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   2  signals received
+                 984  voluntary context switches
+                7737  involuntary context switches
+         60504891563  instructions retired
+         10057515903  cycles elapsed
+            25313568  peak memory footprint
+test_stale_receipts_survive_without_seed_inputs (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.155s
+
+OK

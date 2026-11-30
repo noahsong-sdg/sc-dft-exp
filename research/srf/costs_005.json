@@ -1,0 +1,38 @@
+{
+  "authorization": "User continue after explicit proposal for 600 more seconds, 30 November 2026",
+  "phase_cap_seconds": 600,
+  "stages": [
+    {
+      "receipt": "research/srf/matched_bulk_005.json",
+      "sha256": "2b6cadf6a6e60edd79a96194da4983a4da5f4f68d8d7440e9bcb192bfa8e3fc5",
+      "wall_seconds": 132.250831875,
+      "max_rss_bytes": 191201280,
+      "swaps": 0,
+      "timer": "      132.35 real       130.36 user         0.78 sys\n           191201280  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               23842  page reclaims\n                4317  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 967  voluntary context switches\n               88160  involuntary context switches\n       1784771487524  instructions retired\n        553124036390  cycles elapsed\n            19939616  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/matched_stack_005.json",
+      "sha256": "df2889188f63143a25b9762289758cfd98dbc1be91026b37475a71f5f4e995c4",
+      "wall_seconds": 133.04724641700003,
+      "max_rss_bytes": 192888832,
+      "swaps": 0,
+      "timer": "      133.12 real       131.34 user         0.60 sys\n           192888832  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25923  page reclaims\n                2468  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 372  voluntary context switches\n               71424  involuntary context switches\n       2109344484633  instructions retired\n        561033752055  cycles elapsed\n            20840736  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/depth_control_005.json",
+      "sha256": "43cc06ac48dfc128a314b298646f66106442027bceef1c2f1ee37295e1653047",
+      "wall_seconds": 152.7832765,
+      "max_rss_bytes": 195674112,
+      "swaps": 0,
+      "timer": "      152.86 real       149.32 user         1.03 sys\n           195674112  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27051  page reclaims\n                2423  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 324  voluntary context switches\n              143121  involuntary context switches\n       2025743430849  instructions retired\n        627563863918  cycles elapsed\n            24232248  peak memory footprint\n"
+    }
+  ],
+  "measured_science_seconds": 418.081354792,
+  "development_and_test_allowance_seconds": 22,
+  "charge_seconds": 441,
+  "remaining_seconds": 159,
+  "previous_cumulative_native_charge_seconds": 43104.9638246228,
+  "cumulative_native_charge_seconds": 43545.9638246228,
+  "previous_phase_remaining_seconds": 4,
+  "previous_remainder_not_added_to_new_cap": true
+}

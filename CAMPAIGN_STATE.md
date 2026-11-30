@@ -1,3 +1,5 @@
+> **Checkpoint 005:** matched surface-grid and 1.5× depth controls retain an apparent **11.7–12.8%** stack advantage over bulk coating in the ideal clean model. Finer sampled brackets: stack 2.8224–2.8315 versus coating 2.5103–2.5274 Bc,Nb(0). Not a certified error bound or material prediction. [Results, limitations and next test](research/srf/MATCHED_GRID_005.md). New authorized phase charged **441/600 s**, **159 s remain**; no scientific job running.
+
 > **Checkpoint 004:** surface-focused microscopic crossing 0.8521–0.8549 Bc(T), overlapping independent finite-kappa GL 0.8515–0.8535. Frequency-cutoff shift at the tested point is 0.012%. The low-temperature enhancement has not yet been retested on matched surface grids. [Reference controls and next computation](research/srf/REFERENCE_004.md). Current phase charge **1,196/1,200 s; 4 s remain**. No scientific job is running. Earlier checkpoint text below is retained history.
 
 # Current campaign state — 30 November 2026
