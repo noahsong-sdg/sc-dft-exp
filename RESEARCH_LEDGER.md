@@ -10371,3 +10371,11 @@ Restricted nonlinear bound1450.7479409779855, not global K. Saved analysis
 not separately measured.3634mergedpins checked, no native calls/cap change.
 Source/result prerequisite CI46333695257/46333913982PASS. Exact recipe and
 limits: research/CORRECTED_COLUMN_RESULT001.md. Goal incomplete.
+
+### Mathematical occupation derivative source001
+
+Added pure outward derivative enclosure; stored D0 not assumed equal to D.
+Positive analytic formula/independently checked rational sqrt/thermal intervals.
+3focusedtestsPASS including60highprecisioncomparisons;971fulltestsPASS173.508s;
+684compile/moment/diffPASS. No material adoption/new native calls/cap increase.
+Details research/OCCUPATION_DERIVATIVE_ENCLOSURE001.md.

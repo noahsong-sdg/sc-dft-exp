@@ -3040,3 +3040,16 @@ No owned study/watcher; Brave/Docker/OrbStack untouched. See
 research/CORRECTED_COLUMN_RESULT001.md and corrected_column001_result.json.
 Next: price complementary input coverage and corrected defect; no full sweep
 or cap increase admitted. Goal remains incomplete.
+
+## Mathematical derivative enclosure001 source qualified locally
+
+occupation_derivative_enclosure.py independently encloses phi'(gap) from exact
+stored xi/gap/beta, keeping chosen preconditioner D0 distinct from mathematical
+D. Positive two-term formula, exact square-root endpoint checks, thermal tanh
+intervals and outward transport;3focusedtests/60Decimal comparisonsPASS.
+Full971testsPASS173.508s;684compile/moment/diffPASS. No material derivative
+result adopted yet. Source publication/CI precedes native use. Previous
+corrected-column checkpoint CI46334762034SUCCESS. No new native kernels/cap
+change/owned study; full conditioning/response objective remains incomplete.
+Next use pinned saved compact inputs to enclose D and quantify D0 error, then
+corrected pilot-defect intervals before pricing complementary input coverage.
