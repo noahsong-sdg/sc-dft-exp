@@ -11934,3 +11934,22 @@ formationerrors +same2Kcontext, wholepilotcost/publicadmission/strictcontrols.
 Historicalv2pilot64LEFT33.830442583s/1170046976B isplanningevidence, notnewdirect
 performance; oldfull991.452sdoesnotfit369.482sheadroom. No pilot/sweep admitted.
 Fullcampaigngoal remainsactive/incomplete. Brave/Docker/OrbStack untouched.
+
+
+### Streaming direct pilot controls (2026-11-30)
+
+Added `research/direct_projection_pilot_controls_v1.py`: independent ordered
+summary reconstruction, retained-kernel overlap checks and chunked full-G scan
+with selected fsum controls for the explicit partial64LEFT scope. Legacy joint
+readback uses a different factor layout. This helper avoids full kernel/projection
+copies without changing frozen native arithmetic. It does not authenticate
+provenance or certify a norm; material owner remains next. Details and limits in
+`research/DIRECT_PROJECTION_PILOT_CONTROLS001.md`. Two new tests compile the actual
+native fixture and reject stale/corrupted outputs.
+
+Checks: `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3.13
+research/macos_research_checks_v2.py`:1116PASS242.904s, time243.19s, peak
+RSS195264512B,0swaps. All747research Python files py_compile(doraise=True)PASS;
+`python3.13 research/moment_refinement.py`PASS. No separate typecheck configured.
+No new material calculation/guard receipt;347receipts/new41630.51804928947s/42000s
+unchanged. Reader's actual material peak/time still unmeasured.

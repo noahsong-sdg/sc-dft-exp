@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Streaming direct pilot controls implemented; see research/
+DIRECT_PROJECTION_PILOT_CONTROLS001.md and direct_projection_pilot_controls_v1.py.
+Local1116tests PASS242.904s, whole243.19s/195264512B RSS/0swaps;
+747Pythonfiles py_compile doraise PASS; moment_refinement PASS. New2tests
+exercise actualnativepartialfixture + stale/corrupt cases. Reader reconstructs
+all summaries, scans allGfinite/unusedzero, selected18G fsumdiagnostics, allthin
+kerneloverlaps; onecolumn/chunk insteadof fullkernel/projectioncopy. No measured
+materialmemory/runtime yet; caller still must bind provenance/guard/meta/progress/
+thermalerrors/parentkernels. No new materialrun, receipt, charge or capincrease.
+NEXT finish pilot owner/readback around this helper, then qualify exactsourceCI,
+price/stage/publishbyteverify prospectivemanifest, ONEquiet60s guard onlyif admitted.
+Prior build/state/accounting below remain authoritative. Scientific goal incomplete.
+
 Direct native BUILD ACCEPTED, notmaterialruntime/norm/response. Read research/
 DIRECT_PROJECTION_BUILD_RESULT001.md + direct_projection_build001_result/
 acceptance/terminal_accountingJSON.19freshcustomcompiles/exactplanconsole/source-
