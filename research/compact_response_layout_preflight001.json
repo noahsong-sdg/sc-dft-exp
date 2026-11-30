@@ -1,0 +1,53 @@
+{
+  "scope": "Read-only layout preflight using historical readers; not accepted response or full provenance recertification",
+  "counts": [
+    66867,
+    67940,
+    67940
+  ],
+  "active_states": 134807,
+  "temperature_kelvin": 2,
+  "beta": 78943.75620101669,
+  "fields": {
+    "xi": {
+      "compared": 134807,
+      "unequal": 0
+    },
+    "dk": {
+      "compared": 134807,
+      "unequal": 0
+    }
+  },
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+      "bytes": 5392280,
+      "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.meta",
+      "bytes": 297,
+      "sha256": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223"
+    },
+    {
+      "path": "research/raw/fresh-gap-init-001/native-init.meta",
+      "bytes": 335,
+      "sha256": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42"
+    },
+    {
+      "path": "research/raw/fresh-gap-init-001/native-init.bin",
+      "bytes": 6523840,
+      "sha256": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b"
+    },
+    {
+      "path": "research/native_cross_pilot_v2_001_manifest.json",
+      "bytes": 830563,
+      "sha256": "136220fedd014235b1218f4158cd59b8694e182fbf7288406dbd9e390a30fd01"
+    }
+  ],
+  "gap_interpolated": false,
+  "physical_response_verified": false,
+  "conditioned_gap_error_bounded": false,
+  "new_native_kernel_calls": 0,
+  "material_response_launched": false
+}

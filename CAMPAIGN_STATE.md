@@ -2642,3 +2642,27 @@ serialization/publication/checks additional. No native calls; total/cap/headroom
 SUCCESS; library source unchanged. No new study/watcher or unrelated actions.
 Next projected remainder/completecoverage value review and derivative/kernel,
 current-functional/4K/grids/reference/coldstart. Goal remains incomplete.
+
+
+### Temperature-bound compact response source ready for CI
+
+Read-only old-reader layout preflight: all134807active2K xi/dk exactly match
+fresh-gap-init-001 native assignment; hashes/counts in
+compact_response_layout_preflight001.json. No interpolation necessary; not full
+parent recertification or accepted response. New compact_response_inputs.py
+validates compact metadata/beta/lineage/shape/finite payload, exact native xi/dk,
+and pads only inactive cells. anisotropic_moment_analysis_v3.py versions v2,
+changing only candidate/context read to temperature-bound compact state. Old
+sources/accepted manifests unchanged. Same cache controls, orbit/support and
+single-state/thermal contractions; no physical or equilibrium certification.
+
+COMPACT_RESPONSE_REPLAY001.md records root cause/scope/next admission. Focused4
+input tests PASS0.006s plus actual file/cache fixture1PASS0.004s; full945tests
+PASS169.567s using macos_research_checks_v2.py; all667Python compile/moment/diff
+PASS. No separate typecheck. Source CI pending publication; do not launch before
+exact-source green gate. Next separately prospective60s/3GiB/120normal replay
+must recertify accepted2K residual/state and cache closures, pinnewsource/meta/
+payload, freshroot/scopedcaffeinate, exactcommand/terminalacceptance. No material
+response/native study/watcher launched. Native35965.964857998624s/cap36500,
+headroom534.0351420013758s unchanged; preparation/tests/publication additional.
+Brave/Docker/unrelated jobs unchanged. Goal remains incomplete.
