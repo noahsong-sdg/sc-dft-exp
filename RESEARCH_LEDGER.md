@@ -12378,3 +12378,5 @@ Checkpoint005 final code gate: CI https://github.com/noahsong-sdg/sc-dft-exp/act
 > **Checkpoint006:** angular16×16→24×24 and local-wave controls retain an apparent approximately11% separation, but reveal a missed coarse-grid k=2.5 coating mode. Small field shifts do not establish threshold convergence. [Corrected interpretation and next test](research/srf/ANGULAR_006.md). Phase **585/600s**, **15s remain**; no scientific job running.
 
 Science121.258532667s plus22s development/check allowance =>144s charged; cumulative43689.9638246228s. Existing600s phase retained, not renewed. Two completed stages, zero swaps, no kernel/default change, no unrelated workload intervention.
+
+Checkpoint006 final verification: CI https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46525344973 PASS at8fe4155;1194tests256.689s, nativecompiler checks and momentreplay; receipt source/input hashesPASS. No source or numerical receipt changed by this note.

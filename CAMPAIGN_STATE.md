@@ -1,3 +1,5 @@
+> **Checkpoint006 verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46525344973) passed at `8fe4155`: 1,194 tests in256.689s, native compiler checks and moment replay. Source/seed hashes verified for both new receipts. Code checks do not establish physical accuracy.
+
 > **Checkpoint006:** angular16×16→24×24 and local-wave controls retain an apparent approximately11% separation, but reveal a missed coarse-grid k=2.5 coating mode. Small field shifts do not establish threshold convergence. [Corrected interpretation and next test](research/srf/ANGULAR_006.md). Phase **585/600s**, **15s remain**; no scientific job running.
 
 > **Checkpoint 005 code gate passed:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46523775924) at `86998be`: **1,194 tests in 196.104 s**, required native compiler checks and committed moment replay passed. This verifies code regressions, not physical accuracy.
