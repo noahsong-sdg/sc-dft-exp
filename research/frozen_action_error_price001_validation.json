@@ -1,0 +1,60 @@
+{
+  "scope": "Independent all-entry exact-integer factor-norm validation and expanded roundoff-price replay; no material or powered norm certificate",
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/frozen_action_error_price001_result.json",
+      "bytes": 5341,
+      "sha256": "3686b0f7a2c1bcf44735a88014863a24061d911a64b7e63f5d12319f9a2d7b91"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/FROZEN_ACTION_ERROR_VALIDATION001.md",
+      "bytes": 5487,
+      "sha256": "ed36286c9c1663264074aa7ab75cb054a8e5bf567eafaf76c87c91f41903bb8a"
+    }
+  ],
+  "all_factor_entries_exactly_squared": 23456418,
+  "side_norm_intervals_verified": 6,
+  "exact_squared_norms": {
+    "U": [
+      {
+        "numerator": "35150770734216096959079846286809920297795202283037569",
+        "denominator": "1496577676626844588240573268701473812127674924007424"
+      },
+      {
+        "numerator": "37264121024466398497208996029195779268824908152359505665433",
+        "denominator": "1569275433846670190958947355801916604025588861116008628224"
+      }
+    ],
+    "Q": [
+      {
+        "numerator": "43292137669977603357026284910513304463894847448055785",
+        "denominator": "1496577676626844588240573268701473812127674924007424"
+      },
+      {
+        "numerator": "174037470297517099438784215881287328188027786081458285",
+        "denominator": "5986310706507378352962293074805895248510699696029696"
+      }
+    ],
+    "C": [
+      {
+        "numerator": "151151359179267185270177065280004677511592427361",
+        "denominator": "2854495385411919762116571938898990272765493248"
+      },
+      {
+        "numerator": "314286147615956066969635605610094561996727142953",
+        "denominator": "5708990770823839524233143877797980545530986496"
+      }
+    ]
+  },
+  "independent_Bnew_roundoff_alpha_upper": 8.991686207430943e-06,
+  "independent_Bnew_roundoff_beta_upper": 2.222758749485078e-162,
+  "independent_sign_vector_roundoff_upper": 0.0033013940515965994,
+  "true_derivative_or_forward_error_included": false,
+  "material_or_root_accepted": false,
+  "new_native_kernel_calls": 0,
+  "cost": {
+    "wall_s": 4.449867833871394,
+    "peak_rss_bytes": 43745280,
+    "additional_saved_analysis": true
+  }
+}

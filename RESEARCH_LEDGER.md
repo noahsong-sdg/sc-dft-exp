@@ -12208,3 +12208,17 @@ recursivecompilefailedonignoredvendorPython2, preserved/correctedprojectscope.
 ExactsourceCIrequirednext. Arithmetic/sourceallocation only; noerrorenclosure,
 materialowner,norm/root/physicalresponse orfullworkflowmemoryclaim. No native
 material/guard/capincrease;351ledgerunchanged. Goalstillincomplete.
+
+## 2026-11-30 saved-factor ordinary action rounding price
+
+Exact6c8039e CI46479926420SUCCESS:1145tests204.089s/10platformskips,5newnative
+fixturesran/momentPASS. Public5ab2481saved-factorrecipe and72a1bc1independent
+replay byteverifiedbeforeexecution. Independent exactintegerALL23456418factor
+entries validates6sideFrobintervals; expandedpropagation givesB-onlyrounding
+<=8.991686207430943e-6||y||+2.222758749485078e-162,signvectorupper.00330139405.
+Strictnearest/gradual/noFMA/finite/immutablefactorpremises remainowner gates.
+Bfactor-onlynormupper177141.805 isconservative,notmeasuredconditioning.
+Primarywhole6.19s/41992192B,independent4.51s/43761664B,zeroswaps;savedoverhead.
+No A/trueD/input/repeatedEerrors yet;no q/eta/root/physicalresult. Nextcomplete
+E-error/paddingpricebeforematerialchainadmission.351receiptledgerunchanged;
+remaining293.0361753772013s/42000cap. No livejob/unrelatedapps touched.

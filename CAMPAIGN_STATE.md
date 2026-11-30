@@ -10,6 +10,20 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Frozen B-only action rounding price independently checked on ALLsavedfactors.
+Read research/FROZEN_ACTION_ERROR_PRICE_RESULT001.md +result/validationJSON.
+23456418 U/Q/C entries exactinteger-summed;6sideintervalsPASS. Understrict
+nearest/gradual/noFMA/finite/immutablefactor premises, ordinaryBnewrounding
+<=8.991686207430943e-6*||y||+2.222758749485078e-162; fullsignvectorupper
+.0033013940515965994. Conservativebound NOTmeasured error; Bfactor normupper
+177141.805 maybeloose. TrueD/forward/input/repeatedE errors NOTincluded.
+Primarywhole6.19s/41992192B,replay4.51s/43761664B,zeroswaps;no nativecalls.
+Exact6c8039e CI46479926420 SUCCESS1145tests204.089s/10skips/all5new/momentPASS.
+NEXT completeE-errorprice (A normalization/roundoff,trueDvsD0,inputpropagation,
+k2/k3padding) BEFOREmaterialowner/expensivechain; tightenBnormonlyifneeded.
+No capincrease/materialjob/admission;351ledgerunchanged41706.9638246228/42000s,
+remaining293.0361753772013s. Goalactive/incomplete;unrelatedappsuntouched.
+
 Frozen Bnew=T B0 ordinary application implemented in place; localgatePASS.
 Read research/BOUNDED_FROZEN_INVERSE001.md. New84line native module uses only
 two138x64 scratcharrays141312B, avoids another full148826928B RHS copy.
@@ -19,7 +33,7 @@ Independent exactdense noninverse/nonsymmetric3/4blockcontrols/actualrank64
 and138RHS/identity/shape/nonfinite/overflow5PASS1.309s. Full1145PASS403.070s
 (whole403.40)/180387840B/zeroswaps;759projectcompile/momentPASS. Initialrawvendor
 Python2recursivecompilefailurepreserved; correctedgit-ownedscopePASS.
-Exactsource6c8039e CI46479926420 is LIVE; follow to terminal, no restart.
+Exactsource6c8039e CI46479926420 SUCCESS; publicrecordsaved.
 NEXT exactsourcepublicCI, then bounded action-error/materialownership and
 realpartialcostpilot decision. No newmaterialrun/build/guard/capincrease.
 351receiptledgerunchanged41706.9638246228/42000s,remaining293.0361753772013s.

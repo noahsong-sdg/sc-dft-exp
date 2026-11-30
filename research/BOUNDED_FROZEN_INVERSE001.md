@@ -62,3 +62,8 @@ application build/typecheck configured; native compile/run occurs in the tests.
 Full local gate PASS:1145tests403.070s (whole403.40s),180387840B peak RSS
 (~172.03MiB),zero swaps; all5newnativefixtures ran.759projectPython compile,
 moment replay and publication whitespace PASS. Exact-source CI pending.
+
+Exact-source6c8039e public CI46479926420 PASS:1145tests204.089s/10platform
+skips,all5nativefixtures ran,momentPASS. Separate saved-factor rounding-price
+analysis is documented in FROZEN_ACTION_ERROR_PRICE_RESULT001.md; no material
+use admitted by this source gate.
