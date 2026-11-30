@@ -10,6 +10,20 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct material PILOT STAGED, not launched. Public prospective admission
+DIRECT_PROJECTION_PILOT_ADMISSION001.md + budgetaudit347receipts published11c31f1
+and download-byteverified. Owner source2954092CI46454226968 SUCCESS1119tests
+171.172s/10skips/all3newowner testsran/momentPASS. Exactsource diffempty.
+Exactstage recipe /tmp/sc-direct-pilot-001-stage.py session86283terminal0:
+preflight14.906999416s/40452096B; whole18.79s/RSS43892736B/0swaps. Root raw/
+native-direct-pilot-v1-001; publicmanifest direct_projection_pilot001_manifest.json,
+3888pins. NEXT publish/downloadbyteverify root/publicmanifest/admission, thenONE
+scoped material60guard with120continuousnormalpressure/20minquietceiling/3GiB.
+No newnativecharge yet;347/new41630.51804928947s/42000;369.4819507105276sremain.
+Followactualguard/launcher/caffeinate handles; chargeWHOLEreceipt andpublish BEFORE
+numericalacceptance. Exactprospectivereadback/accept recipes in admission; raw
+terminalFalse. Fullgoalnotachieved; no fullsweep/retry/capincrease admitted.
+
 Direct MATERIAL PILOT OWNER implemented, not launched. Read research/
 DIRECT_PROJECTION_PILOT_OWNER001.md and temperature_direct_projection_pilot_v1.py.
 Binds accepted directbuild/fullmaterial/completepointvalidation with 3874realpins

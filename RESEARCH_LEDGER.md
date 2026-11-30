@@ -11975,3 +11975,15 @@ whitespace check PASS. Owner exact-source public CI pending. Previous streaming
 controls commit2d63c35 CI46452528984 SUCCESS:1116tests195.825s/10platformskips,
 both new controls tests ran, momentPASS. Read DIRECT_PROJECTION_PILOT_OWNER001.md
 for scope and limitations. Ledger347/new41630.51804928947s/cap42000 unchanged.
+
+
+### Direct material pilot prospective staging (2026-11-30)
+
+Owner2954092 exactsource CI46454226968SUCCESS:1119tests171.172s/10skips, allthree
+newowner testsran/momentPASS. Public admission+347-receipt budgetaudit11c31f1
+downloaded-byteverified. Ledger new41630.51804928947/42000s +historical
+11357.646588291973s; one60s reservation fits, no capincrease/fullsweep/retry.
+Stage exact published recipe session86283terminal0: preflight14.906999416s/
+40452096B, whole18.79s/RSS43892736B/0swaps. Manifest3888pins, root
+raw/native-direct-pilot-v1-001. Materialpilot notlaunched; manifestpublication
+anddownloadbyteverification required first. No scientific adoption.
