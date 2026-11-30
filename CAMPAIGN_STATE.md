@@ -10,6 +10,22 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Two-column material interval arithmetic pilot PASS, not a material inverse.
+Read research/PROJECTED_INVERSE_TILE_RESULT001.md and projected_inverse_tile001_result.json.
+Original exactkernel controls6projections/2squares PASS; actual116directions,
+sparse nonsymmetric diagnosticK, four exactrational interval controls PASS and
+separate persisted repeat identical. Helper.121275s/23576576B; guard.261733s/
+23642112B, wholelauncher120.410095s inclquiet. BA/E relative widths5.75e-10to
+4.22e-9 only for thisprobe. Source379bd7a/CI46468986770 unchanged/qualified.
+No fullorientation/inputcoverage/norm/root/response implied; no Kfit/adoption.
+Charge444042cf publicly downloaded before readback.351receipts,new
+41706.9638246228/42000s,remaining293.0361753772013s;historical11357.646588291973s.
+Guard/caffeinate46470/46471 gone; no livejob/watch. Initialimportfailure before
+anyguard is preserved in accounting. No fullpass/cap increase admitted.
+NEXT full116basis irreducible remainder/candidate/coverage and cost decision;
+do NOT repeat sparseprobe or transfer oldeta/K. Physical gates still open.
+Goalincomplete; Brave/Docker/OrbStack/unrelatedprocesses untouched.
+
 Saved complete LEFT-column inputs0/63 now prepared; no material pilot launched.
 Read research/PROJECTED_INVERSE_INPUTS_ADMISSION001.md and
 projected_inverse_inputs001_result.json. Public prospective recipec9d9579 verified

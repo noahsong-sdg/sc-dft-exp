@@ -1,0 +1,22 @@
+{
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_tile001_result.json",
+    "bytes": 2804,
+    "sha256": "225b609ff1ee1090b268d3729079333126d95a3ad04c36f058cc97b1b95002eb"
+  },
+  "readback_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/PROJECTED_INVERSE_TILE_READBACK001.md",
+    "bytes": 4478,
+    "sha256": "1e7367ddb16c4c73a4dfca45124a32ffb96415e67f088c138fab2f8e010657bc"
+  },
+  "all_persisted_noncost_fields_match": true,
+  "exact_sparse_interval_controls_repeated": 4,
+  "same_independent_rational_algorithm_repeated": true,
+  "new_native_calls": 0,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 0.008965250104665756,
+    "peak_rss_bytes": 31473664,
+    "additional_unguarded_cost": true
+  }
+}

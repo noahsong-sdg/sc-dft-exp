@@ -1,0 +1,74 @@
+{
+  "scope": "Two complete LEFT column interval arithmetic with fixed diagnostic K only",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_tile001_manifest.json",
+    "bytes": 4816,
+    "sha256": "beed23b10602fa474df576973535b0e7dccc23cd1edd42852356e79de56814f3"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-tile-001/results/columns/receipt.json",
+    "bytes": 630,
+    "sha256": "1ea50c13b4b193237788168b219479d24548409f3f18a4a687c95e1edc50ac82"
+  },
+  "charge": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_tile001_terminal_accounting.json",
+    "bytes": 1188,
+    "sha256": "bd4da3d793af4e09bceaea004cdd08ba9a957918d7db8a07675779b61422d1e1"
+  },
+  "raw_output": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-tile-001/raw-column-bounds.json",
+    "bytes": 150127,
+    "sha256": "a5d952e8a6cc32afd6de24e30d9089bccdbaf2bef9150e9bea96193ae4966e3e"
+  },
+  "input_tile": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-inputs-001/column-inputs.json",
+    "bytes": 429059,
+    "sha256": "ffbc6f402b8ccfe162586e8f5b779c259e0fee3178750421ccdca43965446a26"
+  },
+  "checks": [
+    {
+      "input_column": 0,
+      "quantity": "preconditioned_column_squares",
+      "exact_sparse_polynomial_contained": true,
+      "interval_width": 4.5099132219526827e-13,
+      "relative_width_descriptive": 4.215498180696585e-09
+    },
+    {
+      "input_column": 0,
+      "quantity": "defect_column_squares",
+      "exact_sparse_polynomial_contained": true,
+      "interval_width": 3.235165634734097e-13,
+      "relative_width_descriptive": 2.8179559691119014e-09
+    },
+    {
+      "input_column": 63,
+      "quantity": "preconditioned_column_squares",
+      "exact_sparse_polynomial_contained": true,
+      "interval_width": 3.404460741096571e-12,
+      "relative_width_descriptive": 5.758894466549638e-10
+    },
+    {
+      "input_column": 63,
+      "quantity": "defect_column_squares",
+      "exact_sparse_polynomial_contained": true,
+      "interval_width": 3.3933749907233413e-12,
+      "relative_width_descriptive": 5.752003835446291e-10
+    }
+  ],
+  "all_four_exact_interval_controls_pass": true,
+  "full_input_coverage": false,
+  "right_orientation_checked": false,
+  "material_inverse_selected": false,
+  "full_space_norm_certified": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "helper_wall_s": 0.12127504218369722,
+  "helper_process_peak_rss_bytes": 23576576,
+  "guard_wall_s": 0.26173270819708705,
+  "guard_peak_process_rss_bytes": 23642112,
+  "readback_cost": {
+    "wall_s": 0.00924400007352233,
+    "peak_rss_bytes": 31899648,
+    "additional_unguarded_cost": true
+  }
+}

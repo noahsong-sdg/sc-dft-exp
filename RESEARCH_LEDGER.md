@@ -12126,3 +12126,16 @@ parent PASS; independent original-kernel column controls still pending. No
 inverse/norm evaluated; no nativecalls/guard/build/cap increase;350ledger stays
 41706.7020919146s. No physical acceptance. Next independent column controls and
 separately registered guarded diagnosticK tile. Scientific objective incomplete.
+
+## 2026-11-30 complete-column diagnostic inverse arithmetic pilot
+
+Six exact original-kernel projection controls and two square controls PASS,
+whole9.25s/73383936B/zero swaps. Guarded116direction sparseK arithmetic then
+PASS:helper.121275s/23576576B,guard.261733s/23642112B,wholelauncher120.410095s.
+Charge444042cf downloaded before four independent exact rational interval
+readbacks; persisted repeat matches. Relative widths5.75e-10to4.22e-9 only
+for twoLEFTcolumns and diagnosticK. No material inverse/fullnorm/response.
+351receipts,new41706.9638246228s,historical11357.646588291973s,remaining
+293.0361753772013s/cap42000. Source379bd7a exactCI remainsqualified; no source
+changes/build. Guard/caffeinate gone. See PROJECTED_INVERSE_TILE_RESULT001.md.
+Next fullbasis remainder/candidate/coverage value-and-cost gate before fullpass.
