@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+New alternative inverse method: research/INVERSE_FROBENIUS_FIT001.md and
+inverse_frobenius_fit.py derive/test the exact Frobenius-optimal correction in
+B=I+Z K Z^T from complete small moments R/H/C/T. Four exact dense/control tests
+PASS; no material fit/certificate. Need qualified streaming moment assembly and
+fixed-candidate outward readback, then measured pilot/value decision before any
+material allocation. Previous inverse/norm failure is not being retested.
+No extra guard budget or kernel run admitted.
+
+
 Saved reciprocity audit001: all134807 dk/D0 positive, derivative interval endpoints
 positive.4348160 retained pairs,14856 opposite-sign orientations; independent
 scalar offsets/exact-rational witness at LEFT7/RIGHT10819. The unpreconditioned

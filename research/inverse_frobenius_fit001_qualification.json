@@ -1,0 +1,44 @@
+{
+  "scope": "Exact small-moment algebra qualification only; no material fit",
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_frobenius_fit.py",
+      "bytes": 3517,
+      "sha256": "53fd64613a279bbe0ec9967630f35c8b26c6f403c877d1db48ca3f4f664bdeae"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_inverse_frobenius_fit.py",
+      "bytes": 2460,
+      "sha256": "7a8b5ee3eb90d27f7f2ef7dd21886fb48348b8f9223c4e60b83b691b944cc4eb"
+    }
+  ],
+  "focused_tests": {
+    "command": "python3.13 -m unittest discover -s research -p test_inverse_frobenius_fit.py -v",
+    "tests": 4,
+    "wall_s": 0.001,
+    "passed": true
+  },
+  "full_tests": {
+    "command": "python3.13 research/macos_research_checks_v2.py",
+    "tests": 1054,
+    "wall_s": 220.664,
+    "outer_wall_s": 220.95,
+    "outer_peak_rss_bytes": 212140032,
+    "exit": 0
+  },
+  "python_compile": {
+    "files": 715,
+    "doraise": true,
+    "passed": true
+  },
+  "moment_replay": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check_passed": true,
+  "separate_typecheck": "not configured",
+  "material_norm_certified": false,
+  "new_kernels": 0,
+  "guarded_budget_unchanged": true,
+  "all_checks_and_planning_additional_cost": true
+}
