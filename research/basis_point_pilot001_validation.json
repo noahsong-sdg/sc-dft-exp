@@ -1,0 +1,17 @@
+{
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_point_pilot001_result.json",
+    "bytes": 23528,
+    "sha256": "1a69b9978ed7ae70c186442381b02fad4b5985d65ced5bf66a1172dca3ee980a"
+  },
+  "all_entries_checked": 44544,
+  "serialization_midpoints_maxima_and_minimal_outward_errors_pass": true,
+  "source_helper_not_called": true,
+  "full_state_coverage": false,
+  "pilot_maxima_are_not_global": true,
+  "cost": {
+    "wall_s": 0.2925763330422342,
+    "peak_rss_bytes": 30097408,
+    "additional_unguarded_cost": true
+  }
+}
