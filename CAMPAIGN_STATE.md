@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+REORIENTED: feasibility-first instruction2026-11-30. Read
+research/PROVISIONAL_FEASIBILITY001.md before any further certification work.
+Decision REVISE: five-second reused-input paired comparison runs on Mac, but
+constant-gap contrast confounds energy profile. Actual energy-preserving
+isotropization contrast2K-.014%/-.034%,8.05K+3.266%/+.373% (64-fourth-at32),
+comparable to near-Tc shifted spread and gap sensitivity. Next cheap saved-input
+energy-transfer/grid test on existing48/64 caches; exact mapper currently fails
+changed single-state assignment/energy support. No more proof/kernel work is
+justified by this phase. Full goal remains incomplete. Prior local full suite
+stopped on redirection139.99s/zero swaps; do not resume. No owned job live.
+New pilot5.36s/219201536B/zero swaps, hashes/baselines/12focused checks PASS.
+No native budget increase,351material receipts unchanged/293.036s headroom.
+
 Balanced product tree QUALIFIED: research/BALANCED_PRODUCT_TREE001.md.
 92line source ae102ea/CI46487268923 SUCCESS1158tests203.848s/10skips,
 all4newtests/moment PASS. Local1158PASS258.170s/whole258.48/RSS184827904B/

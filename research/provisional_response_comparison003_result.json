@@ -1,0 +1,469 @@
+{
+  "scope": "Exploratory frozen-band auxiliary-gap scalar current; not physical stiffness or 1% accuracy",
+  "energy_isotropic_definition": "Positive-dk RMS gap pooled at each EXACT xi across cells/bands/both shifts; energy dependence preserved; unique-energy single states unchanged; not separately self-consistent",
+  "constant_definition": "Positive-dk weighted RMS absolute gap pooled over both shifted estimates for |xi|<=kBT; imposed at every represented state; not a separately solved isotropic SCDFT state",
+  "results": [
+    {
+      "temperature_kelvin": 2.0,
+      "velocity": "32-second",
+      "beta": 78943.75620101669,
+      "constant_gap_mev": {
+        "rms_kBT": 1.421328563982946,
+        "mean_kBT": 1.4171740833624815,
+        "rms_2kBT": 1.4554378341033196
+      },
+      "response_code_units": {
+        "energy-isotropic-rms-per-shift": [
+          0.008148504554656027,
+          0.008148297137484868
+        ],
+        "energy-isotropic-rms": [
+          0.008148404443363953,
+          0.008148398843528396
+        ],
+        "anisotropic": [
+          0.00814714489183401,
+          0.008145565267962675
+        ],
+        "constant-rms-kBT": [
+          0.008139365585524928,
+          0.008139361015929518
+        ],
+        "constant-mean-kBT": [
+          0.008138996833478546,
+          0.008138992241003893
+        ],
+        "constant-rms-2kBT": [
+          0.008142097086153481,
+          0.008142092707291613
+        ],
+        "aniso-gap-minus1pct": [
+          0.008146431277907045,
+          0.008144738413010654
+        ],
+        "aniso-gap-plus1pct": [
+          0.008147801621082145,
+          0.008146327773544147
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_anisotropic_minus_energy_isotropic": [
+        -0.0001545764620175429,
+        -0.00034774630208132937
+      ],
+      "relative_anisotropic_minus_constant": [
+        0.0009557632259345165,
+        0.000762252960768683
+      ]
+    },
+    {
+      "temperature_kelvin": 8.05,
+      "velocity": "32-second",
+      "beta": 19613.355577892344,
+      "constant_gap_mev": {
+        "rms_kBT": 0.15583457252217003,
+        "mean_kBT": 0.15525714055566303,
+        "rms_2kBT": 0.1645022203512183
+      },
+      "response_code_units": {
+        "energy-isotropic-rms-per-shift": [
+          9.952152217665642e-05,
+          9.87099517819544e-05
+        ],
+        "energy-isotropic-rms": [
+          9.91157852714318e-05,
+          9.911572179965576e-05
+        ],
+        "anisotropic": [
+          0.00010211356253466746,
+          9.93565086358261e-05
+        ],
+        "constant-rms-kBT": [
+          8.709944015475626e-05,
+          8.709939647022576e-05
+        ],
+        "constant-mean-kBT": [
+          8.645981618867572e-05,
+          8.645977282238629e-05
+        ],
+        "constant-rms-2kBT": [
+          9.697719194300654e-05,
+          9.697714334874274e-05
+        ],
+        "aniso-gap-minus1pct": [
+          0.00010009841355114883,
+          9.739560077233856e-05
+        ],
+        "aniso-gap-plus1pct": [
+          0.00010414827241322966,
+          0.00010133645785363174
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_anisotropic_minus_energy_isotropic": [
+        0.030245205191344195,
+        0.0024293505792859667
+      ],
+      "relative_anisotropic_minus_constant": [
+        0.17237909168227103,
+        0.14072556943365655
+      ]
+    },
+    {
+      "temperature_kelvin": 2.0,
+      "velocity": "32-fourth",
+      "beta": 78943.75620101669,
+      "constant_gap_mev": {
+        "rms_kBT": 1.421328563982946,
+        "mean_kBT": 1.4171740833624815,
+        "rms_2kBT": 1.4554378341033196
+      },
+      "response_code_units": {
+        "energy-isotropic-rms-per-shift": [
+          0.008880074171497204,
+          0.008879847776587901
+        ],
+        "energy-isotropic-rms": [
+          0.008879965133738121,
+          0.00887995855225778
+        ],
+        "anisotropic": [
+          0.0088786903502757,
+          0.008876964744387124
+        ],
+        "constant-rms-kBT": [
+          0.008870119024952572,
+          0.008870113474795903
+        ],
+        "constant-mean-kBT": [
+          0.008869717098533954,
+          0.008869711525542565
+        ],
+        "constant-rms-2kBT": [
+          0.008873096323222345,
+          0.00887309096346935
+        ],
+        "aniso-gap-minus1pct": [
+          0.008877919996836334,
+          0.00887607025489215
+        ],
+        "aniso-gap-plus1pct": [
+          0.008879399233916072,
+          0.008877789549127832
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_anisotropic_minus_energy_isotropic": [
+        -0.0001435572598790223,
+        -0.0003371420995984652
+      ],
+      "relative_anisotropic_minus_constant": [
+        0.0009663145780813535,
+        0.0007723993171777259
+      ]
+    },
+    {
+      "temperature_kelvin": 8.05,
+      "velocity": "32-fourth",
+      "beta": 19613.355577892344,
+      "constant_gap_mev": {
+        "rms_kBT": 0.15583457252217003,
+        "mean_kBT": 0.15525714055566303,
+        "rms_2kBT": 0.1645022203512183
+      },
+      "response_code_units": {
+        "energy-isotropic-rms-per-shift": [
+          0.00010845646063652225,
+          0.00010757202282910884
+        ],
+        "energy-isotropic-rms": [
+          0.00010801429748486197,
+          0.00010801422205554138
+        ],
+        "anisotropic": [
+          0.00011158594927994076,
+          0.00010844489396019127
+        ],
+        "constant-rms-kBT": [
+          9.491920428352676e-05,
+          9.491915009476812e-05
+        ],
+        "constant-mean-kBT": [
+          9.422215504452272e-05,
+          9.422210125114425e-05
+        ],
+        "constant-rms-2kBT": [
+          0.00010568377806472503,
+          0.00010568371777496864
+        ],
+        "aniso-gap-minus1pct": [
+          0.00010938391373459942,
+          0.00010630463330637364
+        ],
+        "aniso-gap-plus1pct": [
+          0.00011380935795978849,
+          0.00011060593689919377
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_anisotropic_minus_energy_isotropic": [
+        0.03306647247860267,
+        0.003987177766539236
+      ],
+      "relative_anisotropic_minus_constant": [
+        0.1755887559553269,
+        0.14249752396559517
+      ]
+    },
+    {
+      "temperature_kelvin": 2.0,
+      "velocity": "64-fourth-at32",
+      "beta": 78943.75620101669,
+      "constant_gap_mev": {
+        "rms_kBT": 1.421328563982946,
+        "mean_kBT": 1.4171740833624815,
+        "rms_2kBT": 1.4554378341033196
+      },
+      "response_code_units": {
+        "energy-isotropic-rms-per-shift": [
+          0.008839085310192564,
+          0.008838861180721124
+        ],
+        "energy-isotropic-rms": [
+          0.008838976772561003,
+          0.00883897144825765
+        ],
+        "anisotropic": [
+          0.008837701950816316,
+          0.008835985181299438
+        ],
+        "constant-rms-kBT": [
+          0.008829175888412947,
+          0.008829171594046212
+        ],
+        "constant-mean-kBT": [
+          0.00882877582062654,
+          0.008828771503368074
+        ],
+        "constant-rms-2kBT": [
+          0.00883213941559959,
+          0.008832135312058901
+        ],
+        "aniso-gap-minus1pct": [
+          0.008836934646727189,
+          0.008835094335210342
+        ],
+        "aniso-gap-plus1pct": [
+          0.008838408028668235,
+          0.008836806629060464
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_anisotropic_minus_energy_isotropic": [
+        -0.00014422729887065647,
+        -0.00033785231411750943
+      ],
+      "relative_anisotropic_minus_constant": [
+        0.0009656691078674974,
+        0.000771713085497305
+      ]
+    },
+    {
+      "temperature_kelvin": 8.05,
+      "velocity": "64-fourth-at32",
+      "beta": 19613.355577892344,
+      "constant_gap_mev": {
+        "rms_kBT": 0.15583457252217003,
+        "mean_kBT": 0.15525714055566303,
+        "rms_2kBT": 0.1645022203512183
+      },
+      "response_code_units": {
+        "energy-isotropic-rms-per-shift": [
+          0.00010795599823195981,
+          0.00010707565449401069
+        ],
+        "energy-isotropic-rms": [
+          0.00010751587442138989,
+          0.0001075158142733846
+        ],
+        "anisotropic": [
+          0.00011102736416628256,
+          0.0001079166990657999
+        ],
+        "constant-rms-kBT": [
+          9.448117608390626e-05,
+          9.448113532631777e-05
+        ],
+        "constant-mean-kBT": [
+          9.378734355027478e-05,
+          9.378730308943334e-05
+        ],
+        "constant-rms-2kBT": [
+          0.0001051960740906093,
+          0.00010519602875521998
+        ],
+        "aniso-gap-minus1pct": [
+          0.00010883634387326549,
+          0.00010578685929959133
+        ],
+        "aniso-gap-plus1pct": [
+          0.00011323965100064695,
+          0.00011006722007380301
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_anisotropic_minus_energy_isotropic": [
+        0.032660197982764795,
+        0.003728612345305375
+      ],
+      "relative_anisotropic_minus_constant": [
+        0.17512682174576294,
+        0.14220366524045833
+      ]
+    }
+  ],
+  "inputs": {
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-raw.txt": {
+      "sha256": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828",
+      "bytes": 277
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-raw.bin": {
+      "sha256": "11378f1c63ba6198a2f482e5b2d0b9af08d773b313c03e07d0c72ffceff6d643",
+      "bytes": 6555200
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-averaged.txt": {
+      "sha256": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d",
+      "bytes": 282
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-averaged.bin": {
+      "sha256": "095901131e129193ac1d3b4bb0afebfc056b8cbd81db5cd6c68c4d061709d680",
+      "bytes": 6555200
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/response_moment_cache_manifest.json": {
+      "sha256": "cd349336da70facda6483414f859a6cbfd3ef5daaadb64ef8b71c8a312ccb498",
+      "bytes": 2013
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/results/moment/receipt.json": {
+      "sha256": "f6fbba2bf3d0af553f5917f9fd994111c7c15b06f85f03bb795ce1f4fd90adaf",
+      "bytes": 681
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/results/moment/console.log": {
+      "sha256": "bde79b60d52077308a0a53e6b7e03cdb3b4da41394b7d6a327be3ff22d1aa636",
+      "bytes": 4873
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/response-symmetry.txt": {
+      "sha256": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe",
+      "bytes": 5388
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/velocity-moments.txt": {
+      "sha256": "c7e4f8564723ee3160beae97ed09bc9c9a7cc13589134db3f478366cf44f6b66",
+      "bytes": 924
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin": {
+      "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975",
+      "bytes": 5392280
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.meta": {
+      "sha256": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223",
+      "bytes": 297
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-reduced-gap-004/reduced-gap.bin": {
+      "sha256": "303b379af5a563e82e1a9c54bec0b36fada9ff94cd4622d7e1a83d6df296f3d7",
+      "bytes": 1087040
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-raw.txt": {
+      "sha256": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828",
+      "bytes": 277
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-raw.bin": {
+      "sha256": "161f6b4e94e8e6cb1191c32465e725002bd98d726f2b108bfe16354d589da6f6",
+      "bytes": 6555200
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-averaged.txt": {
+      "sha256": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d",
+      "bytes": 282
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/cell-moments-averaged.bin": {
+      "sha256": "8b526742f55e01151660cac7906e8453eaf1b12bb7dde9328aaa385a594fc8e8",
+      "bytes": 6555200
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/nested_velocity_refine64_001_cache_manifest.json": {
+      "sha256": "c85f0d9b9594be8ae466fc29bfb60384633f03f32b7ec8b053388791b20509b5",
+      "bytes": 8447
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/results/response/receipt.json": {
+      "sha256": "469ac1cfceb11b472cf0296224f4eb340f3ba2af995a69b4215a370bdfefa65d",
+      "bytes": 691
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/results/response/console.log": {
+      "sha256": "7ad9aac2b1fe5a1c18b36cc5989a3d2fb1e42ebf727e4f3e019aea7dcca2be9c",
+      "bytes": 4854
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/response-symmetry.txt": {
+      "sha256": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe",
+      "bytes": 5388
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001/velocity-moments.txt": {
+      "sha256": "f3721d6c6a1d33a2026e57c96a2191692db3c847eefa05fa85bded8f8facb024",
+      "bytes": 924
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/velocity-moments.txt": {
+      "sha256": "2a59791a0e561c945ee034bdfa5fd85beade38f61eb3ee455c8145c66ae2ced1",
+      "bytes": 924
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/response-assignment.txt": {
+      "sha256": "11059fa33166bf168df8fb5914c334fa5b62876a5804c4db263a2dce39ca9328",
+      "bytes": 205
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/response-assignment.bin": {
+      "sha256": "2acaaa2dc56a8bb936224d8e4996c7fbe21ad32ee857933e374d38fa444db2b6",
+      "bytes": 5436800
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/response-symmetry.txt": {
+      "sha256": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe",
+      "bytes": 5388
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/cell-moments-raw.txt": {
+      "sha256": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828",
+      "bytes": 277
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/cell-moments-raw.bin": {
+      "sha256": "93948d0b6b0eac4d67dad5fb0544004db359685a883d9f0169abf2c8965e0985",
+      "bytes": 6555200
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/cell-moments-averaged.txt": {
+      "sha256": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d",
+      "bytes": 282
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/cell-moments-averaged.bin": {
+      "sha256": "fcf753b74827f2140c26d5425f9eb9f74ebf92694bbc4c8d24201832be75911b",
+      "bytes": 6555200
+    }
+  },
+  "source_sha256": "5f633776733a5bddd8fbadfa68d96b127c0ae66f100eb86aebfeef2829f77ccc",
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "new_native_kernel_calls": 0,
+  "cost": {
+    "wall_s": 5.3205529591068625,
+    "peak_rss_bytes": 219201536
+  }
+}

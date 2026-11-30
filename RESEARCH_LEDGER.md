@@ -12293,3 +12293,24 @@ and local/public check JSON. Next qualify tile adapter and complete eta
 transport before owner/cost admission. No actual eta/root/response accepted,
 material ledger351unchanged293.036s remaining; no native job/cap increase,
 unrelated apps untouched. Both local handles terminal, clean source review.
+
+
+## 2026-11-30 feasibility-first reorientation: REVISE
+
+User redirected from elaborate certification to an informative paired physical
+feasibility test. See research/PROVISIONAL_FEASIBILITY001.md and three result/
+check JSON. Existing2K/8.05K fields,3velocity stencils,explicit constant-RMS and
+energy-preserving/per-shift RMS alternatives. Final5.36s/219201536B/zero swaps;
+previous pilots4.54/4.99s additional, support audit.32s. Four independent prior
+baseline totals reproduced;12focused tests/2Pythoncompile/diffPASS; no fullsuite.
+Large14-18%near-Tc constant contrast becomes.37-3.27% when energy profile is
+preserved; paired-grid spread~2.84% and1%gap rescale~2%response. No angular
+anisotropy discovery/1%accuracy/physical length accepted. Cheapest next test:
+explicit same-cell/band/side gap-energy transfer to already-present48/64 response
+caches; strict old mapper fails changed support/single assignment. Full goal
+ETA unsupported; new-material/cold-start/4K/current/microscopic angular issues
+remain. Own prior local fullsuite interrupted139.99s, preserved terminal logs;
+old adapterCI46488633112 succeeded independently, not newsource qualification.
+No newnativejob/kernel/budgetchange.351material ledger unchanged; unrelatedapps
+untouched. New public source uses focused checks/[skip ci] per user efficiency
+instruction. Deferred scalar proof artifact preserved locally without adoption.

@@ -1,0 +1,68 @@
+{
+  "scope": "Read-only finer response support compatibility; no gap extrapolation or response values on missing states",
+  "results": [
+    {
+      "electronic_grid": 48,
+      "available_old_gap_labels": [
+        701,
+        724
+      ],
+      "new_resolved_labels_without_gap": [
+        54642,
+        55938
+      ],
+      "strict_existing_mapper_failure": "Changed single-state assignment",
+      "inputs": [
+        {
+          "path": "/Users/noahs/Developer/sc-dft-exp/research/public_indexed_fourth_response48_manifest.json",
+          "sha256": "db6cf2bdc089864b0c1f7a49f0a57d337496f3bff4c4073d3de63757eef36d64",
+          "bytes": 30207
+        },
+        {
+          "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response48-001/results/response/receipt.json",
+          "sha256": "ba4a94f01b427c1bcad2db674fda87661f80efc032fc3e9e524dd85b9c83020f",
+          "bytes": 716
+        },
+        {
+          "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response48-001/velocity-moments.txt",
+          "sha256": "5cf6f50b52c0b77949c941d66d34dc0520979c5ffabaaa938ae9a1f8ecd0ab96",
+          "bytes": 924
+        }
+      ]
+    },
+    {
+      "electronic_grid": 64,
+      "available_old_gap_labels": [
+        701,
+        724
+      ],
+      "new_resolved_labels_without_gap": [
+        55097,
+        57580
+      ],
+      "strict_existing_mapper_failure": "Changed single-state assignment",
+      "inputs": [
+        {
+          "path": "/Users/noahs/Developer/sc-dft-exp/research/public_indexed_fourth_response64_manifest.json",
+          "sha256": "fdab7b9f7c1894824609f5bf470cd659f97c23c5be5b3fb601966f70eae659d1",
+          "bytes": 24981
+        },
+        {
+          "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response64-001/results/response/receipt.json",
+          "sha256": "8ff33b357d0857e81c04be42b5c7e0a7d8e5117703a5efb45c6d50cb6bb6667b",
+          "bytes": 717
+        },
+        {
+          "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response64-001/velocity-moments.txt",
+          "sha256": "7c1b9cfdf2c837f1a9b2c9f7f3ffd488bfb4462e20eddc27a84ea578d666bfa9",
+          "bytes": 924
+        }
+      ]
+    }
+  ],
+  "new_kernel_calls": 0,
+  "cost": {
+    "wall_s": 0.2579909577034414,
+    "peak_rss_bytes": 193658880
+  }
+}

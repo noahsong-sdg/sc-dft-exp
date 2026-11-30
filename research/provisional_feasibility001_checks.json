@@ -1,0 +1,66 @@
+{
+  "recommendation": "revise",
+  "full_scientific_goal_achieved": false,
+  "phase_feasibility_decision_reached": true,
+  "actual_pilots": [
+    {
+      "run": "constant-controls",
+      "whole_wall_s": 4.54,
+      "peak_rss_bytes": 207470592,
+      "swaps": 0
+    },
+    {
+      "run": "energy-isotropization",
+      "whole_wall_s": 4.99,
+      "peak_rss_bytes": 221544448,
+      "swaps": 0
+    },
+    {
+      "run": "per-shift-isotropization",
+      "whole_wall_s": 5.36,
+      "peak_rss_bytes": 219201536,
+      "swaps": 0
+    }
+  ],
+  "final_pilot_input_bytes": 51289994,
+  "final_result_bytes": 15979,
+  "prior_full_suite_stopped": {
+    "reason": "User redirected effort to immediate feasibility; only owned unittest child PID18103 terminated",
+    "whole_wall_s": 139.99,
+    "peak_rss_bytes": 83656704,
+    "swaps": 0,
+    "result": "interrupted; no pass claimed"
+  },
+  "checks": {
+    "new_focused_tests": 5,
+    "new_focused_wall_s": 0.0,
+    "parabolic_normalization_tests": 3,
+    "parabolic_normalization_wall_s": 0.123,
+    "linear_response_tests": 4,
+    "linear_response_wall_s": 0.0,
+    "prior_material_anisotropic_replays_matched": 4,
+    "all_new_zero_gap_responses_exact_zero": true
+  },
+  "native_ledger": {
+    "receipts_unchanged": 351,
+    "new_guarded_wall_s_unchanged": 41706.9638246228,
+    "cap_s_unchanged": 42000,
+    "remaining_s_unchanged": 293.0361753772013,
+    "new_kernel_calls": 0,
+    "new_native_jobs": 0
+  },
+  "paper": {
+    "url": "https://arxiv.org/html/2603.05123v2",
+    "version": "v2",
+    "checked": "2026-11-30",
+    "relevant_sections": [
+      "Eq11 fixed K/Z approximation",
+      "Eq14 normal-reference subtraction",
+      "Eq17 current",
+      "S19 London convention",
+      "S23-S24 auxiliary current"
+    ]
+  },
+  "saved_intermediate_results_local_only": true,
+  "raw_third_party_inputs_published": false
+}
