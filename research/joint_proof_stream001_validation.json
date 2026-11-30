@@ -1,0 +1,72 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream001_manifest.json",
+    "bytes": 3005999,
+    "sha256": "04e5235bb815e4f32b2b8bf73b426fc7649d0bd595b70ef8e55faf474a39537d"
+  },
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream001_result.json",
+    "bytes": 4464,
+    "sha256": "8759c7250c81f9412f0d36b34c304670c317d64d15a960b3569cac54e6edc80e"
+  },
+  "raw_readback": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/joint-proof-readback.json",
+    "bytes": 3377,
+    "sha256": "6158d83b91488b3905838ab9651102c036df58417f1fd87525fb9428b34e5e70"
+  },
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "7c2996bf19d8034f9232c880a00405900d127394",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46362091409"
+  },
+  "source_commit": "7c2996bf19d8034f9232c880a00405900d127394",
+  "source_files_checked": [
+    "joint_proof_stream.py",
+    "joint_column_tile_proof.py",
+    "joint_summary_tile_enclosure.py",
+    "interval_tile_transport.py",
+    "interval_tile_product.c",
+    "block_frobenius_enclosure.py",
+    "contraction_summary_enclosure.py",
+    "gram_dot_enclosure.py",
+    "stored_kernel_normalization_error.py",
+    "block_factor_readback.py",
+    "stream_inverse_action.py",
+    "macos_native_guard_v2.py"
+  ],
+  "source_gate": {
+    "full_tests": 1025,
+    "full_wall_s": 249.817,
+    "python_compile_files": 704,
+    "moment_replay_exit": 0,
+    "separate_typecheck": "not configured"
+  },
+  "terminal_guard_pass": true,
+  "independent_persisted_recheck": true,
+  "independent_persisted_column_checks": 134807,
+  "accepted_closure_pins": 3748,
+  "output_identities_rechecked": {
+    "proof-column-bounds.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/proof-column-bounds.bin",
+      "bytes": 4313824,
+      "sha256": "389e8ba84ab64933f0f360769e534ca79f168a38d0abab380935b9d6d3ca5a7c"
+    },
+    "proof-progress.jsonl": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/proof-progress.jsonl",
+      "bytes": 49099,
+      "sha256": "e38faca58de996b739bf400456038c5e94caf85340be28e28eba558b6a33a624"
+    },
+    "proof-result.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/proof-result.json",
+      "bytes": 793,
+      "sha256": "a1a7f91c8ba07174da5c1d518e5d820642c6640276e80d1efe317800c7cf1b89"
+    }
+  },
+  "new_kernel_calls_in_proof_and_readbacks": 0,
+  "new_guarded_total_s": 38824.70178312296,
+  "remaining_new_guarded_s": 2175.2982168770395,
+  "contraction_certified": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false
+}

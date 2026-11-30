@@ -10,14 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: complete proof001 guard PASS/exit0; all134807 columns in528
-tiles. Exact session81027 terminal0; guard72846/proof79154/scopedcaff72847/launcher72514
-observed gone. Full guard1828.8030447084457s charged BEFORE saved readbacks.
+Latest checkpoint: complete proof001 accepted after two saved analyses and
+standard accepted-parent check3748pins. All134807 columns/528tiles, zero new
+kernels. Full Frobenius q0 upper6.233281031966923 is inconclusive for contraction;
+K upper6576.877437640801. No root or physical response accepted.
+See research/JOINT_PROOF_STREAM_RESULT001.md and result/validation JSON.
+Guard1828.8030447084457s, sampled group peak100302848B (~95.66MiB).
 New ledger38824.70178312296s/cap41000; remaining2175.2982168770395s;
 historical11357.646588291973s separate, combined50182.34837141493s.
-No owned job is active. Scientific proof acceptance is pending qualified saved
-readback and independent persisted recheck, per published recipes49a3ecb.
-No new kernels/retry/extra-run admission. Goal remains incomplete.
+No owned job active; all exact sessions terminal0. Next bounded projected-tile
+algebra/test implementation, then a separately qualified BOTH-orientation saved
+pilot with measured-value/public source-CI/admission gates. No automatic extra
+run/retry/cap increase. Kernel construction, eta/root and full goal remain open.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 

@@ -1,0 +1,112 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "04e5235bb815e4f32b2b8bf73b426fc7649d0bd595b70ef8e55faf474a39537d",
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream.py",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/run-manifest.json"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001",
+    "wall_s": 1828.8030447084457,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 98435072,
+    "sampled_peak_group_rss_bytes": 100302848,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 3000.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "measured": {
+    "completed_input_columns": 134807,
+    "tiles": 528,
+    "column_order": "LEFT then RIGHT; BA lower/upper, E lower/upper",
+    "squared_frobenius_intervals": {
+      "preconditioned": [
+        156.2179863256049,
+        156.21919403286935
+      ],
+      "defect": [
+        38.853020134927995,
+        38.85379242347863
+      ]
+    },
+    "stored_kernel_defect_operator_upper": 6.233281031966923,
+    "stored_kernel_nonlinear_upper": 6576.877437640801,
+    "complete_stored_kernel_operator_bounds": true,
+    "kernel_construction_error_enclosed": false,
+    "conditioned_equilibrium_verified": false,
+    "physical_response_verified": false,
+    "terminal_guard_pass": false,
+    "inputs_unchanged": true,
+    "manifest_sha256": "04e5235bb815e4f32b2b8bf73b426fc7649d0bd595b70ef8e55faf474a39537d",
+    "verified_input_count": 3739
+  },
+  "independent_persisted_column_checks": 134807,
+  "outputs": {
+    "proof-column-bounds.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/proof-column-bounds.bin",
+      "bytes": 4313824,
+      "sha256": "389e8ba84ab64933f0f360769e534ca79f168a38d0abab380935b9d6d3ca5a7c"
+    },
+    "proof-progress.jsonl": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/proof-progress.jsonl",
+      "bytes": 49099,
+      "sha256": "e38faca58de996b739bf400456038c5e94caf85340be28e28eba558b6a33a624"
+    },
+    "proof-result.json": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/proof-result.json",
+      "bytes": 793,
+      "sha256": "a1a7f91c8ba07174da5c1d518e5d820642c6640276e80d1efe317800c7cf1b89"
+    }
+  },
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "7c2996bf19d8034f9232c880a00405900d127394",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46362091409"
+  },
+  "source_commit": "7c2996bf19d8034f9232c880a00405900d127394",
+  "readback_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/readback-recipe.py",
+    "bytes": 1328,
+    "sha256": "620eac626f19c41657a6667034cef36282b71ccfa1d68d1e6dfe498f8ea990a2"
+  },
+  "post_guard_readback_cost": {
+    "wall_s": 69.6056344169192,
+    "process_peak_rss_bytes": 78331904,
+    "excluded_from_guarded_native_total": true
+  },
+  "readback_sha256": "6158d83b91488b3905838ab9651102c036df58417f1fd87525fb9428b34e5e70",
+  "source_gate": {
+    "full_tests": 1025,
+    "full_wall_s": 249.817,
+    "python_compile_files": 704,
+    "moment_replay_exit": 0,
+    "separate_typecheck": "not configured"
+  },
+  "independent_persisted_recheck": true,
+  "post_guard_recheck_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-proof-stream-001/acceptance-recipe.py",
+    "bytes": 2269,
+    "sha256": "a7e24a54524eecfcd9d93cd402587a1a18a7336645a7cd41a2809e063b37fcd7"
+  },
+  "post_guard_recheck_cost": {
+    "wall_s": 65.9542258339934,
+    "process_peak_rss_bytes": 74088448,
+    "excluded_from_guarded_native_total": true
+  },
+  "terminal_accounting": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream001_terminal_accounting.json",
+    "bytes": 1002,
+    "sha256": "ddf22fca71c508f671e58e5f8416af40def132a846370a3ba3152765e3083848"
+  },
+  "guarded_native_total_before_s": 36995.898738414515,
+  "guarded_native_total_after_s": 38824.70178312296,
+  "guarded_native_cap_s": 41000
+}

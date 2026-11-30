@@ -10811,3 +10811,25 @@ combined50182.34837141493s. No automatic extra run/retry/cap increase.
 Public terminal_accounting/guard_receipt/accounting_execution JSON.
 Next run qualified saved analyze then separate persisted rerun/acceptance;
 zero new kernels. No numerical source/input edits. Goal remains incomplete.
+
+
+## Complete stored-kernel proof001 accepted; Frobenius insufficient
+
+Saved readback18663 terminal0, internal69.6056344169192s/78331904B,
+outer69.66s. Separate persisted rerun38504 terminal0, internal65.9542258339934s/
+74088448B, outer69.42s including standard accepted-parent3748pins. All134807
+persisted column checks,528tiles, all aggregates and three output IDs agree.
+Qualified source7c2996b/all12sourcebytes and exact successfulCI46362091409
+rechecked. Public result/validation/execution records, JOINT_PROOF_STREAM_RESULT001.
+q0 upper6.233281031966923 from E_F² interval[38.853020134927995,
+38.85379242347863] is insufficient, not proof actual operator norm>1. Complete
+K upper6576.877437640801. Stored-kernel model only; kernel construction, eta,
+root and physical response still unqualified. Proof made zero new kernels.
+Actual group peak100302848B (~95.66MiB), full guard1828.8030447084457s charged
+publicf3a9909 before analyses. Ledger38824.70178312296s/cap41000 unchanged;
+historical11357.646588291973s separate. Additional staging/account/readbacks
+outer209.22s plus waiting/tests/model/publication. No owned job remains.
+Next implement/test complete joint projected tile algebra; fresh measured saved
+BOTH-orientation pilot admission only after exact public source-CI/budget gates.
+No automatic sweep/retry/extra-run/cap increase. README/current state updated;
+full scientific objective remains incomplete. Publication diffcheck required.

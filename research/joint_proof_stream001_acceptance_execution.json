@@ -1,0 +1,18 @@
+{
+  "session": 38504,
+  "terminal_exit": 0,
+  "recipe": {
+    "path": "/tmp/sc-dft-joint-proof001-accept.py",
+    "bytes": 2269,
+    "sha256": "a7e24a54524eecfcd9d93cd402587a1a18a7336645a7cd41a2809e063b37fcd7"
+  },
+  "log": {
+    "path": "/tmp/sc-dft-joint-proof001-accept.log",
+    "bytes": 2178,
+    "sha256": "08d60bab1249c200a7a9f72bffc74e389b43d7200caca1490d8cf6a1a07fcc44"
+  },
+  "outer_wall_s": 69.42,
+  "outer_maximum_resident_set_size_bytes": 74088448,
+  "excluded_from_guarded_native_total": true,
+  "new_kernel_calls": 0
+}

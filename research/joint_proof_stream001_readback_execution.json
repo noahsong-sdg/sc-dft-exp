@@ -1,0 +1,18 @@
+{
+  "session": 18663,
+  "terminal_exit": 0,
+  "recipe": {
+    "path": "/tmp/sc-dft-joint-proof001-readback.py",
+    "bytes": 1328,
+    "sha256": "620eac626f19c41657a6667034cef36282b71ccfa1d68d1e6dfe498f8ea990a2"
+  },
+  "log": {
+    "path": "/tmp/sc-dft-joint-proof001-readback.log",
+    "bytes": 2004,
+    "sha256": "506ba431770077509bbee0c9a6208aed9a5a81e4ed420e67c4ecfc438df4ac0c"
+  },
+  "outer_wall_s": 69.66,
+  "outer_maximum_resident_set_size_bytes": 78331904,
+  "excluded_from_guarded_native_total": true,
+  "new_kernel_calls": 0
+}
