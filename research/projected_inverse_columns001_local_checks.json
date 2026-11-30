@@ -1,0 +1,33 @@
+{
+  "focused": {
+    "command": "python3.13 -m unittest discover -s research -p test_projected_inverse_columns_v1.py -v",
+    "tests": 5,
+    "wall_s": 0.621,
+    "result": "PASS"
+  },
+  "full": {
+    "command": "python3.13 research/macos_research_checks_v2.py",
+    "tests": 1135,
+    "test_wall_s": 236.853,
+    "whole_wall_s": 237.11,
+    "maximum_resident_set_bytes": 175767552,
+    "swaps": 0,
+    "result": "PASS"
+  },
+  "python_compile": {
+    "command": "py_compile.compile(path,doraise=True) for sorted research/*.py",
+    "files": 757,
+    "result": "PASS"
+  },
+  "moment": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0,
+    "result": "PASS"
+  },
+  "standalone_build": "Native strict interval C compiler/executable exercised in focused and full suites; no separate application build configured",
+  "separate_typecheck": "not configured",
+  "material_pilot_admitted": false,
+  "new_native_kernel_calls": 0,
+  "guarded_native_total_unchanged_s": 41706.7020919146,
+  "all_checks_additional_workflow_cost": true
+}
