@@ -10,6 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Balanced product tree QUALIFIED: research/BALANCED_PRODUCT_TREE001.md.
+92line source ae102ea/CI46487268923 SUCCESS1158tests203.848s/10skips,
+all4newtests/moment PASS. Local1158PASS258.170s/whole258.48/RSS184827904B/
+zero swaps;763Python compile/moment PASS. Full padded-tree exact controls at
+all lengths1..65 and actual66867/67940 pass; incomplete/stale/invalid arithmetic
+rejected. Scratch9783360B estimate; not whole material memory or speed evidence.
+Conditional balanced residual price1.4139915918645125e-10Ry B-amplified,~9068x
+below old bound (public scalar checkpoint byte-verified). NEXT tile adapter and
+complete powered eta transport price, then immutable owner/partial cost gate.
+No actual eta/root/physical response accepted; no kernel run/cap increase;
+351material receipts unchanged; all owned test handles terminal.
+
 All134807saved nonlinearweights nowinterval-bounded; savedreusecoarsebound fails.
 Read research/NONLINEAR_WEIGHT_PRICE_RESULT001.md +result/controlsJSON.
 2.16MBlocalpayloadhashed,paddingzero,8independent110digitactualcontrolsPASS.
@@ -18,7 +30,7 @@ notphysicsfailure); effectivephiinputerror<=4.92448179120519e-18. Original
 DGEMV/normalization/subtraction conditionalcoarseRerror7.23847899850037e-12Ry;
 Bfactor177141.805 amplifiesallowance1.2822372368978358e-6Ry,insufficienteta.
 NOTactualresidualerror/eta; kernel/arithmeticpremisesnotfullyrequalified.
-NEXT price/derive SINGLEbalanced nonlinearresidualRHS duringfirstprobe tiles
+Previous step: priced SINGLEbalanced nonlinearresidualRHS duringfirstprobe tiles
 versustighterBnorm; no fullchain usingfailedcoarsebound. Proposedfirstpass
 sidechannelK*chi thennormalize/subtract/B;carryBF0/Elater138thRHS,137probes
 unchanged. Unimplemented/unmeasured:needrigorouslogdepthround/underflowbounds,

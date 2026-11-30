@@ -1,0 +1,11 @@
+{
+  "conclusion": "success",
+  "headSha": "ae102eacd58896f108e77430c0ac986d91f5c471",
+  "status": "completed",
+  "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46487268923",
+  "full_tests": 1158,
+  "full_wall_s": 203.848,
+  "platform_skips": 10,
+  "new_native_tests_ran": 4,
+  "moment_replay_pass": true
+}

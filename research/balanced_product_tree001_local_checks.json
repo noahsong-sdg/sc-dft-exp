@@ -1,0 +1,16 @@
+{
+  "source_sha": "ae102eacd58896f108e77430c0ac986d91f5c471",
+  "focused_tests": 4,
+  "focused_wall_s": 1.26,
+  "full_tests": 1158,
+  "full_wall_s": 258.17,
+  "whole_wall_s": 258.48,
+  "peak_rss_bytes": 184827904,
+  "swaps": 0,
+  "project_python_compile_files": 763,
+  "moment_replay_exit": 0,
+  "separate_application_build_or_typecheck": "not configured; native fixture compilation/run included in focused/full suites",
+  "diff_check_pass": true,
+  "new_kernel_calls": 0,
+  "native_budget_increase": false
+}
