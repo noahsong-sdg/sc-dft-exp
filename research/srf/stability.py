@@ -1,0 +1,222 @@
+"""Clean planar response and nonlinear/stability assembly. NumPy, CPU only."""
+import ctypes
+from functools import lru_cache
+import math
+import numpy as np
+
+PI = math.pi
+GAMMA = .5772156649015329
+KAPPA = .7*math.sqrt(14*1.2020569031595943*PI**2/(48*math.exp(2*GAMMA)))
+
+
+@lru_cache(maxsize=16)
+def bulk_gap(ratio):
+    if not 0<ratio<1:raise ValueError('Bulk calibration requires 0<T/Tc<1.')
+    omega=(2*np.arange(8192)+1)*ratio*math.exp(GAMMA)
+    low,high=.01,1.1
+    for _ in range(50):
+        gap=(low+high)/2
+        residual=math.log(ratio)+2*ratio*math.exp(GAMMA)*np.sum(1/omega-1/np.hypot(omega,gap))
+        if residual>0:high=gap
+        else:low=gap
+    return (low+high)/2
+
+
+class Transport:
+    def __init__(self, library, angles=8, frequencies=32):
+        self.library=ctypes.CDLL(str(library))
+        self.call=self.library.response
+        integer,real,pointer=ctypes.c_int,ctypes.c_double,ctypes.POINTER(ctypes.c_double)
+        self.call.argtypes=[integer]*4+[real,real,integer,real,real]+[pointer]*9+[ctypes.POINTER(integer)]
+        self.call.restype=None
+        self.angles=angles;self.frequencies=frequencies
+
+    def signature(self,matrix):
+        data=np.array(matrix,order='F',dtype=float)
+        sign=ctypes.c_int();status=ctypes.c_int();log=ctypes.c_double()
+        self.library.signature(ctypes.c_int(len(data)),
+            data.ctypes.data_as(ctypes.POINTER(ctypes.c_double)),
+            ctypes.byref(sign),ctypes.byref(log),ctypes.byref(status))
+        if status.value<0:raise RuntimeError('Invalid LAPACK factorization argument.')
+        return sign.value,log.value
+
+    def evaluate(self,gap,q,length,ratio=.2,wave=0,film=False,coordinates=None):
+        gap=np.ascontiguousarray(gap,dtype=float);q=np.ascontiguousarray(q,dtype=float)
+        if gap.ndim!=1 or q.shape!=gap.shape or len(gap)<3:raise ValueError('Matching one-dimensional profiles required.')
+        size=len(gap);residual=np.empty(size);current=np.empty(size)
+        matrices=[np.empty((size,3*size),order='F') for _ in range(4)]
+        x=np.linspace(0,length,size) if coordinates is None else np.ascontiguousarray(coordinates,dtype=float)
+        if len(x)!=size or not np.all(np.diff(x)>0):raise ValueError('Increasing depth nodes required.')
+        arrays=[gap,q,x,residual,current,*matrices]
+        status=ctypes.c_int()
+        pointers=[a.ctypes.data_as(ctypes.POINTER(ctypes.c_double)) for a in arrays]
+        self.call(size-1,self.angles,self.angles,self.frequencies,ratio,length,int(film),wave,
+                  bulk_gap(ratio),*pointers,ctypes.byref(status))
+        if status.value:raise RuntimeError('Reflected film trajectory failed to contract.')
+        if not all(np.isfinite(a).all() for a in arrays):raise RuntimeError('Non-finite response.')
+        return residual,current,*matrices
+
+
+def difference(coordinates):
+    size=len(coordinates)
+    first=np.zeros((size,size));second=np.zeros_like(first)
+    for i in range(size):
+        indices=list(range(max(0,min(i-1,size-3)),max(0,min(i-1,size-3))+3))
+        for j in indices:
+            a,b=[other for other in indices if other!=j]
+            denominator=(coordinates[j]-coordinates[a])*(coordinates[j]-coordinates[b])
+            first[i,j]=(2*coordinates[i]-coordinates[a]-coordinates[b])/denominator
+            second[i,j]=2/denominator
+    return first,second
+
+
+def newton(evaluate,state,tolerance=1e-8):
+    history=[]
+    for _ in range(18):
+        residual,jacobian,details=evaluate(state)
+        norm=float(np.max(np.abs(residual)));history.append(norm)
+        if norm<tolerance:return state,details,history
+        step=np.linalg.solve(jacobian,-residual)
+        for backtrack in range(14):
+            trial=state+step/2**backtrack
+            candidate,_,_=evaluate(trial)
+            if np.max(np.abs(candidate))<norm:break
+        else:raise RuntimeError(f'Newton line search failed: {history}')
+        state=trial
+    raise RuntimeError(f'Newton failed: {history}')
+
+
+class HalfSpace:
+    def __init__(self,transport,cells=32,length=8,ratio=.2,kappa=KAPPA,grading=0):
+        self.transport=transport;self.cells=cells;self.length=length;self.ratio=ratio;self.kappa=kappa
+        self.size=cells+1
+        u=np.linspace(0,1,self.size)
+        self.x=length*np.expm1(grading*u)/math.expm1(grading) if grading else length*u
+        self.first,self.second=difference(self.x)
+        self.coefficient=math.sqrt(6)/(PI*kappa*kappa)
+        self.bulk=bulk_gap(ratio)
+
+    def solve(self,qs,seed=None):
+        n=self.cells;s=self.size
+        def evaluate(state):
+            gap=np.r_[state[:n],self.bulk];q=np.r_[qs,state[n:],0.]
+            rg,current,jg,_,jy,_=self.transport.evaluate(gap,q,self.length,self.ratio,coordinates=self.x)
+            columns=np.r_[np.arange(n),2*s+np.arange(1,n)]
+            residual=np.r_[rg[:n],(np.einsum('ij,j->i',self.second,q)+self.coefficient*current)[1:n]]
+            jacobian=np.vstack([jg[:n,columns],
+                (np.c_[np.zeros((s,2*s)),self.second]+self.coefficient*jy)[1:n,columns]])
+            return residual,jacobian,dict(gap=gap,q=q,current=current)
+        if seed is None:
+            x=self.x
+            q=qs*(np.exp(-x/self.kappa)-math.exp(-self.length/self.kappa))/(1-math.exp(-self.length/self.kappa))
+            seed=np.r_[np.full(n,self.bulk),q[1:n]]
+        state,details,history=newton(evaluate,seed)
+        details.update(state=state,qs=qs,field=abs(PI*self.kappa/math.sqrt(6)*np.einsum('ij,j->i',self.first,details['q'])[0]),history=history)
+        return details
+
+    def matrices(self,profile,wave):
+        return [self.stability(profile,wave)]
+
+    def stability(self,profile,wave):
+        n=self.cells;s=self.size
+        rg,current,jg,jx,jy,phase=self.transport.evaluate(profile['gap'],profile['q'],self.length,self.ratio,wave,coordinates=self.x)
+        if wave==0:
+            columns=np.r_[np.arange(n),2*s+np.arange(n)]
+            maxwell=np.c_[np.zeros((s,2*s)),self.second]+self.coefficient*jy
+            maxwell[0]=0;maxwell[0,2*s:]=self.first[0]
+            return np.vstack([jg[:n,columns],maxwell[:n,columns]])
+        hmatrix=np.c_[np.zeros((s,s)),-wave*np.eye(s),self.first]
+        rx=-wave*hmatrix-self.coefficient*jx
+        ry=np.c_[np.zeros((s,s)),wave*self.first,-self.second]-self.coefficient*jy
+        # The surface normal-current row duplicates h(0)=0: use phase closure.
+        rx[0]=phase[0]/wave;ry[0]=hmatrix[0]
+        columns=np.r_[np.arange(n),s+np.arange(n),2*s+np.arange(n)]
+        return np.vstack([jg[:n,columns],rx[:n,columns],ry[:n,columns]])
+
+
+class Film(HalfSpace):
+    def stability(self,profile,wave):
+        s=self.size
+        _,_,jg,jx,jy,phase=self.transport.evaluate(profile['gap'],profile['q'],self.length,self.ratio,wave,True,coordinates=self.x)
+        if wave==0:raise ValueError('A stack needs the coupled k=0 boundary problem.')
+        hmatrix=np.c_[np.zeros((s,s)),-wave*np.eye(s),self.first]
+        rx=-wave*hmatrix-self.coefficient*jx
+        ry=np.c_[np.zeros((s,s)),wave*self.first,-self.second]-self.coefficient*jy
+        for boundary in [0,s-1]:
+            rx[boundary]=phase[boundary]/wave;ry[boundary]=hmatrix[boundary]
+        return np.vstack([jg,rx,ry])
+
+
+class Stack:
+    """Zero-thickness ideal barrier, fixed background winding sector.
+
+    Both superconductors use spatial clean transport. For the 2D finite-k sector,
+    Ampere's law plus zero normal current imposes delta Bz=0 at the insulator;
+    independent phase variations are allowed. Only the k=0 operator shares A.
+    """
+    def __init__(self,transport,thickness,film_cells=12,substrate_cells=24,
+                 lambda_ratio=120/32,critical_field_ratio=.54/.2,tc_ratio=18/9.25):
+        self.transport=transport;self.nc=film_cells;self.ns=substrate_cells
+        self.lambda_ratio=lambda_ratio;self.bc_ratio=critical_field_ratio
+        self.xi_ratio=1/(lambda_ratio*critical_field_ratio)
+        self.film=Film(transport,film_cells,thickness/self.xi_ratio,
+                       .2/tc_ratio,KAPPA*lambda_ratio/self.xi_ratio)
+        self.substrate=HalfSpace(transport,substrate_cells)
+        self.ng=film_cells+1+substrate_cells
+        self.np=film_cells+substrate_cells
+
+    def assemble(self,state,qs,fixed_field=False):
+        nc,ns=self.nc,self.ns;sc,ss=nc+1,ns+1;ng=self.ng;np_=self.np
+        gaps=state[:ng]
+        potential=np.r_[state[ng:],0.] if fixed_field else np.r_[qs,state[ng:],0.]
+        pc=potential[:sc];ps=potential[nc:]
+        gc=gaps[:sc];gs=np.r_[gaps[sc:],self.substrate.bulk]
+        rc,jc,jgc,_,jyc,_=self.transport.evaluate(gc,self.xi_ratio*pc,self.film.length,self.film.ratio,film=True)
+        rs,js,jgs,_,jys,_=self.transport.evaluate(gs,ps,self.substrate.length)
+        count=len(state);mc=np.zeros((3*sc,count));ms=np.zeros((3*ss,count))
+        mc[:sc,:sc]=np.eye(sc);ms[:ns,sc:ng]=np.eye(ns)
+        offset=0 if fixed_field else 1
+        for i in range(offset,np_):
+            column=ng+i-offset
+            if i<=nc:mc[2*sc+i,column]=self.xi_ratio
+            if i>=nc:ms[2*ss+i-nc,column]=1
+        # Convert coating derivatives to the common xi_Nb coordinate.
+        dc=self.film.first/self.xi_ratio;lc=self.film.second/self.xi_ratio**2
+        ds=self.substrate.first;ls=self.substrate.second
+        c=self.substrate.coefficient
+        fc=c*self.bc_ratio/self.lambda_ratio
+        rg=np.r_[rc,rs[:ns]]
+        jacg=np.vstack([np.einsum('ij,jk->ik',jgc,mc),np.einsum('ij,jk->ik',jgs[:ns],ms)])
+        qc=mc[2*sc:]/self.xi_ratio;qsmap=ms[2*ss:]
+        mxc=np.einsum('ij,j->i',lc,pc)+fc*jc
+        mxs=np.einsum('ij,j->i',ls,ps)+c*js
+        jxc=np.einsum('ij,jk->ik',lc,qc)+fc*np.einsum('ij,jk->ik',jyc,mc)
+        jxs=np.einsum('ij,jk->ik',ls,qsmap)+c*np.einsum('ij,jk->ik',jys,ms)
+        interface=np.einsum('j,j->',dc[-1],pc)-np.einsum('j,j->',ds[0],ps)
+        ji=np.einsum('j,jk->k',dc[-1],qc)-np.einsum('j,jk->k',ds[0],qsmap)
+        rows=[rg,mxc[1:nc],np.atleast_1d(interface),mxs[1:ns]]
+        blocks=[jacg,jxc[1:nc],ji[None,:],jxs[1:ns]]
+        if fixed_field:
+            rows.append(np.atleast_1d(np.einsum('j,j->',dc[0],pc)))
+            blocks.append(np.einsum('j,jk->k',dc[0],qc)[None,:])
+        details=dict(film=dict(gap=gc,q=self.xi_ratio*pc),substrate=dict(gap=gs,q=ps))
+        details['field']=abs(PI*KAPPA/math.sqrt(6)*np.einsum('j,j->',dc[0],pc))
+        return np.concatenate(rows),np.vstack(blocks),details
+
+    def solve(self,qs,seed=None):
+        if seed is None:
+            n=self.np;nc=self.nc
+            x=np.r_[np.linspace(0,self.film.length*self.xi_ratio,nc+1),
+                    self.film.length*self.xi_ratio+np.linspace(0,8,self.ns+1)[1:]]
+            potential=qs*np.exp(-x/(KAPPA*self.lambda_ratio))
+            seed=np.r_[np.full(nc+1,self.film.bulk),np.full(self.ns,self.substrate.bulk),potential[1:n]]
+        state,details,history=newton(lambda y:self.assemble(y,qs),seed)
+        details.update(state=state,qs=qs,history=history)
+        return details
+
+    def matrices(self,profile,wave):
+        if wave==0:
+            state=np.r_[profile['state'][:self.ng],profile['qs'],profile['state'][self.ng:]]
+            return [self.assemble(state,profile['qs'],True)[1]]
+        return [self.film.stability(profile['film'],wave*self.xi_ratio),
+                self.substrate.stability(profile['substrate'],wave)]

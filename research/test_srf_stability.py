@@ -1,0 +1,130 @@
+"""Independent cell integration, half-space regression, and interface derivatives."""
+import ctypes
+import importlib.util
+import math
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+import warnings
+import numpy as np
+
+SPEC=importlib.util.spec_from_file_location('stability',Path(__file__).parent/'srf/stability.py')
+stability=importlib.util.module_from_spec(SPEC);SPEC.loader.exec_module(stability)
+
+
+class StabilityTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp=tempfile.TemporaryDirectory(prefix='srf-tangent-tests-')
+        cls.library=Path(cls.tmp.name)/'response.so'
+        libraries=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
+        subprocess.run(['gfortran','-O2','-Wall','-Wextra','-Werror','-fcheck=all','-shared','-fPIC',
+            '-J',cls.tmp.name,str(Path(__file__).parent/'srf/response.f90'),'-o',str(cls.library),*libraries],
+            check=True,capture_output=True,text=True)
+        cls.transport=stability.Transport(cls.library,4,16)
+
+    @classmethod
+    def tearDownClass(cls):cls.tmp.cleanup()
+
+    def test_cell_against_independent_runge_kutta(self):
+        values=np.array([.2,.03,.9,.4,.35,.6,.5,.3,.8,-1.,1.])
+        output=np.zeros(22)
+        pointer=ctypes.POINTER(ctypes.c_double)
+        self.transport.library.probe(values.ctypes.data_as(pointer),output.ctypes.data_as(pointer))
+        packed=output.view(complex)
+        transfer=packed[1:5].reshape((2,2),order='F');source=packed[5:].reshape((2,3),order='F')
+        v=complex(*values[:2]);d,q,omega,mu,vy,h,k,sgn,rot=values[2:]
+        eta,V,W=.2,-.3,.15;initial=np.array([.07+.02j,-.03+.01j])
+        state=np.r_[v,initial];w=omega+1j*math.pi*vy*q/2
+        def rhs(y):
+            v,c,s=y
+            decay=2*(d*v+w)/(math.pi*mu);beta=rot*k*vy/mu
+            return np.array([(d*(1-v*v)-2*w*v)/(math.pi*mu),
+                -decay*c-beta*s+((1-v*v)*eta-1j*math.pi*vy*V*v)/(math.pi*mu),
+                -decay*s+beta*c-1j*sgn*W*v])
+        step=h/2000
+        for _ in range(2000):
+            a=rhs(state);b=rhs(state+step*a/2);c=rhs(state+step*b/2);e=rhs(state+step*c)
+            state+=step*(a+2*b+2*c+e)/6
+        predicted=np.einsum('ij,j->i',transfer,initial)+np.einsum('ij,j->i',source,[eta,V,W])
+        self.assertLess(abs(packed[0]-state[0]),1e-11)
+        self.assertLess(np.max(np.abs(predicted-state[1:])),1e-11)
+
+    def test_tangent_against_numeric_profiles_including_film(self):
+        x=8*np.expm1(2*np.linspace(0,1,13))/math.expm1(2)
+        gap=stability.bulk_gap(.2)*(1-.1*np.exp(-x));q=.8*np.exp(-x)
+        dg=np.sin(x);dq=np.cos(x);dg[-1]=dq[-1]=0
+        direction=np.r_[dg,np.zeros(13),dq];eps=1e-6
+        for film in [False,True]:
+            base=self.transport.evaluate(gap,q,8,film=film,coordinates=x)
+            plus=self.transport.evaluate(gap+eps*dg,q+eps*dq,8,film=film,coordinates=x)
+            minus=self.transport.evaluate(gap-eps*dg,q-eps*dq,8,film=film,coordinates=x)
+            for result,matrix in [(0,2),(1,4)]:
+                error=(plus[result]-minus[result])/(2*eps)-np.einsum('ij,j->i',base[matrix],direction)
+                self.assertLess(np.max(np.abs(error)),1e-7)
+            finite=self.transport.evaluate(gap,q,8,wave=.7,film=film,coordinates=x)
+            self.assertLess(np.max(np.abs(finite[3][0])),1e-12)
+            if film:self.assertLess(np.max(np.abs(finite[3][-1])),1e-10)
+
+    def test_nonuniform_derivatives_and_bulk(self):
+        model=stability.HalfSpace(self.transport,12,grading=2)
+        first,second=model.first,model.second;x=model.x
+        self.assertLess(np.max(np.abs(np.einsum('ij,j->i',first,x*x)-2*x)),1e-12)
+        self.assertLess(np.max(np.abs(np.einsum('ij,j->i',second,x*x)-2)),1e-12)
+        profile=model.solve(0)
+        self.assertLess(np.max(np.abs(profile['gap']-model.bulk)),1e-12)
+        self.assertEqual(profile['field'],0)
+
+    def test_stack_jacobian_and_interface(self):
+        model=stability.Stack(self.transport,2,6,8)
+        profile=model.solve(.8)
+        state=profile['state'];direction=np.sin(np.arange(len(state)));eps=1e-6
+        base,jac,_=model.assemble(state,.8)
+        plus=model.assemble(state+eps*direction,.8)[0]
+        minus=model.assemble(state-eps*direction,.8)[0]
+        self.assertLess(np.max(np.abs((plus-minus)/(2*eps)-np.einsum('ij,j->i',jac,direction))),1e-6)
+        self.assertLess(np.max(np.abs(base)),1e-8)
+        self.assertGreater(profile['film']['gap'].min(),0)
+        for wave in [0,.5]:
+            self.assertTrue(all(np.isfinite(m).all() for m in model.matrices(profile,wave)))
+
+    def test_signature_and_stale_accelerate_flags(self):
+        with warnings.catch_warnings():
+            warnings.simplefilter('error')
+            self.assertEqual(self.transport.signature(np.eye(33))[0],1)
+            self.assertEqual(self.transport.signature(np.diag([-1.,2.]))[0],-1)
+            self.assertEqual(self.transport.signature(np.zeros((2,2)))[0],0)
+            # This contraction avoids the independently reproduced NumPy/Accelerate matmul warnings.
+            np.testing.assert_equal(np.einsum('ij,j->i',np.eye(33),np.ones(33)),np.ones(33))
+
+    def test_bare_reference_profile_and_turning_operator(self):
+        transport=stability.Transport(self.library,8,32)
+        model=stability.HalfSpace(transport,32)
+        profile=model.solve(1.5)
+        self.assertAlmostEqual(profile['field'],1.3951408292,places=8)
+        # Independent branch tangent must satisfy every interior fixed-field row.
+        eps=1e-5
+        plus=model.solve(1.5+eps,profile['state'])
+        minus=model.solve(1.5-eps,profile['state'])
+        tangent=np.r_[(plus['gap'][:-1]-minus['gap'][:-1])/(2*eps),
+                      (plus['q'][:-1]-minus['q'][:-1])/(2*eps)]
+        residual=np.einsum('ij,j->i',model.stability(profile,0),tangent)
+        self.assertLess(np.max(np.abs(np.delete(residual,model.cells))),1e-6)
+        derivative=(plus['field']-minus['field'])/(2*eps)
+        self.assertAlmostEqual(abs(residual[model.cells])*math.pi*model.kappa/math.sqrt(6),
+                               abs(derivative),places=6)
+
+    def test_normal_film_has_no_supercurrent(self):
+        # A film has no superconducting bulk seed imposed at its back surface.
+        residual,current,*_=self.transport.evaluate(np.zeros(9),np.full(9,.7),4,film=True)
+        self.assertLess(np.max(np.abs(residual)),1e-12)
+        self.assertLess(np.max(np.abs(current)),1e-12)
+
+    def test_invalid_profile_boundary(self):
+        with self.assertRaises(ValueError):self.transport.evaluate(np.ones(5),np.ones(4),8)
+        with self.assertRaises(ValueError):self.transport.evaluate(np.ones(5),np.ones(5),8,coordinates=np.zeros(5))
+
+
+if __name__=='__main__':unittest.main()
