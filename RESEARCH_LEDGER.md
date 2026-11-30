@@ -11408,3 +11408,15 @@ STATE_METRIC_ADMISSION001.md tests one positive state weight for PRIOR Bnew,
 using complete saved Y and exact selected original-U rows. General norm lower
 witness, no reciprocal-kernel assumption. No new kernels; publish/download
 verify before saved audit. Forecast180s/<128MiB; guardedledger unchanged.
+
+## State-dependent metric001 excluded with independent exact replay
+
+Natural positive stored H=(1+Z)*dk*D*w for priorBnew yields norm>7.8 (row2
+squarelower61.51647). Full134807saved projected entries perselectedrow, exact
+original-U row, outward quotient perterm and exactdyadicsums. Independent
+structreader/integerdot fullreplay matches numerator/denominator/Gram exactly.
+Main24.34s/44646400B, validation6.42s/80347136B, zero swaps; bothhandles terminal0.
+No newkernel/receipt/cap/source edits. Stop this candidate only; othermetrics/
+inverses/multistep/rootexistence open. Next needs crediblefullnormupper path,
+no newnative action admitted. Goal incomplete. Public prospectivebytechecks
+ff9efb7 main and0ab3c76 validator; reports/results public.

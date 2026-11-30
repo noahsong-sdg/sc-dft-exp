@@ -1,0 +1,15 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/state_metric001_result.json",
+    "bytes": 2216,
+    "sha256": "4dd705648f756f864555cdb08be49ad87f583c3db9cf158cbfb838dbb5f1eb27"
+  },
+  "independent_struct_reader_integer_superaccumulator_full_replay": true,
+  "exact_norm_exceeds_78_over_10": true,
+  "scope": "This fixed Bnew and exact chosen positive state metric only; no general metric or physical nonexistence claim",
+  "cost": {
+    "wall_s": 6.335433917120099,
+    "peak_rss_bytes": 80347136,
+    "additional_unguarded_cost": true
+  }
+}

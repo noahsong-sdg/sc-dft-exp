@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+State-dependent conditioning metric001 EXCLUDED for PRIOR fixedBnew: natural
+positive stored H=(1+Z)*dk*D*w gives full-space norm>7.8, via accepted complete
+Y=Z^T E and exact original-U selected rows2/18. Squared lower61.51647 onrow2;
+all134807columns, before/after acceptedpins, independent struct/integer full
+replay exactly matches Fraction sums. Read research/STATE_METRIC_RESULT001.md.
+No reciprocal-kernel assumption; not other metrics/inverses/root nonexistence.
+Main24.34s/42.58MiB, validation6.42s/76.63MiB, zero swaps, handles62298/62359
+terminal0. No newkernels/receipts/cap/source changes. Ledger345receipts unchanged.
+Stop this H/Bnew. Next needs a changed inverse/different justified metric or
+multistep certificate with prospective full-space upper-bound route and budget;
+no native action admitted. Completing remainder bounds alone cannot rescue q0.
+Actualgoal incomplete; Brave/Docker/OrbStack remain untouched.
+
 Curvature fixed-state leverage audit002 PASS: exact signed decomposition
 reconstructs accepted2K32fourth total; absolute curvature<=0.134108%of observed
 diagnostic. Conditional EACH-coefficient relative perturbation epsilon1.86
