@@ -1,0 +1,12 @@
+{
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/direct-basis-001/validate-prospective.py",
+    "bytes": 2244,
+    "sha256": "55fcd0118036f0cbbe989deb98b9c76dc6837ab301a04f12a891b47ffd446c93"
+  },
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_basis001_result.json",
+    "bytes": 4287,
+    "sha256": "1025781b3810d2fd2481a04f417f93a2a521002ef9a9f2f8e0547ea7e91640fe"
+  }
+}
