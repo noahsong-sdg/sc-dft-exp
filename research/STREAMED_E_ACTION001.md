@@ -67,3 +67,21 @@ immutable native owner/build slice and bounded partial timing/controls decision.
 No new material study/guard/build/cap increase is admitted by these fixtures.
 351receiptledger unchanged41706.9638246228/42000s,remaining293.0361753772013s.
 The actual superconducting-response objective remains incomplete.
+
+Final gates PASS: full local1150tests263.699s (whole264.05s),184041472B peak
+(~175.52MiB),zero swaps; all5newnativefixtures ran.760projectPython files
+py_compile(doraise=True)PASS; moment_refinement.py exit0; native strict compile/
+run included. No separate application build/typecheck configured. Exact-source
+f15ae07 public CI46483230020 PASS:1150tests232.741s/10platform skips,all5new
+fixtures ran,momentPASS. Publication whitespace PASS. No material use admitted.
+
+Before any expensive chain, independently close its own corrected-residual
+error route. The saved corrected-residual.bin norm is only a stored-value proxy;
+temperature_block_resolvent.parents traces it to the earlier inverse-correction
+vector, not a certified exact B F. apply_e applies D0 uniformly to its trial
+RHS and does NOT compute a nonlinear F0. The last138th RHS may carry a separately
+qualified B F0 vector for powered transport; no implicit phi/residual slot is
+supplied. Reusing a saved F0 requires original occupation/forward/B error bounds
+and matching state/weights/kernel. Cheaply price that route before material
+build/pilot/full-run spending; tighten factor bounds only if that price proves
+necessary. Source-only runtime/owner and physical gates remain incomplete.

@@ -1,0 +1,19 @@
+{
+  "scope": "Streamed ordinary E driver synthetic source qualification only",
+  "source_commit": "f15ae07fd1098ec7e7b0d84479852a99dcba1dea",
+  "source_sha256": "84268128fbd6e40bc605a710d64d58da3debd0134279ec600bae8fc0d685d70a",
+  "focused_tests": 5,
+  "focused_wall_s": 1.635,
+  "initial_test_oracle_failure": "Two comparisons reversed output/input Z denominators; corrected independent oracle; driver arithmetic unchanged",
+  "full_tests": 1150,
+  "full_suite_wall_s": 263.699,
+  "whole_full_check_wall_s": 264.05,
+  "full_check_peak_rss_bytes": 184041472,
+  "full_check_swaps": 0,
+  "project_python_compile_count": 760,
+  "project_python_compile_pass": true,
+  "moment_replay_exit": 0,
+  "native_strict_compile_run_included": true,
+  "separate_build_typecheck_configured": false,
+  "material_run_admitted": false
+}

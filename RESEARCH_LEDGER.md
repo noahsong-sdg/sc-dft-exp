@@ -12238,3 +12238,17 @@ Savedanalysis only;sourceunchanged6c8039e/qualifiedCI. NEXT versioned138RHS
 strictimmutableD0*x/J/E driver+fixtures,partialmaterialtimingadmissionbefore
 fullchain. No prematureBnormoptimization;no nativeguard/capincrease.351ledger
 unchanged,293.0361753772013sleft. Physicalgoal active/incomplete;appsunmodified.
+
+## 2026-11-30 streamed ordinary E driver qualification
+
+New98linecallbackdrivercomposesqualifiedforward/B,D0*x/J/Esequence;partial
+forwardonlydistinctfromfullE,1..138RHS/32tiles/strictarithmeticenvironment.
+5focusedPASS1.635s;initial2testoraclefailuresreversedZdenominatorscorrected,
+driverunchanged. Full1150PASS263.699s,whole264.05s/RSS184041472B/zeroswaps;
+760projectcompile/momentPASS. Exactf15ae07 CI46483230020SUCCESS1150tests
+232.741s/10skips,all5newnativefixtures/momentPASS. Sourcegateonly,no material
+owner orrunadmission. Nextowneta residualreuseroutebeforeexpensivechain:stored
+correctedresidualproxytracesto inverse-correction,notcertifiedBF0. UniformD0
+driverdoesnotconstruct nonlinearF0; separatelyqualifiedresidualrequired. Then
+immutableowner/build/partialpilotifpricefits.351ledgerunchanged/293.036sleft.
+No livejob;scientificgoal active/incomplete;unrelatedappsunmodified.

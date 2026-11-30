@@ -1,0 +1,94 @@
+{
+  "conclusion": "success",
+  "headSha": "f15ae07fd1098ec7e7b0d84479852a99dcba1dea",
+  "jobs": [
+    {
+      "completedAt": "2026-11-30T18:24:51Z",
+      "conclusion": "success",
+      "databaseId": 142075847510,
+      "name": "offline-regressions",
+      "startedAt": "2026-11-30T18:20:38Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-30T18:20:40Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-30T18:20:39Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:20:42Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "number": 2,
+          "startedAt": "2026-11-30T18:20:40Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:20:53Z",
+          "conclusion": "success",
+          "name": "Install BLAS and LAPACK for native application fixtures",
+          "number": 3,
+          "startedAt": "2026-11-30T18:20:42Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:20:54Z",
+          "conclusion": "success",
+          "name": "Require native fixture compiler",
+          "number": 4,
+          "startedAt": "2026-11-30T18:20:53Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:24:48Z",
+          "conclusion": "success",
+          "name": "Run offline regression suite",
+          "number": 5,
+          "startedAt": "2026-11-30T18:20:54Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:24:48Z",
+          "conclusion": "success",
+          "name": "Replay committed moment refinement",
+          "number": 6,
+          "startedAt": "2026-11-30T18:24:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:24:48Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "number": 12,
+          "startedAt": "2026-11-30T18:24:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:24:48Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 13,
+          "startedAt": "2026-11-30T18:24:48Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46483230020/job/142075847510"
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46483230020",
+  "tests": 1150,
+  "platform_skips": 10,
+  "new_native_fixture_tests_ran": 5,
+  "new_native_fixture_lines": [
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:23:50.2208919Z test_actual_138_rhs_and_single_rhs (test_streamed_e_action_v1.StreamedEActionTest.test_actual_138_rhs_and_single_rhs) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:23:50.2251262Z test_complete_native_E_against_independent_dense (test_streamed_e_action_v1.StreamedEActionTest.test_complete_native_E_against_independent_dense) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:23:50.2425559Z test_invalid_partial_rounding_data_provider_and_overflow_reject (test_streamed_e_action_v1.StreamedEActionTest.test_invalid_partial_rounding_data_provider_and_overflow_reject) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:23:50.2612270Z test_partial_is_forward_only_and_complete_tail_calls_provider_twice (test_streamed_e_action_v1.StreamedEActionTest.test_partial_is_forward_only_and_complete_tail_calls_provider_twice) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:23:50.2673720Z test_zero_kernel_and_zero_diagonal_limits (test_streamed_e_action_v1.StreamedEActionTest.test_zero_kernel_and_zero_diagonal_limits) ... ok"
+  ],
+  "material_run_admitted": false
+}

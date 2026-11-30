@@ -10,19 +10,22 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Streamed E arithmetic driver candidate implemented; full local gate LIVE.
-Read research/STREAMED_E_ACTION001.md +streamed_e_action_v1.f90. Composes
-qualifiedforward/B,1..138RHS,one32wide tile;explicit partialforwardONLY versus
-fullE;strictnearest/gradual/shape/finite checks. apply_e always fullcoverage
-thenx-A,D0definedB,x-B.5focusedPASS1.635s includingactual138,exactdense,
-35/37partial32andfull32+3tail,invalidround/provider/overflow. Initial2oracle
-comparisonfailuresreversedZdenominators;correctedtests,driverunchanged.
-760projectcompile/momentPASS. Fullsuiteexec58321 stillLIVE;logs /tmp/sc-
-streamed-e-001-full-time.log. No sourcequalification untilterminalfull+exactCI.
-No materialowner/build/nativeguard/capincrease. Nextimmutable nativeowner/
-buildslice aftergates;partialtimingpilotonlyafterfreshbudget/publicadmission.
-351ledgerunchanged41706.9638246228/42000s,remaining293.0361753772013s.
-Goalactive/incomplete;unrelatedappsunmodified.
+Streamed E arithmetic driver QUALIFIED; local and exactCI PASS.
+Read research/STREAMED_E_ACTION001.md +source/localchecks/publicCIJSON.
+Sourcef15ae07/CI46483230020SUCCESS1150tests232.741s/10platformskips;all5new
+fixturesran/momentPASS. Local1150PASS263.699s(whole264.05)/184041472B/zeroswaps;
+760projectcompile/momentPASS.5focused1.635s:138RHS,denseunequal3/4,partial32
+versusfull32+3tail,providerplanes/rounding/overflow. Initialoracle2failsfixed
+reversedZdenominators,driverunchanged.98linesnewmodule,3callerfullvectors/one
+tile;notmeasuredwholematerialmemory. PartialforwardONLY;apply_ealwaysfullthen
+x-A,B,x-B. Strictnearest/gradualchecks;compiler/immutable/nonaliasownerstillopen.
+NEXT owneta residual route feasibility BEFOREexpensivechain: oldsavedcorrected
+vectorproxy derivesfrom inverse-correction via temperature_block_resolvent.py,
+notcertifiedBF0. apply_e uniformD0 doesNOTconstruct nonlinearF0;138thslotcan
+carryseparatelyqualifiedBF0. Traceoccupation/nativeF0uncertainties andprice
+savedreuse first;thenimmutablematerialowner/build/partialpilotafterfreshadmission.
+No guard/build/capincrease/nativecall;351ledgerunchanged41706.9638246228/42000s,
+293.0361753772013sremain. Allhandles terminal; no job/watch. Goalstillincomplete.
 
 Complete ordinary E-action error price independently replayed; no material action.
 Read research/COMPLETE_E_ERROR_PRICE_RESULT001.md +result/validationJSON.
