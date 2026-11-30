@@ -12372,3 +12372,9 @@ Actualscience65.644773166s plus18s conservative development/test charge=>84s add
 Science 418.081354792s plus22s development/test allowance, rounded up to441s. New600s extension explicitly proposed and user approved by continue; prior4s not recycled. Cumulative43545.9638246228s. Three completed stages, no timeouts/failures; zero swaps, peak195674112B. Source kernel/defaults unchanged. See raw receipts, source hashes and costs_005.json.
 
 Checkpoint005 final code gate: CI https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46523775924 PASS at86998be;1194tests196.104s, nativecompiler checks and momentreplay. Source/receipts unchanged by this verification note; clean terminal scientific state.
+
+## 30 November — angular/local-wave checkpoint006
+
+> **Checkpoint006:** angular16×16→24×24 and local-wave controls retain an apparent approximately11% separation, but reveal a missed coarse-grid k=2.5 coating mode. Small field shifts do not establish threshold convergence. [Corrected interpretation and next test](research/srf/ANGULAR_006.md). Phase **585/600s**, **15s remain**; no scientific job running.
+
+Science121.258532667s plus22s development/check allowance =>144s charged; cumulative43689.9638246228s. Existing600s phase retained, not renewed. Two completed stages, zero swaps, no kernel/default change, no unrelated workload intervention.

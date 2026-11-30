@@ -1,0 +1,29 @@
+{
+  "authorization": "Continuation within the retained 159 seconds of the existing 600-second phase; no budget reset",
+  "stages": [
+    {
+      "receipt": "research/srf/angular_control_006.json",
+      "sha256": "bda88349d596fb1be9bdc7ac6572ccd8a8a421cbf32d8de59676127a4e820ff6",
+      "wall_seconds": 87.349421167,
+      "max_rss_bytes": 192495616,
+      "swaps": 0,
+      "timer": "       87.45 real        84.44 user         0.86 sys\n           192495616  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               23815  page reclaims\n                4353  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                1000  voluntary context switches\n              143289  involuntary context switches\n       1219422843015  instructions retired\n        353662133370  cycles elapsed\n            20218144  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/angular_bracket_006.json",
+      "sha256": "7dabc07d50c88e0e007a59e9680360e22875998e745ae0caabe5bb4e83ed9d46",
+      "wall_seconds": 33.9091115,
+      "max_rss_bytes": 192544768,
+      "swaps": 0,
+      "timer": "       33.97 real        33.18 user         0.23 sys\n           192544768  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25967  page reclaims\n                2134  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 159  voluntary context switches\n               31926  involuntary context switches\n        497985853041  instructions retired\n        133507569260  cycles elapsed\n            18514208  peak memory footprint\n"
+    }
+  ],
+  "measured_science_seconds": 121.258532667,
+  "development_and_test_allowance_seconds": 22,
+  "charge_seconds": 144,
+  "previous_phase_charge_seconds": 441,
+  "total_phase_charge_seconds": 585,
+  "phase_cap_seconds": 600,
+  "remaining_seconds": 15,
+  "cumulative_native_charge_seconds": 43689.9638246228
+}

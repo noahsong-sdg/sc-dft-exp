@@ -12,6 +12,8 @@ class MatchedGridReceiptTests(unittest.TestCase):
             ('matched_grid_probe.py',['--case','bulk'],'matched_bulk_005.json'),
             ('matched_grid_probe.py',['--case','stack'],'matched_stack_005.json'),
             ('depth_control_005.py',[],'depth_control_005.json'),
+            ('angular_control_006.py',[],'angular_control_006.json'),
+            ('angular_bracket_006.py',[],'angular_bracket_006.json'),
         ]:
             with self.subTest(script=script,args=args),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory)
