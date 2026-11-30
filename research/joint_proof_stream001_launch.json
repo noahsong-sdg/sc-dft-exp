@@ -1,0 +1,12 @@
+{
+  "session": 81027,
+  "guard_pid": 72846,
+  "scoped_caffeinate_pid": 72847,
+  "launcher_pid": 72514,
+  "public_admission": "208d82589061deeafd8407e35531b23522ef0109",
+  "phase": "waiting",
+  "guard_seconds": 3000,
+  "normal_seconds_required": 120,
+  "kernel_calls": 0,
+  "scientific_acceptance": false
+}
