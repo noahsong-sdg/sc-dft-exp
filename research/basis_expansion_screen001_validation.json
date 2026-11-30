@@ -1,0 +1,103 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/basis_expansion_screen001_result.json",
+    "bytes": 2428247,
+    "sha256": "018ee1c9d87168f529931f9efb2920cf329052bfa913af0a8d791da1a882644b"
+  },
+  "independent_rounded_interval_gershgorin_replay": true,
+  "all_prefix16_controls_equal": true,
+  "all_classifications_unchanged": true,
+  "rows": [
+    {
+      "side": 1,
+      "width": 16,
+      "replayed_lower": 0.9999997900336195,
+      "replayed_upper": 1.0000002099663825,
+      "positive_lower": true,
+      "condition_upper": 1.0000004199328514
+    },
+    {
+      "side": 1,
+      "width": 24,
+      "replayed_lower": 0.9999993186388245,
+      "replayed_upper": 1.0000006813612088,
+      "positive_lower": true,
+      "condition_upper": 1.0000013627233129
+    },
+    {
+      "side": 1,
+      "width": 32,
+      "replayed_lower": 0.999997618899386,
+      "replayed_upper": 1.0000023811005907,
+      "positive_lower": true,
+      "condition_upper": 1.000004762212544
+    },
+    {
+      "side": 1,
+      "width": 48,
+      "replayed_lower": 0.9999775081169858,
+      "replayed_upper": 1.0000224918827643,
+      "positive_lower": true,
+      "condition_upper": 1.000044984777571
+    },
+    {
+      "side": 1,
+      "width": 58,
+      "replayed_lower": -7.407128171641667e+17,
+      "replayed_upper": 7.404474112697677e+17,
+      "positive_lower": false,
+      "condition_upper": null
+    },
+    {
+      "side": 2,
+      "width": 16,
+      "replayed_lower": 0.9999997652095893,
+      "replayed_upper": 1.0000002347904218,
+      "positive_lower": true,
+      "condition_upper": 1.0000004695809428
+    },
+    {
+      "side": 2,
+      "width": 24,
+      "replayed_lower": 0.9999991721974262,
+      "replayed_upper": 1.0000008278025136,
+      "positive_lower": true,
+      "condition_upper": 1.0000016556064582
+    },
+    {
+      "side": 2,
+      "width": 32,
+      "replayed_lower": 0.999997738429435,
+      "replayed_upper": 1.0000022615704538,
+      "positive_lower": true,
+      "condition_upper": 1.0000045231512484
+    },
+    {
+      "side": 2,
+      "width": 48,
+      "replayed_lower": 0.9999725234796277,
+      "replayed_upper": 1.000027476519495,
+      "positive_lower": true,
+      "condition_upper": 1.0000549545498272
+    },
+    {
+      "side": 2,
+      "width": 58,
+      "replayed_lower": -3.788415323577428e+17,
+      "replayed_upper": 3.78987748736783e+17,
+      "positive_lower": false,
+      "condition_upper": null
+    }
+  ],
+  "analysis_outer_wall_s": 79.9,
+  "analysis_outer_peak_rss_bytes": 85491712,
+  "analysis_exit": 0,
+  "new_kernels": 0,
+  "new_moments": 0,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 0.03783708391711116,
+    "peak_rss_bytes": 35717120,
+    "additional_unguarded_cost": true
+  }
+}

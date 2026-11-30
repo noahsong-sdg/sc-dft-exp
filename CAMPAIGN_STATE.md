@@ -10,6 +10,20 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Basis expansion screen accepted:24/32/48directions PER SIDE have positive
+near-unit Gram bounds;48+48=96total, worstcondition1.0000549545498272.
+Full58perside remains uncertified (not rank-failure proof). Existing accepted
+Gram suffices for96candidate; no tighter-Gram run needed. Screen18879 terminal0
+79.90s/85491712B, exact16controls and independent rounded-interval Gershgorin
+replayPASSallclassifications. Read BASIS_EXPANSION_SCREEN_RESULT001.md.
+Next implement48-by58projections and sparse bipartite48-by48C/T tile blocks
+within existing native64limit; streaming owner/both readbacks/exactcontrols.
+Frozen32-path unchanged. Need sourcequalification/CI then one measured pilot
+before any full-pass allocation. No run/retry/capincrease admitted.
+Guard ledger40794.46045278991/cap41000;headroom205.5395472100936s.
+Goal incomplete.
+
+
 Fixed32-direction inverse family Frobenius certificate EXCLUDED: qualified
 saved audit and independent exact replay lower18.152465316541278>1. Stop
 Frobenius fitting for this fixed family; no broader operator/root failure.
