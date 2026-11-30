@@ -1,0 +1,12 @@
+{
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/state-metric-001/validate-prospective.py",
+    "bytes": 3623,
+    "sha256": "9ed15497473591698134e1290c98e45b7b6bee3d8b2842303bd2778941cf58b1"
+  },
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/state_metric001_result.json",
+    "bytes": 2216,
+    "sha256": "4dd705648f756f864555cdb08be49ad87f583c3db9cf158cbfb838dbb5f1eb27"
+  }
+}

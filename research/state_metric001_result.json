@@ -1,0 +1,64 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/state_metric001_manifest.json",
+    "bytes": 923,
+    "sha256": "0566797ee3173e5b8ec1e52465c92bb0ef98766c8ec55f0b04f75c6551ea5b25"
+  },
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_result.json",
+    "bytes": 273532,
+    "sha256": "40a5ae4ff07463b379c61b3b18b233277b93192988af2b142d45ef788dcd41a3"
+  },
+  "metric_definition": "H_j is exact stored binary64 evaluation of (1+Z_j)*dk_j*D_j*w_j, w=tanh(beta*abs(xi)/2)/(2abs(xi)), w(0)=beta/4; any positive H defines the norm. No reciprocity assumed.",
+  "metric_range": [
+    1.4698037590976963e-12,
+    0.0581853471158944
+  ],
+  "selected_output_rows": [
+    2,
+    18
+  ],
+  "weighted_projected_row_energy_lower": [
+    {
+      "numerator": "738292200566222151785383769259949208747",
+      "denominator": "79228162514264337593543950336"
+    },
+    {
+      "numerator": "36319274665802068890922828214903549473",
+      "denominator": "79228162514264337593543950336"
+    }
+  ],
+  "weighted_dual_row_energy_upper": [
+    {
+      "numerator": "187524004323912004579859716675745839",
+      "denominator": "1237940039285380274899124224"
+    },
+    {
+      "numerator": "1575997025846829238072823749296715247",
+      "denominator": "1237940039285380274899124224"
+    }
+  ],
+  "unweighted_basis_row_exact_square": [
+    {
+      "numerator": "1989292945639135886293970499753162400965355160044331865248547951059077522797386577621715",
+      "denominator": "1989292945639146568621528992587283360401824603189390869761855907572637988050133502132224"
+    },
+    {
+      "numerator": "31828687130226246573304671394540732015461636292699646242852715964444721097507267338262129",
+      "denominator": "31828687130226345097944463881396533766429193651030253916189694521162207808802136034115584"
+    }
+  ],
+  "operator_norm_square_lower": [
+    61.51647451982358,
+    0.3600823208078258
+  ],
+  "this_metric_excluded": true,
+  "general_metrics_excluded": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 24.276453459169716,
+    "peak_rss_bytes": 44630016,
+    "additional_unguarded_cost": true
+  }
+}
