@@ -10,21 +10,24 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Nonlinear saved-residual weight enclosure primitive implemented; qualificationLIVE.
-Read research/NONLINEAR_WEIGHT_ENCLOSURE001.md. Roottraced nonlinear-weights.bin
-->temperature_residual_apply DGEMV/checkpoints->inverse_inputs normalization/
-subtraction->inverse-correction->blockresolvent. Existingweightreadbacktolerance
-isnotrigorouserror. New35linePython encloses exact dk/2*gap/E*tanh(betaE/2),
-sharedsqrt/tanhintervals,exactFraction/outward,odd/zero/occupationboundary.
-4focusedPASS.003s/8scales/extreme/subnormal/domain.762compile/momentPASS.
-Fullsuite67150 terminalPASS1154tests248.278s/whole248.60/RSS188973056B/zeroswaps.
-Exact63e43bd CI46484727509SUCCESS1154tests203.788s/10skips/all4new/momentPASS.
-Savedall-weightanalysis65703 is LIVE;followterminal,no restart. Publishedrecipe
-NONLINEAR_WEIGHT_PRICE_ADMISSION001.md at1c35735 exactpublic/sourceverified.
-NEXT full+exactCI,thenALLsavedactiveweightintervals/independentcontrols,parent
-/state/microscopiccompatibilitypins and originalDGEMV/normalization/Berrorprice.
-No kernelregeneration/nativeguard/capexpansion/materialadmission.351ledger
-unchanged41706.9638246228/42000s,293.0361753772013sremain;goalactive/incomplete.
+All134807saved nonlinearweights nowinterval-bounded; savedreusecoarsebound fails.
+Read research/NONLINEAR_WEIGHT_PRICE_RESULT001.md +result/controlsJSON.
+2.16MBlocalpayloadhashed,paddingzero,8independent110digitactualcontrolsPASS.
+11402nativeoutside narrowexactintervals,maxdistance4.23516e-22 (floatingerror,
+notphysicsfailure); effectivephiinputerror<=4.92448179120519e-18. Original
+DGEMV/normalization/subtraction conditionalcoarseRerror7.23847899850037e-12Ry;
+Bfactor177141.805 amplifiesallowance1.2822372368978358e-6Ry,insufficienteta.
+NOTactualresidualerror/eta; kernel/arithmeticpremisesnotfullyrequalified.
+NEXT price/derive SINGLEbalanced nonlinearresidualRHS duringfirstprobe tiles
+versustighterBnorm; no fullchain usingfailedcoarsebound. Proposedfirstpass
+sidechannelK*chi thennormalize/subtract/B;carryBF0/Elater138thRHS,137probes
+unchanged. Unimplemented/unmeasured:needrigorouslogdepthround/underflowbounds,
+sourcefixtures andimmutableowner/partialtimingbeforematerialallocation.
+35linehelpersource63e43bd/CI46484727509qualified1154tests203.788s/10skips/
+all4new/momentPASS;local1154tests248.278s/RSS188973056B/zeroswaps,762compile.
+Savedscan34.04s/49348608B,controls.09s/28491776B,zeroswaps;no kernelcalls.
+351ledgerunchanged41706.9638246228/42000s,293.0361753772013sleft. No livejob/
+watch/capexpansion; goalactive/incomplete; unrelatedappsuntouched.
 
 Streamed E arithmetic driver QUALIFIED; local and exactCI PASS.
 Read research/STREAMED_E_ACTION001.md +source/localchecks/publicCIJSON.

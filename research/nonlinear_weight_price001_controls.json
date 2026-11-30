@@ -1,0 +1,57 @@
+{
+  "scope": "Eight independent high-precision material input controls only; not an all-entry independent interval proof or residual certificate",
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nonlinear_weight_price001_result.json",
+      "bytes": 7421,
+      "sha256": "411e4b66239b5b664378f3b9835dd43d5db009abbd468586ee02c53fb0a6293f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/NONLINEAR_WEIGHT_CONTROLS001.md",
+      "bytes": 2219,
+      "sha256": "d32d40cca4df2cd1dd5d3b264b63781aadae01f7e20d9ab8724f111f07a8efb6"
+    }
+  ],
+  "controls": [
+    {
+      "index": 0,
+      "independent_110_digit_reference_in_interval": true
+    },
+    {
+      "index": 31,
+      "independent_110_digit_reference_in_interval": true
+    },
+    {
+      "index": 63,
+      "independent_110_digit_reference_in_interval": true
+    },
+    {
+      "index": 66866,
+      "independent_110_digit_reference_in_interval": true
+    },
+    {
+      "index": 66867,
+      "independent_110_digit_reference_in_interval": true
+    },
+    {
+      "index": 67403,
+      "independent_110_digit_reference_in_interval": true
+    },
+    {
+      "index": 134805,
+      "independent_110_digit_reference_in_interval": true
+    },
+    {
+      "index": 134806,
+      "independent_110_digit_reference_in_interval": true
+    }
+  ],
+  "payload_hash_verified": true,
+  "actual_eta_certified": false,
+  "new_native_kernel_calls": 0,
+  "cost": {
+    "wall_s": 0.012541125062853098,
+    "peak_rss_bytes": 28459008,
+    "additional_saved_analysis": true
+  }
+}

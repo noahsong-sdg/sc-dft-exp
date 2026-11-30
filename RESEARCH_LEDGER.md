@@ -12252,3 +12252,20 @@ correctedresidualproxytracesto inverse-correction,notcertifiedBF0. UniformD0
 driverdoesnotconstruct nonlinearF0; separatelyqualifiedresidualrequired. Then
 immutableowner/build/partialpilotifpricefits.351ledgerunchanged/293.036sleft.
 No livejob;scientificgoal active/incomplete;unrelatedappsunmodified.
+
+## 2026-11-30 saved nonlinear occupation uncertainty and residual reuse limit
+
+Roottracedrawnonlinearweights through originalDGEMV/checkpoints,inversecorrection
+andblockT. New35lineexactinputweightenclosure4focusedPASS.003s;full1154PASS
+248.278s/whole248.60/RSS188973056B/zeroswaps;762compile/momentPASS. Exact
+63e43bd CI46484727509SUCCESS1154tests203.788s/10skips,all4new/momentPASS.
+Public1c35735recipeboundsALL134807activeweights;8publicb69d1d1 independent
+110digitactualcontrolsPASS,payloadhash/paddingverified. Phiinputerror4.92448e-18
+small; originalreductioncoarseRerror7.23848e-12timesBfactor177141.805 gives
+1.282237e-6Ry allowance,insufficienteta. Notactualerror/certifiedeta.
+NEXT pricebalancedSINGLEresidualRHS sharingfirstprobeKtiles versustighterBnorm,
+thenqualifyneededsource/owner;do notspendfullchainwiththisbound. ProposedBF0
+sidechannel enableslater138thRHS without extraF0kernelsweep;unimplemented.
+Savedscanwhole34.04s/49348608B,controls.09s/28491776B,zeroswaps;no nativecalls.
+351ledgerunchanged/293.036sremaining,no capexpansion,allhandlesterminal.
+Scientificgoalactive/incomplete;unrelatedappsunmodified.
