@@ -1,0 +1,130 @@
+{
+  "scope": "Complete saved original-G bound for missing20 directions of full116basis; no new kernel",
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_basis_gate001_result.json",
+      "bytes": 3406,
+      "sha256": "df93925ba8121250d42a46a6ceffb3d7e89df2f568e09b02af366040e532b96f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/full_basis_gate001_validation.json",
+      "bytes": 939,
+      "sha256": "2883e155521725ad87ca0863906244194bb249d9721637c0eee6cb14bd266999"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/FULL_BASIS_TAIL_ADMISSION001.md",
+      "bytes": 8488,
+      "sha256": "3d35e2ddedf664be60888255f379e01d8e8d2cc4324c45487c8ec3878daf7be8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/a_curvature_budget001_result.json",
+      "bytes": 4617,
+      "sha256": "7997be9668fb2226b729a595df9ff2d5ac61bd3eae9daa08370a913a4f036fa9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_manifest.json",
+      "bytes": 878861,
+      "sha256": "524942b6b87efc536e1ba36bdd413a26a9a3ba605b7886eedffb3f590f76f3bd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_summary_tile_enclosure.py",
+      "bytes": 3325,
+      "sha256": "3c67f24a8a7e2cd1d648d8aa7139d8c660ff53f7016196cff2960735877bc185"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stored_kernel_normalization_error.py",
+      "bytes": 1586,
+      "sha256": "d89bf2b18cb67c4937c265ba7e580adcab7a9b278720367666e274b89e819af8"
+    }
+  ],
+  "transform_payload": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/full-basis-gate-001/basis-transforms.json",
+    "bytes": 434386,
+    "sha256": "a803303b62b27107af497aac552f494b9bc8cb49fa38b67b5dda95751453eff5"
+  },
+  "blocks": [
+    {
+      "input_side": 0,
+      "columns": 66867,
+      "output_basis_side": 1,
+      "tail_direction_energy_uppers": [
+        0.025590951522865567,
+        0.019068953341006778,
+        0.05234297932339816,
+        0.04875719698792482,
+        0.04765013035896028,
+        0.03727336103723624,
+        0.045233615726187684,
+        0.31661852346368236,
+        366887.5536432431,
+        1336896585648.9978
+      ],
+      "tail_energy_upper": 1336896952537.144,
+      "projection_error_energy_upper": 1336888699120.8687,
+      "maximum_projection_errors": [
+        2.890450337762035e-08,
+        7.888581606079338e-08,
+        2.8200699867606454e-06,
+        1.0140513445835481e-05,
+        1.8465471528465782e-05,
+        4.492979135322366e-05,
+        9.762804042994938e-05,
+        0.009404667393824895,
+        13.703645165999717,
+        26164.913195483616
+      ]
+    },
+    {
+      "input_side": 1,
+      "columns": 67940,
+      "output_basis_side": 0,
+      "tail_direction_energy_uppers": [
+        0.04280534778192535,
+        0.016656173876388097,
+        0.065648999125939,
+        0.0560382498643267,
+        0.060784339230770305,
+        0.04218887485490223,
+        0.044723832720594485,
+        0.8522396014527499,
+        902142.3870849899,
+        1298704802270.219
+      ],
+      "tail_energy_upper": 1298705704413.787,
+      "projection_error_energy_upper": 1298697670438.754,
+      "maximum_projection_errors": [
+        3.3627732584128005e-08,
+        9.132693518212349e-08,
+        3.4718207197867024e-06,
+        7.071328168722487e-06,
+        2.4851469636088715e-05,
+        5.220892916908976e-05,
+        7.659254447032687e-05,
+        0.01992947046739922,
+        24.67942678863628,
+        29616.307019774744
+      ]
+    }
+  ],
+  "complete_input_columns": 134807,
+  "complete_orientations": 2,
+  "tail_energy_upper": 2635602656950.931,
+  "exclusion_threshold": 12.583873405581345,
+  "squared_Frobenius_lower": 0.0,
+  "family_Frobenius_certificate_excluded": false,
+  "exact_original_G_control_checks": 40,
+  "exact_S_times_Q_coefficients": true,
+  "nominal_dot_roundoff_and_coefficient_rounding_enclosed": true,
+  "original_G_reduction_and_normalization_enclosed": true,
+  "kernel_construction_error_enclosed": false,
+  "operator_norm_failure_proved": false,
+  "material_inverse_selected": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "new_native_calls": 0,
+  "cost": {
+    "wall_s": 22.578717041760683,
+    "peak_rss_bytes": 50757632,
+    "additional_unguarded_saved_analysis": true
+  }
+}
