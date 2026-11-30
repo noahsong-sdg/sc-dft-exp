@@ -1,0 +1,28 @@
+{
+  "accepted_result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_pilot001_result.json",
+    "bytes": 193652,
+    "sha256": "783047db0137616fb15912357cb3d01e46ebeb37fa071456c1356c4d07614854"
+  },
+  "columns": 512,
+  "rows": 32,
+  "exact_controls": 64,
+  "maximum_projected_entry_interval_width_upper": 1.249119276607296e-06,
+  "maximum_covariance_entry_interval_width_upper": 1.160053398045316e-06,
+  "tile_wall_s": [
+    2.6274732500314713,
+    2.525450666900724
+  ],
+  "full_tile_count": 528,
+  "linear_max_tile_forecast_s": 1387.3058760166168,
+  "forecast_is_guarantee": false,
+  "selected_spectral_upper_exceeds_selected_trace_lower": true,
+  "full_run_admitted": false,
+  "full_space_norm_certified": false,
+  "physical_response_verified": false,
+  "publication_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_pilot001_publication_recipe.py",
+    "bytes": 6744,
+    "sha256": "b202bd703a13f73fd468c49920e1ecb81991df3de6d3e501edf95c4b53131d9d"
+  }
+}

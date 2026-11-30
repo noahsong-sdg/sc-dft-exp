@@ -1,0 +1,13 @@
+{
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-pilot-001/readback-recipe.py",
+    "bytes": 1725,
+    "sha256": "4487a4018478a81b1b8efe744a11258a118d691f70bebf3db72b32485b18d59c"
+  },
+  "session": 35445,
+  "exit": 0,
+  "outer_wall_s": 72.27,
+  "peak_rss_bytes": 96600064,
+  "log_name": "/tmp/sc-dft-joint-projected-pilot001-readback.log",
+  "additional_unguarded_cost": true
+}

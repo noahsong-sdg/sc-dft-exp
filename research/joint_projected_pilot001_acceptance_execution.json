@@ -1,0 +1,13 @@
+{
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-pilot-001/acceptance-recipe.py",
+    "bytes": 2664,
+    "sha256": "fb408bd0d2c38bb57d661587f43724991f2e8028ea6cd6c231a25202bd8d36c4"
+  },
+  "session": 37577,
+  "exit": 0,
+  "outer_wall_s": 74.98,
+  "peak_rss_bytes": 93241344,
+  "log_name": "/tmp/sc-dft-joint-projected-pilot001-accept.log",
+  "additional_unguarded_cost": true
+}

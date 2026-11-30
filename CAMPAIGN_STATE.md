@@ -18,12 +18,12 @@ See research/JOINT_PROOF_STREAM_RESULT001.md and result/validation JSON.
 Guard1828.8030447084457s, sampled group peak100302848B (~95.66MiB).
 New ledger38898.21034712298s/cap41000; remaining2101.7896528770216s;
 historical11357.646588291973s separate, combined50255.85693541495s.
-Projected pilot001 guard PASS73.50856400001794s; all owned PIDs gone.
-Full receipt charged before readback; no numerical acceptance yet.
-Driver c00737d public CI46375400696 passed1037 tests.
-Fresh projected pilot staged3758pins,71.92s/~70.42MiB,512saved columns;
-public admission/manifest precede launch. ONE180s guard only, unchanged cap;
-no automatic retry/full pass. Next saved readback then separate persisted recheck. No automatic full pass.
+Projected pilot001 accepted after both saved analyses and standard parent check.
+512 saved columns/32rows/64exact controls; guard73.508564s/~102.20MiB peak.
+No owned job active. Partial spectral upper0.4224179132 exceeds trace lower
+0.3968340070; current Gershgorin does not demonstrate improvement. Next qualify a
+tighter small saved-covariance spectral enclosure before deciding full-pass value.
+No full run admitted. See research/JOINT_PROJECTED_PILOT_RESULT001.md.
 Complete norm, kernel construction, eta/root and physical goal remain open.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup

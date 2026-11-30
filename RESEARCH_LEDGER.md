@@ -10893,3 +10893,8 @@ Projected pilot001 public admission/manifest bytes verified at1e8dbcd before lau
 ## Projected pilot001 terminal charge before readback
 
 Session44196 terminal0. Guard PASS73.50856400001794s/180, watcher completed; launcher31400/guard31718/caffeinate31719/child37711 gone.337 receipts rehashed/reconciled. New38898.21034712298s/cap41000, remaining2101.7896528770216s, historical11357.646588291973s separate; combined50255.85693541495s. Accounting0.16s/40058880B additional overhead. Numerical acceptance remains false pending both saved analyses.
+
+
+## Projected pilot001 accepted; spectral tightness remains the next gate
+
+Both saved analyses terminal0:72.27s/~92.13MiB then74.98s/~88.92MiB;512records/64exact controls/covariance/identities agree, standard accepted-parent check passes. Guard73.508564s/~102.20MiB charged earlier; ledger38898.21034712298/cap41000 unchanged. Selected Gershgorin upper0.42241791322743893 >trace lower0.39683400695966653, so selected improvement not shown. Next qualify tighter small saved-covariance spectral enclosure; no full run admitted. Full scientific objective incomplete.
