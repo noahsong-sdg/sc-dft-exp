@@ -10,6 +10,26 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Normal material band-sum diagnostic001 complete, independently replayed sixsums.
+Read research/NORMAL_SUM_RULE_RESULT001.md and normal_sum_rule001_result/
+validationJSON. ALLsigned band6/7 raw nodes + other24 singletonbands512states
+perband/side. Nside1 -2.96209e-4/+4.35978e-4/+3.94955e-4 across32second/
+32fourth/64fourth; side2 -.00954401/-.00881183/-.00885285. Singleton totals
++.000171146/-.009076657unchanged, explaining side difference. Native coarse
+singleton sampling differsfromfine periodic derivative measure; source traced,
+no rootcausebug isolated. Not stiffnesserror/Wardvertexbound. Corrected
+SC-minus-normal cancels N algebraically atzero gap, so keep it; do not renormalize
+or repair withgapconditioning. Next materialreference must accountdiscrete
+product-rule/measure mismatch, explicitlymapping/bounding SINGLESTATESUBTRACTED
+observable (prior tinycontribution remainsvalid). No newkernel/helper/guard.
+Primary12.09s/67.13MiB; replay8.60s/98.23MiB, zeroswaps;4721pins match.
+12cache/assignment acceptedhashes checked; exactstoredsum and independent
+combinedterms/perbandreplay agree1.735e-18. Sourceunchanged, handles20875/6044
+terminal0. Extraunguardedcost. Ledger346/41616.82373191463/cap42000unchanged.
+Fullgoal remainsincomplete; no newnativeactionadmitted; unrelateduntouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Direct retained-kernel projection001 succeeds for two columns, direction58:
 L0 [-.003961879030498760,-.003961879030497921], R0global66867
 [.0032724874884883636,.0032724874884891347], widths<8.4e-16.

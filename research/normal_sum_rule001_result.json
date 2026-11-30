@@ -1,0 +1,115 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/normal_sum_rule001_manifest.json",
+    "bytes": 1092757,
+    "sha256": "0efc4ccf9f9d138d79e4c552337026c78972bd864bdb3d0e24fbc9995bc33252"
+  },
+  "cases": [
+    {
+      "label": "32-second",
+      "root": "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001",
+      "beta": 78943.75620101669,
+      "rows": [
+        {
+          "side": 1,
+          "paramagnetic": 0.008155471147583054,
+          "curvature": -0.008622826411396056,
+          "single_state": 0.0001711461725192527,
+          "normal_sum_defect": -0.0002962090912937482,
+          "absolute_term_sum": 0.8372715940921318,
+          "single_state_count": 12288,
+          "exact_stored_term_sum_rounding_check": true
+        },
+        {
+          "side": 2,
+          "paramagnetic": 0.008155471147583054,
+          "curvature": -0.008622826411396056,
+          "single_state": -0.0090766572882978,
+          "normal_sum_defect": -0.009544012552110803,
+          "absolute_term_sum": 0.8503457332788616,
+          "single_state_count": 12288,
+          "exact_stored_term_sum_rounding_check": true
+        }
+      ],
+      "cache_bands": [
+        6,
+        7
+      ],
+      "cache_all_signed_nodes": true
+    },
+    {
+      "label": "32-fourth",
+      "root": "/Users/noahs/Developer/sc-dft-exp/research/raw/public-fourth-response32-001",
+      "beta": 78943.75620101669,
+      "rows": [
+        {
+          "side": 1,
+          "paramagnetic": 0.008887658173774283,
+          "curvature": -0.008622826411396056,
+          "single_state": 0.0001711461725192527,
+          "normal_sum_defect": 0.0004359779348974807,
+          "absolute_term_sum": 0.8380038610460454,
+          "single_state_count": 12288,
+          "exact_stored_term_sum_rounding_check": true
+        },
+        {
+          "side": 2,
+          "paramagnetic": 0.008887658173774283,
+          "curvature": -0.008622826411396056,
+          "single_state": -0.0090766572882978,
+          "normal_sum_defect": -0.008811825525919572,
+          "absolute_term_sum": 0.8510779182768886,
+          "single_state_count": 12288,
+          "exact_stored_term_sum_rounding_check": true
+        }
+      ],
+      "cache_bands": [
+        6,
+        7
+      ],
+      "cache_all_signed_nodes": true
+    },
+    {
+      "label": "64-fourth",
+      "root": "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001",
+      "beta": 78943.75620101669,
+      "rows": [
+        {
+          "side": 1,
+          "paramagnetic": 0.008846635348359323,
+          "curvature": -0.008622826411396056,
+          "single_state": 0.0001711461725192527,
+          "normal_sum_defect": 0.0003949551094825204,
+          "absolute_term_sum": 0.8379628386119254,
+          "single_state_count": 12288,
+          "exact_stored_term_sum_rounding_check": true
+        },
+        {
+          "side": 2,
+          "paramagnetic": 0.008846635348359323,
+          "curvature": -0.008622826411396056,
+          "single_state": -0.0090766572882978,
+          "normal_sum_defect": -0.008852848351334533,
+          "absolute_term_sum": 0.8510369006658355,
+          "single_state_count": 12288,
+          "exact_stored_term_sum_rounding_check": true
+        }
+      ],
+      "cache_bands": [
+        6,
+        7
+      ],
+      "cache_all_signed_nodes": true
+    }
+  ],
+  "checked_input_identities": 4721,
+  "scope": "Normal periodic-band integration-by-parts diagnostic with full signed raw band6/7 moments and other24 native single-state bands. Finite-difference/energy quadrature need not satisfy continuum product rule. Not an observable error bound, Ward-vertex certificate or physical response.",
+  "transcendental_roundoff_enclosed": false,
+  "physical_response_verified": false,
+  "new_kernel_calls": 0,
+  "cost": {
+    "wall_s": 12.032387041952461,
+    "peak_rss_bytes": 70385664,
+    "additional_unguarded_cost": true
+  }
+}
