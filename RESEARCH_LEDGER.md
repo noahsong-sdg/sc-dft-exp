@@ -10407,3 +10407,11 @@ sweep/emits missing outputs, strict arithmetic and staleartifactchecks.
 978fulltestsPASS(including7v3tests/nativefixtures/makeplan);685compile/moment/
 diffPASS. Prior defectCI46335716391PASS. No material adoption/nativecalls/
 capincrease; launcher/readback/costadmission remain next.
+
+### Fresh joint build owner v3 source
+
+Corrected executable-version gap with immutable v3buildowner selecting v3driver/
+jointcollector/exact19sourcecompiles, strictflags/referencepins/902cachechecks.
+6focusedtestsPASS0.135s;984fulltestsPASS192.454s;687compile/moment/diffPASS.
+No actual native build/material work/capincrease. SourceCI/admission and fresh
+guardedbuild/persisted recheck are next. research/NATIVE_JOINT_BUILD_V3.md.

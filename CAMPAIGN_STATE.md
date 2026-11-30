@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: version3 joint native producer source (last section below);
+Latest checkpoint: version3 fresh joint-build owner source (last section below);
 no native study active. Current native total35992.47109883124s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -3092,3 +3092,16 @@ Next qualify versioned material owner/readback with complete coverage/preserved
 controls/persisted independent checks; price one full sweep and any prospective
 scientific-value ceiling decision before launch. Details
 research/NATIVE_JOINT_PRODUCER_V3.md. Goal remains incomplete.
+
+## Version3 joint source-build owner qualified locally
+
+New temperature_cross_projection_build_v3.py selects only v3driver/joint
+collector with exact19source/object closure; historical v2exe cannot be relabeled.
+6focusedtestsPASS0.135s;984fulltestsPASS192.454s;687compile/moment/diffPASS.
+No actual native build/result/material sweep yet. DriverCI46336315124 pending
+at last check; build-owner CI must also be green before execution. Native
+35992.47109883124s/cap36500 unchanged;507.528901sheadroom. Next stage/publish
+a fresh60sguardedbuild admission after exactCI,120quietnormal/3GiB, chargewhole
+guard, independently recheck19compiles/reference links/902cachecontrols. Then
+finish full material launcher/readback and cost/value admission. See
+research/NATIVE_JOINT_BUILD_V3.md. Actual scientific goal remains incomplete.
