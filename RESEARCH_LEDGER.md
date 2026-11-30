@@ -11208,3 +11208,11 @@ moment_refinement and diffPASS. No separate typecheck. Original3670parent pins
 preflightPASS4.795243s/31162368B. Tests/build/preflight/model/publication cost
 additional, not zero.343guarded receipts41425.66046037292/cap42000 unchanged.
 Public exact-sourceCI required before prospective saved-data audit. Goal incomplete.
+
+## Prospective omitted-support exact audit001
+
+Sourcefdf992e1c90f650f6d36cfaeaadadddf2e4c134f /CI46420431136SUCCESS:1084tests192.002s/9platform skips; all3new tests ran, momentPASS.
+Final local1084tests242.042s/no skips,733compile/moment/diffPASS. Stage4.518366375s/31326208B additional;3685pins include full3670accepted2K closure, all old result outputs/receipt/watch, native sources, newhelper and exactcopiedrecipes.
+Public admission/manifest and source identities before execution; download-byte
+verify before main/independent readback. No audit run yet. No kernels/native
+allocation; guarded ledger41425.66046037292/cap42000 unchanged. Goal incomplete.
