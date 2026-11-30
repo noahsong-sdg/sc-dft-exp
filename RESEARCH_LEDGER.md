@@ -11383,3 +11383,9 @@ cache/state. Separate signed/absolute velocity-curvature terms with exact
 rational sums of evaluated binary64 coefficients; reconstruct accepted total.
 Conditional perturbation requirement only, no actual derivative-error claim.
 No new kernels/guard/cap; publish and byteverify before execution.
+
+Curvature saved audit001 stopped on unsupported raw-second nonnegativity;
+exit1/5.79s/131039232B, no result. Signed tiny entries exist in native cache.
+Correction002 removes only this assumption, preserves failed recipe and all
+payloads. Whole exact signed decomposition versus accepted total is regression;
+no clipping/newkernels/native receipt. Public prospective002 before execution.
