@@ -1,0 +1,41 @@
+{
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/direct-gram-001/spectral-prospective.py",
+    "bytes": 2556,
+    "sha256": "9dfce9c6d44b4d34db10a0dff673968810dc9b7e5092487e4083cac067120bf0"
+  },
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_result.json",
+      "bytes": 703313,
+      "sha256": "ac52a0ddd26a12d860f67d71c9d044a306d430501038671896e4a14978771994"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_terminal_accounting.json",
+      "bytes": 1093,
+      "sha256": "c2c87878edda29456337d39b6d022f6f7a40828691982d0a30f06e93bc8eba1e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/symmetric_spectral_enclosure.py",
+      "bytes": 3932,
+      "sha256": "9d2f7b8a665732350fbb0518534fe9441240a851c8ee7a4e1656550bb1077afd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_symmetric_spectral_enclosure.py",
+      "bytes": 4914,
+      "sha256": "68885e128dd3a6516be2eeacee1a457362934f6a84fb94e7374d7cdeaf8a0e59"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/block_frobenius_enclosure.py",
+      "bytes": 3320,
+      "sha256": "9119402d1287e90b35eb2b0c63c0dd95f96ad6fa694249ca836506b027f9e3f3"
+    }
+  ],
+  "source_commit": "b7298cd8e3f37d3f1f64e7dc5265049d152a62bb",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "b7298cd8e3f37d3f1f64e7dc5265049d152a62bb",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46429703286"
+  }
+}
