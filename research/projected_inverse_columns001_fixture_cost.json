@@ -1,0 +1,34 @@
+{
+  "scope": "Synthetic arithmetic cost only; no material inputs, original-factor controls or full-path forecast",
+  "rows": [
+    {
+      "basis_directions": 116,
+      "columns": 8,
+      "native_calls": 12,
+      "native_row_and_inner_dimensions": 58,
+      "wall_s": 0.15575295826420188,
+      "process_peak_rss_bytes": 31571968,
+      "maximum_preconditioned_square_width": 4.440892098500626e-16,
+      "maximum_defect_square_width": 1.1102230246251565e-16
+    },
+    {
+      "basis_directions": 116,
+      "columns": 256,
+      "native_calls": 12,
+      "native_row_and_inner_dimensions": 58,
+      "wall_s": 2.1543475412763655,
+      "process_peak_rss_bytes": 60440576,
+      "maximum_preconditioned_square_width": 4.440892098500626e-16,
+      "maximum_defect_square_width": 1.1102230246251565e-16
+    }
+  ],
+  "executable": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/interval-transport-pilot-001/interval-tile-product.x",
+    "bytes": 34184,
+    "sha256": "6c820b7dfe1b8ac898c4303052ec3a55f3ae6525718a4b0508716e3441bd01d8"
+  },
+  "input_construction_timed": false,
+  "material_cost_established": false,
+  "whole_workflow_cost_established": false,
+  "additional_fixture_cost": true
+}

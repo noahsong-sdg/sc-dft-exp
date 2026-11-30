@@ -12104,3 +12104,13 @@ Explicitnonorthogonal inverse/BA/defect formulas pass224exact column identities
 and8Galerkin/8negativeGram controls. See A_CURVATURE_BUDGET_RESULT001.md and
 PROJECTED_INVERSE_DESIGN001.md. No newnativeguard/build/cap increase;350ledger
 unchanged. Nextsavedcolumn intervalprototype before fullpass. Goalincomplete.
+
+## 2026-11-30 block inverse arithmetic qualified
+
+Two-block interval helper source379bd7a passed local1135tests,757compile and
+moment; exact public CI46468986770 passed1135tests199.486s/10platform skips,
+all5newtests ran. Synthetic116direction arithmetic took.15575s for8columns
+and2.15435s for256columns; peak60440576B,whole2.51s,zero swaps. Fixtureonly,
+not material cost or accepted inverse. Scientificgoal incomplete;350receipt
+ledger unchanged,remaining293.2979080853984s. Next prospectively admitted
+savedcompleteLEFT-column material prototype with formation/error controls.

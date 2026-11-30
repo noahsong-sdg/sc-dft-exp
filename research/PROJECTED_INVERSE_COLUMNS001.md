@@ -62,3 +62,15 @@ swaps;757Python files py_compile with doraise;moment_refinement.py exit0. All
 no separate application build/typecheck configured. git diff --cached --check
 is the final publication whitespace gate. These are additional workflow costs,
 not material native ledger time. Exact-source public CI follows publication.
+
+Exact source379bd7a5a7c6bcfbd668e1714757b97dde66a5e9 passed public CI
+46468986770:1135tests199.486s,10platform skips; all5new tests ran and moment
+refinement passed. See projected_inverse_columns001_ci.json.
+
+A separate synthetic arithmetic cost check used116directions and the pinned
+qualified native executable. Eight columns took0.155752958s at31571968B
+cumulative peak RSS;256columns took2.154347541s at60440576B. Whole process
+2.51s/60440576B/zero swaps. Input construction was outside each helper timer.
+These figures establish fixture cost only: actual material interval widths,
+input loading/formation and whole-study cost remain unmeasured. See
+projected_inverse_columns001_fixture_cost.json. No material pilot admitted.

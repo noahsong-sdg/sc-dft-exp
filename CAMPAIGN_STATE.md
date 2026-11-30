@@ -10,16 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Replacement-inverse block arithmetic implemented; localfinalgatePASS; exactCI pending.
+Replacement-inverse block arithmetic qualified; local gate and exact public CI PASS.
 Read research/PROJECTED_INVERSE_COLUMNS001.md. Newprojected_inverse_columns_v1.py
 84non-testlines composes two1..64directionblocks through unchangednativeproduct;
 12calls forbothBA/defectcolumns. 116rankfixtureallcalls58wide;128boundaryand
 130/257oversize rejection,nonorthogonalnonsymmetric dense andintervalcontrolsPASS.
 Full1135PASS236.853s/whole237.11s/RSS175767552B/zero swaps;757compile/momentPASS.
-No materialuse until exactsuccessfulCI. No nativeguard/study/watch launched.
+Exact source379bd7a CI46468986770 PASS:1135tests199.486s/10platform skips; all5newtests ran, momentPASS. No nativeguard/study/watch launched.
 350receipts rehashed inprojected_inverse_columns001_budget_audit.json;60s fits
 but MATERIAL PILOT NOT YET ADMITTED. Remaining293.2979080853984s/cap42000.
-NEXT exactCI then prospective savedcompleteLEFT-column prototype (e.g.0/63),
+Synthetic arithmetic:8columns .15575s/30.11MiB;256columns2.15435s/57.64MiB.
+Whole fixture2.51s/57.64MiB/zero swaps; no material/full-path timing inferred.
+NEXT prospective savedcompleteLEFT-column prototype (e.g.0/63),
 actual formation/Gram/trueD/normalizationinputs plusindependentdensecontrols;
 RIGHT inputcoverage partialinexistingpilot, do NOT present itasfullorientation.
 Diagnostic K only measureswidth/cost, notfitted/acceptedNb inverse. FullG/native
