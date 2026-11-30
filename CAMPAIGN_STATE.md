@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: all-state mathematical derivative001 (last section below);
+Latest checkpoint: complete-output corrected pilot defect001 (last section below);
 no native study active. Current native total35992.47109883124s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -3065,3 +3065,15 @@ CI pending during saved analysis, no native admission. Details
 research/OCCUPATION_DERIVATIVE_INPUT_RESULT001.md and resultJSON. Next feed D
 intervals to corrected pilot defect, then price complete input coverage; full
 conditioning/physical response/coldstart objective remains incomplete.
+
+## Corrected pilot defect001 — D uncertainty included, input coverage partial
+
+First64LEFT E=I-Bnew*(I-A*D) columns now cover both134807-stateoutputblocks.
+Restricted Frobenius upper0.10630665663911741, not full q0. Stored D0 and
+mathematical D remain distinct.3634pins/9focusedtests/64persisted boundchecksPASS.
+30.886227s/70713344B, zero native calls; sourceCI46335211219SUCCESS.
+Native unchanged35992.47109883124s/cap36500;507.528901sheadroom, no native study.
+See research/CORRECTED_DEFECT_COLUMN_RESULT001.md. Next review complete joint
+producer retaining original64kernelcontrols, qualify source/CI/full readbacks,
+and publish a measured scientific-value/cost admission before any full pass or
+cap extension. Full conditioning and physical response goal remains incomplete.

@@ -10389,3 +10389,12 @@ extra/not separately timed; failed raw001 preserved, accepted fresh raw002.
 Source2cbec9c published before application; local971testsPASS,CIpending.
 No full q0/K/root/physical acceptance. Exact recipe/result limits in
 research/OCCUPATION_DERIVATIVE_INPUT_RESULT001.md.
+
+### Corrected pilot defect001, mathematical D distinct from D0
+
+Complete output for64LEFTinputs, restricted Frobenius upper0.10630665663911741.
+Fresh V/P/N/H transport includes same-side subtraction, both Grams, D intervals.
+3634pins/9focusedtests/64persisted exactboundchecksPASS; sourceCI46335211219PASS.
+30.88622700003907s/70713344B,0nativecalls/capchange. Full q0/root/physical
+response not established. Exact recipe/limits in
+research/CORRECTED_DEFECT_COLUMN_RESULT001.md.
