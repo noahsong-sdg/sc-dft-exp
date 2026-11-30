@@ -1,0 +1,213 @@
+{
+  "scope": "All saved native nonlinear-weight input intervals and conditional coarse residual-error pricing; not actual eta/root certification",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "63e43bd48e98b5484aa16c287c14c968d4916ad4",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46484727509"
+  },
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_inverse001_manifest.json",
+      "bytes": 729680,
+      "sha256": "2d178244e208409509fedd6197908a206df89b0f3fe240ca672bbfa3df82b68a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_inverse001_result.json",
+      "bytes": 6594,
+      "sha256": "b7f646561631a28b40fd097ecbb9f747b7a66c595748af3e2796b6c5942203d0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream001_manifest.json",
+      "bytes": 3005999,
+      "sha256": "04e5235bb815e4f32b2b8bf73b426fc7649d0bd595b70ef8e55faf474a39537d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_proof_stream001_result.json",
+      "bytes": 4464,
+      "sha256": "8759c7250c81f9412f0d36b34c304670c317d64d15a960b3569cac54e6edc80e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/complete_e_error_price001_result.json",
+      "bytes": 8928,
+      "sha256": "efc7e4d446cf5878eb1ef4c2763c18f97c255c7c27476d2f77f72ced9638b39a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/frozen_action_error_price001_result.json",
+      "bytes": 5341,
+      "sha256": "3686b0f7a2c1bcf44735a88014863a24061d911a64b7e63f5d12319f9a2d7b91"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/a_curvature_budget001_result.json",
+      "bytes": 4617,
+      "sha256": "7997be9668fb2226b729a595df9ff2d5ac61bd3eae9daa08370a913a4f036fa9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/nonlinear_weight_enclosure.py",
+      "bytes": 1432,
+      "sha256": "1e8b33fb6e48fd4ac88d32c34f2a9daff61bd6f76cb1093a3dc77ea9aefeb23d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/occupation_derivative_enclosure.py",
+      "bytes": 2145,
+      "sha256": "5bf88f5d5d6840922be71e57a3c01dde15f574842254137578d52cd185a221b9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/thermal_weight_enclosure.py",
+      "bytes": 2651,
+      "sha256": "bfa4c1969ec332ce0622683dc776ba53b6a9fd2a0d9f8af48f5d15012c718200"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/NONLINEAR_WEIGHT_PRICE_ADMISSION001.md",
+      "bytes": 7885,
+      "sha256": "4728bf700fac05127f1d767c29c90a4cad7bc7d777f3effcad786585c8e6cdda"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_validation002_manifest.json",
+      "bytes": 727020,
+      "sha256": "d59d17bdd75d0934bd4372950d2ce7f074ffaedb47d2e23b72eab89366d4ebdb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/temperature_occupation_validation002_result.json",
+      "bytes": 22016,
+      "sha256": "5df0b5419f1250845d871987e8823620f53e04bfba20b5ab2395073135275220"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+      "bytes": 5392280,
+      "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-validation-2k-002/nonlinear-weights.bin",
+      "bytes": 1087040,
+      "sha256": "ba0ee079d389d6ebc519422517517b525bc0fbf021141cff4e65a4a709714890"
+    }
+  ],
+  "counts": [
+    66867,
+    67940
+  ],
+  "beta": 78943.75620101669,
+  "state": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+    "bytes": 5392280,
+    "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+  },
+  "native_weights": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-occupation-validation-2k-002/nonlinear-weights.bin",
+    "bytes": 1087040,
+    "sha256": "ba0ee079d389d6ebc519422517517b525bc0fbf021141cff4e65a4a709714890"
+  },
+  "payload": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/nonlinear-weight-interval-001/nonlinear-weight-intervals.bin",
+    "bytes": 2156912,
+    "sha256": "0f4bdf9092e02b4b8f1e7128dbb390c3045e7101b1859d0feef44ea5680b3283"
+  },
+  "layout": "binary64 lower/upper per active input column; LEFT then RIGHT",
+  "active_weight_intervals": 134807,
+  "padding_zero_verified": true,
+  "native_weights_outside_exact_weight_interval": 11402,
+  "max_native_chi_distance_upper": 4.235164736271502e-22,
+  "effective_phi_input_error_norm_upper": 4.92448179120519e-18,
+  "effective_native_phi_norm_upper": 0.027727661448025357,
+  "gap_norm_upper": 0.03553548298014907,
+  "representative_controls": [
+    {
+      "index": 0,
+      "xi": -3.9948492696724163,
+      "gap": -0.00010675065846549375,
+      "dk": 0.001953125,
+      "interval": [
+        -2.6095775543250198e-08,
+        -2.6095775543250194e-08
+      ]
+    },
+    {
+      "index": 31,
+      "xi": -6.134948096876012e-06,
+      "gap": 9.156111866385018e-05,
+      "dk": 3.755828764004607e-08,
+      "interval": [
+        1.87103866018506e-08,
+        1.8710386601850602e-08
+      ]
+    },
+    {
+      "index": 63,
+      "xi": 0.011667866336920739,
+      "gap": -4.8309657596675485e-05,
+      "dk": 0.00013798522097365623,
+      "interval": [
+        -2.856546968119127e-07,
+        -2.8565469681191264e-07
+      ]
+    },
+    {
+      "index": 66866,
+      "xi": 3.3488822714176245,
+      "gap": -6.801924464396164e-05,
+      "dk": 0.001953125,
+      "interval": [
+        -1.9834989169624884e-08,
+        -1.983498916962488e-08
+      ]
+    },
+    {
+      "index": 66867,
+      "xi": -3.991143265401115,
+      "gap": -9.786838654189004e-05,
+      "dk": 0.001953125,
+      "interval": [
+        -2.3946671379127927e-08,
+        -2.3946671379127924e-08
+      ]
+    },
+    {
+      "index": 67403,
+      "xi": 2.9443147313002362,
+      "gap": -7.561052457620762e-05,
+      "dk": 0.001953125,
+      "interval": [
+        -2.5078298218987574e-08,
+        -2.507829821898757e-08
+      ]
+    },
+    {
+      "index": 134805,
+      "xi": 3.2534515250189417,
+      "gap": -8.01874233984235e-05,
+      "dk": 0.001953125,
+      "interval": [
+        -2.4069216964369e-08,
+        -2.4069216964368998e-08
+      ]
+    },
+    {
+      "index": 134806,
+      "xi": 3.606350099946083,
+      "gap": -6.131067977766185e-05,
+      "dk": 0.001953125,
+      "interval": [
+        -1.660230123320959e-08,
+        -1.6602301233209586e-08
+      ]
+    }
+  ],
+  "reference_DGEMV_operation_ceiling": 205952,
+  "conditional_native_residual_error_upper": 7.23847899850037e-12,
+  "conditional_B_times_residual_error_upper": 1.2822372368978358e-06,
+  "B_factor_norm_upper": 177141.80522779483,
+  "original_kernel_identity_and_arithmetic_premises_fully_requalified": false,
+  "old_stored_corrected_vector_is_not_actual_eta": true,
+  "material_eta_certified": false,
+  "kernel_construction_error_enclosed": false,
+  "powered_norm_or_root_accepted": false,
+  "physical_response_verified": false,
+  "new_native_kernel_calls": 0,
+  "native_cap_increase_admitted": false,
+  "cost": {
+    "wall_s": 33.898629415780306,
+    "peak_rss_bytes": 44318720,
+    "additional_saved_analysis": true
+  }
+}
