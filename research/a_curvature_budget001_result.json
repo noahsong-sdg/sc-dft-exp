@@ -1,0 +1,117 @@
+{
+  "target": "Complete stored-kernel A nonlinear transport pricing for any later independently bounded B",
+  "counts": [
+    66867,
+    67940
+  ],
+  "rank": 58,
+  "beta": 78943.75620101669,
+  "state": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+    "bytes": 5392280,
+    "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+  },
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_manifest.json",
+      "bytes": 857794,
+      "sha256": "4aef956e9b5e895585848813c75deba1b27ab9a8fef7cf2ef6a9721fee0e39ff"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_result.json",
+      "bytes": 7356,
+      "sha256": "2948aeec22f954b21535928ce82df31d3c418596c7b344f2fc94131ec533b556"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/occupation_curvature_input001_result.json",
+      "bytes": 2483,
+      "sha256": "6d7837212d03bdc96c94805aa11b970bb2013a832773c5c774ce99dd6efa4f7f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/occupation-curvature-001/curvature-upper.bin",
+      "bytes": 1078456,
+      "sha256": "d100a7eb4d5c23a3e57ddf41714457e1b5805b3a66609f93cad8a74f1def49e3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/A_CURVATURE_BUDGET_ADMISSION001.md",
+      "bytes": 6579,
+      "sha256": "60f165827289e5f1c06e768e542b0bdb8ab4a41556bba4235e2c0e67b2c15ecd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_reuse_pilot001_terminal_accounting.json",
+      "bytes": 1002,
+      "sha256": "5e92ec23ee497bbbe1b1ad775f246a83a13cb124730b9a652a39007d67b25312"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/contraction_summary_enclosure.py",
+      "bytes": 2320,
+      "sha256": "2c46a0a867a02b36d19c5981c47b2e5efeb9f0a68d09ac3a804bcbeb69209ef7"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/stored_kernel_normalization_error.py",
+      "bytes": 1586,
+      "sha256": "d89bf2b18cb67c4937c265ba7e580adcab7a9b278720367666e274b89e819af8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/occupation_curvature_enclosure.py",
+      "bytes": 1046,
+      "sha256": "8c013bd58835eaa06c417b7b4de64106ff8015d2718292668a49142824944879"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/block_frobenius_enclosure.py",
+      "bytes": 3320,
+      "sha256": "9119402d1287e90b35eb2b0c63c0dd95f96ad6fa694249ca836506b027f9e3f3"
+    }
+  ],
+  "payload": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/a-curvature-budget-001/a-column-square-intervals.bin",
+    "bytes": 2156912,
+    "sha256": "da1e693ab6ecea5f201ccc5a138dd5f9d33d4c2a4751f5926c70a5f40e9080e3"
+  },
+  "layout": "little-endian binary64 lower/upper per input column; LEFT then RIGHT",
+  "blocks": [
+    {
+      "input_side": 0,
+      "input_states": 66867,
+      "output_states": 67940,
+      "maximizing_global_column": 16467,
+      "maximum_weighted_column_square_upper_exact": {
+        "numerator": 27533223050592635296354886360821637800584010205,
+        "denominator": 1361129467683753853853498429727072845824
+      },
+      "nonlinear_column_bound_upper": 4497.579081843756,
+      "frobenius_weighted_square_upper": 16581060286.20028
+    },
+    {
+      "input_side": 1,
+      "input_states": 67940,
+      "output_states": 66867,
+      "maximizing_global_column": 118348,
+      "maximum_weighted_column_square_upper_exact": {
+        "numerator": 230298856041141640304099577701950022167446866513,
+        "denominator": 10889035741470030830827987437816582766592
+      },
+      "nonlinear_column_bound_upper": 4598.870481885312,
+      "frobenius_weighted_square_upper": 17770895920.90685
+    }
+  ],
+  "A_nonlinear_column_upper": 4598.870481885312,
+  "formula": "K_B <= ||B||2 * max_j(ell_j * ||A[:,j]||2); no new B norm supplied",
+  "complete_input_columns": 134807,
+  "checked_parent_bindings": 3701,
+  "minimum_stored_Z_denominator_lower": 1.0108028722358873,
+  "relative_thermal_weight_error_upper": 4.428254511642619e-16,
+  "kernel_construction_error_enclosed": false,
+  "uncertain_xi_Z_beta_enclosed": false,
+  "new_inverse_norm_supplied": false,
+  "new_inverse_K_certified": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "new_native_kernel_calls": 0,
+  "guarded_native_total_unchanged_s": 41706.7020919146,
+  "cost": {
+    "wall_s": 17.06366083305329,
+    "process_peak_rss_bytes": 52084736,
+    "additional_unguarded_cost": true
+  }
+}
