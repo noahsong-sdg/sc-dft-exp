@@ -12222,3 +12222,19 @@ Primarywhole6.19s/41992192B,independent4.51s/43761664B,zeroswaps;savedoverhead.
 No A/trueD/input/repeatedEerrors yet;no q/eta/root/physicalresult. Nextcomplete
 E-error/paddingpricebeforematerialchainadmission.351receiptledgerunchanged;
 remaining293.0361753772013s/42000cap. No livejob/unrelatedapps touched.
+
+## 2026-11-30 complete conditional E-action error and power padding
+
+All134807columns include A-normalization/thermal error,trueDvsD0,multiplication,
+orderedforward,Brounding andbothsubtractions. ConditionalEerroralpha
+.00011639147484865709,signfirsterror.04273437860902608. OldM-only2steppadding
+1.06551 cannotcertifyq<1,butobservedh1/h2 canpriceasharperfixedE3 transport
+usingthefixedE2normtestevent. HYPOTHETICALh1=4,h2=.125 =>M2=.783682,
+E3error.0364067,h3<.3635933 sufficesq3<=.8. No h/q/eta measured/adopted.
+Exactinteger independentallcolumn5weightedtotals,15scalars/60planningfields/
+paddingmatch and2noncommutingidentitycontrolsPASS; no tolerance. Primarypublic
+79f9bd1 whole7.68s/42500096B; independentbb2fadf.51s/44875776B;zeroswaps.
+Savedanalysis only;sourceunchanged6c8039e/qualifiedCI. NEXT versioned138RHS
+strictimmutableD0*x/J/E driver+fixtures,partialmaterialtimingadmissionbefore
+fullchain. No prematureBnormoptimization;no nativeguard/capincrease.351ledger
+unchanged,293.0361753772013sleft. Physicalgoal active/incomplete;appsunmodified.

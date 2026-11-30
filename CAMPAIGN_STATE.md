@@ -10,6 +10,23 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Complete ordinary E-action error price independently replayed; no material action.
+Read research/COMPLETE_E_ERROR_PRICE_RESULT001.md +result/validationJSON.
+All134807column exactintegerweighted sums;15scalars/60planningfields/padding
+exactmatch,2noncommutingtransportcontrolsPASS/no tolerance. A_F11.41689209,
+AD_F9.20761294, A(D0-D)_F2.13513e-15. Eoneactionerror<=.00011639147484865709
+||x||+2.2227587494850785e-162; signfirsterror<=.04273437860902608. OldM-only
+two-step padding1.06551 cannotcertifyq2<1; actualintermediates unknown.
+OnfixedE2event useitsM2 totransportfirsterrorintoE3. HYPOTHETICALh1=4,h2=.125
+givesM2=.783682,E3error<=.0364067, observedh3<.3635933 sufficesq3<=.8;
+NOTobserved/predicted. Owneta3<=5.66633e-9 stillrequired; statistical/strictowner
+premises unfulfilled. Primary7.68s/42500096B,replay.51s/44875776B,zeroswaps.
+NEXT versioned138RHS D0*x/J/E driver+immutable strictowner/sourcefixtures,then
+boundedtimedpartialpilot decision; no morepricing/recompute or prematureBnorm
+optimization. Preserveold13RHS andsolve_smalldifference. Nativefullchain/cap
+NOTadmitted;351ledgerunchanged41706.9638246228/42000s,293.0361753772013sremain.
+No job/watch;source6c8039e/CI46479926420qualified. Physicalgoalincomplete.
+
 Frozen B-only action rounding price independently checked on ALLsavedfactors.
 Read research/FROZEN_ACTION_ERROR_PRICE_RESULT001.md +result/validationJSON.
 23456418 U/Q/C entries exactinteger-summed;6sideintervalsPASS. Understrict

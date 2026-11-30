@@ -1,0 +1,50 @@
+{
+  "scope": "Independent exact-integer all-column weighted sums and expanded complete E-price replay only",
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/complete_e_error_price001_result.json",
+      "bytes": 8928,
+      "sha256": "efc7e4d446cf5878eb1ef4c2763c18f97c255c7c27476d2f77f72ced9638b39a"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/COMPLETE_E_ERROR_VALIDATION001.md",
+      "bytes": 6674,
+      "sha256": "80bf0fb89b1ec01bd71604ec031c4107eda3bd1e2f603bc115add81a401a4550"
+    }
+  ],
+  "exact_input_columns": 134807,
+  "integer_weighted_totals": [
+    {
+      "numerator": "5544281220533863763875417611305344520689",
+      "denominator": "42535295865117307932921825928971026432"
+    },
+    {
+      "numerator": "146282748711184598755262828404860202198745844018303066939465171888567293",
+      "denominator": "1725436586697640946858688965569256363112777243042596638790631055949824"
+    },
+    {
+      "numerator": "292565497422369226371204043949472907018366045754732229683621318043274747",
+      "denominator": "3450873173395281893717377931138512726225554486085193277581262111899648"
+    },
+    {
+      "numerator": "15731767283623361146208699344154067061499",
+      "denominator": "3450873173395281893717377931138512726225554486085193277581262111899648"
+    },
+    {
+      "numerator": "34006379579405193220377499558470985993644381592147",
+      "denominator": "5444517870735015415413993718908291383296"
+    }
+  ],
+  "exact_scalar_fields_matched": 15,
+  "exact_planning_fields_matched": 60,
+  "pessimistic_padding_match": true,
+  "noncommuting_error_transport_controls": 2,
+  "no_numeric_tolerance_used": true,
+  "material_q_eta_root_or_response_accepted": false,
+  "new_native_kernel_calls": 0,
+  "cost": {
+    "wall_s": 0.43808504194021225,
+    "peak_rss_bytes": 44875776,
+    "additional_saved_analysis": true
+  }
+}
