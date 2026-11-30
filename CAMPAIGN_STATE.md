@@ -1,3 +1,5 @@
+> **Checkpoint011 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46540177772) passed at f7cf1f3:1,194tests, native compiler checks and moment replay. Physical reference gate remains open.
+
 > **Checkpoint011:** bare-Nb zero-wave sign change narrowed to Qs1.5125–1.51875, fields ~1.4380 Bc(T), consistent with the primary figure’s approximate scale. The finite-wave control timed out: reference gate remains open; no certified enhancement. [Results and costs](research/srf/REFERENCE_NB_011.md). Phase **1193/1200s**, **7s remain**, older5s separate; no scientific job running.
 
 > **Checkpoint 010 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46538288072) passed at `c5cfb1b`: 1,194 tests in 303.955 s, required native compiler checks and moment replay. Scientific reference qualification remains open.

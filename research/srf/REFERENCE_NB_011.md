@@ -25,3 +25,6 @@ The cheapest decisive next computation is to reuse the saved Qs1.5125 profile an
 ## Code and verification
 
 The runner saves converged states before mode calculations and rejects existing output. A regression exposed that importing bcs_reference before the existing-output check masked that check in a minimal replay directory. Moving only that helper import after the check is the smallest fix; changing dependency packaging would broaden scope unnecessarily. Numerical kernels and public physical behavior are unchanged. The receipt hashes the executed version; nb_reference_011_executed.py.txt preserves those exact bytes, while the executable runner includes the subsequent import-order fix. Both failed and retry test logs are retained. Full source checks are recorded after public CI completes.
+
+
+Final source gate: [GitHub CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46540177772) passed at f7cf1f3: 1194 tests in 178.422s. Required native compiler checks and committed moment replay passed. Local initial12-test run:11passed/1failed (import ordering); focused stale-receipt retry1passed in2.319s. Byte compilation and git diff --check passed. No separate typecheck target. Code verification does not qualify the unfinished physical reference.
