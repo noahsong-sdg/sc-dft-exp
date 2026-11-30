@@ -1,0 +1,36 @@
+{
+  "focused": {
+    "tests": 5,
+    "wall_s": 0.331,
+    "exit": 0
+  },
+  "full_suite": {
+    "command": "/opt/homebrew/opt/python@3.13/bin/python3.13 research/macos_research_checks_v2.py",
+    "session": 86338,
+    "exit": 0,
+    "tests": 1092,
+    "wall_s": 246.901,
+    "outer_wall_s": 247.2,
+    "peak_rss_bytes": 177848320,
+    "skips": 0
+  },
+  "python_compile": {
+    "files": 737,
+    "doraise": true,
+    "exit": 0,
+    "session": 58168
+  },
+  "moment_replay": {
+    "exit": 0
+  },
+  "diff_check": {
+    "exit": 0
+  },
+  "separate_typecheck": "not configured",
+  "sources": {
+    "direct_basis_formation.py": "a2e529bc1e013d06693ee94ad71f78ddbbda34432d635db40c8b803cec9d4049",
+    "test_direct_basis_formation.py": "85c9cbdfabf07dec11de3cd4332a35206012048a142f5f9941fe18f3742088de"
+  },
+  "additional_unguarded_cost": true,
+  "material_run": false
+}

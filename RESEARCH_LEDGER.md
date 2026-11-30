@@ -11431,3 +11431,15 @@ validator68.95s/50446336B, zero swaps/bothhandles terminal0. Prospective bytes
 verifiedf1eb3af/57d4663 before execution; no newsource/nativekernel/receipt/cap.
 Next directoutwardformation plus full58Gram arithmetic, sourcequalification and
 prospectivevalue/budget gate beforematerialrun. Actualgoal incomplete.
+
+## Direct transformed-basis arithmetic source slice
+
+Root cause: contracting uncertain originalGram with ill-scaled S amplifies
+intervalerror, though selected exact vectors have nearunitnorms. New pure
+direct_basis_formation.transformed_tile forms exact stored U*S via integers
+then rounds endpoints outward, feeding existing qualified covariance protocol.
+No oldproducer/artifact change or materialrun. Five focused tests PASS.331s;
+full1092tests PASS246.901s/no skips, outer247.20s/177848320B;737compile
+doraise/moment/diffPASS, no separate typecheck. Real-domain limits, cancellation,
+subnormal/overflow, dependence and stale dimensions covered. Public exactCI
+required before material Gram admission. Ledger345receipts unchanged.
