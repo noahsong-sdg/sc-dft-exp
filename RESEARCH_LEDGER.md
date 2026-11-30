@@ -11459,3 +11459,12 @@ screen; all134807states/1054tiles/61132exactfirststatecontrols,125100896Bformed
 payload. Independentpersistedcovariance/laststatecontrols planned beforeadoption.
 3810pins; staging6.300881s/38748160B additional, all4recipescompile/diffPASS.
 Public byteverification beforelaunch; whole346threceipt charged/public first.
+
+## Full direct Gram terminal accounting before acceptance
+
+Guard PASS189.22863312531263s; individual/samplegroup peak45875200B. All346
+whole receipts reconcile: new41616.82373191463/cap42000s, historical11357.646588291973,
+combined52974.4703202066, remaining383.1762680853717s. Actual launcher16441/
+guard16767/assertion16768/numerical19074 allgone, handle90888terminal0.
+Prospective publicbytes/fourrecipes verified4604b4a beforelaunch. Publish
+this accounting BEFORE scientific numerical readback/acceptance. No newkernels.

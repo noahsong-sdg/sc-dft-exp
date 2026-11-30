@@ -1,0 +1,35 @@
+{
+  "observed_at_utc": "2026-11-30T13:47:30.605891+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_gram001_manifest.json",
+    "bytes": 878861,
+    "sha256": "524942b6b87efc536e1ba36bdd413a26a9a3ba605b7886eedffb3f590f76f3bd"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/direct-gram-001/results/gram/receipt.json",
+    "bytes": 608,
+    "sha256": "d4eaadd0fe4c3f0fcf99fe4c60ae0f868db52c2cad589d6aea7d4915ee98940b"
+  },
+  "watch": {
+    "pid": 16767,
+    "phase": "completed"
+  },
+  "observed_processes": {
+    "launcher": 16441,
+    "guard": 16767,
+    "caffeinate": 16768,
+    "child": 19074
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 189.22863312531263,
+  "new_guarded_before_s": 41427.595098789316,
+  "new_guarded_after_s": 41616.82373191463,
+  "all_terminal_receipt_count": 346,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 52974.4703202066,
+  "new_guarded_cap_s": 42000,
+  "remaining_new_guarded_s": 383.1762680853717,
+  "scientific_acceptance": false
+}
