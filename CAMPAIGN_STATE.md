@@ -1,3 +1,5 @@
+> **Checkpoint 008 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46532914392) passed at `b616f97`: 1,194 tests in 209.621 s, required native compiler checks and moment replay. Scientific cutoff sensitivity and incomplete controls remain open.
+
 > **Checkpoint 008:** finer-grid 32-frequency local crossing: **2.82638–2.82753**. Doubling frequency cutoff changes a mode sign; a single coating-mode 64-frequency bracket is **2.82426–2.82890**, not a full threshold. Higher-cutoff bulk comparison remains incomplete. [Evidence, timeouts and next decision](research/srf/LOCAL_FREQUENCY_008.md). New phase **595/600 s**, **5 s remain**; prior 15-second remainder consumed separately. No scientific job running.
 
 > **Checkpoint007 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46527456902) passed at `e75b30a`: 1,194 tests in303.108s, required native compiler checks and moment replay. The numerical timeout remains an incomplete scientific control.
