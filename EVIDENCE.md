@@ -1,3 +1,5 @@
+> **Checkpoint 003 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46517740695) passed at `b6d7052`: 1,188 tests, compiler checks and moment replay. This does not close the scientific convergence gate.
+
 > **Checkpoint 003 — 30 November:** linearized transport and coupled ideal-stack scans implemented; three thicknesses compared against both bulk controls. Candidate enhancement remains provisional because an independent near-Tc reference exposes unresolved depth sensitivity. Seventeen focused checks pass. Failures, costs, model boundaries and raw receipts: [STABILITY_003.md](research/srf/STABILITY_003.md).
 
 > **Checkpoint 002 — 30 November:** nonlinear bare-Nb screening profiles converge; refined fixed-Qs field 1.37934 Bc(0) = 1.44161 Bc(T), consistent with the reference's plotted scale. No independently qualified instability threshold yet. Reuse audit found no ready-to-run Mac clean-substrate stability solver. Twelve solves: 124.454 s; conservatively charged 132 s; retained allowance now 91.0361753772 s. Details: research/srf/MEISSNER_002.md.
