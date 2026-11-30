@@ -11743,3 +11743,34 @@ Even full116moments may rule out this family's Frobenius certificate. Actual
 operator conditioning, nonlinear neighborhood,4K, grid/derivative/current/model
 qualification, matched reference and public cold start remain open. Fullcampaign
 objective is active/incomplete.
+
+
+## Native direct point projection source qualification001
+
+Added only direct_projection_v1.f90, independent fixture tests and explanation
+DIRECT_PROJECTION_SOURCE001.md. Root problem: old U(n,rank) layout cannot consume
+new points(rank,n), and legacy joint pass computes/retains unrelated factors and
+H/P outputs. New separate G-only module retains both stored kernel orientations,
+-K*w/(1+Z), increasing output-state reduction order, finite/shape/normalization/
+initial-state/coverage invariants. No legacy changes or material IO. Protocol tag
+is not authentication: future owner must hash-bind points/state/kernel and carry
+nonzero formation errors, actual maxima, normalization error and complete coverage.
+
+Exact source63a5b4fc869192fc02cd2c3c0c684c5f741037ac public CI46442579781PASS:
+1098tests193.030s,10existingplatformskips; both new native fixtures ranPASS;
+momentPASS. Local focused2PASS. Full macos_research_checks_v2.py1098PASS233.783s,
+outer234.07s,211894272B maximumRSS (202.078MiB),zero swaps,session55686terminal0.
+All740research Pythonfiles py_compile doraisePASS; moment_refinement.pyPASS;
+git diff --cached --checkPASS. No separate configuredtypecheck. See local_checks/
+public_ciJSON. Review traced both orientation indexing, tail coverage, reduction
+order, finite checks, and layout boundary. No correctness/security/data migration
+gaps identified within this source-only scope; no material authentication claim.
+
+This is additional unguarded build/test/CI/publication cost, not zero compute.
+No material physical kernel, new guard receipt, allocation or capincrease.
+Guard346/new41616.82373191463/cap42000 leaves383.1762680853717s; historical
+11357.646588291973s remains separate. No liveownedjob; unrelated processes and
+Brave/Docker/OrbStack untouched. No fullmaterial memory/speedup claim.
+Next implement strict dedicated point owner/reader, propagated errors/maxima and
+independent controls; price whole material run before admission. Scientific goal
+remains active/incomplete; no norm/root or reliable physical response accepted.

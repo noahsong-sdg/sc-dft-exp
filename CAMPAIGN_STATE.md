@@ -10,6 +10,28 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Native direct point projection SOURCE QUALIFIED, not a material producer.
+Read research/DIRECT_PROJECTION_SOURCE001.md and direct_projection001_local_checks/
+public_ciJSON. New direct_projection_v1.f90 contracts only G from direction-fast
+points, preserves BOTH kernel orientations/native normalization/ordered reductions,
+requires explicit layout tag, finite shapes/positive denominators/zero initial
+output/contiguous tiles. No full-size internal temporary. Tag is NOT file hash.
+No frozen legacy code changed. Independent nondyadic bitwise fixtures rank1/58/64,
+asymmetric counts,32+tail and stale layout/state/coverage/normalization/shapesPASS.
+Source63a5b4fc869192fc02cd2c3c0c684c5f741037ac public CI46442579781SUCCESS:
+1098tests193.030s/10platformskips/BOTHnewnative tests ranPASS/momentPASS.
+Local1098PASS233.783s (outer234.07s),211894272B RSS/zero swaps;740Python
+compile/moment/stageddiffPASS. No separate configuredtypecheck. Handles55686/
+25022terminal0; no liveownedjob. Additional unguarded source qualification cost.
+NEXT strict point/state/kernel owner with identity and complete coverage/maxima/
+formation-error propagation, independent material controls, measured wholecost.
+No native material launch/admission or capincrease:346guardreceipts,newtotal
+41616.82373191463/cap42000s,383.176268sremain; old991.452s passdoesnotfit.
+No norm/root/physicalresponseaccepted; fullgoalactive/incomplete. Brave/Docker/
+OrbStack/unrelatedprocesses untouched. Earlier fullpointfactor resultstillvalid.
+
+Earlier continuation, superseded onlywhere stated:
+
 Complete point-factor materialfile QUALIFIED, all134807states/7818806entries.
 Read research/BASIS_POINT_FULL_RESULT001.md + basis_point_full001_result/
 validationJSON. Localraw/basis-point-full-001/native-basis-points.bin62550448B,

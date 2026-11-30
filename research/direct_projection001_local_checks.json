@@ -1,0 +1,52 @@
+{
+  "source_commit": "63a5b4fc869192fc02cd2c3c0c684c5f741037ac",
+  "source": [
+    {
+      "path": "research/direct_projection_v1.f90",
+      "bytes": 2351,
+      "sha256": "0a46f89277118d84c8524e5a5d54dea781533c5837ffdcc05927483b3288a9da"
+    },
+    {
+      "path": "research/test_direct_projection_v1.py",
+      "bytes": 3927,
+      "sha256": "fe525a4f57e4485f34660c3fb7757fa5a7eb5fe534e80cbb22b63ca443346e97"
+    },
+    {
+      "path": "research/DIRECT_PROJECTION_SOURCE001.md",
+      "bytes": 2399,
+      "sha256": "a6736228c7771939f4384a081d453b8bdf2ea5c14245e6fa961e3e0a37dd583c"
+    }
+  ],
+  "focused": {
+    "command": "python3.13 -m unittest discover -s research -p test_direct_projection_v1.py",
+    "tests": 2,
+    "wall_s": 0.645,
+    "exit": 0
+  },
+  "full": {
+    "command": "/usr/bin/time -l /opt/homebrew/opt/python@3.13/bin/python3.13 research/macos_research_checks_v2.py",
+    "tests": 1098,
+    "wall_s": 233.783,
+    "outer_wall_s": 234.07,
+    "peak_rss_bytes": 211894272,
+    "swaps": 0,
+    "skips": 0,
+    "exit": 0,
+    "session": 55686
+  },
+  "compile": {
+    "command": "py_compile.compile(p,doraise=True) for every research/*.py",
+    "files": 740,
+    "exit": 0
+  },
+  "moment": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check": {
+    "command": "git diff --cached --check",
+    "exit": 0
+  },
+  "typecheck": "No separate configured typecheck.",
+  "scope": "Source fixtures only; no material run, enclosure or physical response accepted."
+}
