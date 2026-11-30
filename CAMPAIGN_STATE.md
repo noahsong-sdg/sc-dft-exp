@@ -10,14 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Moment pilot001 guard terminalPASS65.38082512514666s/180; individual
-peak84426752B (~80.52MiB). Session98522 terminal0;
-PIDs50114/50912/50917/55989 gone. Full340receipt terminal charge BEFORE numerical
-readback: new40315.22365270648->40380.60447783163s/cap41000; remaining
-619.3955221683718s; historical11357.646588291973s separate.
-No numerical/full-norm/physical acceptance yet; same saved pilot, no kernel.
-Next both persisted analyses/standard parent closure, then cost/value decision.
+Moment pilot001 accepted partial data: both persisted analyses and standard parent
+closure PASS512columns/128exact controls; guard65.38082512514666s/80.52MiB.
+Read research/INVERSE_MOMENT_PILOT_RESULT001.md and forecast JSON. New guarded
+total40380.60447783163/cap41000; remaining619.3955221683718s. Conservative
+complete-pass forecast564.358990s fits with55.036532s headroom; no full pass/retry/capincrease
+admitted. Next qualify complete-range owner and separate measured value/budget
+decision. No full norm/equilibrium/physical-response acceptance. No owned job live.
 
+The following entries retain prior checkpoint history:
 
 Alternative-inverse moment pilot001 STAGED after exact28c4dfd sourceCI46393159492
 SUCCESS. Public prospective manifest/admission pending byte verification before

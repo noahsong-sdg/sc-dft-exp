@@ -10980,3 +10980,8 @@ Exact28c4dfd/CI46393159492SUCCESS precedes fresh stage.339receipts unchanged/reh
 ## Moment pilot001 terminal charge before numerical readback
 
 Exact publica4693e1 manifest/admission bytes matched before sole guarded launch.120s quiet gate passed, actual PIDs50114/50912/50917/55989 observed live then gone; session98522 terminal0. GuardPASS65.38082512514666s/180; individualpeak84426752B, sampledgroup83378176B.340terminal receipts reconciled. Whole charge40315.22365270648->40380.60447783163/cap41000; remaining619.3955221683718s, historical11357.646588291973 separate. Publish charge FIRST, before numerical readback/acceptance. Staging71.47s/74186752B and source/wait/model/publication/readbacks extra. No new kernels or scientific acceptance; full goal incomplete.
+
+
+## Moment pilot001 accepted; measured full-pass decision
+
+Both persisted analyses/standard parent closure PASS512columns/128exact controls. Guard65.38082512514666s/84426752B; readback69.36331233289093s/91471872B, separate recheck72.63451304240152s/89260032B extra. All340receipts already charged before acceptance:40380.60447783163/cap41000. Measured full-engine extrapolation357.199223113s;30%margin+100s allowance=564.358990047s fits619.3955221683718s remaining with55.036532121s headroom. No fullpass/retry/capincrease admitted. See research/INVERSE_MOMENT_PILOT_RESULT001.md and exact prospective recipes. Source/tests unchanged; documentation/data-only publication diff check required. Physical goal incomplete.

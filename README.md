@@ -6,6 +6,10 @@ Read [current state](CAMPAIGN_STATE.md) and
 an actually reliable, reproducible material response on the laptop; it is **not
 yet achieved**. Progress and negative controls will remain public here.
 
+Latest: the [low-memory alternative-inverse pilot](research/INVERSE_MOMENT_PILOT_RESULT001.md)
+passed both saved-data checks (512columns/128exact controls; about81MiB peak).
+Full moments and a reliable physical response remain unaccepted.
+
 Current checkpoint: both the fresh2K and8.05K niobium candidates pass the
 registered full stationary-residual thresholds. These are residual gates,
 not conditioned solution-error bounds or accepted physical response predictions.

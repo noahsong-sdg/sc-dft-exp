@@ -1,0 +1,19 @@
+{
+  "source_result": "inverse_moment_pilot001_result.json",
+  "tiles_per_side": [
+    262,
+    266
+  ],
+  "measured_tile_s": [
+    0.8029809989966452,
+    0.551948125474155
+  ],
+  "linear_engine_estimate_s": 357.19922311324626,
+  "safety_engine_multiplier": 1.3,
+  "context_cleanup_allowance_s": 100,
+  "forecast_guard_s": 564.3589900472202,
+  "remaining_guard_s": 619.3955221683718,
+  "fits_current_guard_budget": true,
+  "full_pass_admitted": false,
+  "limits": "Two first tiles only; runtime extrapolation is not a guarantee; memory peak sampled; two full persisted analyses and staging/checks/publication are additional unguarded costs."
+}
