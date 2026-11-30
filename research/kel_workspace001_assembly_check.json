@@ -1,0 +1,28 @@
+{
+  "accepted": {
+    "function_malloc_calls": 2,
+    "function_free_calls": 2,
+    "assembly_sha256": "b0cdb417e16000b9e1ef892b2b7cf7723bbac7f13359da45ff8c5bf3379f2b84",
+    "source_sha256": "d430878241d595fcdb824e3733d15f1272e4d5d4e335103ac94a2a1081286456",
+    "scope": "synthetic module interfaces; same strict compiler flags; static call sites, not runtime counts",
+    "extraction": "function label to next .globl; excludes begin_kel_context"
+  },
+  "candidate": {
+    "function_malloc_calls": 0,
+    "function_free_calls": 0,
+    "assembly_sha256": "3bd76425fa487679c5863c2a66797fc03de1e915d53aaf3fcab129d34904e238",
+    "source_sha256": "dd8ac0b74e7a8f1eeb8c4493d455b78920c18591434a093cf9b68b04f16a074a",
+    "scope": "synthetic module interfaces; same strict compiler flags; static call sites, not runtime counts",
+    "extraction": "function label to next .globl; excludes begin_kel_context"
+  },
+  "current_accepted_object": {
+    "path": "research/raw/native-direct-build-v1-001/cached_kel.o",
+    "sha256": "d09d283e00ac6280573b53cf24b3f8bf21a9b61922ed5d9bf633739ff45eca99",
+    "hot_function_offset_start": "0xc4",
+    "malloc_relocation_addresses": [
+      "0x130",
+      "0x164"
+    ],
+    "verified_by": "otool -tvV and -rv"
+  }
+}

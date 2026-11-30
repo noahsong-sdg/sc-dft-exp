@@ -12016,3 +12016,20 @@ readback~200.5MiB exceeded160MiBforecast. See DIRECT_PROJECTION_PILOT_RESULT001.
 and result/acceptanceJSON for exactcosts/limits. Ledger348/new41661.403493497986s/
 42000,remaining338.59650650201365s; no newrun/capincrease/fullsweep admitted.
 Next: scientifickernel-cost/certificate decision, not furtherwrapperproliferation.
+
+
+### Kernel scratch allocation root cause and candidate (2026-11-30)
+
+Traced actualdriver→32LEFTtile→orderedphonon/sharedCoulomb→cachedKel. Accepted
+cached_kel.o hotfunctionallocates2automaticvectors perstatepair (actualmalloc
+relocs0x130/0x164); historicalsamples corroborateallocatoractivitywithouttiming
+fractionclaim. Newversion cached_kel_workspace_v1.f90 keepsfrozenv1unchanged,
+reusesprivatecontextscratch preservingarithmetic/keys/table/MATMUL/DOT_PRODUCT.
+1708bitwisecomparisons PASS acrosschangingdims/frequencies/weights/couplings,
+reusedkeys/collisions/reset; exactextra16*nmfbytes accounted. Sameflag synthetic
+assembly isolatedfunction old2malloc/2free/new0/0; no measuredmaterialspeedup.
+Firstassemblyextraction includedcontext andwasdiscarded; correctedboundary in
+kel_workspace001_assembly_check.json. Local1120PASS225.568s (whole225.89s/
+RSS185303040B/0swaps),750py_compile(doraise)PASS,momentPASS,diffPASS; no separate
+typecheck. PublicexactCIpending. See KERNEL_COST_WORKSPACE001.md. No newmaterial
+build/run/budgetcharge. Ledger348/new41661.403493497986s/42000 unchanged.

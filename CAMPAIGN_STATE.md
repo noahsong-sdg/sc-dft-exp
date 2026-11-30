@@ -10,6 +10,22 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Kernel path traced; reusable scratch CANDIDATE implemented, NOTmaterialadopted.
+Read research/KERNEL_COST_WORKSPACE001.md + portable_gap/cached_kel_workspace_v1.f90.
+Actualacceptedcached_kel.o hotfunction0xc4 hasunconditionalmallocrelocs0x130/0x164
+forautoarraysVc1/mf1. Newversionprivatemoduleworkspaceallocatedwithcontext,
+arithmetic/key/table/MATMUL/DOT_PRODUCT unchanged; frozen v1unaltered.
+1708bitwiseold/newpairsPASS inclchangingdimensions/frequencies/weights/couplings,
+reuse/reset/collisions; bytesaccountingadds16*nmf. Syntheticstrictassemblyisolated
+hotfunction old2malloc/2free vsnew0/0, notmaterialtimingorcompilerlibraryallocation
+proof. Local1120testsPASS225.568s/whole225.89s/RSS185303040B/0swaps;750py_compile
+PASS/momentPASS; no separate typecheck. ExactpublicsourceCI pending publication.
+No materialbuild/run/admission or capincrease; ledger348/new41661.403493497986s/
+42000,remaining338.59650650201365s unchanged. NEXT verifyexactCI; assesscontrolled
+measurement value/budget ANDphysicalresponse/conditioning route beforeallocating
+furthernativework. Currentcandidateonlyaddressesavoidableallocation, not1%response.
+Allownedlocalhandles terminal; Brave/Docker/OrbStack/unrelatedprocessesuntouched.
+
 Direct point MATERIAL PILOT ACCEPTED (partial64LEFT), not norm/root/response.
 Read research/DIRECT_PROJECTION_PILOT_RESULT001.md + pilot001_result/acceptance.
 BothretainedKtiles/all134807weights hashmatchfullparent; allAmax/squares/rawD,
