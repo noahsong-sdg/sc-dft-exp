@@ -1,0 +1,25 @@
+{
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/full_basis_tail001_result.json",
+    "bytes": 4414,
+    "sha256": "a1864e7bf6f7437d22df32c07ff8445e2e365aab29dfc39ef925b03681cc1a64"
+  },
+  "same_full_algorithm_persisted_replay": true,
+  "all_noncost_fields_match": true,
+  "complete_column_rechecks": 134807,
+  "exact_original_G_controls_repeated": 40,
+  "additional16_direction_energy_upper": 1.773621130668858,
+  "prefix112_family_squared_Frobenius_lower": 11.810252274921464,
+  "prefix112_Frobenius_certificate_excluded": true,
+  "remaining_uncertain_directions": 4,
+  "strict_last4_energy_upper_threshold_for_full116_exclusion": 10.810252274912477,
+  "full116_Frobenius_certificate_excluded": false,
+  "operator_norm_failure_proved": false,
+  "physical_response_verified": false,
+  "new_native_calls": 0,
+  "cost": {
+    "wall_s": 27.126924791838974,
+    "peak_rss_bytes": 51904512,
+    "additional_unguarded_saved_analysis": true
+  }
+}

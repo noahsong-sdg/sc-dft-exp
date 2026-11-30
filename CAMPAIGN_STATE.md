@@ -10,6 +10,24 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Complete saved-G tail20 bound/replay PASS, full116 test INCONCLUSIVE.
+Read research/FULL_BASIS_TAIL_RESULT001.md, full_basis_tail001_result.json and
+full_basis_tail001_validation.json. All134807columns/bothorientations,40exact
+controls, full persisted samealgorithm repeat allnoncostfields match. Additional
+well-bounded16directions energy<=1.773621130668858; first112direction family
+squaredFrobenius floor>=11.810252274921464, excluding ONLY its Frob<1criterion.
+Final2directions/side dominate savedG uncertainty; fulltailupper2.6356e12 is
+an inconclusive upper, NOT measuredphysics/normfailure. Remaining4energyupper
+<10.810252274912477 wouldexclude full116Frobenius family. No tail4bound accepted.
+NEXT price direct4direction data versus sharper operator-norm certificate value
+before anotherkernel/fullpass; do not repeat all116 or chase Frob exclusions as
+substitutephysicalgoal. No Kselected/norm/root/response. Primary22.80s/50757632B,
+persisted27.18s/51904512B,zeroswaps. No nativecall/cap/sourcechange;351receipts
+new41706.9638246228/42000s,remaining293.0361753772013s. No livejob/watch.
+Replaywhole publicbytesverifiedbeforeexecution; naiveinnerfence assertionfailed
+on literalbackticks, correctedouterfence verifies samepublishedexecutedrecipe;
+use set-e. Physicalgoal incomplete; unrelatedapps untouched.
+
 Full116basis coordinate/energy gate qualified; tail20 not computed.
 Read research/FULL_BASIS_GATE_RESULT001.md, full_basis_gate001_result.json and
 full_basis_gate001_validation.json. Fixedinvertiblebinary64Q, actualGramcongruence

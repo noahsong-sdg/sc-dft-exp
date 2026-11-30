@@ -12150,3 +12150,16 @@ exactcenter/radius116rows/12congruence entries/trace/witnessPASS. Primary12.04s/
 55525376B; replay001 wrongroundedproofassertionfailed.61s/28901376B, corrected
 publicreplay002 passes2.28s/31801344B;zeroswaps. No native/guard/cap/sourcechange,
 351ledger unchanged. Next complete savedG tail20/errortransport, before fullpass.
+
+## 2026-11-30 complete20tail saved-data bound
+
+All134807columns/bothorientations,40exactcontrols and full persistedrepeatPASS.
+First16newenergy<=1.77362113 yields112family squaredFrob floor11.81025227>1;
+onlythatcertificate excluded. Full116inconclusive:final4directions amplify
+savedGuncertainty,2.6356e12tailupper doesnotmeasureactualenergy. Needdirect4
+energyupper<10.81025227 forfullfamily exclusion; no suchboundaccepted.
+Primary22.80s/50757632B,replay27.18s/51904512B,zeroswaps. No native/guard/cap/
+sourcechange,351ledgerunchanged. Wholepublicreplayfilebyteverificationpassed;
+naiveinnerfence extractionfailed onliteralbackticks, correctedouterfence matched
+sameexecuted85d68b7recipe. See FULL_BASIS_TAIL_RESULT001.md. Nextcost/value
+choice direct4data vs sharpernorm route before fullpass. Scientificgoalopen.
