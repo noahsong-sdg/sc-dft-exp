@@ -10,6 +10,23 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct MATERIAL PILOT OWNER implemented, not launched. Read research/
+DIRECT_PROJECTION_PILOT_OWNER001.md and temperature_direct_projection_pilot_v1.py.
+Binds accepted directbuild/fullmaterial/completepointvalidation with 3874realpins
+checked13.773836417s/whole13.87s/39337984B/0swaps. Canonicalwriterpathboundary
+fixedfor macOS /var alias; freshroot/60sreservation/partial64LEFT enforced.
+Readback rederives control/bounds, checks receipt/watch/console/meta/progress,
+retainedkernel+weight hashes, streaming summaries/G, all thermalweight bounds.
+RawterminalFalse retained; chargepublication mustprecede independentacceptance.
+Owner3focusedPASS2.201s; full1119PASS239.608s (whole239.85s/RSS173883392B/0swaps),
+749py_compile(doraise)PASS, momentPASS; details owner001_local_checks.json.
+Streamingcontrols source2d63c35CI46452528984PASS1116tests195.825s/10skips,
+bothnewtestsran/momentPASS; owner exactsourceCI pending thispublication.
+NEXT verifyownerCI, thenpricewholepilot/readback, reconcile347receiptledger,
+prospectiveadmission+manifest publish/downloadverify, ONEquiet60s guard only
+within369.4819507105276sheadroom/cap42000. No newmaterialroot/launch/charge yet.
+Goalnotachieved; Brave/Docker/OrbStack untouched.
+
 Streaming direct pilot controls implemented; see research/
 DIRECT_PROJECTION_PILOT_CONTROLS001.md and direct_projection_pilot_controls_v1.py.
 Local1116tests PASS242.904s, whole243.19s/195264512B RSS/0swaps;

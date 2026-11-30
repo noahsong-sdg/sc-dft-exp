@@ -1,0 +1,18 @@
+{
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /usr/bin/time -l /opt/homebrew/opt/python@3.13/bin/python3.13 research/macos_research_checks_v2.py",
+  "tests": 1119,
+  "result": "PASS",
+  "suite_seconds": 239.608,
+  "whole_seconds": 239.85,
+  "maximum_resident_set_size_bytes": 173883392,
+  "swaps": 0,
+  "log_sha256": "15f49e5a797a5a27cac059fce31a6d6f297c930815ba095d9d501173f2494706",
+  "py_compile_files": 749,
+  "py_compile_doraise": true,
+  "py_compile_result": "PASS",
+  "moment_command": "python3.13 research/moment_refinement.py",
+  "moment_result": "PASS",
+  "separate_typecheck": "not configured",
+  "focused_owner_tests": 3,
+  "focused_owner_seconds": 2.201
+}

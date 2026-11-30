@@ -11953,3 +11953,25 @@ RSS195264512B,0swaps. All747research Python files py_compile(doraise=True)PASS;
 `python3.13 research/moment_refinement.py`PASS. No separate typecheck configured.
 No new material calculation/guard receipt;347receipts/new41630.51804928947s/42000s
 unchanged. Reader's actual material peak/time still unmeasured.
+
+
+### Direct partial material pilot owner (2026-11-30)
+
+Added `temperature_direct_projection_pilot_v1.py` to bind the accepted new build,
+old full material comparison and complete point serialization lineage. Real
+parent closure3874pins PASS13.773836417s/whole13.87s/RSS39337984B/0swaps. New
+owner regenerates authenticated controls/bounds, enforces a prospective60s
+reservation and partial64LEFT scope, checks terminal evidence/metadata/progress,
+compares retained kernels/weights and uses streaming numerical/thermal checks.
+Canonical paths fix the /var versus /private/var mismatch exposed by actual
+writer/native fixtures; frozen producer/native arithmetic unchanged. Raw result
+keeps terminal_guard_pass false until public whole-receipt accounting and
+independent acceptance. No new material run or guard charge.
+
+Checks:3focused owner tests PASS2.201s; macos_research_checks_v2.py1119PASS239.608s,
+whole239.85s/RSS173883392B/0swaps; all749research Pythonfiles py_compile(doraise)
+PASS; moment_refinement.pyPASS; no separate typecheck configured. Staged diff
+whitespace check PASS. Owner exact-source public CI pending. Previous streaming
+controls commit2d63c35 CI46452528984 SUCCESS:1116tests195.825s/10platformskips,
+both new controls tests ran, momentPASS. Read DIRECT_PROJECTION_PILOT_OWNER001.md
+for scope and limitations. Ledger347/new41630.51804928947s/cap42000 unchanged.
