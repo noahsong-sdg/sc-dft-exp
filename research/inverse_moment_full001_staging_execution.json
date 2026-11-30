@@ -1,0 +1,25 @@
+{
+  "source": "224efe064a6561ef3070b70b5379c07cdedc2b6b",
+  "ci": {
+    "conclusion": "success",
+    "headSha": "224efe064a6561ef3070b70b5379c07cdedc2b6b",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46396679376"
+  },
+  "ci_tests": 1066,
+  "ci_test_wall_s": 183.829,
+  "ci_skips": 9,
+  "all_three_new_tests_ran_passed": true,
+  "ci_moment_passed": true,
+  "staging_cost": {
+    "wall_s": 65.85192270902917,
+    "process_peak_rss_bytes": 74792960,
+    "additional_unguarded_cost": true
+  },
+  "staging_outer_wall_s": 69.65,
+  "staging_outer_peak_rss_bytes": 74792960,
+  "staging_exit": 0,
+  "stage_session": 92603,
+  "pins": 3769,
+  "material_launch": false
+}
