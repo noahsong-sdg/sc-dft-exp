@@ -10,6 +10,14 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Alternative-inverse moment pilot001 STAGED after exact28c4dfd sourceCI46393159492
+SUCCESS. Public prospective manifest/admission pending byte verification before
+ONE180s guarded launch;512partial input columns/32rows/128exactcontrols. No
+SCTK kernels, fullfit/norm/root/physicaladoption or capincrease/retry. All339
+receipts reconciled;40315.22365270648/cap41000 unchanged until terminal charge.
+Track same actual handle/PIDs; no study child yet at this checkpoint.
+
+
 Bounded moment-pilot source now implemented: inverse_moment_tile.py and
 inverse_moment_pilot.py, report research/INVERSE_MOMENT_PILOT001.md. G-only
 native enclosure, streamed V/Z columns and complete small C/T/R arithmetic;

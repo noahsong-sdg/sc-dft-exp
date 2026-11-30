@@ -1,0 +1,18 @@
+{
+  "stage_session": 8735,
+  "exit": 0,
+  "outer_wall_s": 71.47,
+  "outer_peak_rss_bytes": 74186752,
+  "additional_unguarded_cost": true,
+  "source_ci": {
+    "databaseId": 46393159492,
+    "headSha": "28c4dfd65cd05bba615f42be204c6a0491dfd0bf",
+    "status": "completed",
+    "conclusion": "success",
+    "tests": 1063,
+    "skipped": 9,
+    "test_wall_s": 243.286,
+    "all_nine_new_tests_ran": true,
+    "moment_passed": true
+  }
+}
