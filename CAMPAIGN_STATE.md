@@ -10,6 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Bounded moment-pilot source now implemented: inverse_moment_tile.py and
+inverse_moment_pilot.py, report research/INVERSE_MOMENT_PILOT001.md. G-only
+native enclosure, streamed V/Z columns and complete small C/T/R arithmetic;
+fixed stored-K outward polynomial evaluator. Nine focused tests pass; final
+1063tests235.176s/no skips,719compile/moment/diffPASS. Need exact public CI,
+fresh source-qualified staging and public manifest/admission before ONE180s
+pilot (512partial columns/128exact controls). No material run yet, no cap
+increase.339receipt audit confirms40315.22365270648/cap41000 unchanged.
+Actual full root/physical response remains incomplete.
+
+
 New alternative inverse method: research/INVERSE_FROBENIUS_FIT001.md and
 inverse_frobenius_fit.py derive/test the exact Frobenius-optimal correction in
 B=I+Z K Z^T from complete small moments R/H/C/T. Four exact dense/control tests

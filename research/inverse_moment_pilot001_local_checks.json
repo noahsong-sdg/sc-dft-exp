@@ -1,0 +1,61 @@
+{
+  "scope": "Bounded moment arithmetic and pilot-owner source qualification; no material result",
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_tile.py",
+      "bytes": 6601,
+      "sha256": "bc564c3ebc1667b02d5a363803d5d070f6046bdf3da552be6e6a2d185a2ce9e0"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_pilot.py",
+      "bytes": 13004,
+      "sha256": "0e9cce09a0c7d113e624e20f920d658e49a5e5b0d0402427544a2c9e242fd57f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_inverse_moment_tile.py",
+      "bytes": 6069,
+      "sha256": "60561ce152286ad51961e630bc5bdd6712cb239fec9d6672b7aa212d6aac8b1d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_inverse_moment_pilot.py",
+      "bytes": 9661,
+      "sha256": "be2b9a187ef50420cc09370b03caa28bef233e8f5079116ed6990d8ae8946dfb"
+    }
+  ],
+  "focused_tests": {
+    "core_tests": 4,
+    "core_wall_s": 0.274,
+    "owner_tests": 5,
+    "owner_final_wall_s": 0.507,
+    "all_passed": true
+  },
+  "final_gate": {
+    "command": "python3.13 research/macos_research_checks_v2.py",
+    "tests": 1063,
+    "wall_s": 235.176,
+    "outer_wall_s": 235.37,
+    "outer_peak_rss_bytes": 178012160,
+    "exit": 0,
+    "skips": 0
+  },
+  "python_compile": {
+    "files": 719,
+    "doraise": true,
+    "passed": true
+  },
+  "moment_replay": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check_passed": true,
+  "separate_typecheck": "not configured",
+  "additional_earlier_full_check": {
+    "tests": 1063,
+    "wall_s": 230.408,
+    "outer_wall_s": 230.66,
+    "outer_peak_rss_bytes": 195428352,
+    "source_preceded_final_receipt_binding": true
+  },
+  "all_checks_and_planning_additional_cost": true,
+  "material_run_admitted": false
+}
