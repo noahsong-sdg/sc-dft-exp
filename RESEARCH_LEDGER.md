@@ -10474,3 +10474,14 @@ No capincrease/nativecharge/run. Focused3PASS0.014s; full1005PASS204.985s;
 694compile/moment/diffPASS. PreviousreaderpublicCI46339964022SUCCESS.
 research/NATIVE_JOINT_FULL_OWNER001.md. Outwardproofprocessing cost and fullpass
 prospectivevalue/costgate remain next; scientificgoal incomplete.
+
+### Native interval tile primitive001 — proof-cost feasibility, not material result
+
+Outwardbinary64 boundedmatrixproduct, exactFractionoraclefixturesPASS.
+Synthetic58x58by58x64: cold0.177872333s,7warm0.003936375..0.007516750s;
+172608Bmatrixarrays; compilerincludedchildhighwater48971776B. Allvalidation
+costextra;0newmaterialkernels/nativeledgerchange. Full1007PASS205.319s;
+695compile/moment/diffPASS. PriorownerCI46341117757SUCCESS.
+research/INTERVAL_TILE_PRODUCT001.md and interval_tile_fixture001_result.json.
+Fullpipelinecost, intervaltightness, fullnorm/root/physicaltargetunproved;
+next compare acceleratedtransport with exact acceptedpilot before fulladmission.

@@ -3201,3 +3201,21 @@ Details research/NATIVE_JOINT_FULL_OWNER001.md. Next price/implement scalable
 outward saved-data proof processing and prospectively decide fullpass value/cost.
 Native36004.44660149794s/cap36500 unchanged; historicalseparate. Brave/Docker/
 OrbStack untouched. Scientificgoal/fullnorm/conditionedgap/physicalresponseincomplete.
+
+## Bounded native interval product001; synthetic feasibility evidence
+
+Rootcausefullproofcost: exactFraction rank58matrix transport has453490748terms
+perfullproduct; pilot alone does not establish certification scalability.
+New standalone interval_tile_product.c, binary64/nearest/gradual observed,
+strictnoFMA, nextafter-outwardproduct+sum, boundedrank64/columns256. ExactFraction
+containment tests cover mixedsign/rank58/cancellation/subnormal/zero; malformed/
+nonfinite/overflowrejected. Scientificloaders/resultsunchanged; no material use.
+Synthetic58x58by58x64,8runs: cold0.177872333s,warm0.003936375..0.007516750s;
+172608Bmatrixarrays. Childhighwater48971776Bincludescompiler, notrunpeak.
+Fullpipelinecost/tightnessnotestablished. Extra fixture/testcost,0materialkernels,
+native36004.44660149794s/cap36500unchanged. Full1007PASS205.319s;
+695compile/moment/diffPASS. PriorownerCI46341117757SUCCESS, newCIafterpush.
+Details research/INTERVAL_TILE_PRODUCT001.md, interval_tile_fixture001_result.json.
+Next exactpilot-vs-nativeinterval transport containment/tightness+pipelinecost;
+then prospective completepass value/budgetdecision. No ownedjob/watcher,
+Brave/Docker/OrbStack changes. Fullscientificobjective remains incomplete.

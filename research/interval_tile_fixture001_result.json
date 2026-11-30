@@ -1,0 +1,32 @@
+{
+  "scope": "synthetic58x58by58x64 interval product; no material kernels or full proof",
+  "source": {
+    "path": "research/interval_tile_product.c",
+    "bytes": 3267,
+    "sha256": "a0a7503f212d73bc2abf3f08d18869056be76a6ea6c18e9ac2a6efbc722ed6a7"
+  },
+  "shape": [
+    58,
+    58,
+    64
+  ],
+  "repeats": 8,
+  "compile_wall_s": 0.045301999896764755,
+  "wall_s": [
+    0.17787233320996165,
+    0.007516749668866396,
+    0.006211124826222658,
+    0.005302333272993565,
+    0.004619583021849394,
+    0.00444958359003067,
+    0.004133750218898058,
+    0.0039363750256598
+  ],
+  "exact_interval_terms_per_run": 215296,
+  "input_bytes": 113228,
+  "output_bytes": 59392,
+  "parent_peak_rss_bytes": 27197440,
+  "child_max_rss_bytes": 48971776,
+  "full_analysis_cost_established": false,
+  "physical_response_verified": false
+}
