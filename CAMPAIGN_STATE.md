@@ -10,6 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Finer-grid/interpolation feasibility COMPLETED: research/FINER_GRID_FEASIBILITY001.md.
+8.05K contrast survives32/48/64:shift1~3.31-3.38%,shift2~.399-.449%; linear vs
+nearest difference<.000039percentage points; extension-zero control tiny.
+2K contrast~-.014%/-.034% stable but tiny. Primary comparator is same transported
+coarse energy-isotropic RMS field, not refitted pergrid. No new equilibrium solve.
+Final11.32s/288915456B/zero swaps; initial10.92s/339116032B extra. Compact numeric
+arrays reduce memory14.8%, all outcomes bitwise unchanged.256MiB forecast exceeded,
+3GiBcap respected.3focusedtests/compile/coarsebaseline/pins/diffPASS, nofullsuite.
+NEXT explain near-Tc shifted gap/coefficient correlation discrepancy (~2.9pp),
+using existing decomposition first; do not average shifts or restart2K proofwork.
+No native calls/budgetchange;351receipts unchanged293.036s left; no owned job.
+
 REORIENTED: feasibility-first instruction2026-11-30. Read
 research/PROVISIONAL_FEASIBILITY001.md before any further certification work.
 Decision REVISE: five-second reused-input paired comparison runs on Mac, but

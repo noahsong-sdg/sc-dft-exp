@@ -1,0 +1,1138 @@
+{
+  "scope": "Frozen-field electronic response-grid/interpolation sensitivity; not interaction-grid convergence or physical accuracy",
+  "source_sha256": "888b1c2c391b8dab3188ac1a3d8fee7ee02f6f26a89730850813598112f0a2ae",
+  "inputs": {
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-raw.txt": {
+      "sha256": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828",
+      "bytes": 277
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-raw.bin": {
+      "sha256": "11378f1c63ba6198a2f482e5b2d0b9af08d773b313c03e07d0c72ffceff6d643",
+      "bytes": 6555200
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-averaged.txt": {
+      "sha256": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d",
+      "bytes": 282
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/cell-moments-averaged.bin": {
+      "sha256": "095901131e129193ac1d3b4bb0afebfc056b8cbd81db5cd6c68c4d061709d680",
+      "bytes": 6555200
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/response_moment_cache_manifest.json": {
+      "sha256": "cd349336da70facda6483414f859a6cbfd3ef5daaadb64ef8b71c8a312ccb498",
+      "bytes": 2013
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/results/moment/receipt.json": {
+      "sha256": "f6fbba2bf3d0af553f5917f9fd994111c7c15b06f85f03bb795ce1f4fd90adaf",
+      "bytes": 681
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/results/moment/console.log": {
+      "sha256": "bde79b60d52077308a0a53e6b7e03cdb3b4da41394b7d6a327be3ff22d1aa636",
+      "bytes": 4873
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/response-symmetry.txt": {
+      "sha256": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe",
+      "bytes": 5388
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/velocity-moments.txt": {
+      "sha256": "c7e4f8564723ee3160beae97ed09bc9c9a7cc13589134db3f478366cf44f6b66",
+      "bytes": 924
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin": {
+      "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975",
+      "bytes": 5392280
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.meta": {
+      "sha256": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223",
+      "bytes": 297
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/portable-reduced-gap-004/reduced-gap.bin": {
+      "sha256": "303b379af5a563e82e1a9c54bec0b36fada9ff94cd4622d7e1a83d6df296f3d7",
+      "bytes": 1087040
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/public_indexed_fourth_response48_manifest.json": {
+      "sha256": "db6cf2bdc089864b0c1f7a49f0a57d337496f3bff4c4073d3de63757eef36d64",
+      "bytes": 30207
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response48-001/results/response/receipt.json": {
+      "sha256": "ba4a94f01b427c1bcad2db674fda87661f80efc032fc3e9e524dd85b9c83020f",
+      "bytes": 716
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response48-001/velocity-moments.txt": {
+      "sha256": "5cf6f50b52c0b77949c941d66d34dc0520979c5ffabaaa938ae9a1f8ecd0ab96",
+      "bytes": 924
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/public_indexed_fourth_response64_manifest.json": {
+      "sha256": "fdab7b9f7c1894824609f5bf470cd659f97c23c5be5b3fb601966f70eae659d1",
+      "bytes": 24981
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response64-001/results/response/receipt.json": {
+      "sha256": "8ff33b357d0857e81c04be42b5c7e0a7d8e5117703a5efb45c6d50cb6bb6667b",
+      "bytes": 717
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/public-indexed-fourth-response64-001/velocity-moments.txt": {
+      "sha256": "7c1b9cfdf2c837f1a9b2c9f7f3ffd488bfb4462e20eddc27a84ea578d666bfa9",
+      "bytes": 924
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/velocity-moments.txt": {
+      "sha256": "2a59791a0e561c945ee034bdfa5fd85beade38f61eb3ee455c8145c66ae2ced1",
+      "bytes": 924
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/response-assignment.txt": {
+      "sha256": "11059fa33166bf168df8fb5914c334fa5b62876a5804c4db263a2dce39ca9328",
+      "bytes": 205
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/response-assignment.bin": {
+      "sha256": "2acaaa2dc56a8bb936224d8e4996c7fbe21ad32ee857933e374d38fa444db2b6",
+      "bytes": 5436800
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/response-symmetry.txt": {
+      "sha256": "c72df4d4883bbe81c69011c33f82086ecc91abfc6f28e5487a06f7bde3725efe",
+      "bytes": 5388
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/cell-moments-raw.txt": {
+      "sha256": "f2e3ce38fd936ae1884f2eba41f64b798a486cadd2344ee4c4bc9a9217b2f828",
+      "bytes": 277
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/cell-moments-raw.bin": {
+      "sha256": "93948d0b6b0eac4d67dad5fb0544004db359685a883d9f0169abf2c8965e0985",
+      "bytes": 6555200
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/cell-moments-averaged.txt": {
+      "sha256": "a5c393b7035bd024d11d3a0ebff520554819f8c2f47339b3cd275771be49dd0d",
+      "bytes": 282
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-control32-001/cell-moments-averaged.bin": {
+      "sha256": "fcf753b74827f2140c26d5425f9eb9f74ebf92694bbc4c8d24201832be75911b",
+      "bytes": 6555200
+    }
+  },
+  "results": [
+    {
+      "grid": 32,
+      "temperature_kelvin": 2.0,
+      "interpolation": "linear",
+      "response_code_units": {
+        "anisotropic": [
+          0.0088786903502757,
+          0.008876964744387124
+        ],
+        "transported-energy-isotropic": [
+          0.008879965133738121,
+          0.00887995855225778
+        ],
+        "recomputed-energy-isotropic": [
+          0.008879965133738121,
+          0.00887995855225778
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.008880074171497204,
+          0.008879847776587901
+        ],
+        "constant-fixed": [
+          0.008870119024952572,
+          0.008870113474795903
+        ],
+        "aniso-supported-only": [
+          0.0088786903502757,
+          0.008876964744387124
+        ],
+        "iso-supported-only": [
+          0.008879965133738121,
+          0.00887995855225778
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          -0.0001435572598790223,
+          -0.0003371420995984652
+        ],
+        "recomputed-energy-isotropic": [
+          -0.0001435572598790223,
+          -0.0003371420995984652
+        ],
+        "recomputed-per-shift-isotropic": [
+          -0.00015583442151244744,
+          -0.00032467135398181083
+        ],
+        "constant-fixed": [
+          0.0009663145780813535,
+          0.0007723993171777259
+        ]
+      },
+      "supported_only_relative_contrast": [
+        -0.0001435572598790223,
+        -0.0003371420995984652
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "exact": 66867
+          },
+          "within10kBT": {
+            "exact": 17525
+          }
+        },
+        {
+          "all_states": {
+            "exact": 67940
+          },
+          "within10kBT": {
+            "exact": 18100
+          }
+        }
+      ]
+    },
+    {
+      "grid": 32,
+      "temperature_kelvin": 2.0,
+      "interpolation": "nearest",
+      "response_code_units": {
+        "anisotropic": [
+          0.0088786903502757,
+          0.008876964744387124
+        ],
+        "transported-energy-isotropic": [
+          0.008879965133738121,
+          0.00887995855225778
+        ],
+        "recomputed-energy-isotropic": [
+          0.008879965133738121,
+          0.00887995855225778
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.008880074171497204,
+          0.008879847776587901
+        ],
+        "constant-fixed": [
+          0.008870119024952572,
+          0.008870113474795903
+        ],
+        "aniso-supported-only": [
+          0.0088786903502757,
+          0.008876964744387124
+        ],
+        "iso-supported-only": [
+          0.008879965133738121,
+          0.00887995855225778
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          -0.0001435572598790223,
+          -0.0003371420995984652
+        ],
+        "recomputed-energy-isotropic": [
+          -0.0001435572598790223,
+          -0.0003371420995984652
+        ],
+        "recomputed-per-shift-isotropic": [
+          -0.00015583442151244744,
+          -0.00032467135398181083
+        ],
+        "constant-fixed": [
+          0.0009663145780813535,
+          0.0007723993171777259
+        ]
+      },
+      "supported_only_relative_contrast": [
+        -0.0001435572598790223,
+        -0.0003371420995984652
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "exact": 66867
+          },
+          "within10kBT": {
+            "exact": 17525
+          }
+        },
+        {
+          "all_states": {
+            "exact": 67940
+          },
+          "within10kBT": {
+            "exact": 18100
+          }
+        }
+      ]
+    },
+    {
+      "grid": 32,
+      "temperature_kelvin": 8.05,
+      "interpolation": "linear",
+      "response_code_units": {
+        "anisotropic": [
+          0.00011158594927994076,
+          0.00010844489396019127
+        ],
+        "transported-energy-isotropic": [
+          0.00010801429748486197,
+          0.00010801422205554138
+        ],
+        "recomputed-energy-isotropic": [
+          0.00010801429748486197,
+          0.00010801422205554138
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.00010845646063652225,
+          0.00010757202282910884
+        ],
+        "constant-fixed": [
+          9.491920428352676e-05,
+          9.491915009476812e-05
+        ],
+        "aniso-supported-only": [
+          0.00011158594927994076,
+          0.00010844489396019127
+        ],
+        "iso-supported-only": [
+          0.00010801429748486197,
+          0.00010801422205554138
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          0.03306647247860267,
+          0.003987177766539236
+        ],
+        "recomputed-energy-isotropic": [
+          0.03306647247860267,
+          0.003987177766539236
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.02885479228302116,
+          0.008114295038116863
+        ],
+        "constant-fixed": [
+          0.1755887559553269,
+          0.14249752396559517
+        ]
+      },
+      "supported_only_relative_contrast": [
+        0.03306647247860267,
+        0.003987177766539236
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "exact": 66867
+          },
+          "within10kBT": {
+            "exact": 23133
+          }
+        },
+        {
+          "all_states": {
+            "exact": 67940
+          },
+          "within10kBT": {
+            "exact": 23892
+          }
+        }
+      ]
+    },
+    {
+      "grid": 32,
+      "temperature_kelvin": 8.05,
+      "interpolation": "nearest",
+      "response_code_units": {
+        "anisotropic": [
+          0.00011158594927994076,
+          0.00010844489396019127
+        ],
+        "transported-energy-isotropic": [
+          0.00010801429748486197,
+          0.00010801422205554138
+        ],
+        "recomputed-energy-isotropic": [
+          0.00010801429748486197,
+          0.00010801422205554138
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.00010845646063652225,
+          0.00010757202282910884
+        ],
+        "constant-fixed": [
+          9.491920428352676e-05,
+          9.491915009476812e-05
+        ],
+        "aniso-supported-only": [
+          0.00011158594927994076,
+          0.00010844489396019127
+        ],
+        "iso-supported-only": [
+          0.00010801429748486197,
+          0.00010801422205554138
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          0.03306647247860267,
+          0.003987177766539236
+        ],
+        "recomputed-energy-isotropic": [
+          0.03306647247860267,
+          0.003987177766539236
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.02885479228302116,
+          0.008114295038116863
+        ],
+        "constant-fixed": [
+          0.1755887559553269,
+          0.14249752396559517
+        ]
+      },
+      "supported_only_relative_contrast": [
+        0.03306647247860267,
+        0.003987177766539236
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "exact": 66867
+          },
+          "within10kBT": {
+            "exact": 23133
+          }
+        },
+        {
+          "all_states": {
+            "exact": 67940
+          },
+          "within10kBT": {
+            "exact": 23892
+          }
+        }
+      ]
+    },
+    {
+      "grid": 48,
+      "temperature_kelvin": 2.0,
+      "interpolation": "linear",
+      "response_code_units": {
+        "anisotropic": [
+          0.008938691468542244,
+          0.008936974367081114
+        ],
+        "transported-energy-isotropic": [
+          0.008939947059955726,
+          0.008939963001052027
+        ],
+        "recomputed-energy-isotropic": [
+          0.00893993916935255,
+          0.0089399551108174
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.00894005367859073,
+          0.008939838705187924
+        ],
+        "constant-fixed": [
+          0.008930039750002854,
+          0.00893005691291677
+        ],
+        "aniso-supported-only": [
+          0.008938689188423764,
+          0.008936968175678694
+        ],
+        "iso-supported-only": [
+          0.0089399447770091,
+          0.008939956801848609
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          -0.0001404472985200199,
+          -0.00033430048542272214
+        ],
+        "recomputed-energy-isotropic": [
+          -0.00013956479867156368,
+          -0.0003334181994581864
+        ],
+        "recomputed-per-shift-isotropic": [
+          -0.00015237157375788384,
+          -0.0003204015420488161
+        ],
+        "constant-fixed": [
+          0.0009688331498621634,
+          0.0007746259885911814
+        ]
+      },
+      "supported_only_relative_contrast": [
+        -0.00014044701803576473,
+        -0.0003342998446365181
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "endpoint-extension": 1058,
+            "interior": 53584,
+            "exact": 701
+          },
+          "within10kBT": {
+            "interior": 16824,
+            "exact": 701
+          }
+        },
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "interior": 54628,
+            "exact": 724,
+            "endpoint-extension": 1310
+          },
+          "within10kBT": {
+            "interior": 17376,
+            "exact": 724
+          }
+        }
+      ]
+    },
+    {
+      "grid": 48,
+      "temperature_kelvin": 2.0,
+      "interpolation": "nearest",
+      "response_code_units": {
+        "anisotropic": [
+          0.008938691792817454,
+          0.008936974747483483
+        ],
+        "transported-energy-isotropic": [
+          0.008939947348377681,
+          0.008939963289410477
+        ],
+        "recomputed-energy-isotropic": [
+          0.008939939457883376,
+          0.008939955399348585
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.00894005396285566,
+          0.008939838998053062
+        ],
+        "constant-fixed": [
+          0.008930039750002854,
+          0.00893005691291677
+        ],
+        "aniso-supported-only": [
+          0.008938689512698975,
+          0.008936968556081061
+        ],
+        "iso-supported-only": [
+          0.008939945065431054,
+          0.008939957090207059
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          -0.000140443283533934,
+          -0.00033429017885716383
+        ],
+        "recomputed-energy-isotropic": [
+          -0.00013956079588677998,
+          -0.0003334079122272427
+        ],
+        "recomputed-per-shift-isotropic": [
+          -0.00015236709351698069,
+          -0.00032039173973969203
+        ],
+        "constant-fixed": [
+          0.0009688694627140575,
+          0.0007746685865693395
+        ]
+      },
+      "supported_only_relative_contrast": [
+        -0.0001404430030486626,
+        -0.00033428953806402767
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "endpoint-extension": 1058,
+            "interior": 53584,
+            "exact": 701
+          },
+          "within10kBT": {
+            "interior": 16824,
+            "exact": 701
+          }
+        },
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "interior": 54628,
+            "exact": 724,
+            "endpoint-extension": 1310
+          },
+          "within10kBT": {
+            "interior": 17376,
+            "exact": 724
+          }
+        }
+      ]
+    },
+    {
+      "grid": 48,
+      "temperature_kelvin": 8.05,
+      "interpolation": "linear",
+      "response_code_units": {
+        "anisotropic": [
+          0.00011242707283308532,
+          0.00010923626155712422
+        ],
+        "transported-energy-isotropic": [
+          0.00010874801214910298,
+          0.00010874821250462225
+        ],
+        "recomputed-energy-isotropic": [
+          0.00010872718087650834,
+          0.00010872738120909839
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.00010918648128896485,
+          0.00010826804831542779
+        ],
+        "constant-fixed": [
+          9.556336849412776e-05,
+          9.556355882326588e-05
+        ],
+        "aniso-supported-only": [
+          0.00011242703960871956,
+          0.00010923617412502387
+        ],
+        "iso-supported-only": [
+          0.00010874797888480269,
+          0.00010874812495129316
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          0.0338310614720757,
+          0.004487881145459972
+        ],
+        "recomputed-energy-isotropic": [
+          0.03402913537121221,
+          0.004680332979299674
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.02967942098568189,
+          0.008942742173347777
+        ],
+        "constant-fixed": [
+          0.17646619834245186,
+          0.14307444074099918
+        ]
+      },
+      "supported_only_relative_contrast": [
+        0.0338310721876874,
+        0.004487885873428135
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "endpoint-extension": 1058,
+            "interior": 53584,
+            "exact": 701
+          },
+          "within10kBT": {
+            "interior": 22432,
+            "exact": 701
+          }
+        },
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "interior": 54628,
+            "exact": 724,
+            "endpoint-extension": 1310
+          },
+          "within10kBT": {
+            "interior": 23168,
+            "exact": 724
+          }
+        }
+      ]
+    },
+    {
+      "grid": 48,
+      "temperature_kelvin": 8.05,
+      "interpolation": "nearest",
+      "response_code_units": {
+        "anisotropic": [
+          0.00011242868879241062,
+          0.00010923782948549895
+        ],
+        "transported-energy-isotropic": [
+          0.00010874960876545052,
+          0.00010874980912219616
+        ],
+        "recomputed-energy-isotropic": [
+          0.00010872877710434952,
+          0.00010872897743909028
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.00010918807816741579,
+          0.00010826964389463499
+        ],
+        "constant-fixed": [
+          9.556336849412776e-05,
+          9.556355882326588e-05
+        ],
+        "aniso-supported-only": [
+          0.00011242865556804485,
+          0.0001092377420533986
+        ],
+        "iso-supported-only": [
+          0.00010874957550115022,
+          0.00010874972156886707
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          0.0338307426456593,
+          0.004487551447142537
+        ],
+        "recomputed-energy-isotropic": [
+          0.03402881726987701,
+          0.004680003973124108
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.029679161675746916,
+          0.008942354994777411
+        ],
+        "constant-fixed": [
+          0.1764831081620905,
+          0.1430908479195726
+        ]
+      },
+      "supported_only_relative_contrast": [
+        0.03383075336101629,
+        0.004487556174775849
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "endpoint-extension": 1058,
+            "interior": 53584,
+            "exact": 701
+          },
+          "within10kBT": {
+            "interior": 22432,
+            "exact": 701
+          }
+        },
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "interior": 54628,
+            "exact": 724,
+            "endpoint-extension": 1310
+          },
+          "within10kBT": {
+            "interior": 23168,
+            "exact": 724
+          }
+        }
+      ]
+    },
+    {
+      "grid": 64,
+      "temperature_kelvin": 2.0,
+      "interpolation": "linear",
+      "response_code_units": {
+        "anisotropic": [
+          0.008908690720752852,
+          0.008906946801021021
+        ],
+        "transported-energy-isotropic": [
+          0.008909962411115649,
+          0.008909957628506422
+        ],
+        "recomputed-energy-isotropic": [
+          0.008909955106634173,
+          0.008909960143119535
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.008910073128627878,
+          0.008909840097054917
+        ],
+        "constant-fixed": [
+          0.008900090132451815,
+          0.008900096544091789
+        ],
+        "aniso-supported-only": [
+          0.00890868830529673,
+          0.008906924251993076
+        ],
+        "iso-supported-only": [
+          0.00890995999379605,
+          0.008909922589840772
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          -0.0001427267932365851,
+          -0.00033791714965827034
+        ],
+        "recomputed-energy-isotropic": [
+          -0.000141907098990806,
+          -0.00033819927924605165
+        ],
+        "recomputed-per-shift-isotropic": [
+          -0.00015515112559345148,
+          -0.0003247304106896387
+        ],
+        "constant-fixed": [
+          0.0009663484496272196,
+          0.0007696834405442228
+        ]
+      },
+      "supported_only_relative_contrast": [
+        -0.0001427266228136148,
+        -0.0003365167112804474
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "endpoint-extension": 1535,
+            "interior": 53562,
+            "exact": 701
+          },
+          "within10kBT": {
+            "interior": 16824,
+            "exact": 701
+          }
+        },
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "interior": 54652,
+            "exact": 724,
+            "endpoint-extension": 2928
+          },
+          "within10kBT": {
+            "interior": 17376,
+            "exact": 724,
+            "endpoint-extension": 750
+          }
+        }
+      ]
+    },
+    {
+      "grid": 64,
+      "temperature_kelvin": 2.0,
+      "interpolation": "nearest",
+      "response_code_units": {
+        "anisotropic": [
+          0.008908691105536893,
+          0.008906947252267232
+        ],
+        "transported-energy-isotropic": [
+          0.008909962752602491,
+          0.008909957969888605
+        ],
+        "recomputed-energy-isotropic": [
+          0.008909955448228327,
+          0.008909960484713637
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.008910073464997328,
+          0.008909840443959987
+        ],
+        "constant-fixed": [
+          0.008900090132451815,
+          0.008900096544091789
+        ],
+        "aniso-supported-only": [
+          0.008908688690080772,
+          0.008906924703239286
+        ],
+        "iso-supported-only": [
+          0.008909960335282891,
+          0.008909922931222954
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          -0.0001427219283522208,
+          -0.00033790480623455685
+        ],
+        "recomputed-energy-isotropic": [
+          -0.00014190224617618568,
+          -0.0003381869595914762
+        ],
+        "recomputed-per-shift-isotropic": [
+          -0.00015514568604460048,
+          -0.00032471868727088863
+        ],
+        "constant-fixed": [
+          0.0009663916833513402,
+          0.0007697341418156417
+        ]
+      },
+      "supported_only_relative_contrast": [
+        -0.0001427217579279372,
+        -0.00033650436786165574
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "endpoint-extension": 1535,
+            "interior": 53562,
+            "exact": 701
+          },
+          "within10kBT": {
+            "interior": 16824,
+            "exact": 701
+          }
+        },
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "interior": 54652,
+            "exact": 724,
+            "endpoint-extension": 2928
+          },
+          "within10kBT": {
+            "interior": 17376,
+            "exact": 724,
+            "endpoint-extension": 750
+          }
+        }
+      ]
+    },
+    {
+      "grid": 64,
+      "temperature_kelvin": 8.05,
+      "interpolation": "linear",
+      "response_code_units": {
+        "anisotropic": [
+          0.00011196544047515696,
+          0.00010883148624770551
+        ],
+        "transported-energy-isotropic": [
+          0.00010837774854552928,
+          0.00010837741390920762
+        ],
+        "recomputed-energy-isotropic": [
+          0.00010836388482669091,
+          0.00010836395359776636
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.00010883600820462253,
+          0.00010789179594379556
+        ],
+        "constant-fixed": [
+          9.523909278500097e-05,
+          9.523916892363947e-05
+        ],
+        "aniso-supported-only": [
+          0.00011196540533818285,
+          0.00010883136834070789
+        ],
+        "iso-supported-only": [
+          0.00010837771338156549,
+          0.00010837725813100833
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          0.03310358424838931,
+          0.00418973217868339
+        ],
+        "recomputed-energy-isotropic": [
+          0.033235756121387745,
+          0.004314466521538834
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.028753648008210574,
+          0.008709562165407542
+        ],
+        "constant-fixed": [
+          0.1756248112097745,
+          0.14271772294615515
+        ]
+      },
+      "supported_only_relative_contrast": [
+        0.033103595238129564,
+        0.004190087639517671
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "endpoint-extension": 1535,
+            "interior": 53562,
+            "exact": 701
+          },
+          "within10kBT": {
+            "interior": 22432,
+            "exact": 701
+          }
+        },
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "interior": 54652,
+            "exact": 724,
+            "endpoint-extension": 2928
+          },
+          "within10kBT": {
+            "interior": 23168,
+            "exact": 724,
+            "endpoint-extension": 990
+          }
+        }
+      ]
+    },
+    {
+      "grid": 64,
+      "temperature_kelvin": 8.05,
+      "interpolation": "nearest",
+      "response_code_units": {
+        "anisotropic": [
+          0.00011196735415017912,
+          0.00010883334413938472
+        ],
+        "transported-energy-isotropic": [
+          0.00010837964070349049,
+          0.00010837930605773782
+        ],
+        "recomputed-energy-isotropic": [
+          0.0001083657764827886,
+          0.00010836584525401305
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.00010883790097223835,
+          0.0001078936864882707
+        ],
+        "constant-fixed": [
+          9.523909278500097e-05,
+          9.523916892363947e-05
+        ],
+        "aniso-supported-only": [
+          0.000111967319013205,
+          0.00010883322623238708
+        ],
+        "iso-supported-only": [
+          0.0001083796055395267,
+          0.00010837915027953852
+        ],
+        "zero-gap": [
+          0.0,
+          0.0
+        ]
+      },
+      "relative_contrasts": {
+        "transported-energy-isotropic": [
+          0.033103204839957365,
+          0.004189342948966859
+        ],
+        "recomputed-energy-isotropic": [
+          0.033235379141702985,
+          0.00431407962791082
+        ],
+        "recomputed-per-shift-isotropic": [
+          0.028753340058800054,
+          0.008709106915316848
+        ],
+        "constant-fixed": [
+          0.17564490458704426,
+          0.14273723058886353
+        ]
+      },
+      "supported_only_relative_contrast": [
+        0.03310321582938266,
+        0.004189698403035833
+      ],
+      "transfer_statistics": [
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "endpoint-extension": 1535,
+            "interior": 53562,
+            "exact": 701
+          },
+          "within10kBT": {
+            "interior": 22432,
+            "exact": 701
+          }
+        },
+        {
+          "all_states": {
+            "single-anchor-extension": 12288,
+            "interior": 54652,
+            "exact": 724,
+            "endpoint-extension": 2928
+          },
+          "within10kBT": {
+            "interior": 23168,
+            "exact": 724,
+            "endpoint-extension": 990
+          }
+        }
+      ]
+    }
+  ],
+  "extension_policy": "Signed within-cell/band/shift interpolation; nearest endpoint outside source interval; single anchors extended constantly. Supported-only control sets all extensions to zero for BOTH fields.",
+  "primary_reference": "Transport the SAME coarse energy-isotropized field; do not refit its RMS on each target grid. Recomputed references are separate definition controls.",
+  "new_native_kernel_calls": 0,
+  "physical_response_verified": false,
+  "conditioned_gap_error_bounded": false,
+  "interpolation_difference_is_error_bound": false,
+  "cost": {
+    "wall_s": 11.27275012480095,
+    "peak_rss_bytes": 288915456
+  }
+}

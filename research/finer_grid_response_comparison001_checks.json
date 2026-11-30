@@ -1,0 +1,53 @@
+{
+  "conclusion": "Anisotropy contrast survives tested frozen-field response-grid/interpolation controls; shifted-estimate disagreement remains unresolved",
+  "source_parent_commit": "637a1272b7fde35d74b665b1645da28eb32b2b24",
+  "source_sha256": "888b1c2c391b8dab3188ac1a3d8fee7ee02f6f26a89730850813598112f0a2ae",
+  "checks": {
+    "focused_tests": 3,
+    "focused_pass": true,
+    "touched_python_files_compile_pass": true,
+    "coarse_anisotropic_and_isotropic_recovery_both_temperatures_and_methods": true,
+    "all_zero_gap_outputs_zero": true,
+    "all_results_bitwise_unchanged_after_memory_fix": true,
+    "persisted_input_hashes_rechecked": true,
+    "full_suite_repeated": false
+  },
+  "additional_geometry_pins": {
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/response-assignment.txt": {
+      "sha256": "11059fa33166bf168df8fb5914c334fa5b62876a5804c4db263a2dce39ca9328",
+      "bytes": 205
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/response-moment-cache-001/response-assignment.bin": {
+      "sha256": "829fd98c5f690597edd44a2e211a8c8695a81a743b40c417618499a2d10849ed",
+      "bytes": 5436800
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.meta": {
+      "sha256": "964bc708a9a92dcc140bcb376fac8852956a0ca432bcb1c0defa12520ccb1e42",
+      "bytes": 335
+    },
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001/native-init.bin": {
+      "sha256": "f0873f6a0dd6bbd7f435f9045e2225119b0fae4a0a28f025c2ee90032bda169b",
+      "bytes": 6523840
+    }
+  },
+  "cost": {
+    "first_whole_wall_s": 10.92,
+    "first_peak_rss_bytes": 339116032,
+    "final_whole_wall_s": 11.32,
+    "final_peak_rss_bytes": 288915456,
+    "swaps_both_runs": 0,
+    "provisional_peak_rss_forecast_bytes": 268435456,
+    "forecast_memory_exceeded": true,
+    "pinned_existing_input_bytes": 38217200,
+    "new_native_kernel_calls": 0,
+    "additional_untimed_workflow_overhead": true
+  },
+  "native_ledger_unchanged": {
+    "receipts": 351,
+    "new_guarded_wall_s": 41706.9638246228,
+    "cap_s": 42000,
+    "remaining_s": 293.0361753772013
+  },
+  "physical_response_verified": false,
+  "full_scientific_goal_achieved": false
+}

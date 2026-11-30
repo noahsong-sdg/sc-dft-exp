@@ -12314,3 +12314,21 @@ old adapterCI46488633112 succeeded independently, not newsource qualification.
 No newnativejob/kernel/budgetchange.351material ledger unchanged; unrelatedapps
 untouched. New public source uses focused checks/[skip ci] per user efficiency
 instruction. Deferred scalar proof artifact preserved locally without adoption.
+
+
+## 2026-11-30 actual finer-response-grid/interpolation control: signal survives
+
+See research/FINER_GRID_FEASIBILITY001.md/result002/checks001. Existing electronic
+32/48/64 fourth-order caches, both actual temperatures, linear/nearest signed
+same-cell/band/shift gap transfer. Fixed transported energy-isotropic comparator;
+refit/per-shift and unsupported-extension-zero controls explicit. Near-Tc contrast
+~3.3%/.4% stable; interpolation sensitivity<.000039pp,extension<.000036pp.
+2K tiny negative effect stable. Both-field coarse recovery and allhashes PASS;
+3focusedtests/newfilescompile/diffPASS; no fullsuite/nativebuild. Final11.32s/
+288915456B/zero swaps, prior10.92s/339116032B extra. Compact arrays reduce peak
+14.8% with ALL numerical outputs bitwise identical.256MiBforecast missed honestly;
+3GiBcap respected. No newnativekernel/guard/capchange.351ledgerunchanged.
+Still need explain~2.9pp near-Tc shifted discrepancy and current/gap/grid physical
+limits; fullgoal incomplete. Next existing coefficient-correlation decomposition,
+not more indiscriminate response refinement or2K certification. Public summaries/
+code only; rawthirdpartydata keptlocal; unrelatedappsuntouched,alljobs terminal.
