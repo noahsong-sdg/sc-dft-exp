@@ -20,15 +20,21 @@ that family's Frobenius certificate. Neither proves no equilibrium.
 343 receipts unchanged41425.66046037292/cap42000;574.3395396270789s remaining,
 historical11357.646588291973 separate. No live owned process or new run admitted.
 
-NEXT audit missing raw-moment support and single-state selector dependence;
-see research/RESPONSE_PATH_REVIEW002.md follow-up and directional_cache_inventory001.json.
-Hash-verified exporter saves raw moments BEFORE symm_dosk, and2K already uses
-raw second moments on resolved support. Do not infer that raw data is invalid
-from full48 cache label or launch a corrected export prematurely. Averaged-DOS
-support selection/discarded support/unchanged single-state branch remain open.
-Corrected geometry exists but has no full cell-moment pair. Read-only inventory
-0.00766s/18.7MiB; no new numerical contraction. Source/hash checks PASS.
-No cap increase/retry; leave unrelated processes alone. Goal remains incomplete.
+Omitted raw support now rigorously bounded for arbitrary finite missing gaps:
+<=2.886578682046748e-6/3.673585245610454e-6 code units, <=0.035431/0.045100%
+of OBSERVED2K scale. Both exact saved-data audits PASS;3685pins including3670
+accepted2K closure before/after; main14.66s/42.4MiB, independent8.01s/29.9MiB
+additional. Sourcefdf992e/CI46420431136SUCCESS1084tests192.002s/9platform skips,
+all3new tests ran; local1084PASS242.042s/no skips,733compile/moment/diffPASS.
+Read research/OMITTED_SUPPORT_RESULT001.md. No cached-band single-state exceptions;
+all12288single states/grid use separate other-band interpolation. Raw exporter
+precedes selector. Avoid another export solely for this omitted-support issue.
+This is exact STORED functional support error, not moment construction, physical
+current/grid/conditioned gap or full numerical1%acceptance. No missing gaps assigned.
+NEXT audit same-support finer-velocity cache for actual2K state/beta, then one
+bounded saved-data replay if qualified; don't import8.05K derivative percentages.
+No numerical replay admitted yet; no cap increase/retry or unrelated changes.
+All owned handles terminal. Actual scientific goal remains incomplete.
 
 
 

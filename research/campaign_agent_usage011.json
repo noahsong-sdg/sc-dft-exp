@@ -1,0 +1,14 @@
+{
+  "goal_status": "active",
+  "goal_achieved": false,
+  "goal_meter_tokens_used": 13249150,
+  "goal_meter_elapsed_seconds": 198916,
+  "snapshot_scope": "Goal meter read during omitted-support sourceCI wait, before material audit; not billable tokens, CPU time, energy or publication cutoff",
+  "new_campaign_guarded_native_wall_s": 41425.66046037292,
+  "historical_native_wall_s_separate": 11357.646588291973,
+  "guarded_cap_s": 42000,
+  "pending_native_job": null,
+  "billable_token_breakdown": null,
+  "monetary_cost": null,
+  "energy_j": null
+}

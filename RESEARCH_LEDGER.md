@@ -11216,3 +11216,27 @@ Final local1084tests242.042s/no skips,733compile/moment/diffPASS. Stage4.5183663
 Public admission/manifest and source identities before execution; download-byte
 verify before main/independent readback. No audit run yet. No kernels/native
 allocation; guarded ledger41425.66046037292/cap42000 unchanged. Goal incomplete.
+
+## Omitted raw support enclosure001 accepted
+
+See research/OMITTED_SUPPORT_RESULT001.md and omitted_support001_result/validation/public_check.json.
+Uniform exact-STORED-functional omitted complement bounds2.886578682046748e-6/
+3.673585245610454e-6, <=0.035431/0.045100%of observed2K scale, arbitrary finite
+missing gaps. No assigned missing gap, raw-moment construction/error or physical
+accuracy claim. Cached bands have no single-state exceptions; other24bands use
+selector-independent native interpolation at fixed underlying inputs. Raw dump
+precedes symm_dosk. Avoid unnecessary export solely for missing support.
+
+Prospective publicef608d98b27e8b8143eee9bca2e8963efd7515ac bytes/recipes verified
+before audit66680 and independent67947, both terminal0. All3685pins (3670parent)
+unchanged, source/receipt/watch/context/counts matched; distinct struct-reader
+reconstructed all omitted labels/exact sums/outward endpoints. Main14.66s/
+44449792B external, independent8.01s/31326208B; staging4.5184s/preflight4.7952s/
+publicbytecheck0.6436s plus tests/CI/model/publication extra. Local1084tests
+242.042s/no skips/733compile/moment/diffPASS; sourcefdf992e CI46420431136SUCCESS
+1084tests192.002s/9platform skips/all3new ran/momentPASS. Newhelper61lines;
+frozen readers untouched. Prospective EOF warning corrected before execution.
+343guarded receipts41425.66046037292/cap42000 unchanged; historical11357.646588291973 separate.
+Next qualify existing finer-velocity cache at actual2K state/beta before bounded
+saved replay; do not import8.05K derivative percentages. No native allocation,
+retry/cap increase or unrelated process changes. Physical goal incomplete.
