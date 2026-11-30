@@ -1,7 +1,7 @@
 # Paired workspace and locality material pilot admission 001
 
 Reserve ONE 60-second guarded 64 LEFT-row run at fresh root
-research/raw/native-direct-reuse-pilot-v1-001. This compares the accepted old
+research/raw/native-direct-reuse-pilot-v1-002. This compares the accepted old
 material pilot against the freshly built paired scratch/locality candidates.
 Keep the same 2 K state, rank58, counts66867/67940, startup, kernel arithmetic,
 reference libraries, input basis and retained outputs. The qualified owner
@@ -54,7 +54,7 @@ physical stiffness/penetration depth or1% numerical accuracy is implied.
 import json,resource,subprocess,sys,time
 from pathlib import Path
 R=Path('/Users/noahs/Developer/sc-dft-exp/research');sys.path.insert(0,str(R))
-from temperature_direct_reuse_pilot_v1 import stage
+from temperature_direct_reuse_pilot_v1 import stage,merge
 from inverse_material_run import identity,check_pins
 source='0b8d9a2ae03288db48b31f6ae899387a8cabc250';run='46461440391'
 ci=json.loads(subprocess.check_output(['gh','run','view',run,'--json','headSha,status,conclusion,url'],cwd=R.parent,text=True))
@@ -68,10 +68,12 @@ for row in audit['records']:
  assert receipt['wall_s']==row['wall_s'] and receipt['status']==row['status']
  totals[row['campaign']]+=row['wall_s']
 assert len(audit['records'])==349 and totals==audit['totals_s']
-began=time.perf_counter();root=R/'raw/native-direct-reuse-pilot-v1-001'
+began=time.perf_counter();root=R/'raw/native-direct-reuse-pilot-v1-002'
 m=stage(*(R/name for name in ('direct_reuse_build001_manifest.json','direct_reuse_build001_result.json','native_joint_full001_manifest.json','native_joint_full001_result.json','basis_point_full001_manifest.json','basis_point_full001_result.json','basis_point_full001_validation.json')),root,native_total_before_s=totals['new'],native_cap_s=42000)
+pins={p['path']:p for p in m['files']}
 for name in ('test_temperature_direct_reuse_pilot_v1.py','test_direct_projection_pilot_controls_v1.py','DIRECT_REUSE_OWNERS001.md','DIRECT_REUSE_PILOT_ADMISSION001.md','direct_reuse_pilot001_budget_audit.json'):
- item=identity(R/name);assert all(p['path']!=item['path'] for p in m['files']);m['files'].append(item)
+ item=identity(R/name);merge(pins,{item['path']:item})
+m['files']=list(pins.values())
 m.update(source_commit=source,source_ci=ci,historical_guarded_s=totals['historical'],staging_preflight=dict(wall_s=time.perf_counter()-began,process_peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,additional_unguarded_cost=True))
 check_pins(m);payload=json.dumps(m,indent=2,allow_nan=False)+'\n'
 (root/'run-manifest.json').write_text(payload);(R/'direct_reuse_pilot001_manifest.json').write_text(payload)
@@ -157,3 +159,16 @@ model. Report actual full guard/watcher/staging/readback/recheck costs, kernel
 and direct CPU, and partial scope. No full-space conditioning, root, 4 K gap,
 functional/current qualification, convergence/error allocation or public cold
 start follows automatically. The scientific goal remains active.
+
+## Preflight correction before any native launch
+
+First staging session25095 exited1 after24.64s,44498944B peak RSS/zero swaps.
+The recipe required extra evidence files to be absent; the accepted baseline
+already pins test_direct_projection_pilot_controls_v1.py and the candidate
+build pins DIRECT_REUSE_OWNERS001.md. This is a recipe collision, not a changed
+input or native failure. Use the qualified owner merge function, which permits
+identical inherited identities and rejects conflicting identities. A local
+regression check exercised both cases. Preserve the unlaunched partial root
+native-direct-reuse-pilot-v1-001; no watch or native outputs exist there. The
+corrected recipe uses fresh root native-direct-reuse-pilot-v1-002, with unchanged
+60s reservation, sources, inputs and readbacks. No guarded time was consumed.
