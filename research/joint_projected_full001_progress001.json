@@ -1,0 +1,28 @@
+{
+  "observed_at_utc": "2026-11-30T08:36:04.247052+00:00",
+  "session": 1949,
+  "phase": "running",
+  "watch": {
+    "pid": 30525,
+    "phase": "running"
+  },
+  "latest_completed_tile": {
+    "side": 0,
+    "first": 25088,
+    "last": 25344,
+    "completed": 25344,
+    "input_s": 0.6417862079106271,
+    "projection_s": 1.4475784162059426,
+    "reference_s": 0.2610957082360983,
+    "covariance_s": 0.060069375205785036
+  },
+  "completed_tiles": 99,
+  "total_input_columns": 134807,
+  "pressure": "1",
+  "live_process_snapshot": "30206 46153  14000 07:33 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python\n30525 30206  16528 07:32 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python\n30526 30525   1936 07:32 /usr/bin/caffeinate\n34918 30525  75088 05:22 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python\n",
+  "receipt_present": false,
+  "terminal_guard_pass": false,
+  "numerical_acceptance": false,
+  "full_space_norm_certified": false,
+  "physical_response_verified": false
+}

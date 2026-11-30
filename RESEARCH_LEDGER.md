@@ -10937,3 +10937,6 @@ Complete projected full001 public7c9be60 manifest/admission bytes verified befor
 
 
 Complete projected full001 quiet gate passed; same session1949/guard30525, actual child34918 verified live under guard (about40MiB initial RSS), beginning context verification. No completed tile at this observation. Source/pins unchanged; terminal charge and numerical acceptance still pending. Prospective accounting updated to require child34918 gone too.
+
+
+Complete projected full001 live snapshot progress001: 25344/134807columns, 99/528tiles. Exact session1949/PIDs30206/30525/30526/34918 independently live; no receipt yet. Pressure1; main process about80MiB current RSS. Snapshot is not numerical/terminal acceptance. Source/pins unchanged; no extra job, restart or kernel. Ledger pending full terminal charge.
