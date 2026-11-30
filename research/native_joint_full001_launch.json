@@ -1,0 +1,34 @@
+{
+  "observed_at_utc": "2026-11-30T06:05:16.574165+00:00",
+  "session_id": 89640,
+  "guard_pid": 80452,
+  "scoped_caffeinate_pid": 80764,
+  "admission_commit": "41e0e11",
+  "budget_decision_commit": "320f833",
+  "source_commit": "7c2996bf19d8034f9232c880a00405900d127394",
+  "source_ci_id": 46362091409,
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_manifest.json",
+    "bytes": 857794,
+    "sha256": "4aef956e9b5e895585848813c75deba1b27ab9a8fef7cf2ef6a9721fee0e39ff"
+  },
+  "guard_source": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py",
+    "bytes": 8403,
+    "sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "launch_watch_snapshot": {
+    "pid": 80452,
+    "phase": "waiting",
+    "pressure": "1",
+    "normal_seconds": 60.031832666601986
+  },
+  "process_observation": "80452 46153 80452  25472 01:07 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py material 1500 /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001 /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-native.x -in /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/native.in\n80764 80452 80452   3568 01:07 /usr/bin/caffeinate -dims /opt/homebrew/opt/python@3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py material 1500 /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001 /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-native.x -in /Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/native.in\n",
+  "guard_log": "/tmp/sc-dft-native-joint-full-001-guard.log",
+  "receipt_expected": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/results/material/receipt.json",
+  "new_guarded_total_before_s": 36004.44660149794,
+  "admitted_new_guarded_cap_s": 41000,
+  "terminal_status": null,
+  "scientific_acceptance": false,
+  "observation_timeout_is_not_restart_permission": true
+}

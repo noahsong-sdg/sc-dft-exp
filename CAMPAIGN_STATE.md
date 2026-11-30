@@ -12,8 +12,9 @@ historical, not completion of this objective.
 
 Latest checkpoint: corrected conservative-factor saved pilot002 accepted;
 complete factor scan is practical and pilot widening remains bounded (last
-section below). No native study active. Native total36004.44660149794s;
-prospective cap41000 per published complete-pass value decision.
+section below). Complete native001 guard/quiet watcher is live: session89640,
+guard80452, scopedcaffeinate80764. Native ledger before terminal receipt
+36004.44660149794s/cap41000. See latest launch entry.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 
@@ -3463,3 +3464,19 @@ required before acceptedcompleteparent. No actualnorm/root/physics accepted.
 Next verify publicadmission/manifest bytes thenONEscopedcaffeinate guard;120s
 continuousnormalpressurewatch,1500deadline,existing3GiB/disk/log policy unchanged.
 Follow exactsession/PID, neverrestartonpolltimeout. Unrelatedwork untouched.
+
+## Complete native001 quiet watcher live — exact owned handles
+
+Publishedadmission/manifest41e0e11 verified onpublicorigin beforeONElaunch.
+Execsession89640 owns guardPID80452 and scopedcaffeinatePID80764 (both observed
+live with exactcommands); launchsnapshot native_joint_full001_launch.json.
+Watcher root raw/native-joint-full-001/campaign_launch_watch.json phasewaiting,
+pressure1/normal15s at snapshot, no terminalreceipt/nativeacceptance yet.
+Follow SAMEsession/PIDs; polltimeouts notterminal and neverrestart. Guard waits
+120continuousnormalpressure seconds thenbounded1500native, existingcaps.
+Do not edit pinnedfiles/sources or touch unrelatedcaffeinate/Brave/Docker/OrbStack.
+Newledgerstill36004.44660149794s untilterminalreceipt, cap41000. Reserve3000proof
+conditionalonacceptedcompleteparent later; no proofwatcher/jobstarted.
+Next observe exactguard/watch/progress toterminal, chargefullreceipt first,
+thenqualifiedownerreadback and independentpersistedrecheck beforeacceptance.
+Scientificgoal remains incomplete.
