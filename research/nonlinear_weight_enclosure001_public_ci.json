@@ -1,0 +1,93 @@
+{
+  "conclusion": "success",
+  "headSha": "63e43bd48e98b5484aa16c287c14c968d4916ad4",
+  "jobs": [
+    {
+      "completedAt": "2026-11-30T18:32:50Z",
+      "conclusion": "success",
+      "databaseId": 142081112810,
+      "name": "offline-regressions",
+      "startedAt": "2026-11-30T18:28:48Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-30T18:28:50Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-30T18:28:49Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:28:55Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "number": 2,
+          "startedAt": "2026-11-30T18:28:50Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:29:23Z",
+          "conclusion": "success",
+          "name": "Install BLAS and LAPACK for native application fixtures",
+          "number": 3,
+          "startedAt": "2026-11-30T18:28:55Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:29:24Z",
+          "conclusion": "success",
+          "name": "Require native fixture compiler",
+          "number": 4,
+          "startedAt": "2026-11-30T18:29:23Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:32:48Z",
+          "conclusion": "success",
+          "name": "Run offline regression suite",
+          "number": 5,
+          "startedAt": "2026-11-30T18:29:24Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:32:48Z",
+          "conclusion": "success",
+          "name": "Replay committed moment refinement",
+          "number": 6,
+          "startedAt": "2026-11-30T18:32:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:32:49Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "number": 12,
+          "startedAt": "2026-11-30T18:32:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T18:32:49Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 13,
+          "startedAt": "2026-11-30T18:32:49Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46484727509/job/142081112810"
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46484727509",
+  "tests": 1154,
+  "platform_skips": 10,
+  "new_enclosure_tests_ran": 4,
+  "new_enclosure_lines": [
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:31:46.3121106Z test_extreme_finite_occupation_boundary_and_subnormal_output (test_nonlinear_weight_enclosure.NonlinearWeightTest.test_extreme_finite_occupation_boundary_and_subnormal_output) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:31:46.3149686Z test_independent_110_digit_direct_formula_and_odd_symmetry (test_nonlinear_weight_enclosure.NonlinearWeightTest.test_independent_110_digit_direct_formula_and_odd_symmetry) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:31:46.3150944Z test_invalid_domain_rejects (test_nonlinear_weight_enclosure.NonlinearWeightTest.test_invalid_domain_rejects) ... ok",
+    "offline-regressions\tRun offline regression suite\t2026-11-30T18:31:46.3152015Z test_zero_gap_and_zero_quadrature_are_exact (test_nonlinear_weight_enclosure.NonlinearWeightTest.test_zero_gap_and_zero_quadrature_are_exact) ... ok"
+  ],
+  "material_or_eta_accepted": false
+}

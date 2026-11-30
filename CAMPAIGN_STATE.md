@@ -14,10 +14,13 @@ Nonlinear saved-residual weight enclosure primitive implemented; qualificationLI
 Read research/NONLINEAR_WEIGHT_ENCLOSURE001.md. Roottraced nonlinear-weights.bin
 ->temperature_residual_apply DGEMV/checkpoints->inverse_inputs normalization/
 subtraction->inverse-correction->blockresolvent. Existingweightreadbacktolerance
-isnotrigorouserror. New37linePython encloses exact dk/2*gap/E*tanh(betaE/2),
+isnotrigorouserror. New35linePython encloses exact dk/2*gap/E*tanh(betaE/2),
 sharedsqrt/tanhintervals,exactFraction/outward,odd/zero/occupationboundary.
 4focusedPASS.003s/8scales/extreme/subnormal/domain.762compile/momentPASS.
-Fullsuiteexec67150 LIVE;logs /tmp/sc-nonlinear-weight-001-full-time.log.
+Fullsuite67150 terminalPASS1154tests248.278s/whole248.60/RSS188973056B/zeroswaps.
+Exact63e43bd CI46484727509SUCCESS1154tests203.788s/10skips/all4new/momentPASS.
+Savedall-weightanalysis65703 is LIVE;followterminal,no restart. Publishedrecipe
+NONLINEAR_WEIGHT_PRICE_ADMISSION001.md at1c35735 exactpublic/sourceverified.
 NEXT full+exactCI,thenALLsavedactiveweightintervals/independentcontrols,parent
 /state/microscopiccompatibilitypins and originalDGEMV/normalization/Berrorprice.
 No kernelregeneration/nativeguard/capexpansion/materialadmission.351ledger

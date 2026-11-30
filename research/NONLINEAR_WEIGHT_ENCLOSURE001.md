@@ -39,3 +39,9 @@ show saved-reuse bounds are too loose; that is not an actual residual failure.
 Do not regenerate kernels or increase the cap merely to obtain these weights.
 No material study/build/guard/cap increase admitted;351ledger unchanged,
 new41706.9638246228/42000s,remaining293.0361753772013s. Goal incomplete.
+
+Source gate PASS: local1154tests248.278s (whole248.60s),188973056B peak
+(~180.22MiB),zero swaps;762projectPython compilePASS,moment exit0. Native
+fixtures compile/run in suite; no separate application build/typecheck configured.
+Exact63e43bd publicCI46484727509 PASS1154tests203.788s/10platform skips;all4new
+enclosure tests ran,momentPASS. Sourcequalification only; no actual eta accepted.

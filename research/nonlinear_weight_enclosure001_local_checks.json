@@ -1,0 +1,16 @@
+{
+  "scope": "Nonlinear weight interval primitive source qualification only",
+  "focused_tests": 4,
+  "focused_wall_s": 0.003,
+  "full_tests": 1154,
+  "full_suite_wall_s": 248.278,
+  "whole_check_wall_s": 248.6,
+  "peak_rss_bytes": 188973056,
+  "swaps": 0,
+  "project_python_compile_count": 762,
+  "project_compile_pass": true,
+  "moment_replay_exit": 0,
+  "separate_build_typecheck_configured": false,
+  "native_fixtures_compiled_and_run": true,
+  "material_or_eta_accepted": false
+}
