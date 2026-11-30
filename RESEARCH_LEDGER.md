@@ -12086,3 +12086,12 @@ no practical speedup established. Optimizationroundclosed. Full350threceipt
 charge published/downloadverified BEFOREreadback; new41706.7020919146/42000s.
 See research/DIRECT_REUSE_PILOT_RESULT001.md for exactcosts/scope/failedpreflight
 correction. No fullrun/retry/capincrease admitted; scientificgoal incomplete.
+
+## 2026-11-30 saved nonlinear-bound decision
+
+Existing accepted K6576.8774 combined with storedeta planningproxy and earlier
+radius requires sufficientq0<=.958798627728632; exactFractions/independent100digit
+Decimal endpointsPASS. Notactualeta/root/newinverseK. Currentfixedinverse norm>1.9
+is alreadyexcluded. Replacementinverse needs explicit fullspace/nonlineartransport
+before more kernels. No newguard;350receipts/new41706.7020919146s unchanged.
+See research/CONDITIONING_NEXT_GATE_RESULT001.md for exact costs and limitations.

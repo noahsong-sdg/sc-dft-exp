@@ -70,3 +70,9 @@ with localcontext() as ctx:
 result=dict(independent_100_digit_decimal_endpoint_replay=True,revalidates_raw_microscopic_parents=False,actual_eta_certified=False,conditioned_equilibrium_verified=False,wall_s=time.perf_counter()-began,process_peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,additional_unguarded_cost=True)
 out=R/'conditioning_next_gate001_validation.json';assert not out.exists();out.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result))
 ```
+
+Independent100-digit Decimal replay PASS after exact public recipe byte verification
+at ae31c143c9b371fe8cd37f9ee9d698880185881c. All three self-map and contraction
+margin intervals contain its independently computed values; exact rational
+ceiling agrees within1e-95. Whole0.02s/17481728B/zero swaps, additional unguarded
+work. This checks endpoint arithmetic, not microscopic premises or a root.

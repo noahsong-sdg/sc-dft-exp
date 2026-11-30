@@ -10,6 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Saved conditioning next-gate replay ACCEPTED as planning arithmetic only.
+Read research/CONDITIONING_NEXT_GATE_RESULT001.md. Existing completefixedinverse
+storedkernelK6576.8774 was already available; do NOT recompute it. Combine with
+storedeta1.1907421022376036e-9 (NOTtrueeta) and targetr2.89675178658963e-8 gives
+sufficientplanningq0<=.958798627728632. ExactFraction plusindependent100digit
+Decimal marginsPASS. Currentfixedinverse norm>1.9 already excludes itsEuclidean
+one-step criterion. New116basis does nottransfer oldinverseK or establishq0.
+NEXT derive replacementinverse from actualbasisGram/projection conventions,
+including fullspace remainder and nonlineartransport BEFORE fullrunadmission.
+No extra kernel/nativeguard/build/capincrease admitted. Endpoints0.10s/50.58MiB,
+independent0.02s/16.67MiB extra;350receiptledgerunchanged41706.7020919146/42000s.
+No owned livejob/watch; Brave/Docker/OrbStack untouched. Goalactive/incomplete.
+
 Paired material pilot ACCEPTED; optimization round closed without practical speedup.
 Read research/DIRECT_REUSE_PILOT_RESULT001.md. ALL7818806 G entries bitwise match,
 kernels/weights/ordered summaries/independentcontrols pass; separate persisted

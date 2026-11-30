@@ -1,0 +1,16 @@
+{
+  "independent_100_digit_decimal_endpoint_replay": true,
+  "revalidates_raw_microscopic_parents": false,
+  "actual_eta_certified": false,
+  "conditioned_equilibrium_verified": false,
+  "wall_s": 0.003001332748681307,
+  "process_peak_rss_bytes": 17465344,
+  "additional_unguarded_cost": true,
+  "whole_process_cost": {
+    "wall_s": 0.02,
+    "maximum_resident_set_bytes": 17481728,
+    "swaps": 0
+  },
+  "prospective_publication_commit": "ae31c143c9b371fe8cd37f9ee9d698880185881c",
+  "public_recipe_download_byte_verified_before_execution": true
+}
