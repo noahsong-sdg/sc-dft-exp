@@ -12370,3 +12370,5 @@ Actualscience65.644773166s plus18s conservative development/test charge=>84s add
 > **Checkpoint 005:** matched surface-grid and 1.5× depth controls retain an apparent **11.7–12.8%** stack advantage over bulk coating in the ideal clean model. Finer sampled brackets: stack 2.8224–2.8315 versus coating 2.5103–2.5274 Bc,Nb(0). Not a certified error bound or material prediction. [Results, limitations and next test](research/srf/MATCHED_GRID_005.md). New authorized phase charged **441/600 s**, **159 s remain**; no scientific job running.
 
 Science 418.081354792s plus22s development/test allowance, rounded up to441s. New600s extension explicitly proposed and user approved by continue; prior4s not recycled. Cumulative43545.9638246228s. Three completed stages, no timeouts/failures; zero swaps, peak195674112B. Source kernel/defaults unchanged. See raw receipts, source hashes and costs_005.json.
+
+Checkpoint005 final code gate: CI https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46523775924 PASS at86998be;1194tests196.104s, nativecompiler checks and momentreplay. Source/receipts unchanged by this verification note; clean terminal scientific state.

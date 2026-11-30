@@ -1,3 +1,5 @@
+> **Checkpoint 005 code gate passed:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46523775924) at `86998be`: **1,194 tests in 196.104 s**, required native compiler checks and committed moment replay passed. This verifies code regressions, not physical accuracy.
+
 > **Checkpoint 005:** matched surface-grid and 1.5× depth controls retain an apparent **11.7–12.8%** stack advantage over bulk coating in the ideal clean model. Finer sampled brackets: stack 2.8224–2.8315 versus coating 2.5103–2.5274 Bc,Nb(0). Not a certified error bound or material prediction. [Results, limitations and next test](research/srf/MATCHED_GRID_005.md). New authorized phase charged **441/600 s**, **159 s remain**; no scientific job running.
 
 > **Checkpoint 004 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46520602672) passed at `f09e38c`: 1,193 tests, native compiler checks and reference replay. Low-temperature matched-grid scientific runs remain pending budget authorization.
