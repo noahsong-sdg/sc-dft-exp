@@ -1,0 +1,73 @@
+{
+  "scope": "Selected complete LEFT original-kernel exact rational projection/square controls; not full input coverage",
+  "tile": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-inputs-001/column-inputs.json",
+    "bytes": 429059,
+    "sha256": "ffbc6f402b8ccfe162586e8f5b779c259e0fee3178750421ccdca43965446a26"
+  },
+  "input_preparation": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_inputs001_result.json",
+    "bytes": 2811,
+    "sha256": "80b3db54447ba91a2dbf093fbbdfef2bf67a9552cd4acf2a77c858728731a89d"
+  },
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/PROJECTED_INVERSE_COLUMN_CONTROLS_ADMISSION001.md",
+    "bytes": 5742,
+    "sha256": "0f56abde09d38c01fd3566e50e906259c2bd1cff0bbc084cd67798436e656e2e"
+  },
+  "controls": [
+    {
+      "input_column": 0,
+      "basis_direction": 58,
+      "exact_center_and_formation_normalization_radius_contained": true,
+      "full_output_states": 67940
+    },
+    {
+      "input_column": 0,
+      "basis_direction": 86,
+      "exact_center_and_formation_normalization_radius_contained": true,
+      "full_output_states": 67940
+    },
+    {
+      "input_column": 0,
+      "basis_direction": 115,
+      "exact_center_and_formation_normalization_radius_contained": true,
+      "full_output_states": 67940
+    },
+    {
+      "input_column": 63,
+      "basis_direction": 58,
+      "exact_center_and_formation_normalization_radius_contained": true,
+      "full_output_states": 67940
+    },
+    {
+      "input_column": 63,
+      "basis_direction": 86,
+      "exact_center_and_formation_normalization_radius_contained": true,
+      "full_output_states": 67940
+    },
+    {
+      "input_column": 63,
+      "basis_direction": 115,
+      "exact_center_and_formation_normalization_radius_contained": true,
+      "full_output_states": 67940
+    }
+  ],
+  "exact_column_square_controls": 2,
+  "all_six_projection_controls_pass": true,
+  "native_projection_reduction_not_called": true,
+  "interval_projection_helper_not_called": true,
+  "point_formation_scope_inherited_not_recomputed": true,
+  "full_Gram_recomputed": false,
+  "kernel_construction_error_enclosed": false,
+  "new_native_calls": 0,
+  "material_inverse_evaluated": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "checked_parent_bindings": 3904,
+  "cost": {
+    "wall_s": 9.042217624839395,
+    "peak_rss_bytes": 73383936,
+    "additional_unguarded_saved_analysis": true
+  }
+}
