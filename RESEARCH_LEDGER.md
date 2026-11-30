@@ -10898,3 +10898,8 @@ Session44196 terminal0. Guard PASS73.50856400001794s/180, watcher completed; lau
 ## Projected pilot001 accepted; spectral tightness remains the next gate
 
 Both saved analyses terminal0:72.27s/~92.13MiB then74.98s/~88.92MiB;512records/64exact controls/covariance/identities agree, standard accepted-parent check passes. Guard73.508564s/~102.20MiB charged earlier; ledger38898.21034712298/cap41000 unchanged. Selected Gershgorin upper0.42241791322743893 >trace lower0.39683400695966653, so selected improvement not shown. Next qualify tighter small saved-covariance spectral enclosure; no full run admitted. Full scientific objective incomplete.
+
+
+## Exact symmetric spectral enclosure001 locally qualified
+
+Traced loss of correlations to frozen Gershgorin absolute row sums. New separate helper uses exact midpoint, symmetric interval error row norm and exact shifted-positive-definiteness bisection via fraction-free Bareiss/Sylvester. No point eigensolver/PSD assumption/material adoption. Seven focused tests PASS0.047s, exact known8D Walsh spectrum and all3x3/2x2 symmetric corners via independent principal minors, singular/indefinite/underflow/permutation/64row/domain controls. First4D test premise was tight Gershgorin; corrected fixture to known loose8D Walsh without algorithm change. Full77599 terminal0:1044tests229.225s/outer229.49s/201310208B;711Pythoncompile doraise/moment/diff PASS, separate typecheck not configured. Additional unguarded costs; native ledger unchanged38898.21034712298/cap41000. No material evaluated with new helper, no owned study job. Next exact public source CI then prospective bounded saved-covariance validation. Goal incomplete.

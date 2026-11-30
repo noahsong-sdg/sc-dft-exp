@@ -21,8 +21,9 @@ historical11357.646588291973s separate, combined50255.85693541495s.
 Projected pilot001 accepted after both saved analyses and standard parent check.
 512 saved columns/32rows/64exact controls; guard73.508564s/~102.20MiB peak.
 No owned job active. Partial spectral upper0.4224179132 exceeds trace lower
-0.3968340070; current Gershgorin does not demonstrate improvement. Next qualify a
-tighter small saved-covariance spectral enclosure before deciding full-pass value.
+0.3968340070; current Gershgorin does not demonstrate improvement. New separate exact symmetric spectral enclosure locally qualified:1044tests,
+711Pythoncompile/moment/diff pass. Public source CI needed before material use.
+Next apply a tighter bound to saved covariance before deciding full-pass value.
 No full run admitted. See research/JOINT_PROJECTED_PILOT_RESULT001.md.
 Complete norm, kernel construction, eta/root and physical goal remain open.
 
