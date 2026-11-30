@@ -10,6 +10,16 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Paired material pilot STAGED, NOT LAUNCHED. Admission DIRECT_REUSE_PILOT_ADMISSION001.md
+corrected522524e; source0b8d9a2/CI46461440391SUCCESS unchanged. Fresh root
+research/raw/native-direct-reuse-pilot-v1-002; public direct_reuse_pilot001_manifest.json.
+First preflight failed only duplicate inherited-evidence assertion, no native run;
+partial root001 preserved. Identical merge/conflicting identity regression PASS.
+Corrected exactstage session21116 terminal0. NEXT publish/download-byte-verify
+manifest+admission BEFORE one scoped60materialguard/120quiet. Charge whole350th
+receipt then publish/verify before exactreadback/separateaccept recipes. Ledger349
+new41673.80427799793/42000s;326.1957220020704s remain. Goal incomplete.
+
 Paired candidate BUILD ACCEPTED. Read research/DIRECT_REUSE_BUILD_RESULT001.md.
 19 fresh objects,902 bitwise cache checks,exact source/plan/library closure,
 arm64/noAccelerate; independently persisted3230 bindings pass. Source0b8d9a2
