@@ -11345,3 +11345,12 @@ unchanged. No new material run yet.
 Bitwise raw/averaged xi0/dx0/DOS/curvature and assigned xi/dk/d2xq/band/cell
 indices match original; onlyvelocity differs. Extra .099703s/130809856B.
 This prepares order/spacing isolation, not a newresponse or continuumclaim.
+
+## Prospective actual 2 K stencil isolation
+
+Exact source 45b8d6d CI 46424379699 completed successfully before staging.
+STENCIL_2K_ADMISSION001.md and stencil_2k001_manifest.json admit one 20 s
+existing-cache replay, no new kernels or cap increase. 4,716 input identities;
+staging 6.765731 s / 32,423,936 B additional. Public byte verification precedes
+launch. Separate guard and scoped assertion; unrelated processes untouched.
+Whole terminal receipt must be charged and published before numerical acceptance.
