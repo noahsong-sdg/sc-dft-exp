@@ -10,15 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Complete sparse96 pass terminal PASS, guard552.4178461665288s/1000,
-individual97107968B/group97107968B.
-Same launch83178 terminal; launcher66418/guard66734/caffeinate66735 and recorded
-child all gone. Whole343rdreceipt charged before numerical acceptance:
-new41425.66046037292/cap42000,remaining574.3395396270789s;
-historical11357.646588291973 separate. NEXT two independent persisted analyses
-and standard closure IF terminalPASS; otherwise inspect failure, no retry.
-Then exact full-data Frobenius lower-floor witness before any coefficient fit.
-No norm/equilibrium/physical response accepted; goal incomplete.
+Complete sparse96 moments accepted after both saved replays and standard
+closure3809pins:134807columns/528tiles/96rows/101376controls. Guard552.4178s/
+92.6MiB; first replay568.90s/104.1MiB, second outer566.02s additional.
+See research/EXPANDED_MOMENT_FULL_RESULT001.md; first console pilot labels
+were wrong, saved/asserted full counts and second dynamic totals are correct.
+343receipts charged BEFORE acceptance:41425.66046037292/cap42000,remaining
+574.3395396270789s; historical11357.646588291973 separate. Concrete prospective exact rational96-diagonal lower-floor recipe/manifest
+prepared: research/EXPANDED_FLOOR_ADMISSION001.md and expanded_floor001_manifest.json.
+NEXT download/byte-verify public files and both copied recipe texts, then saved
+audit and independent scalar replay BEFORE any coefficient fit. Not run yet.
+No norm/equilibrium/physical response accepted, no retry/capincrease. Goal incomplete.
 
 
 Basis expansion screen accepted:24/32/48directions PER SIDE have positive

@@ -1,0 +1,21 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_full001_result.json",
+    "bytes": 1043400,
+    "sha256": "546e3c7779b5399e28e13f655b1c98c4ef609a7c90e3b7970c486696a55fe6d6"
+  },
+  "both_saved_replays_full_coverage": true,
+  "columns": 134807,
+  "controls": 101376,
+  "accepted_pins": 3809,
+  "raw_square_exactly_matches_old_complete_basis": true,
+  "first_console_label_correction": {
+    "printed_columns": 512,
+    "printed_controls": 384,
+    "actual_saved_and_asserted_columns": 134807,
+    "actual_saved_and_asserted_controls": 101376,
+    "cause": "Prospective wrapper summary retained pilot literal labels; saved result/assertions use full counts. Frozen recipe and log preserved; no rerun.",
+    "acceptance_uses_saved_data_not_console_summary": true
+  },
+  "second_outer_wall_s": 566.02
+}

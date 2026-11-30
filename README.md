@@ -6,13 +6,12 @@ Read [current state](CAMPAIGN_STATE.md) and
 an actually reliable, reproducible material response on the laptop; it is **not
 yet achieved**. Progress and negative controls will remain public here.
 
-Latest: the [sparse96-direction pilot](research/EXPANDED_MOMENT_PILOT_RESULT001.md)
-passes both persisted checks:512columns/384exact controls,78.78guarded seconds
-and94.1MiB peak RAM. The source-qualified complete pass has a [prospective admission](research/EXPANDED_MOMENT_FULL_ADMISSION001.md)
-for one1,000-second guard; numerical acceptance remains pending. This investigates a larger
-certified basis after the [fixed32-direction family was rigorously excluded
-for its Frobenius certificate](research/INVERSE_IRREDUCIBLE_FLOOR_RESULT001.md).
-Neither result is an accepted physical response.
+Latest: [complete sparse96-direction moments](research/EXPANDED_MOMENT_FULL_RESULT001.md)
+pass both saved-data checks:134807columns/101376exact controls,552.42guarded
+seconds and92.6MiB peak RAM. Sparse view storage is half the dense layout.
+Next is the enlarged family's rigorous lower-floor test before any coefficient
+fit. The [old32-direction family's Frobenius obstruction](research/INVERSE_IRREDUCIBLE_FLOOR_RESULT001.md)
+remains valid; an accepted physical response is still open.
 
 Current checkpoint: both the fresh2K and8.05K niobium candidates pass the
 registered full stationary-residual thresholds. These are residual gates,
