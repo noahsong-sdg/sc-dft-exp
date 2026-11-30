@@ -40,7 +40,7 @@ Earlier [layout](research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md),
 [combined-summary](research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md)
 measurements are saved-contraction comparisons, not whole-workflow speedups.
 
-Current guarded native total is40315.22365270648s under the41000s ceiling;
+Current guarded native total is40873.24261420639s under the41000s ceiling;
 historical11357.646588291973s is separate. Both ledgers are included in the
 original sixteen-hour policy check. Preparation, tests, readbacks, model,
 publication and quiet waits are additional. No accepted whole-response cost

@@ -1,0 +1,15 @@
+{
+  "observed_at_utc": "2026-11-30T11:19:57.402139+00:00",
+  "goal_status": "active",
+  "goal_achieved": false,
+  "goal_meter_tokens_used": 12928915,
+  "goal_meter_elapsed_seconds": 194095,
+  "new_campaign_guarded_native_wall_s": 40873.24261420639,
+  "historical_native_wall_s_separate": 11357.646588291973,
+  "pending_native_job": null,
+  "pending_source_ci": null,
+  "scope": "Goal-meter snapshot preceding pilot completion: not billable tokens, CPU time or energy. Guarded ledger excludes tests/build preparation, quiet watches, model/publication and staging/readbacks. Scientific objective incomplete.",
+  "billable_token_breakdown": null,
+  "monetary_cost": null,
+  "energy_j": null
+}

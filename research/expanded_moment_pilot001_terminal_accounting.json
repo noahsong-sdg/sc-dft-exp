@@ -1,0 +1,35 @@
+{
+  "observed_at_utc": "2026-11-30T11:19:37.871720+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_pilot001_manifest.json",
+    "bytes": 3183109,
+    "sha256": "84afa7b21f28dee1dbe7a0b505d46011a768646e79bd4ed3a01d279fcf0ce374"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/expanded-moment-pilot-001/results/moment/receipt.json",
+    "bytes": 755,
+    "sha256": "55a1b3af45ca1957470d63539b03803bef6303b8898d212cc83ba72898d3b2f5"
+  },
+  "watch_snapshot": {
+    "pid": 95595,
+    "phase": "completed"
+  },
+  "observed_processes": {
+    "launcher": 95276,
+    "guard": 95595,
+    "caffeinate": 95596,
+    "child": 99389
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 78.7821614164859,
+  "new_guarded_before_s": 40794.46045278991,
+  "new_guarded_after_s": 40873.24261420639,
+  "all_terminal_receipt_count": 342,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 52230.889202498365,
+  "new_guarded_cap_s": 41000,
+  "remaining_new_guarded_s": 126.75738579360768,
+  "scientific_acceptance": false
+}

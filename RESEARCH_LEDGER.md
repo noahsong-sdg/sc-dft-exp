@@ -11055,3 +11055,7 @@ One owned group and quiet watcher only;120continuous normal-pressure seconds/20m
 Staging measured cost:{"additional_unguarded_cost": true, "process_peak_rss_bytes": 93011968, "wall_s": 75.40094274980947}. Additional unguarded saved analysis.
 
 Scientific gates remain open: any new inverse requires actual full moments/Gram, explicit stored coefficients and outward evaluation, then its own residual/nonlinear neighborhood; current functional/mass/vertex assumptions, temperature/grid/reference/one-percent uncertainty and rights-cleared public cold start remain unresolved. Campaign goal incomplete.
+
+## Sparse96 pilot terminal cost charged before numerical acceptance
+
+Public admission/manifest downloaded-byte verified at07d8e4b before launch56502. GuardPASS78.7821614164859s/180,98713600B individual/97779712B sampled group. Launcher95276/guard95595/caffeinate95596/child99389 all observed, same session terminal0 and all gone. All342receipts reconciled:40873.24261420639new/cap41000, historical11357.646588291973, combined52230.889202498365; remaining126.75738579360768s. Whole terminal cost charged here before numerical readback; guardPASS is not numerical acceptance. Next two independent persisted analyses/standard closure, then measured full-pass value/budget decision. No fullpass/retry/capincrease admitted. All tests/stage/quiet/model/readbacks/publication additional; goal incomplete.
