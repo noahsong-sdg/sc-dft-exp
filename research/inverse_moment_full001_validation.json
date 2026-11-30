@@ -1,0 +1,35 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full001_result.json",
+    "bytes": 340587,
+    "sha256": "9b7c17ac8251e3366a055ae23666179a3b861cf19321736b7fe6a6415a2cf5c0"
+  },
+  "accepted_pins": 3779,
+  "source_commit": "224efe064a6561ef3070b70b5379c07cdedc2b6b",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "224efe064a6561ef3070b70b5379c07cdedc2b6b",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46396679376"
+  },
+  "full_columns": 134807,
+  "tiles": 528,
+  "selected_rows": 32,
+  "exact_entry_controls": 33792,
+  "both_persisted_analyses_passed": true,
+  "standard_parent_closure_passed": true,
+  "first_readback_cost": {
+    "wall_s": 400.01798012526706,
+    "process_peak_rss_bytes": 85999616,
+    "additional_unguarded_cost": true
+  },
+  "second_recheck_cost": {
+    "wall_s": 407.2030050000176,
+    "process_peak_rss_bytes": 88358912,
+    "additional_unguarded_cost": true
+  },
+  "material_norm_certified": false,
+  "physical_response_verified": false,
+  "second_recheck_outer_wall_s": 410.85,
+  "second_recheck_outer_peak_rss_bytes": 88358912
+}

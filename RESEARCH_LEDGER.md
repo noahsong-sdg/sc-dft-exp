@@ -11010,3 +11010,8 @@ Same session23837 terminal0; observed launcher10637/guard10954/helper10955/child
 ## Complete moment first persisted replay passed
 
 Session51220 terminal0,134807columns/33792exact controls agree; rawreadback338513B SHA0a2f6cf8b0925dd663da274b62cef7d3d423c83378bb0ff7be6f989af31294ed. Internal400.01798012526706s/outer400.10s,85999616B RSS, extra unguarded. Separate persisted recheck/standard accepted-parent closure launched same prospective recipe in95399; no material adoption until terminal success. Independent small floor helper now4focused testsPASS0.001s, adds explicit Frobenius obstruction with operator norm0.75<1; not yet fullgate/publicCI/material-qualified. Full owned source/pins unchanged; guarded ledger40794.46045278991/cap41000 unchanged. Goal incomplete.
+
+
+## Complete saved moments accepted after both persisted analyses
+
+Second95399 terminal0 and standard parent closurePASS3779pins; all134807columns/528tiles/33792exact controls agree. Both views/all tile moments/totals checked. First replay400.10s/85999616B; second internal407.2030050000176s/88358912B plus final closure, extra unguarded. Whole terminal charge already public. R/C/T accepted only for declared stored model; no fit/norm/equilibrium/physics accepted. See research/INVERSE_MOMENT_FULL_RESULT001.md and exact prospective recipes. Guard ledger40794.46045278991/cap41000 unchanged. Next source-qualify early-floor helper before applying actual accepted Gram/moments. Goal incomplete.
