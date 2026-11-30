@@ -1,0 +1,28 @@
+{
+  "actual_owned_processes": {
+    "launcher": 34084,
+    "guard": 34428,
+    "caffeinate": 34429
+  },
+  "observed_ps_rows": {
+    "34084": {
+      "ppid": 46153,
+      "command": "/opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /tmp/sc-dft-velocity2k001-launch.py"
+    },
+    "34428": {
+      "ppid": 34084,
+      "command": "/opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py response 20 /Users/noahs/Developer/sc-dft-exp/research/raw/velocity-2k-001 /opt/homebrew/opt/python@3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/anisotropic_moment_analysis_v3.py /Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001 /Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin /Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001 /Users/noahs/Developer/sc-dft-exp/research/nested_velocity_refine64_001_cache_manifest.json"
+    },
+    "34429": {
+      "ppid": 34428,
+      "command": "/usr/bin/caffeinate -i /opt/homebrew/opt/python@3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py response 20 /Users/noahs/Developer/sc-dft-exp/research/raw/velocity-2k-001 /opt/homebrew/opt/python@3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/anisotropic_moment_analysis_v3.py /Users/noahs/Developer/sc-dft-exp/research/raw/nested-velocity-refine64-001 /Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin /Users/noahs/Developer/sc-dft-exp/research/raw/fresh-gap-init-001 /Users/noahs/Developer/sc-dft-exp/research/nested_velocity_refine64_001_cache_manifest.json"
+    }
+  },
+  "watch_snapshot": {
+    "pid": 34428,
+    "phase": "waiting",
+    "pressure": "1",
+    "normal_seconds": 30.0174491670914
+  },
+  "explanation": "caffeinate execs guard in Popen PID34428 and forks assertion child34429. Preserve original launcher-labelled observation; qualify actual roles separately."
+}

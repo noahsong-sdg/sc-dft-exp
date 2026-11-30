@@ -11263,3 +11263,14 @@ saved rerun equals guardoutput then before/after4702pins/context/nativecontrols.
 Compare actual2K response/spread and recompute omitted envelope; do not import
 8.05K derivative percentages or claim continuum1%error from two stencils.
 Goal incomplete; unrelated processes untouched. No replay launched atpublication.
+
+## Live2K replay ownership qualification
+
+Launch66875 remains live in normal-pressure quiet gate, actual launcher34084,
+guard34428, scopedcaffeinate34429. macOScaffeinate execs guard inPopenPID and
+forks assertion child, so original recipe's caffeinate label aliasesguard.
+Liveps parent-chain/watch verified in velocity_2k001_owner_observation.json.
+Preserve original labelled record; prospective concrete accounting substitute
+VELOCITY_2K_OWNERSHIP001.md binds actualroles and allterminalPIDs/344receipts
+before numerical stdout. No runtime source/input or guard changes, restart or
+retry; whole receipt still charged before numerical acceptance.
