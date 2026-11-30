@@ -1,0 +1,9 @@
+{
+  "temperature_ratio": 0.2,
+  "bulk_gap": 0.9998767693915065,
+  "BcT_over_Bc0_matsubara_8192": 0.9568001113981136,
+  "BcT_over_Bc0_free_energy": 0.9568001075644734,
+  "fixed_Qs": 1.5,
+  "fixed_Qs_field_Bc0": 1.3793363632120461,
+  "fixed_Qs_field_BcT": 1.4416139299180633
+}

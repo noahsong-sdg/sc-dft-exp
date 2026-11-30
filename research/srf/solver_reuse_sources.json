@@ -1,0 +1,43 @@
+[
+  {
+    "name": "reference_supplement",
+    "url": "https://arxiv.org/html/2606.10420v3",
+    "bytes": 419594,
+    "sha256": "a462c6dd9e92be17f602fe11137ae766f41485240cfa06b303de9d7b496ff728",
+    "status": "retrieved"
+  },
+  {
+    "name": "superconga_build",
+    "url": "https://gitlab.com/superconga/superconga/-/raw/master/CMakeLists.txt",
+    "bytes": 11000,
+    "sha256": "3f5cd4234e673bcc4f790fcd70fd78632e31fee9ee13a311d49182e559ac4761",
+    "status": "retrieved"
+  },
+  {
+    "name": "superconga_readme",
+    "url": "https://gitlab.com/superconga/superconga/-/raw/master/README.md",
+    "bytes": 18223,
+    "sha256": "912182cc99dd79185b296f256c02cc32edeceba123d9ea7bdf7208937d76a00d",
+    "status": "retrieved"
+  },
+  {
+    "name": "usadel1_scope",
+    "url": "https://users.jyu.fi/~patavirt/usadel1/",
+    "bytes": 8183,
+    "sha256": "3b52c250214f7b9cd0fb345b0a838ca901a65a48dc06de249b5ead0b2f21b265",
+    "status": "retrieved"
+  },
+  {
+    "name": "superconga_HEAD",
+    "repository": "https://gitlab.com/superconga/superconga.git",
+    "commit": "81299835461788335572db7e26972070cf4e9e15",
+    "method": "git ls-remote HEAD; raw master hashes independently retained; not asserted identical without pinned-file check"
+  },
+  {
+    "name": "superconga_pinned_build",
+    "url": "https://gitlab.com/superconga/superconga/-/raw/81299835461788335572db7e26972070cf4e9e15/CMakeLists.txt",
+    "bytes": 10839,
+    "sha256": "1b11fe17ccbdb23d5529099377315fa2b0cd68d1cfd10fc8683c46a0f194d1a6",
+    "status": "retrieved"
+  }
+]

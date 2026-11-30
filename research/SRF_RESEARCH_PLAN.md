@@ -12,7 +12,7 @@ Kubo's November 2026 clean low-kappa niobium calculation explicitly identifies t
 
 Primary sources checked:
 
-- Kubo 2026, clean low-kappa nonlocal Eilenberger stability, including supplementary equations: https://arxiv.org/html/2606.10420v3 and https://journals.aps.org/prab/abstract/10.1103/2hv4-v8wf . Bare Nb benchmark: kappa_GL=0.7, T/Tc=0.2, Bsh approximately 1.45 Bc(0), or 290 mT for Bc(0)=200 mT.
+- Kubo 2026, clean low-kappa nonlocal Eilenberger stability, including supplementary equations: https://arxiv.org/html/2606.10420v3 and https://journals.aps.org/prab/abstract/10.1103/2hv4-v8wf . Bare Nb benchmark: kappa_GL=0.7, T/Tc=0.2, Figure 2(a) plots Bsh/Bc(T), with low-temperature field scale approximately 1.44; its text estimates approximately 290 mT by treating Bc(T) as approximately Bc(0)=200 mT. Checkpoint 002 independently finds Bc(T)/Bc(0)=0.9568001 at T/Tc=0.2: do not use the approximate headline as a precise 1.44–1.45 Bc(0) reproduction target.
 - Kubo 2021, dirty-limit microscopic layered optimization: https://arxiv.org/abs/2006.12003 . This already covers the fully diffusive version.
 - Gurevich et al. 2023, coupled multilayer GL stability: https://www.frontiersin.org/journals/electronic-materials/articles/10.3389/femat.2023.1246016/full . This already covers finite-k layer coupling near Tc.
 - Nonhomogeneous impurities 2026: https://arxiv.org/html/2609.06236v1 . Its extreme-type-II local treatment omits the transport gradient central to the proposed clean substrate.
@@ -34,8 +34,12 @@ Completion requires a coupled finite-k instability result, independently matched
 
 ## Resources and execution
 
-Preserve Brave and unrelated workloads. Use single-threaded jobs and streaming arrays; admit at most one heavy job after 120 seconds of normal memory pressure. Keep the inherited 3 GiB process-group cap, 1.5 GiB disk reserve, 256 MiB file cap and 16 MiB console cap. Existing native-study accounting is retained: 41,706.9638246228 / 42,000 seconds, leaving 293.0361753772 seconds; historical 11,357.646588292 seconds remain separately recorded. This pivot does not reset that ledger or authorize expensive full-scale work. Initial lightweight pilots must record actual costs and count runtime conservatively against the remaining allowance. Publish a new cost/value decision before any proposed expansion; obtain authorization if that expansion exceeds existing limits. No paid compute, outreach, browser disruption or unobserved background execution.
+Preserve Brave and unrelated workloads. Use single-threaded jobs and streaming arrays; admit at most one heavy job after 120 seconds of normal memory pressure. Keep the inherited 3 GiB process-group cap, 1.5 GiB disk reserve, 256 MiB file cap and 16 MiB console cap. Existing native-study accounting is retained: 41,706.9638246228 / 42,000 seconds, leaving 291.0361753772 seconds; historical 11,357.646588292 seconds remain separately recorded. This pivot does not reset that ledger or authorize expensive full-scale work. Initial lightweight pilots must record actual costs and count runtime conservatively against the remaining allowance. Publish a new cost/value decision before any proposed expansion; obtain authorization if that expansion exceeds existing limits. No paid compute, outreach, browser disruption or unobserved background execution.
 
 ## Previous work
 
 The SCDFT/SCTK benchmarks and niobium anisotropic-versus-isotropic stiffness study are parked, unfinished. Their evidence remains valid within its stated limits. The near-Tc exploratory anisotropy contrast survived the tested response-grid/interpolation controls, but shift dependence and upstream uncertainties prevented a material-accuracy claim. Those artifacts are historical evidence, not prerequisites or instructions to resume the former campaign. Pre-pivot active documents are preserved in research/archive/20261130_PRE_SRF_*.
+
+## Executed shortcut assessment
+
+[Solver audit](srf/SOLVER_REUSE_AUDIT_002.md): direct Mac reuse was not found; SuperConga requires CUDA/HIP and dirty-limit solvers omit the clean substrate physics. [Nonlinear pilot 002](srf/MEISSNER_002.md) establishes second-to-tens-of-seconds screening solves with MiB memory and resolves the thermodynamic normalization distinction. Next implement linearized transport once for both k=0 and finite-k stability, then a single coupled stack. Current retained compute allowance after conservative pilot charges: 91.0361753772 s. Full stability/stack cost remains unmeasured.
