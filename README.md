@@ -2,6 +2,8 @@
 
 Public, commodity-hardware superconductivity research.
 
+> **Checkpoint 008:** finer-grid 32-frequency local crossing: **2.82638–2.82753**. Doubling frequency cutoff changes a mode sign; a single coating-mode 64-frequency bracket is **2.82426–2.82890**, not a full threshold. Higher-cutoff bulk comparison remains incomplete. [Evidence, timeouts and next decision](research/srf/LOCAL_FREQUENCY_008.md). New phase **595/600 s**, **5 s remain**; prior 15-second remainder consumed separately. No scientific job running.
+
 > **Checkpoint007:** finer36/72-cell,24×24 angular control retains positive sampled signs at Qs7.5 (five waves) and7.5375 (four waves); final upper k=3 check timed out. The lower point remains11.26%above the selected crossed bulk-coating point. No new instability bracket or certified enhancement. [Results and failure](research/srf/FINE_ANGULAR_007.md). New180s phase fully charged; old15s remainder remains separate. No scientific job running.
 
 > **Checkpoint006:** angular16×16→24×24 and local-wave controls retain an apparent approximately11% separation, but reveal a missed coarse-grid k=2.5 coating mode. Small field shifts do not establish threshold convergence. [Corrected interpretation and next test](research/srf/ANGULAR_006.md). Phase **585/600s**, **15s remain**; no scientific job running.

@@ -12388,3 +12388,9 @@ Checkpoint006 final verification: CI https://github.com/noahsong-sdg/sc-dft-exp/
 Explicit user yes authorized180additional seconds. Science171.447041417s; process171.54s; target170s soft-timeout exceeded by1.447041417s during native work and counted. Fully charged180s including8.552958583s overhead allowance; cumulative43869.9638246228s. Peak194576384B,zero swaps. Two profiles,nine mode pairs saved; last mode interrupted. Source kernels unchanged; no unrelated process intervention.
 
 Checkpoint007 final code verification: CI https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46527456902 PASS at e75b30a,1194tests303.108s, required native compilers and moment replay. Scientific timeout remains unresolved; no numerical receipt/source change in this verification note.
+
+## 30 November — local crossing and frequency checkpoint 008
+
+> **Checkpoint 008:** finer-grid 32-frequency local crossing: **2.82638–2.82753**. Doubling frequency cutoff changes a mode sign; a single coating-mode 64-frequency bracket is **2.82426–2.82890**, not a full threshold. Higher-cutoff bulk comparison remains incomplete. [Evidence, timeouts and next decision](research/srf/LOCAL_FREQUENCY_008.md). New phase **595/600 s**, **5 s remain**; prior 15-second remainder consumed separately. No scientific job running.
+
+Explicit proposed ten-minute extension approved by continue: science 574.081755999s plus20s allowance, rounded to595s. Final coating-only retry announced before launch and charged separately to retained15s, closing previous600s phase at600s; no reset. Total additional charge610s; cumulative44479.9638246228s. Three timeout receipts retained, including native overruns; one successful retry. Zero swaps, no unrelated process intervention. See costs_008.json and source/input hashes.

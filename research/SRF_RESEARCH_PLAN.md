@@ -75,3 +75,9 @@ Next prioritize the finer stack mesh at24×24 with matched local-wave samples be
 > **Checkpoint007:** finer36/72-cell,24×24 angular control retains positive sampled signs at Qs7.5 (five waves) and7.5375 (four waves); final upper k=3 check timed out. The lower point remains11.26%above the selected crossed bulk-coating point. No new instability bracket or certified enhancement. [Results and failure](srf/FINE_ANGULAR_007.md). New180s phase fully charged; old15s remainder remains separate. No scientific job running.
 
 Next finish the one interrupted upper-state mode, then bracket the first local crossing on the finer grid. Do not interpret coarse-depth thresholds as converged. No authorization for a new multi-minute phase is implied by the old15s remainder.
+
+## Local crossing / frequency checkpoint 008
+
+> **Checkpoint 008:** finer-grid 32-frequency local crossing: **2.82638–2.82753**. Doubling frequency cutoff changes a mode sign; a single coating-mode 64-frequency bracket is **2.82426–2.82890**, not a full threshold. Higher-cutoff bulk comparison remains incomplete. [Evidence, timeouts and next decision](srf/LOCAL_FREQUENCY_008.md). New phase **595/600 s**, **5 s remain**; prior 15-second remainder consumed separately. No scientific job running.
+
+The next matched controls must use the higher cutoff, saved profiles and only the needed mode blocks. Frequency sensitivity invalidates the earlier narrow root as an accuracy estimate. The material-level goal remains unfinished.

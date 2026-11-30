@@ -15,6 +15,12 @@ class MatchedGridReceiptTests(unittest.TestCase):
             ('angular_control_006.py',[],'angular_control_006.json'),
             ('angular_bracket_006.py',[],'angular_bracket_006.json'),
             ('fine_angular_007.py',[],'fine_angular_007.json'),
+            ('finish_mode_008.py',[],'finish_mode_008.json'),
+            ('local_crossing_008.py',[],'local_crossing_008.json'),
+            ('frequency_control_008.py',[],'frequency_control_008.json'),
+            ('frequency_lower_008.py',[],'frequency_lower_008.json'),
+            ('coating_mode_008.py',[],'coating_mode_008.json'),
+            ('coating_retry_008.py',[],'coating_retry_008.json'),
         ]:
             with self.subTest(script=script,args=args),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory)

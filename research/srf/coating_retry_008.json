@@ -1,0 +1,18 @@
+{
+  "seed": "frequency_lower_008.json",
+  "seed_sha256": "a9246b4653ea07afa05e0d12b1649e6f448580d4d3cf93313ca7a69917c22505",
+  "sources": {
+    "coating_retry_008.py": "1623e76bc79994c08abea78064c616ec8334c28eb9ac4e0375a42118455dcb46",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "qs": 7.5375,
+  "field": 2.824263544903542,
+  "angles": 24,
+  "frequencies": 64,
+  "wave": 2.5,
+  "block": "coating",
+  "sign": 1,
+  "logabs": -72.56030374056408,
+  "wall_seconds": 7.955082207999999
+}

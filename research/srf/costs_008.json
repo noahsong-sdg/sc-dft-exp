@@ -1,0 +1,87 @@
+{
+  "authorization": "User continue accepted the explicit proposed ten-minute extension; final coating-only retry used the separately retained 15 seconds, announced before launch",
+  "new_phase_cap_seconds": 600,
+  "new_phase_science_seconds": 574.0817559989999,
+  "new_phase_development_and_test_allowance_seconds": 20,
+  "new_phase_charge_seconds": 595,
+  "new_phase_remaining_seconds": 5,
+  "retained_phase_previous_charge_seconds": 585,
+  "retained_phase_cap_seconds": 600,
+  "retained_phase_retry_science_seconds": 7.955082207999999,
+  "retained_phase_charge_increment_seconds": 15,
+  "retained_phase_final_charge_seconds": 600,
+  "retained_phase_remaining_seconds": 0,
+  "previous_cumulative_native_charge_seconds": 43869.9638246228,
+  "cumulative_native_charge_seconds": 44479.9638246228,
+  "stages": [
+    {
+      "receipt": "research/srf/finish_mode_008.json",
+      "sha256": "e7049de08f14bd05765b339bdacc0e90d1d4cba9bd9409f5fd1db7d82d14e540",
+      "allocation": "new600",
+      "wall_seconds": 11.483201333,
+      "max_rss_bytes": 192577536,
+      "swaps": 0,
+      "timer": "       11.58 real        10.84 user         0.25 sys\n           192577536  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               23746  page reclaims\n                4340  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                1014  voluntary context switches\n                5301  involuntary context switches\n        141771034378  instructions retired\n         42220788911  cycles elapsed\n            18858272  peak memory footprint\n",
+      "failure": null
+    },
+    {
+      "receipt": "research/srf/local_crossing_008.json",
+      "sha256": "82928063b77799ea4dc2e1b79a1affc0e3ff8c085045a24650beadde44c7a935",
+      "allocation": "new600",
+      "wall_seconds": 289.41369275,
+      "max_rss_bytes": 192610304,
+      "swaps": 0,
+      "timer": "      289.48 real       284.48 user         1.95 sys\n           192610304  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               26105  page reclaims\n                2321  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 242  voluntary context switches\n              244150  involuntary context switches\n       4053545239019  instructions retired\n       1217657060174  cycles elapsed\n            22577416  peak memory footprint\n",
+      "failure": null
+    },
+    {
+      "receipt": "research/srf/frequency_control_008.json",
+      "sha256": "9f9282a7ea5b9973fb51edd6a63319547ae7ac2c494f5100079f49dc17a57760",
+      "allocation": "new600",
+      "wall_seconds": 183.73508891600002,
+      "max_rss_bytes": 191840256,
+      "swaps": 0,
+      "timer": "      183.82 real       178.04 user         1.65 sys\n           191840256  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               26212  page reclaims\n                2418  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                 328  voluntary context switches\n              308421  involuntary context switches\n       2367795157563  instructions retired\n        721170496913  cycles elapsed\n            22528288  peak memory footprint\n",
+      "failure": {
+        "type": "TimeoutError",
+        "message": "180-second frequency-control limit reached."
+      }
+    },
+    {
+      "receipt": "research/srf/frequency_lower_008.json",
+      "sha256": "a9246b4653ea07afa05e0d12b1649e6f448580d4d3cf93313ca7a69917c22505",
+      "allocation": "new600",
+      "wall_seconds": 81.305060917,
+      "max_rss_bytes": 194166784,
+      "swaps": 0,
+      "timer": "       81.37 real        79.51 user         0.66 sys\n           194166784  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25847  page reclaims\n                2487  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                 414  voluntary context switches\n               88668  involuntary context switches\n       1114055764863  instructions retired\n        335698213698  cycles elapsed\n            20447520  peak memory footprint\n",
+      "failure": {
+        "type": "TimeoutError",
+        "message": "75-second lower-frequency control limit reached."
+      }
+    },
+    {
+      "receipt": "research/srf/coating_mode_008.json",
+      "sha256": "13fc6573aefb1c157feeff7966d099337ce1fa8a1cd9eee0856fd5df5de7a351",
+      "allocation": "new600",
+      "wall_seconds": 8.144712083,
+      "max_rss_bytes": 193085440,
+      "swaps": 0,
+      "timer": "        8.20 real         7.82 user         0.12 sys\n           193085440  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27653  page reclaims\n                 411  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                  51  voluntary context switches\n               10028  involuntary context switches\n        108016645373  instructions retired\n         29158838355  cycles elapsed\n            17514784  peak memory footprint\n",
+      "failure": {
+        "type": "TimeoutError",
+        "message": "8-second coating-only control limit reached."
+      }
+    },
+    {
+      "receipt": "research/srf/coating_retry_008.json",
+      "sha256": "17fd5ba4adc5f3820a1d0df14889bdb6cab1b6b07dc51866ccea9d175b13eb4a",
+      "allocation": "retained15",
+      "wall_seconds": 7.955082207999999,
+      "max_rss_bytes": 194396160,
+      "swaps": 0,
+      "timer": "        8.00 real         7.67 user         0.10 sys\n           194396160  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27881  page reclaims\n                 391  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                  61  voluntary context switches\n                3220  involuntary context switches\n        108146598851  instructions retired\n         28938314365  cycles elapsed\n            17580320  peak memory footprint\n",
+      "failure": null
+    }
+  ]
+}
