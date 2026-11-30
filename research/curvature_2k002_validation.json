@@ -1,0 +1,23 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/curvature_2k002_result.json",
+    "bytes": 4967,
+    "sha256": "075d5f164ab3fc625175b809060fd4519d19300cfafc844a9a20c4dfb4ddf216"
+  },
+  "independent_rational_identity_checks": [
+    {
+      "grid": 1,
+      "exact_186_percent_relative_curvature_perturbation_within_quarter_percent": true
+    },
+    {
+      "grid": 2,
+      "exact_186_percent_relative_curvature_perturbation_within_quarter_percent": true
+    }
+  ],
+  "scope": "Metadata/rational witness validation, not another raw moment decomposition",
+  "cost": {
+    "wall_s": 0.0004164576530456543,
+    "peak_rss_bytes": 28262400,
+    "additional_unguarded_cost": true
+  }
+}

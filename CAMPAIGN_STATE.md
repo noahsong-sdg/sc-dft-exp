@@ -10,6 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Curvature fixed-state leverage audit002 PASS: exact signed decomposition
+reconstructs accepted2K32fourth total; absolute curvature<=0.134108%of observed
+diagnostic. Conditional EACH-coefficient relative perturbation epsilon1.86
+fitsquarter-percent response budget at FIXEDgap/support/velocity. Not actual
+curvature-error bound; zero-coefficient/additive caveat. Uniform-in-gap envelope
+93–95times diagnostic remains loose. Prioritize conditioning; no blind native
+curvature/stencil run admitted. Read research/CURVATURE_2K_RESULT002.md.
+Audit12.63s/123.94MiB/zero swaps; rational metadata check0.000416s additional.
+Failedsaved001unsupported nonnegative assertion5.79s/124.97MiB preserved;002
+removes only that assumption and full signed real-cache replay is regression.
+No production source edits; guard ledger unchanged. Both handles terminal.
+
 Actual2K stencil isolation accepted as FIXED-STATE DIAGNOSTIC, not physical
 response: 32fourth vs32second +8.979163/+8.979113%; 64fourth vs32fourth
 -0.461649/-0.461639%. Same actual2K state/beta/support/energies/DOS/curvature;

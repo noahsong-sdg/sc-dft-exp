@@ -11389,3 +11389,15 @@ exit1/5.79s/131039232B, no result. Signed tiny entries exist in native cache.
 Correction002 removes only this assumption, preserves failed recipe and all
 payloads. Whole exact signed decomposition versus accepted total is regression;
 no clipping/newkernels/native receipt. Public prospective002 before execution.
+
+## Curvature fixed-state leverage002 accepted
+
+Complete exact signed decomposition reconstructs prior2K diagnostic; retained
+and12288single/grid counts/context/pinsPASS. Absolutecurvature/total0.130925/
+0.134108%; percoefficient relative perturbation1.86 fitsquarter-percent at
+FIXEDgap/support/velocity. Not actualderivativeerror; uniformgap envelope93–95x
+total too loose. Prioritize conditioning, no nativecurvature/stencil admitted.
+Audit12.63s/129957888B/zero swaps, validation0.000416s/28262400B additional;
+failed0015.79s/131039232B preserved. Correctedrecipe publicbytes verifiedaed0d4e
+beforeexecution. Bothhandles terminal; no newkernels/receipts/cap/source edits.
+Fullgoal incomplete; Brave/Docker/OrbStack untouched.
