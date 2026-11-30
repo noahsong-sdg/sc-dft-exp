@@ -54,3 +54,5 @@ assert check_pins(m)==pins
 out=dict(manifest=identity(mp),cases=results,checked_input_identities=len(pins),scope='Normal periodic-band integration-by-parts diagnostic with full signed raw band6/7 moments and other24 native single-state bands. Finite-difference/energy quadrature need not satisfy continuum product rule. Not an observable error bound, Ward-vertex certificate or physical response.',transcendental_roundoff_enclosed=False,physical_response_verified=False,new_kernel_calls=0,cost=dict(wall_s=time.perf_counter()-start,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,additional_unguarded_cost=True))
 p=R/'normal_sum_rule001_result.json';assert not p.exists();p.write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))
 ```
+
+Before execution, route the32second case to the accepted response-moment-cache-001 root (not the older public-response-run-001). All twelve cache/assignment identities match their own accepted result sha256/assignment maps exactly. No diagnostic was executed against the earlier draft.
