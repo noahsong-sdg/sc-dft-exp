@@ -10995,3 +10995,8 @@ Traced pilot producer/analyzer retaining all tile matrices; new separate full ow
 ## Complete moment pass001 staged after exact public CI
 
 Source224efe0 CI46396679376 SUCCESS1066tests183.829s/9platform skips, all3new controls ranPASS and momentPASS. Stage92603 terminal0,69.65s outer/74792960B, extra unguarded cost; fresh complete root and public mirrored manifest. Concrete admission includes exact stage/launch/account/readback/accept recipes; ONE600s reservation fits current619.395522168s remaining, no cap increase/retry. Must download public manifest/admission bytes before launch, observe same actual session and4owned PIDs, charge whole terminal341streceipt before both readbacks. Full goal incomplete.
+
+
+## Complete moment pass001 launched from public admission
+
+Exact public manifest/admission bytes verified atc893ce1. Session23837 live,120continuous normal-pressure seconds passed; actual launcher10637/guard10954/scopedhelper10955/child15870 observed. Same run only,600s whole guard; no restart/retry. Input-chain verification then528streamed tiles. No numerical adoption, no ledger change until terminal receipt; whole charge must precede both persisted analyses. Public launch observation records processes, source/admission identity and evidence boundary.

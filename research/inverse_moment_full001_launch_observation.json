@@ -1,0 +1,19 @@
+{
+  "observed_at_utc": "2026-11-30T10:11:49.171736+00:00",
+  "session": 23837,
+  "public_admission_commit": "c893ce1a43689adbb59eb61ca52c88228449070e",
+  "launcher": 10637,
+  "guard": 10954,
+  "caffeinate": 10955,
+  "child": 15870,
+  "watch": {
+    "pid": 10954,
+    "phase": "running"
+  },
+  "process_snapshot": "10637 46153  19952 00:22 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /tmp/sc-dft-inverse-moment-full001-launch.py\n10954 10637  22400 00:20 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py moment 600 /Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full.py /Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001/run-manifest.json\n10955 10954   2720 00:20 /usr/bin/caffeinate -dims /opt/homebrew/opt/python@3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py moment 600 /Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full.py /Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001/run-manifest.json\n",
+  "running_process_snapshot": "10637 46153  13024 02:23 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /tmp/sc-dft-inverse-moment-full001-launch.py\n10954 10637  27088 02:21 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py moment 600 /Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full.py /Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001/run-manifest.json\n10955 10954   2032 02:21 /usr/bin/caffeinate -dims /opt/homebrew/opt/python@3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py moment 600 /Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13 /Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full.py /Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001/run-manifest.json\n15870 10954  52448 00:12 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full.py /Users/noahs/Developer/sc-dft-exp/research/raw/inverse-moment-full-001/run-manifest.json\n",
+  "terminal": false,
+  "scientific_acceptance": false,
+  "whole_guard_seconds": 600,
+  "receipt_accounting_required_before_readback": true
+}
