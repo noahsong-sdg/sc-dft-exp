@@ -1,0 +1,26 @@
+{
+  "exit": 0,
+  "session_id": 22444,
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/readback-recipe.py",
+    "bytes": 1346,
+    "sha256": "48a71010ee5bf23a5a6b77e11ab35a2e4be1d683d66b563c01c6720ea4cb77fb"
+  },
+  "console": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/readback-console.log",
+    "bytes": 2663,
+    "sha256": "d0d26e41082c5b5dbc42c4fc9fd61a79ce5b9c072a5ddadacff5c746f2618943"
+  },
+  "raw_unaccepted_readback": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/native-joint-full-readback.json",
+    "bytes": 6269,
+    "sha256": "2013395f5a5fcf0f496d605258541f529340c0cab5e3d6cd6ae309f4c1505dd1"
+  },
+  "outer_wall_s": 60.26,
+  "outer_user_s": 47.6,
+  "outer_system_s": 10.56,
+  "outer_peak_rss_bytes": 300400640,
+  "excluded_from_guarded_native_total": true,
+  "independent_persisted_recheck_completed": false,
+  "physical_response_verified": false
+}

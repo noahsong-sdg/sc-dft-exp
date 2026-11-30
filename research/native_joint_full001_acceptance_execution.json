@@ -1,0 +1,25 @@
+{
+  "exit": 0,
+  "session_id": 32677,
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/acceptance-recipe.py",
+    "bytes": 2295,
+    "sha256": "b6d6df9e6732686f361d511fd483c16cbd2a9ea8888af4c55483adb8d676fc2b"
+  },
+  "console": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/acceptance-console.log",
+    "bytes": 2832,
+    "sha256": "81fe64c89554d3758c678b6ed6782a20d516d5a8f01a69f665d26e98f39c0e1b"
+  },
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_result.json",
+    "bytes": 7356,
+    "sha256": "2948aeec22f954b21535928ce82df31d3c418596c7b344f2fc94131ec533b556"
+  },
+  "accepted_parent_pins": 3693,
+  "outer_wall_s": 63.75,
+  "outer_user_s": 52.44,
+  "outer_system_s": 11.01,
+  "outer_peak_rss_bytes": 310099968,
+  "excluded_from_guarded_native_total": true
+}

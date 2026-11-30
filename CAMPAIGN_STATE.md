@@ -12,9 +12,9 @@ historical, not completion of this objective.
 
 Latest checkpoint: corrected conservative-factor saved pilot002 accepted;
 complete factor scan is practical and pilot widening remains bounded (last
-section below). Complete native001 guard is terminal PASS; independent readback is pending.
-New native ledger36995.898738414515s/cap41000. No owned guard/native/caffeinate
-remains; see latest terminal-accounting entry.
+section below). Complete native001 is an accepted numerical-data parent after independent
+persisted recheck. Full stored-kernel norm proof is next; no owned job is active.
+New native ledger36995.898738414515s/cap41000; see latest acceptance entry.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 
@@ -3521,3 +3521,28 @@ FIRST; accountingouter0.30s/31555584B additional, wrapper/console IDs preserved.
 No norm/root/physicalacceptance fromPASS. Next published qualifiedreadback then
 separatepersistedrecheck; timed savedanalyses after guardtermination only.
 Unrelatedwork untouched. Fullscientificgoal remainsactive/incomplete.
+
+## Complete native001 accepted numerical-data parent; proof still pending
+
+Single full2K v4guard PASS991.4521369165741s,1.209GiB maxRSS; no retry/extension.
+All66867LEFTrows complete; H/G/rawP23456418entries finite/fullshapes, all134807
+inputstates now covered. Frozen64LEFT references/weights/retainedLEFTkernels
+match;3completeRIGHTkernel controls/384overlaps,18coeffsperlabel and64LEFT+
+3RIGHTsquarecontrols pass. These are diagnosticcontrols, notoutwardnormproof.
+Firstreadbacksession22444terminal0 internal60.141377542s/297336832B, outer60.26s/
+300400640B. Separate persistedrerun/acceptsession32677terminal0 internal
+59.995450792s/310099968B, outer63.75s inclfinalstandardacceptedparent3693pins.
+Corefields match; publicationrechecks12outputidentities263672471B (~251.46MiB),
+raw/publicconsistency. Newkernelsinpostchecks0. Publicnative_joint_full001_result/
+validation/readback_execution/acceptance_executionJSON and NATIVE_JOINT_FULL_
+RESULT001.md; exactpublishedrecipes40218d9 executedunchanged. Source7c2996b
+unchanged1025gate/704compile/moment/publicCIPASS, result-onlydiffcheck.
+Receiptchargepublished3e2a4c2 BEFOREreadback: new36995.898738414515s/cap41000,
+remaining4004.101261585485s; historical11357.646588291973s, combined48353.54532670649s.
+Conditional3000proof stillfits, notyetstaged/launched. No ownedjob/watch/scoped
+caffeinate remains; unrelatedwork untouched. READMEcurrententryupdated.
+Next stage fresh completeproof from acceptedfullparent, matchedGram/N/D/curvature
+andstrictintervalexecutable; rechecksourceCI, actualledger, publishmanifest/
+admission beforeONEquietwatcher/3000guard. CompleteFo normcouldfailcontraction;
+savedprojectedrefinementnotautomaticextraguard/sweep. eta/root/physicalcurrent/
+functional/temperatures/grids/1%/coldstart stillopen; full scientificgoal incomplete.

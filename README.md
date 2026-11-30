@@ -12,39 +12,27 @@ not conditioned solution-error bounds or accepted physical response predictions.
 See [2K evidence](research/FRESH_STATIONARITY_2K.md) and
 [8.05K evidence](research/FRESH_STATIONARITY_805K.md).
 
-At2K the complete saved same-side error blocks exclude all three tested
-fixed operator2norm criteria for the current inverse. A targeted block
-correction is [numerically feasible](research/TEMPERATURE_BLOCK_RESOLVENT_RESULT001.md):
-all small-matrix entries, inverse products and every-state original-factor
-identities pass independent controls. Its saved-data diagnostic took9.43s with
-184.77MiB peak process RSS. It evaluates no new kernels and adopts no inverse;
-transformed cross-side error remains unqualified. The
-[next saved-field probe](research/TEMPERATURE_BLOCK_CROSS_PROBE_OWNER.md) avoids
-assuming unverified inherited basis actions. The [real probe result](research/TEMPERATURE_BLOCK_CROSS_PROBE_RESULT001.md)
-passes controls at50.86MiB peak but cannot establish a full norm upper bound.
+At2K, the tested original inverse fails three same-side norm criteria. A
+[targeted block correction](research/TEMPERATURE_BLOCK_RESOLVENT_RESULT001.md)
+passes its small-matrix and original-factor controls. The
+[complete native conditioning-data pass](research/NATIVE_JOINT_FULL_RESULT001.md)
+now provides H/G/rawP and column summaries for all134807input states. It completed
+in991.45guarded seconds at1.209GiB peak RAM, with full coverage, retained kernel
+controls and a separate persisted-data recheck. This accepts data for the next
+proof; it does not yet establish a global norm or solution-error radius.
 
-A [saved real-kernel layout comparison](research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md)
-measured1.58× faster contractions under the same reference BLAS, with all output
-and independent coefficient controls passing. That is not a whole-workflow
-speedup: kernel construction remains a measured separate cost. Complete H and
-full error transport are still unqualified.
+The next gate is the complete stored-kernel operator/curvature enclosure, under
+its [prospective measured-value budget decision](research/NATIVE_JOINT_FULL_VALUE_DECISION001.md).
+The saved [conservative-factor pilot](research/COARSE_FACTOR_MATERIAL_RESULT002.md)
+remained useful at about65MiB peak RAM; its64LEFT columns are not full coverage.
+Earlier [layout](research/TEMPERATURE_CROSS_PROJECTION_RESULT001.md),
+[four-column](research/TEMPERATURE_BLOCKED_PROJECTION_RESULT001.md) and
+[combined-summary](research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md)
+measurements are saved-contraction comparisons, not whole-workflow speedups.
 
-The [four-column saved projection](research/TEMPERATURE_BLOCKED_PROJECTION_RESULT001.md)
-measured2.15× versus its reference with all controls passing, at about361MiB
-sampled group RSS. This is not a whole-workflow speedup or a demonstrated
-peak-memory reduction.
-
-The [combined H/G/squares comparison](research/TEMPERATURE_COMBINED_PROJECTION_RESULT001.md)
-measured a modest1.095x saved-work speedup, at537.5MiB sampled group RSS.
-It does not justify a full kernel sweep under the remaining native budget.
-
-A [saved restricted-cross screen](research/TEMPERATURE_RESTRICTED_CROSS_RESULT001.md)
-gives0.1063 on64 LEFT-input columns/all RIGHT outputs, with original-factor
-controls passing at170.9MiB peak. This is a point diagnostic, not a full norm
-bound; missing columns cannot be extrapolated.
-
-Current guarded native total is35859.99018979058s under the36500s ceiling;
-historical11357.646588s is separate. Preparation, tests, readbacks, model,
+Current guarded native total is36995.898738414515s under the41000s ceiling;
+historical11357.646588291973s is separate. Both ledgers are included in the
+original sixteen-hour policy check. Preparation, tests, readbacks, model,
 publication and quiet waits are additional. No accepted whole-response cost
 or physical prediction is available.4K, conditioning/error transport, physical
 current and normalization, relevant grids/reference1% uncertainty and a full

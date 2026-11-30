@@ -1,0 +1,41 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_manifest.json",
+    "bytes": 857794,
+    "sha256": "4aef956e9b5e895585848813c75deba1b27ab9a8fef7cf2ef6a9721fee0e39ff"
+  },
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_result.json",
+    "bytes": 7356,
+    "sha256": "2948aeec22f954b21535928ce82df31d3c418596c7b344f2fc94131ec533b556"
+  },
+  "raw_readback": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/native-joint-full-readback.json",
+    "bytes": 6269,
+    "sha256": "2013395f5a5fcf0f496d605258541f529340c0cab5e3d6cd6ae309f4c1505dd1"
+  },
+  "terminal_accounting": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_terminal_accounting.json",
+    "bytes": 1077,
+    "sha256": "fb198921cae6d3537f3df45821aa29da79d7399302518ed6a39f9ca3c401c624"
+  },
+  "first_readback_execution": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_readback_execution.json",
+    "bytes": 988,
+    "sha256": "1c23631ac394e2a40927bda2da48213e78dcee6927c8b29379f3248a9901512f"
+  },
+  "independent_persisted_recheck_execution": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_acceptance_execution.json",
+    "bytes": 892,
+    "sha256": "751146a70670dcfea104a517cd0d8e4b87e6904c462c049ee1c816e4791e012b"
+  },
+  "accepted_parent_pins": 3693,
+  "output_file_identities_rechecked": 12,
+  "output_bytes": 263672471,
+  "complete_summaries": true,
+  "independent_persisted_recheck": true,
+  "new_kernel_evaluations_in_postchecks": 0,
+  "full_space_norm_certified": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false
+}

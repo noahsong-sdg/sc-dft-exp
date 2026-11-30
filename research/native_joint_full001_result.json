@@ -1,0 +1,175 @@
+{
+  "terminal_guard_pass": true,
+  "inputs_unchanged": true,
+  "manifest_sha256": "4aef956e9b5e895585848813c75deba1b27ab9a8fef7cf2ef6a9721fee0e39ff",
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-native.x",
+      "-in",
+      "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/native.in"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001",
+    "wall_s": 991.4521369165741,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 1298415616,
+    "sampled_peak_group_rss_bytes": 1298415616,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 1500.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "fingerprint": "461aa5b955777e7a70904c5da53447d616e3d7dd6acb0e233dfc6bdf5ba9f2d0",
+  "verified_input_count": 3675,
+  "measured": {
+    "complete_summaries": true,
+    "completed_left_rows": 66867,
+    "all_projection_entries_finite": 23456418,
+    "projections": {
+      "h": {
+        "independent_complete_coefficients": 18,
+        "maximum_error_over_bound": 0.00011440870728075903
+      },
+      "g": {
+        "independent_complete_coefficients": 18,
+        "maximum_error_over_bound": 0.00018055090336318124
+      },
+      "p": {
+        "independent_complete_coefficients": 18,
+        "maximum_error_over_bound": 0.00013111566242987683
+      }
+    },
+    "complete_LEFT_column_square_controls": 64,
+    "complete_RIGHT_column_square_controls": 3,
+    "kernel_overlap_entries": 384,
+    "column_square_max_error_over_bound": 0.0003922388502662757,
+    "count_aware_aggregate_max_error_over_bound": 0.0003004714249075212,
+    "aggregate_operation_budget_fraction": 4.035064537610822e-06,
+    "native_weight_error_bound": {
+      "all_native_weights_compared": 134807,
+      "native_points_outside_reference_intervals": 3448,
+      "maximum_absolute_error_upper": 6.938893903907228e-18,
+      "maximum_relative_error_upper": 4.428254511642619e-16,
+      "reference_zero_lower_count": 0,
+      "interval_provenance_required": true,
+      "kernel_error_enclosed": false,
+      "physical_response_verified": false
+    },
+    "kernel_cpu_s": 524.911374000001,
+    "contraction_cpu_s": 415.1744129999996,
+    "outward_certified": false,
+    "full_space_norm_certified": false,
+    "physical_response_verified": false
+  },
+  "outputs": {
+    "cross-h.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-h.bin",
+      "bytes": 62550448,
+      "sha256": "7ff1595b0144cc0135071da196963f7ff62bec83952ca98ecf58aa6b061591e3"
+    },
+    "cross-g.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-g.bin",
+      "bytes": 62550448,
+      "sha256": "ec10f3724d3d889f487cc4f109b08231966ad038a933b530df6e3fe89209e27a"
+    },
+    "cross-p.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-p.bin",
+      "bytes": 62550448,
+      "sha256": "832e9821a89e47eda9da104c729c0c3a62472beb0a3ef78a89749e378041bca5"
+    },
+    "cross-column-square.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-column-square.bin",
+      "bytes": 1078456,
+      "sha256": "183afd106ca13762e77cb1ec490af4e4aca3ed5d1d22d1ab0e7cf6e1e850a9b9"
+    },
+    "cross-amax.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-amax.bin",
+      "bytes": 1078456,
+      "sha256": "c6e35236b140bbc5dfe49e31bed13a9ad2c06b54e9bc5898f075138a3bb09ea3"
+    },
+    "cross-summary.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-summary.bin",
+      "bytes": 48,
+      "sha256": "59e9a70344b2e391a4ccffdf0beab784a854978155ced1f22ea0ab763f31caef"
+    },
+    "cross-checkpoint.meta": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-checkpoint.meta",
+      "bytes": 376,
+      "sha256": "b2880bcc9dbbaaaff225fdc77fc72c50c83ed91f05725e4b6a72b3c41e063109"
+    },
+    "cross-progress.txt": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-progress.txt",
+      "bytes": 5159,
+      "sha256": "8e75d8a1da6acc15519c44ac874b05b58896ec7bb3cfa790c4cdbee90a2f61d4"
+    },
+    "cross-weights.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-weights.bin",
+      "bytes": 1078456,
+      "sha256": "542db749232afe1750366d41eda932a00f85f4d8ea5631b7126bdb2d01a2455b"
+    },
+    "cross-kernel-1.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-kernel-1.bin",
+      "bytes": 34785280,
+      "sha256": "80b28970c86826dcc4320ef577145f1981026af141caee381d2b70b7a99003d9"
+    },
+    "cross-kernel-2.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-kernel-2.bin",
+      "bytes": 34785280,
+      "sha256": "9c2b2126acfa55c76aceb0f30a2f8e4d3a187c49282df09cff0e941a5fd074e3"
+    },
+    "cross-right-kernels.bin": {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-right-kernels.bin",
+      "bytes": 3209616,
+      "sha256": "07301f096b162c10149c257d42572d8cbbfb6d5e161888ccd876196dbda22d3c"
+    }
+  },
+  "independent_kernel_evaluation": false,
+  "full_space_norm_certified": false,
+  "conditioned_gap_error_bounded": false,
+  "physical_response_verified": false,
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "7c2996bf19d8034f9232c880a00405900d127394",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46362091409"
+  },
+  "source_commit": "7c2996bf19d8034f9232c880a00405900d127394",
+  "readback_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/readback-recipe.py",
+    "bytes": 1346,
+    "sha256": "48a71010ee5bf23a5a6b77e11ab35a2e4be1d683d66b563c01c6720ea4cb77fb"
+  },
+  "post_guard_readback_cost": {
+    "wall_s": 60.1413775421679,
+    "process_peak_rss_bytes": 297336832,
+    "excluded_from_guarded_native_total": true
+  },
+  "readback_sha256": "2013395f5a5fcf0f496d605258541f529340c0cab5e3d6cd6ae309f4c1505dd1",
+  "source_gate": {
+    "full_tests": 1025,
+    "full_wall_s": 249.817,
+    "python_compile_files": 704,
+    "moment_replay_exit": 0,
+    "separate_typecheck": "not configured"
+  },
+  "independent_persisted_recheck": true,
+  "post_guard_recheck_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/acceptance-recipe.py",
+    "bytes": 2295,
+    "sha256": "b6d6df9e6732686f361d511fd483c16cbd2a9ea8888af4c55483adb8d676fc2b"
+  },
+  "post_guard_recheck_cost": {
+    "wall_s": 59.99545079190284,
+    "process_peak_rss_bytes": 310099968,
+    "excluded_from_guarded_native_total": true
+  },
+  "terminal_accounting": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/native_joint_full001_terminal_accounting.json",
+    "bytes": 1077,
+    "sha256": "fb198921cae6d3537f3df45821aa29da79d7399302518ed6a39f9ca3c401c624"
+  },
+  "guarded_native_total_before_s": 36004.44660149794,
+  "guarded_native_total_after_s": 36995.898738414515,
+  "guarded_native_cap_s": 41000
+}
