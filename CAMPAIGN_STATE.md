@@ -1,3 +1,5 @@
+> **Checkpoint007 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46527456902) passed at `e75b30a`: 1,194 tests in303.108s, required native compiler checks and moment replay. The numerical timeout remains an incomplete scientific control.
+
 > **Checkpoint007:** finer36/72-cell,24×24 angular control retains positive sampled signs at Qs7.5 (five waves) and7.5375 (four waves); final upper k=3 check timed out. The lower point remains11.26%above the selected crossed bulk-coating point. No new instability bracket or certified enhancement. [Results and failure](research/srf/FINE_ANGULAR_007.md). New180s phase fully charged; old15s remainder remains separate. No scientific job running.
 
 > **Checkpoint006 verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46525344973) passed at `8fe4155`: 1,194 tests in256.689s, native compiler checks and moment replay. Source/seed hashes verified for both new receipts. Code checks do not establish physical accuracy.
