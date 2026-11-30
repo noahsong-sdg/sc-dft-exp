@@ -1,0 +1,68 @@
+{
+  "target": "All-active2K global-in-gap |normalized occupation second derivative| upper weights",
+  "temperature_kelvin": 2,
+  "beta": 78943.75620101669,
+  "counts": [
+    66867,
+    67940
+  ],
+  "rank": 58,
+  "blocks": [
+    {
+      "side": 1,
+      "states": 66867,
+      "minimum_curvature_upper": 0.37548350356733295,
+      "maximum_curvature_upper": 39471.878100508344,
+      "stored_D_zero_count": 0,
+      "positive_stored_D_max_ell_ratio_upper": 203989044.7983496,
+      "exact_stored_ell_norm2_upper": 4919834.811026568
+    },
+    {
+      "side": 2,
+      "states": 67940,
+      "minimum_curvature_upper": 0.3756069239360379,
+      "maximum_curvature_upper": 39471.878100508344,
+      "stored_D_zero_count": 0,
+      "positive_stored_D_max_ell_ratio_upper": 500857197.3658347,
+      "exact_stored_ell_norm2_upper": 4999893.4326245375
+    }
+  ],
+  "formula": "min(beta/2,3/(2|xi|)) with beta/2 at xi=0; exact rational/outward binary64",
+  "derivative_is_uniform_over_all_real_gaps": true,
+  "primary_starting_identity": "https://dlmf.nist.gov/4.36.E2",
+  "payload": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/occupation-curvature-001/curvature-upper.bin",
+    "bytes": 1078456,
+    "sha256": "d100a7eb4d5c23a3e57ddf41714457e1b5805b3a66609f93cad8a74f1def49e3"
+  },
+  "layout": "little-endian binary64; all LEFT then all RIGHT active states, no padding",
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+      "bytes": 5392280,
+      "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.meta",
+      "bytes": 297,
+      "sha256": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223"
+    }
+  ],
+  "source": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/occupation_curvature_enclosure.py",
+      "bytes": 1046,
+      "sha256": "8c013bd58835eaa06c417b7b4de64106ff8015d2718292668a49142824944879"
+    }
+  ],
+  "checked_input_identities": 3575,
+  "stored_D_ratio_is_diagnostic_only": true,
+  "native_D_evaluation_error_enclosed": false,
+  "nonlinear_operator_K_certified": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "wall_s": 8.452317791059613,
+  "process_peak_rss_bytes": 57065472,
+  "new_native_kernel_calls": 0,
+  "guarded_native_total_unchanged": true
+}

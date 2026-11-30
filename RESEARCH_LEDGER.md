@@ -10124,3 +10124,27 @@ serialization/publication extra. Energy source CI46328245820 SUCCESS. No code
 changes; prior952tests/671compile/moment/diff sourcegate applies. Goalincomplete;
 no ownedstudy/watcher or unrelatedprocess changes. Physical/4K/grids/reference/
 coldstart gates remainopen.
+
+
+### Uniform nonlinear occupation-curvature inputs001
+
+Sourcebac01e3: normalizedphi second-derivative bound ell=min(beta/2,3/(2|xi|)),
+beta/2 atxi0, proved forALLrealgaps via positive Matsubara mixture; exactrational/
+outward, no numericaltranscendental dependency. ThreefocusedPASS0.020s including
+240independent80digitDecimal derivative changes and extremebinary64/invalid
+contexts; full955PASS169.885s/673compile/moment/diffPASS. CI46329709436 pending
+at saved analysis; future native use requiresgreen. Priorconditioning review
+CI46328973359 SUCCESS.
+
+OCCUPATION_CURVATURE_INPUT_RESULT001.md / occupation_curvature_input001_result.json:
+all134807active2Kellweights,3575inputpins before/after and payloadroundtripPASS.
+Minima.37548350356733295/.3756069239360379, commonmax39471.878100508344;
+vector2normuppers4919834.811026568/4999893.4326245375. Positive storedD everywhere;
+maxell/storedD203989044.7983496/500857197.3658347 arediagnosticONLY, nottrueDerror
+orK. Fresh1.03MiBlocalbinary notpubliccoldstart. Analysis8.452317791059613s/
+57065472B (~54.42MiB);0nativekernels. Native35966.87766783158s/cap36500 unchanged;
+533.1223321684229s headroom, historical11357.646588s separate. No ownedheavyjob/
+watcher or Brave/Docker/OrbStack changes. NextpriceconservativeK withsaved
+factors/maxima, qualifyoldCformation, thenifneededjointq0/ell pass withfresh
+controls beforeadmission. No capincrease/fullrun/root/physical acceptance;
+4K/grids/current/reference/coldstart remainopen; actualgoal incomplete.
