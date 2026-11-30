@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: complete-output corrected pilot defect001 (last section below);
+Latest checkpoint: version3 joint native producer source (last section below);
 no native study active. Current native total35992.47109883124s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -3077,3 +3077,18 @@ See research/CORRECTED_DEFECT_COLUMN_RESULT001.md. Next review complete joint
 producer retaining original64kernelcontrols, qualify source/CI/full readbacks,
 and publish a measured scientific-value/cost admission before any full pass or
 cap extension. Full conditioning and physical response goal remains incomplete.
+
+## Version3 joint native producer source qualified locally
+
+New cross_projection_native_pass_v3.f90 keeps first64kernelcontrols during full
+coverage, emits raw fresh Q^T D0 A and unweighted column squares through the
+existing tested joint collector. v3protocol/metadata/newpayloadstalechecks;
+historical v2 unchanged. Unequal65/67rank3fulltail fixture/independent sums,
+partialzero/newstalepayload/oldprotocol checks and actualmakeplanPASS.
+978fulltestsPASS;685compile/moment/diffPASS. SourceCIpendingafterpush. No
+material owner/readback/fullrun acceptance, cap increase or new native calls.
+Native unchanged35992.47109883124s/cap36500;507.528901sheadroom.
+Next qualify versioned material owner/readback with complete coverage/preserved
+controls/persisted independent checks; price one full sweep and any prospective
+scientific-value ceiling decision before launch. Details
+research/NATIVE_JOINT_PRODUCER_V3.md. Goal remains incomplete.

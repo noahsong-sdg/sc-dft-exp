@@ -10398,3 +10398,12 @@ Fresh V/P/N/H transport includes same-side subtraction, both Grams, D intervals.
 30.88622700003907s/70713344B,0nativecalls/capchange. Full q0/root/physical
 response not established. Exact recipe/limits in
 research/CORRECTED_DEFECT_COLUMN_RESULT001.md.
+
+### Native joint producer v3 source
+
+Traced old driver discarded Q/omitted p/column squares and saved kernels only
+for64pilot. Versioned v3 reuses joint collector/retains first64controls on full
+sweep/emits missing outputs, strict arithmetic and staleartifactchecks.
+978fulltestsPASS(including7v3tests/nativefixtures/makeplan);685compile/moment/
+diffPASS. Prior defectCI46335716391PASS. No material adoption/nativecalls/
+capincrease; launcher/readback/costadmission remain next.
