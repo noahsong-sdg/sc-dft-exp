@@ -1,0 +1,25 @@
+# Complete sparse96-direction moment owner001
+
+## Traced requirement and root cause
+
+The accepted512-column pilot validates48directions per side,96rows total,384exact controls and the same original-U/G/derivative lineage. It does not provide the global R/C/T moments needed to test the larger inverse family. Its owner intentionally limits ranges and retains only two tile records. Extending its dense96-row pair of views to134807columns would create414127104B in one file, violating the unchanged256MiB per-file guard. Reusing the old32-direction complete owner would violate its actual16-per-side/32-row helper domain.
+
+In simple terms, half of each view is known to be zero. The full owner saves the two active48-row halves only,207063552B total, and reconstructs the exact zeros on readback. It streams sparse48-by48tile C/T records and running outward totals; it never retains all528tiles. This halves the view file and keeps memory tied to one256-column tile. Splitting dense zero-filled files would retain known waste. Enlarging native arithmetic or relaxing file limits is unnecessary. Frozen accepted owners remain unchanged.
+
+## Execution and invariants
+
+expanded_moment_full.py reuses qualified full ranges/readers/preparation/exact controls, the expanded basis reconstruction and sparse projection/moment/accumulator helpers. Each tile has only C(output,output) and T(output,input); T need not be reciprocal or symmetric. Production native calls stay48rows,58projection inner and moment inner chunks at64, width<=256. Store per column active V then active Zt, each row's lower/upper binary64 endpoints. Manifest and result explicitly bind the new layout string. Both saved analyses reconstruct full views, independently regenerate original columns, compare exact entry controls, replay each streamed tile and ordered totals, reject extra/truncated/changed/dense-old-layout data and rehash source/input pins.
+
+All134807input columns,528disjoint tiles,96rows and101376exact controls are required for full coverage. Accepted full moments still do not fit an inverse or establish a norm, equilibrium radius or physical response. A separate independently justified lower-floor calculation should precede any coefficient fit: if the enlarged family's rigorous Frobenius floor is>=1, stop that certificate route; otherwise store any selected coefficients and outward-evaluate them before adoption. The old family's exclusion remains valid, and Frobenius failure is not spectral failure or absence of an equilibrium.
+
+## Resources and prospective boundary
+
+Owner guard is1000seconds, requiring an entire prospective reservation. This source publication does NOT activate a new cap or admit a material run. Current40873.24261420639/cap41000 leaves126.75738579360768s; historical11357.646588291973 remains separate. Need final local gate, exact public source CI, measured full serialization/aggregation control, a reconciled receipt audit and separate public measured-value/budget decision, then source-qualified fresh stage, concrete public manifest/admission and downloaded-byte verification. Charge whole terminal cost before two independent persisted readbacks and standard parent closure. No retry or automatic cap increase.
+
+One owned heavy group/quiet watcher;120continuous normal-pressure seconds/20min quiet ceiling,3GiB group/individual/workspace,1.5GiB disk reserve,256MiB individual files,16MiB console, single-thread BLAS/OpenMP, scoped caffeinate, exact live PIDs and same session to terminal. Leave Brave/Docker/OrbStack/unrelated processes alone. All staging/tests/CI/quiet/readbacks/planning/model/publication costs are additional. Current functional/mass/vertex assumptions, conditioned error transport,4K, relevant grids/reference/one-percent uncertainty and rights-cleared public cold start remain open; goal incomplete.
+
+## Verification
+
+Three focused tests exercise complete unequal257/259side ranges with one-column remainder tiles, exact dense R/C/T comparison and independent on-disk active-view scalar controls; actual96row sparse transport/replay with distinct48-entry transforms,384exact controls and real native arithmetic; stale dense layout, truncated/extra/changed column and tile files, changed totals/coverage/guard/command/pins and complete reservation/freshness. Physical48basis Gram qualification is separately tested by the unchanged parent suite; the transport fixture deliberately mocks that parent. Final full regression suite, all-Python compilation, moment replay and diff checks are required; no separate typecheck is configured.
+
+Final local gate:1081tests245.641s/no skips, outer245.87s/189530112B peak RSS;731Python compile with doraise, moment replayPASS and diffPASS. Three focused tests1.250s. Source/test identities unchanged across the gate. Artificial528-tile aggregation/serialization15.937508624978364s/37093376B,120664896B removed; forecast779.0952561708167s. Fresh342receipt audit0.146418958902359s/28360704B. See EXPANDED_MOMENT_FULL_VALUE001.md for conditional1000s allocation/cap42000, effective only after exact CI/stage/public admission. No complete pass has run.

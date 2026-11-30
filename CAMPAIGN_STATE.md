@@ -10,15 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Sparse96-direction pilot001 numerically accepted after two independent saved
-replays and standard closure3805pins:512columns/96rows/384controls. Guard78.7822s,
-94.1MiB; readbacks82.68s/107.7MiB and88.59s/111.8MiB additional. See
-research/EXPANDED_MOMENT_PILOT_RESULT001.md. Whole342ndreceipt already public;
-new40873.24261420639/cap41000,remaining126.75738579360768s. No fullpass/retry/
-capincrease admitted. NEXT qualify full owner with sparse207063552Bviews
-(dense414127104B violates256MiBfilecap), streamed tile receipts, exact replay
-controls and measured aggregation/serialization forecast, then separate
-conditional value/budget decision. Goal incomplete.
+Complete sparse96owner implemented and locally qualified:135production lines;
+1081tests245.641s/no skips,731compile/moment/diffPASS. Three focused testsPASS
+including96-row active-half disk transport, independent dense/scalar controls,
+full unequal-side/remainder coverage and stale/dense/truncated/trailing cases.
+Save207063552B active views rather than414127104B dense zeros; stream528tiles.
+Artificial aggregation/serialization15.9375s/35.4MiB gives779.0953s forecast.
+Fresh342receipts unchanged40873.24261420639/cap41000. Conditional1000s allocation
+and cap42000 documented in research/EXPANDED_MOMENT_FULL_VALUE001.md; activate
+only after exact public sourceCI, source-qualified stage, concrete public
+manifest/admission and downloaded bytes. No complete run/retry admitted yet.
+Prepared /tmp/sc-dft-expanded-full001-{stage,launch,account,readback,accept}.py
+are syntaxchecked but unexecuted. Pilot accepted512columns/384controls;
+see research/EXPANDED_MOMENT_PILOT_RESULT001.md. Goal incomplete.
 
 
 Basis expansion screen accepted:24/32/48directions PER SIDE have positive

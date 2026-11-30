@@ -1,0 +1,25 @@
+{
+  "kind": "artificial repeated-pilot aggregation and serialization timing, not material moments",
+  "source_result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_pilot001_result.json",
+    "bytes": 1850704,
+    "sha256": "6f5901528b78deb9b86dccba3a553397201f231d69fd7b907469715812c9b8b7"
+  },
+  "source_helpers": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_tile.py",
+      "bytes": 5040,
+      "sha256": "e95d1420008124cdc2eac170e2997eb8ab40ae49bce6011278e0da15b096742c"
+    }
+  ],
+  "tiles": 528,
+  "wall_s": 15.937508624978364,
+  "process_peak_rss_bytes": 37093376,
+  "tile_file_bytes": 120664896,
+  "max_tile_record_bytes": 228614,
+  "per_file_cap_bytes": 268435456,
+  "files_deleted": true,
+  "additional_unguarded_cost": true,
+  "full_pass_admitted": false,
+  "recipe": "import json,resource,sys,tempfile,time\nfrom pathlib import Path\nR=Path('/Users/noahs/Developer/sc-dft-exp/research');sys.path.insert(0,str(R))\nfrom expanded_moment_tile import accumulate\nfrom inverse_material_run import identity\np=R/'expanded_moment_pilot001_result.json';before=identity(p);r=json.loads(p.read_text());assert r['terminal_guard_pass'] and r['independent_persisted_recheck'] and not r['full_input_coverage']\ntiles=r['measured']['tile_moments'];totals=None;start=time.perf_counter();maximum=0\nwith tempfile.TemporaryFile(mode='w+') as f:\n for i in range(528):\n  tile=tiles[i%2];totals=accumulate(totals,tile);line=json.dumps(tile)+'\\n';maximum=max(maximum,len(line));f.write(line);f.flush()\n bytes_written=f.tell();f.seek(0);assert sum(1 for _ in f)==528\nassert identity(p)==before\nrecord=dict(kind='artificial repeated-pilot aggregation and serialization timing, not material moments',source_result=before,source_helpers=[identity(R/'expanded_moment_tile.py')],tiles=528,wall_s=time.perf_counter()-start,process_peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,tile_file_bytes=bytes_written,max_tile_record_bytes=maximum,per_file_cap_bytes=268435456,files_deleted=True,additional_unguarded_cost=True,full_pass_admitted=False,recipe=Path(__file__).read_text())\nassert bytes_written<record['per_file_cap_bytes']\nout=R/'expanded_moment_full001_aggregation_control.json';assert not out.exists();out.write_text(json.dumps(record,indent=2)+'\\n');print(json.dumps({k:v for k,v in record.items() if k!='recipe'},indent=2))\n"
+}

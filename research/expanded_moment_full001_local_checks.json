@@ -1,0 +1,41 @@
+{
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_full.py",
+      "bytes": 10096,
+      "sha256": "4866d7887394b6f67cd1691b5303809d1f5ef27c6009d003781037f521792cad"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_expanded_moment_full.py",
+      "bytes": 7065,
+      "sha256": "af76e4cdd4eb5ef2516f99151089026432cc5446753ec7c55012adcfa96b0387"
+    }
+  ],
+  "focused_tests": {
+    "count": 3,
+    "wall_s": 1.25,
+    "passed": true
+  },
+  "final_gate": {
+    "command": "python3.13 research/macos_research_checks_v2.py",
+    "tests": 1081,
+    "wall_s": 245.641,
+    "outer_wall_s": 245.87,
+    "outer_peak_rss_bytes": 189530112,
+    "exit": 0,
+    "skips": 0
+  },
+  "python_compile": {
+    "files": 731,
+    "doraise": true,
+    "passed": true
+  },
+  "moment_replay": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check_passed": true,
+  "separate_typecheck": "not configured",
+  "all_checks_and_planning_additional_cost": true,
+  "material_run_admitted": false
+}
