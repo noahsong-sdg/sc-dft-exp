@@ -57,3 +57,28 @@ any launch. Even accurate full116 moments could reject that family's Frobenius
 certificate; they would not prove a physical response by themselves.
 
 Scientific objective remains active/incomplete. Brave/Docker/OrbStack untouched.
+
+## Source qualification complete
+
+Exact source f1a7db055b2b7d1a9fc74657fb5df558f239305b passed
+CI46438834410:1096tests215.047s,10platform skips, all four new tests ran
+and passed, moment replay passed. Final local1096tests226.498s/outer226.77s
+passed without skips; peak190103552B (~181.30MiB),zero swaps. All739 research
+Python files compiled with doraise (0.679158s), moment replay and git diff check
+passed. No separate typecheck configured. These checks include native fixtures;
+they are additional verification cost, not a new physical kernel/guard receipt.
+Read native_basis_points001_local_checks.json and public_ci.json.
+
+Review of the committed execution path confirms row errors enclose every exact
+formed value when the parent intervals do; coefficient integration retains
+factor error even for zero midpoint; signed zeros do not affect numeric bounds;
+finite extreme midpoint formation stays rational until final conversion.
+Caller-owned complete state aggregation/provenance/native finite-arithmetic
+premises remain necessary. No material maxima, full projections or inverse are
+qualified by these source checks.
+
+Next: publish a bounded saved-material conversion pilot at both sides before
+forecasting a complete point-factor file. Then bind complete point maxima/error
+maxima to all134807states, source and formed parent before a native projection
+producer is admitted. Do not infer global maxima from pilot tiles, alter frozen
+original U, or increase the native cap without a measured cost/value decision.

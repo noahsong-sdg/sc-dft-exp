@@ -1,0 +1,49 @@
+{
+  "source_commit": "f1a7db055b2b7d1a9fc74657fb5df558f239305b",
+  "source": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/native_basis_points.py",
+      "bytes": 2108,
+      "sha256": "df097000fd62b0a65e6654156426a75f8d4e6af26fa1915fa934cc92fddc42bd"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_native_basis_points.py",
+      "bytes": 3107,
+      "sha256": "9535c706d64317d628c4c8946a69de851e4f0ed59b0cf32d6f7bfa3703da363b"
+    }
+  ],
+  "focused": {
+    "command": "/opt/homebrew/opt/python@3.13/bin/python3.13 -m unittest discover -s research -p test_native_basis_points.py -v",
+    "tests": 4,
+    "wall_s": 0.056,
+    "exit": 0
+  },
+  "full": {
+    "command": "/opt/homebrew/opt/python@3.13/bin/python3.13 research/macos_research_checks_v2.py",
+    "tests": 1096,
+    "wall_s": 226.498,
+    "outer_wall_s": 226.77,
+    "peak_rss_bytes": 190103552,
+    "swaps": 0,
+    "skips": 0,
+    "exit": 0,
+    "session": 82842
+  },
+  "compile": {
+    "command": "py_compile.compile(p,doraise=True) for every research/*.py",
+    "files": 739,
+    "wall_s": 0.6791584161110222,
+    "exit": 0
+  },
+  "moment": {
+    "command": "/opt/homebrew/opt/python@3.13/bin/python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check": {
+    "command": "git diff --check",
+    "exit": 0
+  },
+  "separate_typecheck_configured": false,
+  "material_adoption": false,
+  "additional_unguarded_cost": true
+}

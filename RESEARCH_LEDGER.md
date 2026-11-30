@@ -11627,3 +11627,27 @@ Primary streamed assignment arrays:10.16s/49119232B peakRSS (~46.84MiB),zero swa
 Public prospective recipe/manifest bytes matched before execution. Sourceunchanged from b7298cd/CI46429703286; no full1092-test source gate repeated for data/docs. git diff --check PASS. All handles46510/19704terminal0, no liveowned job. No native helper, physical kernel, guard receipt or cap increase:346guardedreceipts/41616.82373191463s/cap42000,383.1762680853717s remaining. All saved analysis/model/publication costs are extra. Brave/Docker/OrbStack untouched.
 
 Reliable physical response/fullcampaign remains incomplete: actual equilibrium neighborhood,4K, resolved quadrature/derivative/kernel errors, current approximation/matched reference and public reproduction remain open.
+
+
+## Direct basis to native points: formation-error boundary qualified
+
+New pure arithmetic helper native_basis_points.point_tile retains outward row
+formation errors when exact-formed intervals become native binary64 factors.
+The existing coefficients function already propagates these errors. Root issue
+is a future producer boundary, not an edit to an accepted physical model: midpoint
+rounding alone cannot declare an interval exact. Half-subnormal/large-product
+regression demonstrates why zero formation error would be invalid. Exact
+original-factor contractions, finite extremes, subnormal and protocol/stale
+controls pass. No IO/global aggregation/material adoption or native protocol
+change. Single-purpose source diff104non-test lines including its documentation.
+
+Exact sourcef1a7db055b2b7d1a9fc74657fb5df558f239305b CI46438834410SUCCESS,
+1096tests215.047s/10platform skips/all4newPASS/momentPASS. Local1096PASS
+226.498s/no skips/outer226.77s/190103552B/zero swaps;739compile doraisePASS
+(.679158s),moment/diffPASS, no separatetypecheck. Focused4PASS.056s.
+Handles82842/52609/52793terminal0. All test/build/CI/model costs additional.
+No physical kernel/guard allocation/cap increase:346receipts41616.82373191463
+of42000s,383.176268sremain. Sourcequalification is not a fulloperator/root/response
+certificate. Next prospective saved-material conversion pilot -> full maxima/error
+aggregation forecast -> separately priced/admitted native direct projection owner.
+Brave/Docker/OrbStack untouched. Fullgoal active/incomplete.

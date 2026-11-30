@@ -10,6 +10,25 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct intervalbasis -> nativepoint helper sourcequalified. Read research/
+NATIVE_BASIS_POINTS001.md + native_basis_points001_local_checks/public_ciJSON.
+point_tile computes exactmidpoint thenpoint, explicit outward max formationerror
+perdirection and pointmaxima; existing coefficients propagates nonzeroerrors.
+Newhalfsubnormalzero-center counterexample + exactfactor/uncertainA integration,
+finiteextremes/subnormal,staleprotocol regressions PASS. No native/oldsourcechange.
+Sourcef1a7db055b2b7d1a9fc74657fb5df558f239305b CI46438834410SUCCESS:
+1096tests215.047s/10platform skips/all4newran/momentPASS. Final local1096PASS
+226.498s/no skips/190103552B/zeroswaps;739compile/moment/diffPASS, no separate
+configuredtypecheck. Handles82842/52609/52793terminal0. No liveownedjob.
+NEXT prospective bounded saved-material point-conversion pilot BOTHsides ->
+measured fullconversion forecast; complete allstate pointmax/error aggregation
+required before newdirectG nativeowner. Native regeneration NOT admitted/priced;
+no capincrease. Ledger346/41616.82373191463/cap42000,383.176268sremain.
+This sourcequalification doesnot prove norm/root/physicalresponse. Extra tests/
+build/CI/modelcosts. Fullgoal incomplete; Brave/Docker/OrbStack untouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Singleton analytic envelope001 verified for12288entries/side at2K32fourth.
 Read research/SINGLETON_ENVELOPE_RESULT001.md + singleton_envelope001_result/
 validationJSON. Absolute storedsubtractedresponse<=A+B*r+C*r² CONDITIONALLY
