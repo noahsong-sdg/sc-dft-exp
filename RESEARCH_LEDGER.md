@@ -10464,3 +10464,13 @@ overlap/globalweightedmax/count-aware aggregate diagnostics. Not outwardnorm
 or provenance/physicalcertificate.5focusedtestsPASS3.463s;1002fulltestsPASS
 213.900s;692compile/moment/diffPASS. No material guard/capchange.
 research/NATIVE_JOINT_FULL_READBACK001.md. Next owner and scalableproof/costgate.
+
+### Complete joint material owner001 source; no material launch
+
+Accepted v4build/nativepilot/joint closure3662pins actualpreflightPASS;
+41.64817679207772s/68812800B extra saved-validation overhead. Whole1500s guard
+reservation required before staging; actual495.5533985020593s headroom fails.
+No capincrease/nativecharge/run. Focused3PASS0.014s; full1005PASS204.985s;
+694compile/moment/diffPASS. PreviousreaderpublicCI46339964022SUCCESS.
+research/NATIVE_JOINT_FULL_OWNER001.md. Outwardproofprocessing cost and fullpass
+prospectivevalue/costgate remain next; scientificgoal incomplete.

@@ -3186,3 +3186,18 @@ Next material owner binds accepted v4build and exact scientific/pilot contexts,
 receipt/pins/complete readback; then price full sweep AND scalable outward
 saved-data/projected-norm proof processing before any fullrun/ceiling admission.
 Details research/NATIVE_JOINT_FULL_READBACK001.md. Goal remains incomplete.
+
+## Complete joint material owner001 qualified locally; no launch
+
+New temperature_native_joint_full.py binds accepted v4build/nativepilot/joint
+references, reconstructs3662actualpins, stages fresh v4completecoverage and
+checks terminalguard/console/watch plus complete independent readback.
+Actualsaved-parentpreflightPASS41.64817679207772s/68812800BpeakRSS, extraoverhead.
+Budgetreservation1500s required BEFOREparentIO/rootcreation; actualremaining
+495.5533985020593s rejects staging. No capincrease/materialrun/ownedwatcher.
+Focused3PASS0.014s; full1005PASS204.985s;694compile/moment/diffPASS.
+PreviousreaderCI46339964022SUCCESS; thissourceCIpendingafterpush.
+Details research/NATIVE_JOINT_FULL_OWNER001.md. Next price/implement scalable
+outward saved-data proof processing and prospectively decide fullpass value/cost.
+Native36004.44660149794s/cap36500 unchanged; historicalseparate. Brave/Docker/
+OrbStack untouched. Scientificgoal/fullnorm/conditionedgap/physicalresponseincomplete.
