@@ -1,0 +1,38 @@
+{
+  "pins": 3230,
+  "receipt": {
+    "status": "PASS",
+    "error": null,
+    "command": [
+      "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "/Users/noahs/Developer/sc-dft-exp/research/temperature_direct_reuse_build_v1.py"
+    ],
+    "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-build-v1-001",
+    "wall_s": 12.400784499943256,
+    "exit": 0,
+    "max_individual_descendant_rss_bytes": 133152768,
+    "sampled_peak_group_rss_bytes": 45023232,
+    "macos_ru_maxrss_units": "bytes",
+    "rss_sample_interval_s": 2,
+    "continuous_deadline_s": 60.0,
+    "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+  },
+  "post_guard": {
+    "wall_s": 10.098222250118852,
+    "process_peak_rss_bytes": 35176448,
+    "additional_unguarded_cost": true
+  },
+  "native_total_s": 41673.80427799793,
+  "fresh_compile_count": 19,
+  "cache_checks": 902,
+  "architecture": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-build-v1-001/temperature-direct-projection.x: Mach-O 64-bit executable arm64\n",
+  "libraries": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-reuse-build-v1-001/temperature-direct-projection.x:\n\t/opt/homebrew/opt/gcc/lib/gcc/current/libgfortran.5.dylib (compatibility version 6.0.0, current version 6.0.0)\n\t/opt/homebrew/opt/gcc/lib/gcc/current/libquadmath.0.dylib (compatibility version 1.0.0, current version 1.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n",
+  "whole_process_cost": {
+    "wall_s": 13.13,
+    "maximum_resident_set_bytes": 36061184,
+    "swaps": 0,
+    "additional_unguarded_cost": true
+  },
+  "charge_publication_commit": "fe71694eeeb81105ad535afaf3df056b10a18144",
+  "charge_public_bytes_verified_before_acceptance": true
+}

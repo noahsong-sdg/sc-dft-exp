@@ -10,14 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Paired candidate build guard terminal PASS: 12.400784499943256s, peak individual
-133152768B (126.98MiB), sampled group45023232B. Session42228 terminal0;
-launcher21512/guard21837/scopedcaffeinate21838 absent; watch completed.
-Whole launcher139.270600417s includes quiet wait. Ledger349 receipts:
-new41673.80427799793/42000s; remaining326.1957220020704s;
-historical11357.646588291973s, combined53031.4508662899s.
-Receipt/accounting publication precedes independent build acceptance. No material
-pilot/fullrun/retry admitted. Goal remains incomplete.
+Paired candidate BUILD ACCEPTED. Read research/DIRECT_REUSE_BUILD_RESULT001.md.
+19 fresh objects,902 bitwise cache checks,exact source/plan/library closure,
+arm64/noAccelerate; independently persisted3230 bindings pass. Source0b8d9a2
+CI46461440391SUCCESS. Guard12.400784499943256s,126.98MiB individual peak.
+Whole acceptance13.13s/36061184B/zero swaps extra. Charge public fe71694 downloaded
+byte-verified before acceptance. Session42228 terminal0; all owned processes gone.
+Ledger349:new41673.80427799793/42000s,remaining326.1957220020704s;
+historical11357.646588291973s,combined53031.4508662899s.
+NEXT separately price/admit one paired64LEFT material pilot using qualified owner
+and ALL7818806 baseline G entries. No materialpilot/fullrun/retry admitted yet.
+No further optimization round before controlled measurement. Goal incomplete.
 
 Pairedcandidate OWNERS READY, notbuilt/launched. Read research/DIRECT_REUSE_OWNERS001.md,
 DIRECT_REUSE_BUILD_ADMISSION001.md. temperature_direct_reuse_build_v1.py +3newmake
