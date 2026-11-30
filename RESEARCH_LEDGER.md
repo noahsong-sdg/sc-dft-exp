@@ -11450,3 +11450,12 @@ andCIhandles allterminal0. Sourcehelperqualified; materialfullGram stillunrun.
 Onlydraft/tmp/sc-dft-direct-gram001-run.py syntaxchecked, futurefullcoverage/
 formedintervals/61132exactcontrols/knownnorms path; needsprospective manifest,
 independentreadback and budgetadmission. No further allocation/current capchange.
+
+## Prospective full direct Gram001
+
+DIRECT_GRAM_ADMISSION001.md/manifest: one420s guard fits572.404901s headroom,
+no capincrease/newphysicalkernels. Forecast<360s/<128MiB from measured5direction
+screen; all134807states/1054tiles/61132exactfirststatecontrols,125100896Bformed
+payload. Independentpersistedcovariance/laststatecontrols planned beforeadoption.
+3810pins; staging6.300881s/38748160B additional, all4recipescompile/diffPASS.
+Public byteverification beforelaunch; whole346threceipt charged/public first.
