@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: joint collector001 accepted (last section below);
+Latest checkpoint: fresh projection/raw-column enclosures001 (last section below);
 no native study active. Current native total35992.47109883124s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -2963,3 +2963,37 @@ terminal0/watchcompleted. No ownedstudy/watcher or unrelatedchanges. Source
 qualificationofcorrectedBnewA first64columns withfreshP/W0/Ns/Gram andactual
 formationerrors, thencompleteproducer/cost/valuebeforeadmission. No fullsweep/
 retry/capincrease. Actualphysical/current/reference/4K/grid/coldstartgoalopen.
+
+
+### Actual fresh projection/raw-column enclosures001; saved data only
+
+Previous turn progress: acceptedjointbenchmark9bd254e, nowCI46332485431SUCCESS.
+FRESH_PROJECTION_ENCLOSURE001.md and joint_projection_enclosure001_result.json:
+all3712rawQD0*A and64completeRIGHT-output column-square intervals. Includes
+accepted actualthermalweightrelerr4.428254511642619e-16, A multiply/add/divide
+normalization, roundedQD0factor errors and ascendingdot/square arithmetic.
+3612joint/nativepins checked before/after;9exactroundedQD0controls andallcenter/
+ordered/nonnegative-square endpointsPASS. Diagnosticmaxwidthrawp6.836925560199311e-10,
+rawcolumn1.2321914322210858e-13, NOTstandaloneoutwardwidthcertificate. Analysis
+12.034963625017554s/52477952B,0nativecalls. Frozenstoredkernels/Z/Q/D0 target;
+truekernel/state/derivative errors outside this conditional bound.
+
+fresh_projection_enclosure001_result.json: FRESHP=W0*(QD0*A), fixedexactstored
+chosenW0 fromsamecompactcontext; no exactinverse/U=AQ assumption. ExactFraction
+signedaffineboxextrema/outward endpoint;3712allendpoints/18explicitcorner
+controls/3612pins/rawreport+sources beforeafterPASS. Diagnosticmaxwidth
+2.8360639323099512e-09. Transport13.69751691678539s/31981568B,0nativecalls;
+serialization/checks/publication/model extra. Sourcegitdiff32f1f58->WORKTREE
+no Python/Fortran changes; green32f1f58/966tests/680compile/moment/diff sourcegate
+applies. Newreports/recipes only; diffcheckforpublication.
+
+Next encloseNs=I+Ws Cs D0_s Us, thenLs=WsHs+NsP andbothoutputblock corrected
+column squares withraw/G/Gram. UsefreshP, notoldprojection/Cformationidentity;
+missingRIGHT-inputLEFToutputs cannotextrapolate. HistoricalM runtime-nearest
+wasnotobserved: do not silentlyupgrade its conditionalroundoffpremise; assess
+savedfactor bound or freshstrict-arithmetic smallcontraction beforeusingNs in
+an unconditionalcertificate. No materialK/q0/eta/root/physicalqualification yet.
+Native35992.47109883124s/cap36500 unchanged;507.5289011687564sheadroom;
+historical11357.646588s separate. No ownedstudy/watcher/capincrease/fullrun or
+Brave/Docker/OrbStack/unrelatedchanges. Goal/current/reference/4K/grid/coldstart
+remainopen.
