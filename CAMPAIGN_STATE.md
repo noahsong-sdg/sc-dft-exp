@@ -10,6 +10,25 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Singleton analytic envelope001 verified for12288entries/side at2K32fourth.
+Read research/SINGLETON_ENVELOPE_RESULT001.md + singleton_envelope001_result/
+validationJSON. Absolute storedsubtractedresponse<=A+B*r+C*r² CONDITIONALLY
+on |gap-gap0|<=r. r0bounds6.5554e-9/8.53135e-9; r.004Ry bounds1.16164e-5/
+1.70261e-5 (.130835%/.191801% ofobservedfixedresponse). Actualradius NOTproved.
+Analytic T<=beta*min(1,4exp(-beta*x)),|H|<=2g²/x²+8exp(-beta*x), dyadicpositive
+exptails/exactrationaltermroundups, no transcendental oracle needed forbound.
+Minabsxi.027467/.036189Ry>0. Fourroundingcontrols, sixcoefficientendpoints and
+allscenarios independentlyexactreplayed;4724pins unchanged. Do NOT interpretas
+unknownfinegrid/interpolation/derivative/physicalerror bound. Large separate
+normalterms do notjustify another singletonexport. Keep singletonterms and
+focus next on resolved-band/fulloperatorconditioning and compatible reference.
+Primary10.16s/46.84MiB,replay9.17s/101.08MiB,zeroswaps, extraunguardedcost.
+Handles46510/19704terminal0. No newkernel/helper/guard/cap;346receipts,
+41616.82373191463/42000s,383.176268sremain. Sourceunchanged; fullgoal incomplete,
+no newnativeactionadmitted; unrelateduntouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Normal material band-sum diagnostic001 complete, independently replayed sixsums.
 Read research/NORMAL_SUM_RULE_RESULT001.md and normal_sum_rule001_result/
 validationJSON. ALLsigned band6/7 raw nodes + other24 singletonbands512states

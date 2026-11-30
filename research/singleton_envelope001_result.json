@@ -1,0 +1,116 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/singleton_envelope001_manifest.json",
+    "bytes": 1093647,
+    "sha256": "80bfc88c35934484db6b00803e0aa5d6250935ac456c0614f57b355148e45f4e"
+  },
+  "context": {
+    "beta": 78943.75620101669,
+    "counts": [
+      66867,
+      67940,
+      67940
+    ],
+    "rank": 58,
+    "matched_active_states": 134807,
+    "gap_interpolated": false,
+    "operator_sha256": "544c531434730c9516cd384e441c2a45882c65d6136eb8092c2803633e63d102",
+    "candidate_sha256": "82270b732c35e26e6967682e8c0d9f3c4824fb6701946cc5e9a75308f50e33e4",
+    "state_sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975",
+    "metadata_sha256": "754b44896fd748a4ed38e0beaa6b9d00a91896ef644827cdebf05cf7d9f30223",
+    "accepted_provenance_required": true,
+    "conditioned_gap_error_bounded": false
+  },
+  "rows": [
+    {
+      "side": 1,
+      "states": 12288,
+      "min_absolute_energy_Ry": 0.02746698894735289,
+      "max_absolute_stored_singleton_gap_Ry": 0.00017495974356890914,
+      "polynomial_upper_coefficients_A_B_C": [
+        6.555404248748652e-09,
+        0.00013159638444692806,
+        0.6927169111783725
+      ],
+      "conditional_cases": [
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 0.0,
+          "absolute_singleton_response_upper": 6.555404248748652e-09,
+          "upper_over_fixed_state_response": 7.383300903770221e-07
+        },
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 2.89675178658963e-08,
+          "absolute_singleton_response_upper": 6.5592168506368065e-09,
+          "upper_over_fixed_state_response": 7.387595007672644e-07
+        },
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 1e-05,
+          "absolute_singleton_response_upper": 7.940639784335771e-09,
+          "upper_over_fixed_state_response": 8.943480931384432e-07
+        },
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 0.0001,
+          "absolute_singleton_response_upper": 2.6642211805225187e-08,
+          "upper_over_fixed_state_response": 3.000691628399665e-06
+        },
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 0.001,
+          "absolute_singleton_response_upper": 8.308686998740493e-07,
+          "upper_over_fixed_state_response": 9.358009651144655e-05
+        }
+      ],
+      "fixed_state_signed_response": 2.1657235863092122e-09,
+      "fixed_state_absolute_term_sum": 6.5554001120089866e-09
+    },
+    {
+      "side": 2,
+      "states": 12288,
+      "min_absolute_energy_Ry": 0.03618931172011575,
+      "max_absolute_stored_singleton_gap_Ry": 0.00015377993578702203,
+      "polynomial_upper_coefficients_A_B_C": [
+        8.531352516470338e-09,
+        0.0001838544078144497,
+        1.0176329347564674
+      ],
+      "conditional_cases": [
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 0.0,
+          "absolute_singleton_response_upper": 8.531352516470338e-09,
+          "upper_over_fixed_state_response": 9.610663962436807e-07
+        },
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 2.89675178658963e-08,
+          "absolute_singleton_response_upper": 8.536679176226615e-09,
+          "upper_over_fixed_state_response": 9.616664504186895e-07
+        },
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 1e-05,
+          "absolute_singleton_response_upper": 1.0471659888090482e-08,
+          "upper_over_fixed_state_response": 1.1796441902860637e-06
+        },
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 0.0001,
+          "absolute_singleton_response_upper": 3.709312264547999e-08,
+          "upper_over_fixed_state_response": 4.178581723999056e-06
+        },
+        {
+          "CONDITIONAL_infinity_gap_radius_Ry": 0.001,
+          "absolute_singleton_response_upper": 1.2100186950873876e-06,
+          "upper_over_fixed_state_response": 0.00013630995840695193
+        }
+      ],
+      "fixed_state_signed_response": 5.149697221363414e-09,
+      "fixed_state_absolute_term_sum": 8.53133713904455e-09
+    }
+  ],
+  "scope": "Absolute singleton response upper A+B*r+C*r\u00b2, conditional on componentwise |gap-gap0|<=r. Exact stored xi/weights/derivatives; thermal bounds analytic dyadic, perterm and final coefficient rounding outward. Not an actual equilibrium-radius, derivative-error, full quadrature or physical certificate.",
+  "actual_gap_radius_certified": false,
+  "physical_response_verified": false,
+  "new_kernel_calls": 0,
+  "checked_input_identities": 4724,
+  "cost": {
+    "wall_s": 10.101911958772689,
+    "peak_rss_bytes": 49119232,
+    "additional_unguarded_cost": true
+  }
+}
