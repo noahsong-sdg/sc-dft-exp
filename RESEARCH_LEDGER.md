@@ -11015,3 +11015,8 @@ Session51220 terminal0,134807columns/33792exact controls agree; rawreadback33851
 ## Complete saved moments accepted after both persisted analyses
 
 Second95399 terminal0 and standard parent closurePASS3779pins; all134807columns/528tiles/33792exact controls agree. Both views/all tile moments/totals checked. First replay400.10s/85999616B; second internal407.2030050000176s/88358912B plus final closure, extra unguarded. Whole terminal charge already public. R/C/T accepted only for declared stored model; no fit/norm/equilibrium/physics accepted. See research/INVERSE_MOMENT_FULL_RESULT001.md and exact prospective recipes. Guard ledger40794.46045278991/cap41000 unchanged. Next source-qualify early-floor helper before applying actual accepted Gram/moments. Goal incomplete.
+
+
+## Early inverse-family Frobenius floor helper locally qualified
+
+Conditional lower R-trace(C)/a from actual H>=aI>0, complete C>=0 and orthogonal complement; exact rational endpoints/outward output.4focused testsPASS0.001s, including nonorthogonal/nonsymmetric exact model, complement comparison, boundary/invalid domains and explicit operator norm0.75 despite excluded Frobenius certificate.1070tests232.598s/no skips,232.87s outer/203718656B;723compile doraise/moment/diffPASS, no separate typecheck. No material application yet; next exact publicCI then concrete public saved-analysis recipe. All checks/planning/model/publication extra; guard ledger40794.46045278991/cap41000 unchanged, no capincrease. Goal incomplete.

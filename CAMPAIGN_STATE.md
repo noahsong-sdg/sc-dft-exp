@@ -10,6 +10,15 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Early inverse-family Frobenius floor helper locally qualified:4focused tests
+PASS0.001s,1070tests232.598s/no skips,723compile/moment/diffPASS. Requires
+exact public sourceCI then a prospective published saved-data recipe before
+material use. /tmp/sc-dft-floor001-analyze.py drafted/syntax checked, NOT
+executed. It binds accepted full moments and independently reconstructed
+actual selected Gram, exact rational witness and before/after pins. No new
+kernels or guard allocation. Goal incomplete.
+
+
 Complete moment pass001 accepted saved data: both persisted analyses PASS all
 134807columns/528tiles/33792exact controls; standard parent closure PASS.
 Read research/INVERSE_MOMENT_FULL_RESULT001.md and validation/result JSON.

@@ -1,0 +1,41 @@
+{
+  "sources": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_irreducible_floor.py",
+      "bytes": 1884,
+      "sha256": "4cded440f18aaba7848fa30fc5470ce0d2b6f147892bf84df4c0ea60ae61726f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_inverse_irreducible_floor.py",
+      "bytes": 2956,
+      "sha256": "8dd3515b2c91963356848d11cb53a71b1cf0754e26aee5828bee2a58d6bcc37c"
+    }
+  ],
+  "focused_tests": {
+    "count": 4,
+    "wall_s": 0.001,
+    "passed": true
+  },
+  "final_gate": {
+    "command": "python3.13 research/macos_research_checks_v2.py",
+    "tests": 1070,
+    "wall_s": 232.598,
+    "outer_wall_s": 232.87,
+    "outer_peak_rss_bytes": 203718656,
+    "exit": 0,
+    "skips": 0
+  },
+  "python_compile": {
+    "files": 723,
+    "doraise": true,
+    "passed": true
+  },
+  "moment_replay": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check_passed": true,
+  "separate_typecheck": "not configured",
+  "all_checks_and_planning_additional_cost": true,
+  "material_analysis_performed": false
+}
