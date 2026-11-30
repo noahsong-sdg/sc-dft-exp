@@ -1,0 +1,41 @@
+{
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_manifest.json",
+      "bytes": 3075149,
+      "sha256": "75b9fa128dbf346481fc6216df86eea45a7888e545d5164922153cc5c8156271"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full001_result.json",
+      "bytes": 273532,
+      "sha256": "40a5ae4ff07463b379c61b3b18b233277b93192988af2b142d45ef788dcd41a3"
+    }
+  ],
+  "columns": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-full-001/projected-columns.bin",
+    "bytes": 69021184,
+    "sha256": "d5704c6a1e50e4343f5e5c2bf05513e53fe78577924d40204770b95622927c33"
+  },
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "bd427e7f18f06097c39e607ede91606faa43749c",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46380941733"
+  },
+  "selected_output_rows": [
+    2,
+    18
+  ],
+  "recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/block-balance-audit-001/recipe.py",
+    "bytes": 3475,
+    "sha256": "2fec9eafe35de19e2dfc92edc678b72bc255045e4fae4c65423bc8ebdf7ec19d"
+  },
+  "validation_recipe": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/block-balance-audit-001/validate.py",
+    "bytes": 2424,
+    "sha256": "ee8c05fbb30035365bfe360e9356085c4c0c127e8ca454a6cf22412381e3a732"
+  },
+  "method": "Exact cross-block row energy lower bounds for E01/E10 imply a scaling-independent lower bound on fourth power of every block-scalar weighted Euclidean norm.",
+  "scientific_acceptance": false
+}

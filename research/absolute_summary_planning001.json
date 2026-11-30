@@ -1,0 +1,36 @@
+{
+  "kind": "Uncertified cheap saved-summary planning diagnostic, not an actual norm measurement or bound",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_moment_full001_manifest.json",
+    "bytes": 3182628,
+    "sha256": "ee0437b287c68126ca4e860999cf2eefbfa50f21938b8b2467f2c670d4ada5e3"
+  },
+  "inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-joint-full-001/cross-amax.bin",
+      "bytes": 1078456,
+      "sha256": "c6e35236b140bbc5dfe49e31bed13a9ad2c06b54e9bc5898f075138a3bb09ea3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/occupation-derivative-002/derivative-intervals.bin",
+      "bytes": 2156912,
+      "sha256": "15bd2bf60d509ef66edaf5f30fc4bafac82f3ccad9fea3d113f0755cf166f7cf"
+    }
+  ],
+  "scope": "B=I, block-constant weighted infinity norm: column-max envelope Sinput=sum_j native_amax_j*abs(D_j). Point arithmetic omits normalization/evaluation error; no adoption.",
+  "point_input_block_envelopes": [
+    130.7851682346331,
+    130.52047785902403
+  ],
+  "optimized_point_envelope": 130.65275601707435,
+  "point_right_over_left_weight": 1.0010134667005526,
+  "envelope_point_below_one": false,
+  "actual_operator_failure_proved": false,
+  "weighted_norms_excluded": false,
+  "root_or_physics_verified": false,
+  "cost": {
+    "wall_s": 0.048091833014041185,
+    "peak_rss_bytes": 41304064,
+    "additional_unguarded_cost": true
+  }
+}

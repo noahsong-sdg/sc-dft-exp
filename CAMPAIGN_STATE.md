@@ -19,10 +19,11 @@ research/EXPANDED_FLOOR_RESULT001.md. This is NOT operator-norm failure or
 absence-of-equilibrium proof. Full58Gram eligibility remains uncertified.
 343receipts unchanged41425.66046037292/cap42000,574.3395396270789s remaining;
 historical11357.646588291973 separate. No live owned analysis/producer.
-NEXT inspect existing CONDITIONING_TARGET_REVIEW001.md and
-RANDOMIZED_CONDITIONING_FEASIBILITY001.md plus weighted/absolute operator paths
-and physical functional gate; select one bounded non-Frobenius route before any
-new allocation. Do not fit/retighten this failed96family Frobenius certificate.
+NEXT download/byte-verify BLOCK_BALANCE_ADMISSION001.md and block_balance001_manifest.json
+and both copied scripts, then exact saved cross-block balancing audit/replay.
+Rows2/18 fixed from prior covariance; test all positive constant-two-side
+Euclidean weights for PRIOR Bnew, not96family coefficients. No audit run yet.
+Cheap column-max point envelope130.65 is too loose; not an operator failure. Do not fit/retighten this failed96family Frobenius certificate.
 No retry/capincrease admitted. Actual response goal incomplete.
 
 
