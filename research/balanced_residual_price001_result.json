@@ -1,0 +1,31 @@
+{
+  "scope": "Conditional balanced-tree scalar planning only; not implemented or certified eta",
+  "inputs": [
+    {
+      "path": "research/nonlinear_weight_price001_result.json",
+      "sha256": "411e4b66239b5b664378f3b9835dd43d5db009abbd468586ee02c53fb0a6293f"
+    },
+    {
+      "path": "research/complete_e_error_price001_result.json",
+      "sha256": "efc7e4d446cf5878eb1ef4c2763c18f97c255c7c27476d2f77f72ced9638b39a"
+    },
+    {
+      "path": "research/a_curvature_budget001_result.json",
+      "sha256": "7997be9668fb2226b729a595df9ff2d5ac61bd3eae9daa08370a913a4f036fa9"
+    }
+  ],
+  "padded_leaves": 131072,
+  "product_plus_add_path": 18,
+  "underflow_operation_ceiling": 262143,
+  "conditional_residual_error_upper": 7.982257999720593e-16,
+  "conditional_B_times_residual_error_upper": 1.4139915918645125e-10,
+  "carry_bin_scratch_bytes": 9783360,
+  "extra_full_kernel_sweeps_proposed": 0,
+  "material_eta_certified": false,
+  "kernel_construction_error_enclosed": false,
+  "new_native_kernel_calls": 0,
+  "cost": {
+    "wall_s": 0.0009554591961205006,
+    "peak_rss_bytes": 20971520
+  }
+}

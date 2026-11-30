@@ -12269,3 +12269,11 @@ sidechannel enableslater138thRHS without extraF0kernelsweep;unimplemented.
 Savedscanwhole34.04s/49348608B,controls.09s/28491776B,zeroswaps;no nativecalls.
 351ledgerunchanged/293.036sremaining,no capexpansion,allhandlesterminal.
 Scientificgoalactive/incomplete;unrelatedappsunmodified.
+
+- Balanced residual scalar price001: public prospective recipe31ce8f5 verified
+  before execution; conditional B*input-error<=1.4139915918645125e-10Ry,
+  about9068x tighter than old bound. Scratch estimate9783360B. Fraction/outward
+  and independent120digit Decimal replay PASS; whole.05s/21004288B/zero swaps.
+  See research/BALANCED_RESIDUAL_PRICE_RESULT001.md and result JSON. No actual
+  eta, source implementation, kernel call, native budget increase or physical
+  acceptance; complete residual transport remains open.

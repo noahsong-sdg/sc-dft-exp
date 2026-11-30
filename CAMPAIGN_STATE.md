@@ -4495,3 +4495,11 @@ andstrictintervalexecutable; rechecksourceCI, actualledger, publishmanifest/
 admission beforeONEquietwatcher/3000guard. CompleteFo normcouldfailcontraction;
 savedprojectedrefinementnotautomaticextraguard/sweep. eta/root/physicalcurrent/
 functional/temperatures/grids/1%/coldstart stillopen; full scientificgoal incomplete.
+
+Balanced residual planning update: see research/BALANCED_RESIDUAL_PRICE_RESULT001.md.
+Conditional B-amplified input allowance1.4139915918645125e-10Ry, about9068x
+smaller than old sequential bound; proposed scratch9783360B, not measured.
+Exact Fraction/outward and independent120digit Decimal scalar replay PASS.
+Whole.05s/21004288B/zero swaps. No production source/material run/cap increase.
+Next qualify tree accumulator and complete powered eta transport; no eta/root
+accepted. Low-memory work continues; unrelated apps untouched.
