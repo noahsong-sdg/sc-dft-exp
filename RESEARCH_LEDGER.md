@@ -10550,3 +10550,15 @@ norms verify BOTHorientations/arbitrarynoninversepreconditioners.2focusedPASS
 0.373s; full1015PASS209.376s;702compile/moment/diffPASS. SourceCIafterpush;
 actualsavedpilotpending. research/JOINT_COLUMN_TILE_PROOF001.md.0kernels/
 nativeledger/capchanges, allchecksadditionaloverhead; scientificgoal incomplete.
+
+### Material BA/E column proof001 and replicated batching accepted
+
+Source195aCI46357326858green/publicadmission276b9fa; actual64LEFT/all134807outputs,
+BA/E signedblocks+combinedintervalsoverlapqualifiedreports. RestrictedE_F
+0.10630653867471297/maxBAcol0.06125394600309459/restrictedK1450.7475554104722.
+Proof64cols0.741938083s,256replicatedrecords2.586236917s; quarteroutputsbyteequal,
+UNIQUEinputs64. Total19.497999625s/77430784B;3653closurepins, independentpost
+reconstruct/digest+128sum/Frob/Kchecks10.909913042s extra.0kernels/nativeledger/
+capchanges. research/COLUMN_TILE_MATERIAL_RESULT001.md(exactrecipe), column_tile_
+material001_result/validation.json. Next fullstreamowner/fullpasscostgate;
+scientificgoal incomplete, notfullq0/K/physicalcertificate.

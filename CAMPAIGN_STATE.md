@@ -3331,3 +3331,24 @@ explicitreplicatedpilotcolumnsforperformance, nevernewphysicalcoverage). Actual
 RIGHTmaterial/fullinputcoverage stillrequirescomplete-nativepass.0newmaterial
 kernels/guard/nativeledger/capchange,36004.44660149794s/36500unchanged. Allchecks
 costextra; no ownedjob/watch, Brave/Docker/OrbStack untouched. Goal incomplete.
+
+## Actual bounded BA/E material proof001 accepted
+
+Source195aCI46357326858SUCCESS; publicadmission276b9fa. Freshraw/column-tile-
+material-001/session80895terminal0. Same64LEFTinputs/all134807outputs; bothBA/E
+signedblock/combinedintervalsoverlapfrozenreports (Ealsoacceleratedprior).
+RestrictedE_Fupper0.10630653867471297, maxBAcolnorm0.06125394600309459,
+restrictedK1450.7475554104722. NOTglobalq0/K/root/physicalcertificates.
+64columnproof0.741938083s;256replicatedrecordproof2.586236917s; allquarters'
+signed/combinedoutputs binaryequal base. UNIQUEscientificinputs remain64.
+Total19.497999625s/77430784B (~73.84MiB), validation11.951246083/setup0.090341167/
+compare0.000935291/finalclosure3.462124541s.3653pinsbefore/after, independent
+postcheck reconstructs3653closurehash+128combinedsums/Frob/K,10.909913042s extra.
+Replicatedcheck fromexecutedrecipe, notindependentlyrerun; no extraobservations.
+PublicCOLUMN_TILE_MATERIAL_RESULT001.md(exactrecipe) and column_tile_material001_
+result/validation.json. No numericcodechangefrom195a;1015gate/702compile/moment/
+sourceCIapply, diffcheckPASS.0kernels/nativeledger/capchanges; native36004.44660149794s/
+36500unchanged; allvalidationcostextra. No ownedjob/watch/unrelatedprocesschanges.
+Next fullstreamproofowner context/factorboundsonce, bothorientationtileenclosures/
+BA/E/completeaggregation/recheck; then jointfullnative+proofvalue/cost/capadmission.
+Fullscientificobjective remains incomplete.

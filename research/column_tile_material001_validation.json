@@ -1,0 +1,14 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/column_tile_material001_result.json",
+    "bytes": 38912,
+    "sha256": "b03a15f9829d8c2fe1b207ede0e9117bbc3393d2489420d33788eef2ba9907b8"
+  },
+  "all_3653_parent_component_pins_independently_reconstructed": true,
+  "closure_digest_matches": true,
+  "persisted_signed_block_sum_checks": 128,
+  "restricted_Frobenius_and_curvature_squared_checks": true,
+  "replication_checked_in_recorded_executed_recipe_not_independently_replayed": true,
+  "independent_postcheck_wall_s": 10.909913042094558,
+  "new_material_kernel_calls": 0
+}
