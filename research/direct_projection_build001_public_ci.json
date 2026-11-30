@@ -1,0 +1,89 @@
+{
+  "conclusion": "success",
+  "headSha": "3a6c7e8a95e68c73ed73acb0584237d566981862",
+  "jobs": [
+    {
+      "completedAt": "2026-11-30T15:19:25Z",
+      "conclusion": "success",
+      "databaseId": 141950497213,
+      "name": "offline-regressions",
+      "startedAt": "2026-11-30T15:14:30Z",
+      "status": "completed",
+      "steps": [
+        {
+          "completedAt": "2026-11-30T15:14:32Z",
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1,
+          "startedAt": "2026-11-30T15:14:31Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T15:14:34Z",
+          "conclusion": "success",
+          "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "number": 2,
+          "startedAt": "2026-11-30T15:14:32Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T15:14:48Z",
+          "conclusion": "success",
+          "name": "Install BLAS and LAPACK for native application fixtures",
+          "number": 3,
+          "startedAt": "2026-11-30T15:14:34Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T15:14:48Z",
+          "conclusion": "success",
+          "name": "Require native fixture compiler",
+          "number": 4,
+          "startedAt": "2026-11-30T15:14:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T15:19:21Z",
+          "conclusion": "success",
+          "name": "Run offline regression suite",
+          "number": 5,
+          "startedAt": "2026-11-30T15:14:48Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T15:19:21Z",
+          "conclusion": "success",
+          "name": "Replay committed moment refinement",
+          "number": 6,
+          "startedAt": "2026-11-30T15:19:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T15:19:21Z",
+          "conclusion": "success",
+          "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "number": 12,
+          "startedAt": "2026-11-30T15:19:21Z",
+          "status": "completed"
+        },
+        {
+          "completedAt": "2026-11-30T15:19:21Z",
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 13,
+          "startedAt": "2026-11-30T15:19:21Z",
+          "status": "completed"
+        }
+      ],
+      "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46448001093/job/141950497213"
+    }
+  ],
+  "status": "completed",
+  "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46448001093",
+  "run_id": 46448001093,
+  "tests": 1114,
+  "tests_wall_s": 271.979,
+  "skips": 10,
+  "new_tests_ran_and_passed": 6,
+  "moment": "PASS"
+}

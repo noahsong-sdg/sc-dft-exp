@@ -1,0 +1,59 @@
+{
+  "source_commit": "3a6c7e8a95e68c73ed73acb0584237d566981862",
+  "source": [
+    {
+      "path": "research/temperature_direct_projection_build_v1.py",
+      "bytes": 9422,
+      "sha256": "a05b3fed68250feac99c9dad3ef11f6972510f23f49e2dccf1b05a707bc79aad"
+    },
+    {
+      "path": "research/test_temperature_direct_projection_build_v1.py",
+      "bytes": 8300,
+      "sha256": "5759c4ff87c603081282c454105ce5d2e670293c41747d0baa67dde40026ef87"
+    },
+    {
+      "path": "research/DIRECT_PROJECTION_BUILD_OWNER001.md",
+      "bytes": 2506,
+      "sha256": "f6aea9519524804d3eb8eb09711acaf5530123155381d8516bc53516aa34532b"
+    },
+    {
+      "path": "research/DIRECT_PROJECTION_BUILD_ADMISSION001.md",
+      "bytes": 10869,
+      "sha256": "a2e01fdc7246cfecc4c3555705eb655bfded83dd236e827ce442e037ca98eb11"
+    }
+  ],
+  "focused": {
+    "command": "python3.13 -m unittest discover -s research -p test_temperature_direct_projection_build_v1.py -v",
+    "tests": 6,
+    "wall_s": 0.116,
+    "exit": 0
+  },
+  "full": {
+    "command": "/usr/bin/time -l /opt/homebrew/opt/python@3.13/bin/python3.13 research/macos_research_checks_v2.py",
+    "tests": 1114,
+    "wall_s": 257.592,
+    "outer_wall_s": 257.92,
+    "peak_rss_bytes": 186318848,
+    "swaps": 0,
+    "skips": 0,
+    "exit": 0,
+    "session": 19036
+  },
+  "compile": {
+    "command": "py_compile.compile(p,doraise=True) for every research/*.py",
+    "files": 745,
+    "wall_s": 0.8104964159429073,
+    "exit": 0
+  },
+  "moment": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check": {
+    "command": "git diff --cached --check",
+    "exit": 0
+  },
+  "typecheck": "No separate configured typecheck.",
+  "prospective_recipe_blocks_syntax_pass": 3,
+  "scope": "Build-owner fixtures; actual fresh build not launched at staging publication."
+}

@@ -1,0 +1,22 @@
+{
+  "source_commit": "3a6c7e8a95e68c73ed73acb0584237d566981862",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "3a6c7e8a95e68c73ed73acb0584237d566981862",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46448001093"
+  },
+  "pins": 3184,
+  "staging_preflight": {
+    "wall_s": 7.292360624764115,
+    "process_peak_rss_bytes": 31178752,
+    "additional_unguarded_cost": true
+  },
+  "staging_outer_wall_s": 11.11,
+  "staging_outer_peak_rss_bytes": 44056576,
+  "swaps": 0,
+  "session": 94422,
+  "exit": 0,
+  "material_run_admitted": false,
+  "build_guard_not_launched": true
+}

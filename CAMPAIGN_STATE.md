@@ -10,6 +10,34 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Fresh direct native BUILD staged; no watcher/guard yet. Read research/
+DIRECT_PROJECTION_BUILD_ADMISSION001.md + direct_projection_build001_manifest/
+staging/local_checks/public_ciJSON. Root raw/native-direct-build-v1-001,3184pins,
+public/root manifests byteidentical. Builder temperature_direct_projection_build_v1.py
+exact19sources, phase direct-v1; NEWdirect reader/pass + unchanged2Kstartup,
+sourcebuiltpublicQE/reference libraries reused, no historicalcustomobjects planned.
+Source3a6c7e8a95e68c73ed73acb0584237d566981862 CI46448001093SUCCESS:
+1114tests271.979s/10platformskips/all6newbuildertestsranPASS/momentPASS. Local
+1114PASS257.592s (outer257.92),186318848B RSS/0swaps;745compile/moment/stageddiff
+PASS;6focusedPASS.116s;3prospective recipeblocks syntaxPASS. No separatetypecheck.
+All346terminal receipts rehashed: new41616.82373191463s/cap42000, historical
+11357.646588291973s;383.176268sremaining. ReserveONE60s build only, worstnew
+41676.82373191463s/combined53034.4703202066s<57600; no capincrease/materialrun.
+Staging session94422terminal0: preflight7.292360625s/31178752B; whole11.11s/
+44056576B (~42.02MiB),0swaps, extraunguarded. No liveownedjob.
+NEXT download-byteverify public admission+manifest thenONEscopedcaffeinate guard:
+120continuousnormalpressure/20minquietceiling,60s hardbuild,3GiBgroup/workspace,
+1.5GiBdiskreserve/256MiBfiles/16MiBconsole,1thread. FollowSAMEhandles toterminal;
+charge/publishwhole347threceiptBEFORE independentpersistedbuild acceptance.
+Exactstage/charge/acceptrecipes in admission (alreadyextracted /tmp/sc-direct-build-
+001-{stage,charge,accept}.py, syntaxcompiled); do notrerunstage/reuse directory.
+Preflight pressure1/free~53GiB; recheckbeforelaunch and activeownedjobs.
+Expected19freshcompiles/exactplanconsole/902cachechecks/arm64/noAccelerate;
+accept onlybuild, notmaterialruntime/norm/root/response. Source/checks/cost/public
+publicationextra. Fullgoal incomplete; Brave/Docker/OrbStack untouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Direct point INPUT/NATIVE PASS SOURCE QUALIFIED, not material-run acceptance.
 Read research/DIRECT_PROJECTION_OWNER001.md + direct_projection_owner001_local_checks/
 public_ciJSON. New direct_point_input_v1.py prepare verifies pinned completepoint

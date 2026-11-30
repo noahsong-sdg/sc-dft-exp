@@ -11830,3 +11830,43 @@ process; Brave/Docker/OrbStack/unrelatedprocesses untouched. The prior unchanged
 Next fresh source-only publicQE build/stageowner with exact closure and cache
 controls, then prospective materialpilot/wholecost/value/resource decision and
 independent full readback/errorpropagation. Fullcampaigngoalactive/incomplete.
+
+
+## Direct projection fresh build staged001
+
+Frozenv4 owner expected oldcompact/joint sources; separate153line versionedowner
+now checks exact19source/object/link closure for direct-v1 reader/contraction/pass,
+strictcompilerflags, sourcebuiltpublicQE/staticreference libraries, unchanged
+input/manifest, actualconsole and902cachecontrols. Legacyowners unchanged.
+Review/tests cover staleobjects/phase/parent, duplicate/legacy/missing sources,
+unsafe flags/Accelerate, missing libs, changedpins/console/cache andwidenedlimits.
+No sourcefixture claims a materialbuild or response. Buildowner explanation
+DIRECT_PROJECTION_BUILD_OWNER001.md; prospective admission contains reviewed
+stage/wholecharge/independentacceptance recipes, all3syntaxPASS.
+
+Exactsource3a6c7e8a95e68c73ed73acb0584237d566981862 publicCI46448001093SUCCESS:
+1114tests271.979s/10existingplatformskips/all6newbuildertestsranPASS/momentPASS.
+Localfocused6PASS.116s; fullmacos_research_checks_v2.py1114PASS257.592s, outer
+257.92s/RSS186318848B (~177.69MiB)/0swaps/session19036terminal0. All745Python
+files py_compile doraisePASS .810496416s; moment_refinement.pyPASS;
+git diff --cached --checkPASS; no separateconfiguredtypecheck. Local/publicCI
+records retain sourcehashes/commands/results. Source/admission/audit downloaded
+frompublic exactcommit and byteverified before prospective recipe extraction.
+
+Rehashed346terminalreceipts inclfailures: new41616.82373191463s +historical
+11357.646588291973s, exactledger match. Budgetaudit .149123s/19677184B additional.
+Existing42000scap383.176268sheadroom reservesONE60sbuild, worstnew41676.823732s,
+combined53034.470320s<57600conditional ceiling. No increase or materialadmission.
+Priorv4build11.9755s/~127MiB onlyforecastanchor; hard60s/3GiBresourcepolicyheld.
+
+Executed exactpublishedstage recipe afterCI: fresh raw/native-direct-build-v1-001,
+3184pins, public/rootmanifest byteidentical, phase direct-v1/sourceCIrecorded.
+Session94422terminal0; preflight7.292360625s/31178752B, outer11.11s/44056576B,
+0swaps, additionalunguarded. No watcher/compiler/materialkernel launched yet.
+Pressure1/free~53GiB atpreflight. Newmanifest/staging/sourcechecks are published
+BEFORE anyguard. Next publicbyteverify, activeprocess/pressurecheck,ONEguard/
+scopedcaffeinate, followownedhandles toterminal; wholecharge/publication first,
+then independentpersistedplan/output/architecture/library/cache/inputacceptance.
+Reuse pinned sourcebuiltQE/reference libraries; freshlycompilecustomobjects,
+notafullQE/coldstarttime claim. Fullscientificgoalactive/incomplete.
+Brave/Docker/OrbStack/unrelatedprocesses untouched; no liveownedjob.
