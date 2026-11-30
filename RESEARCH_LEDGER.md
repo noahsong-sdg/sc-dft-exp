@@ -10415,3 +10415,14 @@ jointcollector/exact19sourcecompiles, strictflags/referencepins/902cachechecks.
 6focusedtestsPASS0.135s;984fulltestsPASS192.454s;687compile/moment/diffPASS.
 No actual native build/material work/capincrease. SourceCI/admission and fresh
 guardedbuild/persisted recheck are next. research/NATIVE_JOINT_BUILD_V3.md.
+
+### Version4 control-coverage root fix before native build
+
+Readback needs complete selected RIGHTinput columns; v3saved only64LEFToutputs
+for that orientation. Added3fullRIGHTkernelcontrols/bothplanes (+3.06MiB),
+v4protocol/freshness/buildselection; historical sources unchanged. No v3/v4
+build root/admission/guard exists.997testsPASS207.645s/690compile/moment/diffPASS;
+extra failed test-only attempts explicitly recorded. v3buildCI46336736035PASS.
+Public receipt audit254newattempts35992.47109883139s/headroom507.5289011686109s;
+no native work/cap increase. Next exactv4CI, publicfreshbuildadmission/guard/
+persistedrecheck. research/NATIVE_JOINT_PRODUCER_V4.md.

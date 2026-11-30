@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: version3 fresh joint-build owner source (last section below);
+Latest checkpoint: version4 complete sparse-control producer/build source (last section below);
 no native study active. Current native total35992.47109883124s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -3105,3 +3105,23 @@ a fresh60sguardedbuild admission after exactCI,120quietnormal/3GiB, chargewhole
 guard, independently recheck19compiles/reference links/902cachecontrols. Then
 finish full material launcher/readback and cost/value admission. See
 research/NATIVE_JOINT_BUILD_V3.md. Actual scientific goal remains incomplete.
+
+## Version4 sparse RIGHTinput controls, source-qualified before native build
+
+Readback review found first64LEFTkernelcontrols cover RIGHTinputs only partly.
+No v3build was staged/launched. Version4 preserves3completeRIGHTkernelcolumns
+(bothplanes), +3209616B at actualgeometry, in same sweep; original64controls
+retained. New v4driver/make/buildowner keep strict19source/reference closure,
+v4protocol and newcontrolstalerejection. Fulltail/partialzero/all6controlvectors
+independently checked.997fulltestsPASS207.645s;690compile/moment/diffPASS.
+Two test-only failure paths corrected and extra test cost recorded in
+research/NATIVE_JOINT_PRODUCER_V4.md; no failed material receipt hidden.
+v3buildownerCI46336736035SUCCESS; v4CIpendingpublication, requiredbeforebuild.
+Receipt audit public native_joint_prebuild_receipt_audit001.json:254newattempts
+35992.47109883139s/cap36500,507.5289011686109sheadroom; historical79/11357.646588s
+separate. Tiny prior total difference is fsum order. No owned native study/watch,
+cap increase or Brave/Docker/OrbStack intervention. Next after exactv4CIgreen:
+stage/publish fresh60sbuild admission,120quietnormal/3GiB/scopedcaffeinate, charge
+wholeguard and independently recheck persisted19compiles/902cache/linkclosure.
+Then material owner/readback with complete LEFTandRIGHTcontrols, count-aware
+aggregate diagnostics and full cost/value decision. Actual goal incomplete.
