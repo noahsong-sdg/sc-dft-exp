@@ -20,6 +20,10 @@ A floor>=1 excludes ONLY this basis family's Frobenius certificate; a weaker
 floor is inconclusive. No operator-norm/root/physical conclusion is permitted.
 Brave/Docker/OrbStack/unrelated processes untouched. Scientificgoal incomplete.
 
+No execution of the earlier draft occurred. Before launch, replace float pow2
+with explicit multiplication so the positive-operation outward rounding argument
+uses only the declared binary64 multiply/add operations.
+
 ```python
 import array,json,math,resource,sys,time
 from fractions import Fraction as F
@@ -74,7 +78,7 @@ with Path(m['paths']['g']).open('rb') as stream:
      for c,value in zip(row['rounded'],g):center+=c*value
      assert math.isfinite(center)
      error=up(up(up(row['alpha']*amax[j])+up(row['beta']*ae))+up(up(row['round']*maximum)+row['constant']))
-     top=up(up(up(abs(center)+error)*D[n+j])**2);totals[k]+=F(top);error_totals[k]+=F(up(up(error*D[n+j])**2));max_errors[k]=max(max_errors[k],error)
+     image=up(up(abs(center)+error)*D[n+j]);top=up(image*image);totals[k]+=F(top);error_image=up(error*D[n+j]);error_totals[k]+=F(up(error_image*error_image));max_errors[k]=max(max_errors[k],error)
      if pos+offset in (0,count-1):
       exact_center=sum((t*F(v) for t,v in zip(row['exact'],g)),F(0));exact_error=sum((abs(t)*(alpha*F(amax[j])+beta*F(ae)+constant) for t,(alpha,beta,constant) in zip(row['exact'],coef)),F(0))
       assert abs(F(center)-exact_center)+exact_error<=F(error)
