@@ -10250,3 +10250,15 @@ includingbuild/failure. Do notextendfullrun/retry/capautomatically. Native
 separate. No ownedstudy/watcher or Brave/Docker/OrbStack/unrelatedchanges.
 Benchmarknotyetmeasured; actualeta/q0/K/root/current/4K/grids/reference/coldstart
 remainopen; fullscientificgoal incomplete.
+
+
+### Joint projection001 prospectively admitted, fresh staged root
+
+Exactsource32f1f58 CI46331665335 SUCCESS; publicmanifestjoint_projection001,
+admissionJOINT_PROJECTION_ADMISSION001.md.3586pins; staging7.82064541708678s/
+31178752B extra. ONEsaved64row/8repeat benchmark, actualweights/Q/U/C/state/
+kernels,90s/3GiB/120normal/scopedcaffeinate. Wholeforecast75s/1.5GiB/512MiB,
+notmeasurements. Native35966.87766783158s/cap36500 unchanged;90sreservationfits.
+Goal:value/cost ofjointq0/Kcollector, notfullnorm/root/physics. No retry/fullpass/
+capincrease. Atpublication rootstaged, noownedguard/watcher yet; launchingnext.
+OrbStack/unrelatedcaffeinatedrunobservedactive,pressure1/disk49GiB; untouched.
