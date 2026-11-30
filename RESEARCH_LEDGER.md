@@ -10943,3 +10943,8 @@ Complete projected full001 live snapshot progress001: 25344/134807columns, 99/52
 
 
 Complete projected full001 live progress002: 73011/134807columns, 286/528tiles; LEFT input side complete, RIGHT underway. Exact session1949 and four owned PIDs verified live, pressure1, no terminal receipt. This snapshot is not a norm/physical/numerical acceptance. Same guard, pinned inputs unchanged, ledger charge pending terminal.
+
+
+## Complete projected full001 terminal charge before numerical acceptance
+
+Session1949 terminal0; guard PASS1409.3939762921073s/1950; all134807columns/528tiles completed. Individual peak104660992B (~99.81MiB), sampled group106430464B (~101.50MiB); normal pressure throughout guard checks. Watcher30525 completed and PIDs30206/30525/30526/34918 gone.339receipt identities rehashed/reconciled. New38905.829676414374->40315.22365270648s/cap41000, remaining684.7763472935185s; historical11357.646588291973s separate; combined51672.870240998454s. Accounting0.23s/40583168B extra. Full terminal charge public BEFORE saved numerical readback/recheck. No numerical/root/physical acceptance yet; goal incomplete.

@@ -16,30 +16,23 @@ kernels. Full Frobenius q0 upper6.233281031966923 is inconclusive for contractio
 K upper6576.877437640801. No root or physical response accepted.
 See research/JOINT_PROOF_STREAM_RESULT001.md and result/validation JSON.
 Guard1828.8030447084457s, sampled group peak100302848B (~95.66MiB).
-New ledger38905.829676414374s/cap41000; remaining2094.1703235856257s;
-historical11357.646588291973s separate, combined50263.47626470635s.
+New ledger40315.22365270648s/cap41000; remaining684.7763472935185s;
+historical11357.646588291973s separate, combined51672.870240998454s.
 Projected pilot001 accepted after both saved analyses and standard parent check.
 512 saved columns/32rows/64exact controls; guard73.508564s/~102.20MiB peak.
 Saved spectral pilot001 accepted: exact selected spectral-square upper
 0.2787429152792885 < selected trace lower0.39683400695966653; old Gershgorin
 upper0.42241791322743893. Guard7.619329s/~31.49MiB, both saved rechecks and
 standard3783-pin accepted-parent validation pass. Exactf1ee59f CI46378457543 PASS.
-SOLE complete projected guard LIVE session1949, launcher30206/guard30525/
-scopedcaffeinate30526, quiet gate PASSED, actual native child34918 live
-under guard30525. Snapshot progress002: 73011/134807columns,
-286/528tiles completed; LEFT input side complete, RIGHT underway.
-Pressure1; no terminal receipt or numerical acceptance yet.
-Exactbd427e7 publicCI46380941733 PASS1050tests.
-Fresh complete projected stage3792pins,83.32s/~63.14MiB outer peak.
-Public prospective manifest/admission precede launch; sources unchanged.
-Conditional ONE1950s value decision:1387.31s measured linear tile forecast,
-1.30variation factor +100s fixed allowance =1903.50s; remaining after nominal
-maximum144.17s under unchanged cap41000.338receipts rehashed/reconciled.
-Public7c9be60 manifest/admission bytes verified before launch. Follow SAME
-live handle to terminal; no restart/extension. Charge full terminal receipt
-FIRST; prospective accounting/readback/recheck recipes public. No automatic retry/extension/cap increase. See JOINT_PROJECTED_FULL001.md
-and JOINT_PROJECTED_FULL_VALUE_DECISION001.md. Complete norm, kernel construction,
-eta/root and physical goal remain open.
+Complete projected full001 guard PASS1409.3939762921073s/1950,
+all134807columns/528tiles completed, individual peak104660992B (~99.81MiB),
+sampled group106430464B (~101.50MiB). Session1949 terminal0; all owned PIDs
+30206/30525/30526/34918 gone.339receipts reconciled; entire terminal guard
+charged FIRST. Numerical acceptance still false pending both saved analyses.
+Next run published saved readback, then separate persisted recheck and standard
+parent validation. Exactbd427e7 sourceCI46380941733 PASS1050tests.
+No owned study job active. No retry/extension/cap increase admitted. Complete
+norm result, kernel construction, eta/root and physical goal remain open.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
 

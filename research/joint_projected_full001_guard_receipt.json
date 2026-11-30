@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "error": null,
+  "command": [
+    "/opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/bin/python3.13",
+    "/Users/noahs/Developer/sc-dft-exp/research/joint_projected_full.py",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-full-001/run-manifest.json"
+  ],
+  "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/joint-projected-full-001",
+  "wall_s": 1409.3939762921073,
+  "exit": 0,
+  "max_individual_descendant_rss_bytes": 104660992,
+  "sampled_peak_group_rss_bytes": 106430464,
+  "macos_ru_maxrss_units": "bytes",
+  "rss_sample_interval_s": 2,
+  "continuous_deadline_s": 1950.0,
+  "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+}
