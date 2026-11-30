@@ -10,15 +10,19 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Paired material pilot STAGED, NOT LAUNCHED. Admission DIRECT_REUSE_PILOT_ADMISSION001.md
-corrected522524e; source0b8d9a2/CI46461440391SUCCESS unchanged. Fresh root
-research/raw/native-direct-reuse-pilot-v1-002; public direct_reuse_pilot001_manifest.json.
-First preflight failed only duplicate inherited-evidence assertion, no native run;
-partial root001 preserved. Identical merge/conflicting identity regression PASS.
-Corrected exactstage session21116 terminal0. NEXT publish/download-byte-verify
-manifest+admission BEFORE one scoped60materialguard/120quiet. Charge whole350th
-receipt then publish/verify before exactreadback/separateaccept recipes. Ledger349
-new41673.80427799793/42000s;326.1957220020704s remain. Goal incomplete.
+Paired material pilot LIVE: exec session44546, launcher40200/guard40519/scoped
+caffeinate40520. Rootresearch/raw/native-direct-reuse-pilot-v1-002, material60guard,
+120continuous normalpressure/20minquiet ceiling,3GiB caps. Published manifest/admission/
+audit b33fc7517d547c1315ab9d617e66a0ac2b778006 downloaded byte-verified BEFORE launch.
+Manifest3967pins/SHAacb9ceefc79698f0970b185212641d43808a1e32f5accaafc97ce3b5258c7f0d.
+Follow SAME handle toterminal, no restart on timeout/no other heavywork. After
+terminal charge WHOLE receipt with /tmp/sc-direct-reuse-pilot-001-charge.py,
+publicreceipt/terminalobservation then publish/download verify BEFORE exact
+-readback.py and separate -accept.py. Even failures charged; no retry/fullrun.
+Ledger349/new41673.80427799793/42000s before thisguard. AllG7818806 must match
+baseline exactly; no material qualification or scientific goal acceptance yet.
+Corrected staging26.21s/RSS44793856B/zero swaps extra. Failed preflight24.64s/
+44498944B/zero swaps preserved root001; no nativeguard there.
 
 Paired candidate BUILD ACCEPTED. Read research/DIRECT_REUSE_BUILD_RESULT001.md.
 19 fresh objects,902 bitwise cache checks,exact source/plan/library closure,
