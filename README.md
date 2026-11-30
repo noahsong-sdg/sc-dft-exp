@@ -6,12 +6,12 @@ Read [current state](CAMPAIGN_STATE.md) and
 an actually reliable, reproducible material response on the laptop; it is **not
 yet achieved**. Progress and negative controls will remain public here.
 
-Latest: [complete sparse96-direction moments](research/EXPANDED_MOMENT_FULL_RESULT001.md)
-pass both saved-data checks:134807columns/101376exact controls,552.42guarded
-seconds and92.6MiB peak RAM. Sparse view storage is half the dense layout.
-Next is the enlarged family's rigorous lower-floor test before any coefficient
-fit. The [old32-direction family's Frobenius obstruction](research/INVERSE_IRREDUCIBLE_FLOOR_RESULT001.md)
-remains valid; an accepted physical response is still open.
+Latest: the [enlarged96-direction family also has a rigorous Frobenius
+obstruction](research/EXPANDED_FLOOR_RESULT001.md): squared-defect floor13.5819>1.
+Coefficient fitting for that certificate stops. The [complete moments](research/EXPANDED_MOMENT_FULL_RESULT001.md)
+passed both saved-data checks at552.42guarded seconds/92.6MiB peak RAM;
+sparse view storage is half the dense layout. This does not prove failure of
+other norms or absence of an equilibrium. Reliable physical response remains open.
 
 Current checkpoint: both the fresh2K and8.05K niobium candidates pass the
 registered full stationary-residual thresholds. These are residual gates,

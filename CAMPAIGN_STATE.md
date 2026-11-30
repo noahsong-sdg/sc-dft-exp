@@ -10,17 +10,20 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Complete sparse96 moments accepted after both saved replays and standard
-closure3809pins:134807columns/528tiles/96rows/101376controls. Guard552.4178s/
-92.6MiB; first replay568.90s/104.1MiB, second outer566.02s additional.
-See research/EXPANDED_MOMENT_FULL_RESULT001.md; first console pilot labels
-were wrong, saved/asserted full counts and second dynamic totals are correct.
-343receipts charged BEFORE acceptance:41425.66046037292/cap42000,remaining
-574.3395396270789s; historical11357.646588291973 separate. Concrete prospective exact rational96-diagonal lower-floor recipe/manifest
-prepared: research/EXPANDED_FLOOR_ADMISSION001.md and expanded_floor001_manifest.json.
-NEXT download/byte-verify public files and both copied recipe texts, then saved
-audit and independent scalar replay BEFORE any coefficient fit. Not run yet.
-No norm/equilibrium/physical response accepted, no retry/capincrease. Goal incomplete.
+Exact enlarged96-direction Frobenius floor13.581917126336846>1 excludes EVERY
+coefficient K in this48-per-side family; stop its Frobenius-certificate fitting.
+Independent exact rational replayPASS, actual96diagonals/R/a bound to accepted
+complete134807column/101376control result. Audit85.04s/95.7MiB and scalar replay
+0.15s/41.5MiB additional, no new producer/kernels. See
+research/EXPANDED_FLOOR_RESULT001.md. This is NOT operator-norm failure or
+absence-of-equilibrium proof. Full58Gram eligibility remains uncertified.
+343receipts unchanged41425.66046037292/cap42000,574.3395396270789s remaining;
+historical11357.646588291973 separate. No live owned analysis/producer.
+NEXT inspect existing CONDITIONING_TARGET_REVIEW001.md and
+RANDOMIZED_CONDITIONING_FEASIBILITY001.md plus weighted/absolute operator paths
+and physical functional gate; select one bounded non-Frobenius route before any
+new allocation. Do not fit/retighten this failed96family Frobenius certificate.
+No retry/capincrease admitted. Actual response goal incomplete.
 
 
 Basis expansion screen accepted:24/32/48directions PER SIDE have positive

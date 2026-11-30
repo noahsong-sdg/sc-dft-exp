@@ -1,0 +1,15 @@
+{
+  "result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/expanded_floor001_result.json",
+    "bytes": 4350,
+    "sha256": "fe1f16e14a1969126b542b28f37befb40e47c94b13ffa8910187a16783f2e069"
+  },
+  "independent_exact_rational_replay": true,
+  "saved_diagonals_bound_to_complete_result": true,
+  "family_frobenius_certificate_excluded": true,
+  "cost": {
+    "wall_s": 0.01753145782276988,
+    "peak_rss_bytes": 43548672,
+    "additional_unguarded_cost": true
+  }
+}
