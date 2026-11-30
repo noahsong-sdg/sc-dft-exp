@@ -11274,3 +11274,23 @@ Preserve original labelled record; prospective concrete accounting substitute
 VELOCITY_2K_OWNERSHIP001.md binds actualroles and allterminalPIDs/344receipts
 before numerical stdout. No runtime source/input or guard changes, restart or
 retry; whole receipt still charged before numerical acceptance.
+
+## Actual2K velocity replay: whole344threceipt charged before readback
+
+Same handle66875 terminal0. GuardPASS0.9132909583859146s/20, individual
+170426368B (~162.53MiB); sampled1114112B misses shortchildpeak, not actualgroupmax.
+Qualified actualPIDs launcher34084/guard34428/caffeinate34429/child38180 allgone.
+Original launcher first matched caffeinate's commandline as a candidatechild,
+then recorded actual numerical38180; preserve log/original role labels and
+qualified liveps parent-chain snapshot. Publicdf9002e qualifiedaccount/owner
+bytes and exactrecipe downloaded/verified before concreteaccount execution;
+original uniqueness-rejecting account recipe not run. No runtimepins/source,
+guard/wait/command/inputs changed or run repeated.
+
+All344terminal receipts reconcile exactly with previous343 plus wholecurrent
+receipt. New41426.57375133131/cap42000, historical11357.646588291973 separate,
+combined52784.22033962328, remaining573.426248668693s. Account has
+scientific_acceptance=false; no numericalstdout inspected yet. Publishthis
+account first, THEN original public accept recipe independent savedrerun/context/
+4702pin checks. All quiet/staging/readbacks/tests/model/publication additional.
+No retry/cap increase; actual physical goal incomplete.

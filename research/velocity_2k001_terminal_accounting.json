@@ -1,0 +1,45 @@
+{
+  "observed_at_utc": "2026-11-30T12:52:00.444738+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/velocity_2k001_manifest.json",
+    "bytes": 1091699,
+    "sha256": "c66845fa37135cc1f593fe79bb614f7c13e293f9bea00478e22b2f63d77720bc"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/velocity-2k-001/results/response/receipt.json",
+    "bytes": 956,
+    "sha256": "c32b84196e154de1be3a8c28f2f96a61942b606f04c61d7942b4cf23dab1f032"
+  },
+  "watch": {
+    "pid": 34428,
+    "phase": "completed"
+  },
+  "observed_processes": {
+    "launcher": 34084,
+    "guard": 34428,
+    "caffeinate": 34429,
+    "child": 38180
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 0.9132909583859146,
+  "new_guarded_before_s": 41425.66046037292,
+  "new_guarded_after_s": 41426.57375133131,
+  "all_terminal_receipt_count": 344,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 52784.22033962328,
+  "new_guarded_cap_s": 42000,
+  "remaining_new_guarded_s": 573.426248668693,
+  "scientific_acceptance": false,
+  "qualified_owner_observation": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/velocity_2k001_owner_observation.json",
+    "bytes": 2165,
+    "sha256": "122f78b327d8c5e970b3ad039b6890d04d310fdb0a93eeb650f373c882830d6a"
+  },
+  "original_labelled_observation": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/velocity-2k-001/observed-processes.json",
+    "bytes": 83,
+    "sha256": "589f708bccefe66f1e42cd4da4bfc4de1196f6eac87c400923b5a455e2dcb40d"
+  }
+}

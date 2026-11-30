@@ -33,10 +33,13 @@ This is exact STORED functional support error, not moment construction, physical
 current/grid/conditioned gap or full numerical1%acceptance. No missing gaps assigned.
 NEXT audit same-support finer-velocity cache for actual2K state/beta, then one
 bounded saved-data replay if qualified; don't import8.05K derivative percentages.
-One20s saved-data replay now admitted after4702pin staging/public byte verification;
-see research/VELOCITY_2K_ADMISSION001.md. No new kernels/cap increase/retry.
-2K state/beta and refined geometry match; forecast<3s/<256MiB. Account entire
-receipt before numerical readback, publish accounting then independent rerun.
+2K finer-velocity replay66875 terminalPASS0.9132909583859146s/170426368B
+individual peak, all actual ownedPIDs34084/34428/34429/38180 gone. All344receipts
+reconciled and charged BEFORE numerical stdout. Read velocity_2k001_terminal_accounting.json.
+Caffeinate fork/exec roles qualified in VELOCITY_2K_OWNERSHIP001.md; original
+labelled observations preserved. NEXT independent saved full replay/numerical
+readback using public accept-prospective.py after accounting publication.
+No numerical acceptance yet; no native allocation/cap increase/retry.
 All owned handles terminal. Actual scientific goal remains incomplete.
 
 
