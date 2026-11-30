@@ -11443,3 +11443,10 @@ full1092tests PASS246.901s/no skips, outer247.20s/177848320B;737compile
 doraise/moment/diffPASS, no separate typecheck. Real-domain limits, cancellation,
 subnormal/overflow, dependence and stale dimensions covered. Public exactCI
 required before material Gram admission. Ledger345receipts unchanged.
+
+Exactsourceb7298cd CI46429703286 SUCCESS:1092tests190.774s/10platform skips,
+all5newdirectformation casesran/PASS, momentPASS. PublicCI JSONrecord. Local
+andCIhandles allterminal0. Sourcehelperqualified; materialfullGram stillunrun.
+Onlydraft/tmp/sc-dft-direct-gram001-run.py syntaxchecked, futurefullcoverage/
+formedintervals/61132exactcontrols/knownnorms path; needsprospective manifest,
+independentreadback and budgetadmission. No further allocation/current capchange.

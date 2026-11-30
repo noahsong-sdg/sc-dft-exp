@@ -10,6 +10,26 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct formation helper source-qualified: research/direct_basis_formation.py
+forms outward enclosures of exact stored U*S with integer superaccumulation,
+no uncertain originalGram intermediate. Finite point/tile protocol boundaries;
+no IO/provenance/coverage/positivity adoption. Five regressions cover cancellation,
+subnormal/overflow, real covariance, dependency and stale/invalid shapes.
+Exactsourceb7298cd CI46429703286SUCCESS1092tests190.774s/10platform skips/all5new
+ran/momentPASS. Local1092PASS246.901s/no skips,737compile/moment/diffPASS.
+Read research/DIRECT_BASIS_FORMATION001.md and local/publicCI JSON.
+Allhandles86338/58168/67224terminal0; no liveowned study/watch. Ledger345unchanged.
+Next stage concrete full58-per-side Gram runner, prospective manifest/admission,
+publicbyteverify and budgetreview BEFORE execution. Draft ONLY at
+/tmp/sc-dft-direct-gram001-run.py, syntaxchecked, NOT staged/admitted/executed.
+It processes sides separately,128state tiles, existing<=64native covariance,
+exact first-state original-factor controls EVERYtile, persistsformed intervals,
+all10knownexactnorm controls and complete pincheck. Need independent saved
+formed-tile covariance replay plus own controls/provenance before adoption.
+Draft anticipates125100896Bformedpayload (<256MiBfile), but actualforecast
+and420sreservation must be justified prospectively within572.4049sheadroom.
+No nativekernels/capincrease admitted. FullGramalone is not contraction.
+
 Direct selected late-basis norm screen001 PASS with independent exact replay:
 directions16/49/56/57/58 per side squarednorms near1; final58=1.017934863/1.080341176.
 Oldfull58Gram±1e18 is not selected-vector scale evidence. DirectU*S avoids prior

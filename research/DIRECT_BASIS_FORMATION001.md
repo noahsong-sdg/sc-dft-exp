@@ -45,3 +45,11 @@ U/S, complete both side coverages, include all rounding, preserve fresh output
 and validate the persisted full Gram independently. The direct exact selected
 norm results supply real-data controls. A positive Gram still would not prove
 a contraction, conditioned gap or physical response. Goal remains incomplete.
+
+Verified source gate: exact commit b7298cd8e3f37d3f1f64e7dc5265049d152a62bb,
+GitHub run46429703286 SUCCESS. Linux1,092tests passed in190.774s with10platform
+skips; all five new tests ran and passed, moment replay passed. Local1,092tests
+passed246.901s/no skips, outer247.20s/177848320B (~169.61MiB);737research Python
+files compiled with doraise, moment replay and diff passed. No separately
+configured typecheck. Both local handles86338/58168 and CI watcher67224terminal0.
+The native ledger is unchanged; no actual full basis has been recomputed yet.
