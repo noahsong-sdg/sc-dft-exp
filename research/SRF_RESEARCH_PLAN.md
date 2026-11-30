@@ -87,3 +87,9 @@ The next matched controls must use the higher cutoff, saved profiles and only th
 > **Checkpoint 009:** matched 64-frequency comparison and neighboring modes retain an **11.61–11.79% apparent separation**: sampled stack bracket 2.82426–2.82890 versus crossed bulk point 2.53048. Lower stack state retains positive signs at all tested layer waves and coupled k=0. Not a certified enhancement. [Results and limits](srf/MATCHED_MODES_009.md). New phase **402/1,200 s**, **798 s remain**; no scientific job running.
 
 The previously missing higher-cutoff bulk and lower substrate checks now complete. Focus next on identical-state domain/depth/cutoff controls and independent low-temperature references, not a wider thickness sweep. The validated scientific goal remains open.
+
+## Higher-cutoff and boundary controls checkpoint010
+
+> **Checkpoint 010:** matched128-frequency selected-point separation remains **11.60%**; coating signs stay positive and bulk sign negative. A separate 50% domain extension preserves those tested signs and changes fields by less than0.00002%. Observed controls, not a certified enhancement. [Evidence and next reference gate](srf/CUTOFF_DOMAIN_010.md). Phase **965/1,200s**, **235s remain**; no scientific job running.
+
+Next prioritize independent low-temperature single-material/reference conventions over tighter root brackets or broader thickness optimization. The full validated scientific comparison remains open.

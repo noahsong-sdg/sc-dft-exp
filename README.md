@@ -2,6 +2,8 @@
 
 Public, commodity-hardware superconductivity research.
 
+> **Checkpoint 010:** matched128-frequency selected-point separation remains **11.60%**; coating signs stay positive and bulk sign negative. A separate 50% domain extension preserves those tested signs and changes fields by less than0.00002%. Observed controls, not a certified enhancement. [Evidence and next reference gate](research/srf/CUTOFF_DOMAIN_010.md). Phase **965/1,200s**, **235s remain**; no scientific job running.
+
 > **Checkpoint 009:** matched 64-frequency comparison and neighboring modes retain an **11.61–11.79% apparent separation**: sampled stack bracket 2.82426–2.82890 versus crossed bulk point 2.53048. Lower stack state retains positive signs at all tested layer waves and coupled k=0. Not a certified enhancement. [Results and limits](research/srf/MATCHED_MODES_009.md). New phase **402/1,200 s**, **798 s remain**; no scientific job running.
 
 > **Checkpoint 008:** finer-grid 32-frequency local crossing: **2.82638–2.82753**. Doubling frequency cutoff changes a mode sign; a single coating-mode 64-frequency bracket is **2.82426–2.82890**, not a full threshold. Higher-cutoff bulk comparison remains incomplete. [Evidence, timeouts and next decision](research/srf/LOCAL_FREQUENCY_008.md). New phase **595/600 s**, **5 s remain**; prior 15-second remainder consumed separately. No scientific job running.

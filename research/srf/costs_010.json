@@ -1,0 +1,32 @@
+{
+  "authorization": "Continuation within the existing approved 1200-second phase; previous charge402s, previous remaining798s; no budget renewal",
+  "phase_cap_seconds": 1200,
+  "previous_phase_charge_seconds": 402,
+  "measured_science_seconds": 542.1826812920001,
+  "development_and_test_allowance_seconds": 20,
+  "charge_increment_seconds": 563,
+  "total_phase_charge_seconds": 965,
+  "remaining_seconds": 235,
+  "older_phase_remaining_seconds": 5,
+  "older_remainder_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 44881.9638246228,
+  "cumulative_native_charge_seconds": 45444.9638246228,
+  "stages": [
+    {
+      "receipt": "research/srf/cutoff_control_010.json",
+      "sha256": "2bde48a3aff1f1ef3baec1897d08dd8b3c3866427cb295dd5c8ff978d08e2c31",
+      "wall_seconds": 326.34676091700004,
+      "max_rss_bytes": 194379776,
+      "swaps": 0,
+      "timer": "      326.47 real       311.91 user         1.93 sys\n           194379776  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25667  page reclaims\n                2771  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 515  voluntary context switches\n              405087  involuntary context switches\n       3218480145793  instructions retired\n       1075881049577  cycles elapsed\n            21283104  peak memory footprint\n"
+    },
+    {
+      "receipt": "research/srf/domain_control_010.json",
+      "sha256": "9cfdbf58b05afa429034db62bc29679a8c7c70e68e5aa1460212fc8ccf5f344b",
+      "wall_seconds": 215.835920375,
+      "max_rss_bytes": 191807488,
+      "swaps": 0,
+      "timer": "      215.96 real       199.61 user         1.74 sys\n           191807488  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               27056  page reclaims\n                3957  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 528  voluntary context switches\n              355638  involuntary context switches\n       1580853529272  instructions retired\n        611771273310  cycles elapsed\n            24002848  peak memory footprint\n"
+    }
+  ]
+}

@@ -12404,3 +12404,9 @@ Checkpoint 008 final verification: CI https://github.com/noahsong-sdg/sc-dft-exp
 User continue approved explicit proposed20-minute extension, stopping early once informative. Science381.559332500s plus20s overhead allowance, rounded to402s. Cumulative44881.9638246228s; previous5s retained separately, no reset. Both stages completed, zero swaps; no kernel/default change or unrelated workload intervention. Source/input hashes and raw timers: costs_009.json.
 
 Checkpoint 009 final verification: CI https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46535410947 PASS at 8d080a1; 1,194 tests in 257.844 s, native compiler checks and moment replay. Source/input hashes PASS for both new receipts. No source or numerical receipt changed in this verification note.
+
+## 30 November — higher-cutoff and domain controls checkpoint010
+
+> **Checkpoint 010:** matched128-frequency selected-point separation remains **11.60%**; coating signs stay positive and bulk sign negative. A separate 50% domain extension preserves those tested signs and changes fields by less than0.00002%. Observed controls, not a certified enhancement. [Evidence and next reference gate](research/srf/CUTOFF_DOMAIN_010.md). Phase **965/1,200s**, **235s remain**; no scientific job running.
+
+Continuation within existing1200s phase, no renewal. Science542.182681292s plus20s allowance, rounded to563s; previous402s =>965s. Cumulative45444.9638246228s. Both stages successful, zero swaps; no kernel/default or unrelated workload changes. Older5s remains separate. Source/input identities, saved geometry and raw timers: costs_010.json.
