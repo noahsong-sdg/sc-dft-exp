@@ -12380,3 +12380,9 @@ Checkpoint005 final code gate: CI https://github.com/noahsong-sdg/sc-dft-exp/act
 Science121.258532667s plus22s development/check allowance =>144s charged; cumulative43689.9638246228s. Existing600s phase retained, not renewed. Two completed stages, zero swaps, no kernel/default change, no unrelated workload intervention.
 
 Checkpoint006 final verification: CI https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46525344973 PASS at8fe4155;1194tests256.689s, nativecompiler checks and momentreplay; receipt source/input hashesPASS. No source or numerical receipt changed by this note.
+
+## 30 November — finer angular/local-wave checkpoint007
+
+> **Checkpoint007:** finer36/72-cell,24×24 angular control retains positive sampled signs at Qs7.5 (five waves) and7.5375 (four waves); final upper k=3 check timed out. The lower point remains11.26%above the selected crossed bulk-coating point. No new instability bracket or certified enhancement. [Results and failure](research/srf/FINE_ANGULAR_007.md). New180s phase fully charged; old15s remainder remains separate. No scientific job running.
+
+Explicit user yes authorized180additional seconds. Science171.447041417s; process171.54s; target170s soft-timeout exceeded by1.447041417s during native work and counted. Fully charged180s including8.552958583s overhead allowance; cumulative43869.9638246228s. Peak194576384B,zero swaps. Two profiles,nine mode pairs saved; last mode interrupted. Source kernels unchanged; no unrelated process intervention.

@@ -14,6 +14,7 @@ class MatchedGridReceiptTests(unittest.TestCase):
             ('depth_control_005.py',[],'depth_control_005.json'),
             ('angular_control_006.py',[],'angular_control_006.json'),
             ('angular_bracket_006.py',[],'angular_bracket_006.json'),
+            ('fine_angular_007.py',[],'fine_angular_007.json'),
         ]:
             with self.subTest(script=script,args=args),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory)

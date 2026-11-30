@@ -1,0 +1,24 @@
+test_stale_receipts_survive_without_seed_inputs (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.316s
+
+OK
+        0.36 real         0.24 user         0.08 sys
+            26132480  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               18073  page reclaims
+                 149  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 353  voluntary context switches
+                 125  involuntary context switches
+           457970843  instructions retired
+           175797616  cycles elapsed
+            10977544  peak memory footprint

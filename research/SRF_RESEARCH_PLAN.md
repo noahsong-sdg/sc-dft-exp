@@ -69,3 +69,9 @@ The next decisive control is angular order plus local wave-number minimization a
 > **Checkpoint006:** angular16×16→24×24 and local-wave controls retain an apparent approximately11% separation, but reveal a missed coarse-grid k=2.5 coating mode. Small field shifts do not establish threshold convergence. [Corrected interpretation and next test](srf/ANGULAR_006.md). Phase **585/600s**, **15s remain**; no scientific job running.
 
 Next prioritize the finer stack mesh at24×24 with matched local-wave samples before more thickness optimization. The old coarse bracket omitted an intervening mode; see the report rather than treating small field shifts as stability convergence.
+
+## Finer angular/local-wave checkpoint007
+
+> **Checkpoint007:** finer36/72-cell,24×24 angular control retains positive sampled signs at Qs7.5 (five waves) and7.5375 (four waves); final upper k=3 check timed out. The lower point remains11.26%above the selected crossed bulk-coating point. No new instability bracket or certified enhancement. [Results and failure](srf/FINE_ANGULAR_007.md). New180s phase fully charged; old15s remainder remains separate. No scientific job running.
+
+Next finish the one interrupted upper-state mode, then bracket the first local crossing on the finer grid. Do not interpret coarse-depth thresholds as converged. No authorization for a new multi-minute phase is implied by the old15s remainder.

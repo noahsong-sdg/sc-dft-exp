@@ -1,0 +1,23 @@
+{
+  "authorization": "User explicitly approved three additional compute minutes after the prepared fine-grid control and budget question",
+  "phase_cap_seconds": 180,
+  "measured_science_seconds": 171.447041417,
+  "stage_target_seconds": 170,
+  "soft_deadline_overrun_seconds": 1.4470414170000083,
+  "measured_process_real_seconds": 171.54,
+  "development_and_checks_allowance_seconds": 8.552958582999992,
+  "charge_seconds": 180,
+  "remaining_seconds": 0,
+  "previous_phase_remaining_seconds": 15,
+  "previous_remainder_not_added_to_new_cap": true,
+  "previous_cumulative_native_charge_seconds": 43689.9638246228,
+  "cumulative_native_charge_seconds": 43869.9638246228,
+  "max_rss_bytes": 194576384,
+  "swaps": 0,
+  "timer": "      171.54 real       168.42 user         1.23 sys\n           194576384  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               24130  page reclaims\n                4223  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                 935  voluntary context switches\n              137553  involuntary context switches\n       2379392114418  instructions retired\n        712139758917  cycles elapsed\n            20644128  peak memory footprint\n",
+  "receipt_sha256": "9ffb905d4c67f7d8615e5092f710d18988104008bedb3567235489f91170f0d7",
+  "failure": {
+    "type": "TimeoutError",
+    "message": "170-second fine-angular control limit reached."
+  }
+}
