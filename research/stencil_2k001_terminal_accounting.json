@@ -1,0 +1,35 @@
+{
+  "observed_at_utc": "2026-11-30T13:11:11.805863+00:00",
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/stencil_2k001_manifest.json",
+    "bytes": 1094188,
+    "sha256": "58e6e8434a418bba030bf1ee3ee815f506d047610ef9c0eb968a2dea7f9faf72"
+  },
+  "receipt": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/stencil-2k-001/results/response/receipt.json",
+    "bytes": 944,
+    "sha256": "27be82947b91453cdd4079ce182eddf73a86fb40c696b9592850c6e2b2ec1ce3"
+  },
+  "watch": {
+    "pid": 179,
+    "phase": "completed"
+  },
+  "observed_processes": {
+    "launcher": 99758,
+    "guard": 179,
+    "caffeinate": 180,
+    "child": 7546
+  },
+  "status": "PASS",
+  "exit": 0,
+  "error": null,
+  "guard_wall_s": 1.0213474580086768,
+  "new_guarded_before_s": 41426.57375133131,
+  "new_guarded_after_s": 41427.595098789316,
+  "all_terminal_receipt_count": 345,
+  "historical_guarded_s": 11357.646588291973,
+  "combined_guarded_after_s": 52785.24168708129,
+  "new_guarded_cap_s": 42000,
+  "remaining_new_guarded_s": 572.4049012106843,
+  "scientific_acceptance": false
+}

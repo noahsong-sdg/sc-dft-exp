@@ -11354,3 +11354,12 @@ existing-cache replay, no new kernels or cap increase. 4,716 input identities;
 staging 6.765731 s / 32,423,936 B additional. Public byte verification precedes
 launch. Separate guard and scoped assertion; unrelated processes untouched.
 Whole terminal receipt must be charged and published before numerical acceptance.
+
+## Stencil 2 K terminal accounting before numerical acceptance
+
+One replay PASS 1.0213474580086768 s; individual peak 171376640 B.
+345 whole terminal receipts reconcile: new41427.595098789316/cap42000s,
+historical11357.646588291973s, combined52785.24168708129s; remaining572.4049012106843s.
+Launcher99758/guard179/assertion180/numerical7546 all gone; handle43526 terminal0.
+Public prospective bytes/three recipe blocks verified at e53d04f before run.
+No numerical stdout/readback accepted yet; publish accounting first.
