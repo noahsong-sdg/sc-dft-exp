@@ -10,6 +10,42 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct point INPUT/NATIVE PASS SOURCE QUALIFIED, not material-run acceptance.
+Read research/DIRECT_PROJECTION_OWNER001.md + direct_projection_owner001_local_checks/
+public_ciJSON. New direct_point_input_v1.py prepare verifies pinned completepoint
+result + state/point SHA/bytes using64KiB buffers BEFOREcontrol; carries bothside
+maxima/nonzeroerrors, allcontextpins/fingerprint. Native direct_point_input_v1.f90
+requiresNEWdirection-fastprotocol, finiteexactshapes/beta/seedoperator/actualmaxima/
+recordbounds. Native doesNOTauthenticatehashes/rederiveerrors; externalowner must
+pinfiles before/afterrun and independentlyqualifycallerparent/context. Same-size
+legacyreordering canpreserve ALLmaxima yetchangeG: explicitregression proveswhy
+Pythonhashboundary isnecessary. Parser nonadvancingEOF fix independentlyreproduced.
+New direct_projection_native_pass_v1.f90 + temperature_direct_projection_native_v1.mk
+useUNCHANGED2Kstartup/directGmodule; onepoints+oneGmatrix, nolegacyQ/U orH/P.
+Samebothorientations/normalization/nativeweights; actualAmax/squares/rawDsummary,
+first64LEFT/3completeRIGHTkernelcontrols, metadataLASTwithallbounds. Partialpass
+explicitlyincompleteRIGHTcolumns. Noresume/reuse or acceptancefromcheckpoint.
+Nativeinputstate delta/xi/dk/Z/Dchecked; nearest/gradual arithmetic required.
+Source0ea97d0f8eb1b9631933b29dfa93327a1bfc70c8 public CI46445792346SUCCESS:
+1108tests188.751s/10platformskips/all10newtestsranPASS/momentPASS. Local1108PASS
+257.857s (outer258.20s),202964992B RSS/0swaps;743Pythoncompile/moment/stageddiff
+PASS. Focused3+7PASS. Handles86534/38335initialfailuresrecorded,71850/24636/
+9378/64421terminal; no liveownedjob. Additional unguardedtest/build/CIcost.
+NEXT new source-only BUILD/STAGE owner (reuse frozen v4 parent/pinning patterns,
+NOT itsoldsource/objectexpectations), fresh publicQElink + cachecontrols; prospective
+manifest/sourceCI/publicbytes + wholecostadmission before anymaterialpilot.
+Frozenbuilder research/temperature_cross_projection_build_v4.py parent() locates
+qualified2Kinverse/QE; its manifest cross_projection_build_v4_001_manifest.json.
+Nativeinputs lineage native_joint_full001_manifest.json points SAME2Kstate as
+pointfullparent; use actual qualifiedpins, never just matchingpathstrings.
+No fullthermal/kernelconstruction errorbound fromtests: exactenclosurefixture
+usesnativeweightsasexact; actualrunmustpropagatequalifiedweight/normalization/
+formationerrors andcompletecoverage. No materialbuild/launch, newguard/cap.
+Guard346/new41616.82373191463/cap42000 leaves383.176268s; old991.452passdoesnotfit.
+Fullgoal/root/physicalresponse incomplete; Brave/Docker/OrbStack untouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Native direct point projection SOURCE QUALIFIED, not a material producer.
 Read research/DIRECT_PROJECTION_SOURCE001.md and direct_projection001_local_checks/
 public_ciJSON. New direct_projection_v1.f90 contracts only G from direction-fast

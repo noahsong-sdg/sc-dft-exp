@@ -11774,3 +11774,59 @@ Brave/Docker/OrbStack untouched. No fullmaterial memory/speedup claim.
 Next implement strict dedicated point owner/reader, propagated errors/maxima and
 independent controls; price whole material run before admission. Scientific goal
 remains active/incomplete; no norm/root or reliable physical response accepted.
+
+
+## Direct point input and native pass source qualification001
+
+Problem traced from frozen v4 reader/pass: compact U has opposite storage order,
+and Q/U plus H/P are unnecessary for direct transformed G. Added separate native
+input reader, streaming authenticated Python input writer, direct native pass and
+Makefile. Legacy qualified sources untouched. Non-test implementation385lines;
+explanation DIRECT_PROJECTION_OWNER001.md, no unrelated refactors/fallbacks.
+The native pass uses unchanged2Kstartup, directG arithmetic, both stored kernel
+orientations, actual percolumn Amax/squares/rawDsummary, first64LEFT and3complete
+RIGHTkernel controls. It matches all native state/derivative entries and checks
+nearest/gradual arithmetic. Metadata-last carries all supplied maxima/errors;
+partial coverage is explicitly incomplete and cannot imply norm acceptance.
+
+First integration failures were useful: nonadvancing record reads followed by an
+advancing EOF read yielded an empty record. A minimal Fortran program reproduced
+this runtime behavior; consistent nonadvancing EOF checks correct it. A second
+fixture showed same-size legacy-reordered bytes can preserve ALLnativepointmaxima
+while changing G. Native checks do not authenticate layout. Python prepare now
+requires the qualified point-result JSONidentity and streaming-verifies its point
+file + explicit state identity BEFOREcreating outputs. It preserves nonzero
+formationerror premises, all returnedpins and contextfingerprint. Scientific
+qualification of parent/errors/context remains caller responsibility. External
+run owner must pinbefore/after; hashes areidentity, notphysicalvalidity proof.
+
+Independent tests check every ordered G/weight/Amax/square, rawsummary, selected
+kernel controls,32+tail, full/partial coverage, stale outputs and bad native state/
+derivatives/rounding. Exactrational perturbedfactor/normalization sums fit existing
+coefficients/entry_error envelopes; these take STOREDnativeweightsasexact and do
+not establish actualthermalweight/kernelconstructionerror. Pythonwriter-to-native
+reader integration preservesallnonzeroerrors and exactprojectionbits. Missing
+errors, partialparent, changed same-size state/point/parent bytes, staleprotocol,
+malformed/truncated input, maxima/context changes are rejected. All10newtests ran.
+
+Exactsource0ea97d0f8eb1b9631933b29dfa93327a1bfc70c8, publicCI46445792346SUCCESS:
+1108tests188.751s/10existingplatformskips/momentPASS. Final localfocused3PASS.015s
+and7PASS1.598s; full macos_research_checks_v2.py1108PASS257.857s, outer258.20s,
+maxRSS202964992B (~193.56MiB),0swaps,session9378terminal0. All743researchPython
+files py_compile doraisePASS .741205292s; moment_refinement.pyPASS;
+git diff --cached --checkPASS. No separateconfiguredtypecheck. Exactchecks/source
+hashes/CIsteps in direct_projection_owner001_local_checks/public_ciJSON.
+Review traced input records/shape/hash boundary, both orientations, index bounds,
+coverage, original summationorder, finite arithmetic, checkpoint and stale-data
+behavior. No identified gap within this source-fixture scope; materialfile
+formation and physicalvalidity remain explicitly unqualified here.
+
+No material publicQEbuild/nativekernels, guardreceipt, capincrease or scientific
+norm/root/response acceptance. Additional unguarded fixtures/builds/fullchecks/CI/
+publication/modelcost, notfree. Guard346/new41616.82373191463/cap42000 remains,
+383.1762680853717s available; historical11357.646588291973s separate. No liveowned
+process; Brave/Docker/OrbStack/unrelatedprocesses untouched. The prior unchanged
+991.452s fullpass doesnotfit this headroom. No whole-runmemory/speedup claimed.
+Next fresh source-only publicQE build/stageowner with exact closure and cache
+controls, then prospective materialpilot/wholecost/value/resource decision and
+independent full readback/errorpropagation. Fullcampaigngoalactive/incomplete.

@@ -1,0 +1,85 @@
+{
+  "source_commit": "0ea97d0f8eb1b9631933b29dfa93327a1bfc70c8",
+  "source": [
+    {
+      "path": "research/direct_point_input_v1.f90",
+      "bytes": 4765,
+      "sha256": "8a0b7ddbb236d963ad4de25df702b8459bedc798b6764c160bd3d53f116078b1"
+    },
+    {
+      "path": "research/direct_point_input_v1.py",
+      "bytes": 5781,
+      "sha256": "0e2dbce11420183ac48d9e44b633e1464386f75481fa413570c8f47824060130"
+    },
+    {
+      "path": "research/direct_projection_native_pass_v1.f90",
+      "bytes": 7750,
+      "sha256": "6fd7e49f542a605dd450aee2455a2840544bbacc5f45f63ce698db1da0b7eb66"
+    },
+    {
+      "path": "research/temperature_direct_projection_native_v1.mk",
+      "bytes": 1981,
+      "sha256": "163f39091d4d65c9541a35310237362b35c94fbe4e690499013db64bae0d4743"
+    },
+    {
+      "path": "research/test_direct_point_input_v1.py",
+      "bytes": 4999,
+      "sha256": "88927aca317a55787f1f76a6af92fa86ec079244ec5af6109f8cab34aafe9e48"
+    },
+    {
+      "path": "research/test_direct_projection_native_v1.py",
+      "bytes": 14392,
+      "sha256": "738240bba67bbdb024f9b644b0ce48392195f44d696cb3004d1109c9b925f659"
+    },
+    {
+      "path": "research/DIRECT_PROJECTION_OWNER001.md",
+      "bytes": 5791,
+      "sha256": "48ba6dcdf9ae62f8f9a79e4c6514930731066906f98e1e6331b349ca72a18c0b"
+    }
+  ],
+  "focused": [
+    {
+      "command": "python3.13 -m unittest discover -s research -p test_direct_point_input_v1.py -v",
+      "tests": 3,
+      "wall_s": 0.015,
+      "exit": 0
+    },
+    {
+      "command": "python3.13 -m unittest discover -s research -p test_direct_projection_native_v1.py -v",
+      "tests": 7,
+      "wall_s": 1.598,
+      "exit": 0
+    }
+  ],
+  "full": {
+    "command": "/usr/bin/time -l /opt/homebrew/opt/python@3.13/bin/python3.13 research/macos_research_checks_v2.py",
+    "tests": 1108,
+    "wall_s": 257.857,
+    "outer_wall_s": 258.2,
+    "peak_rss_bytes": 202964992,
+    "swaps": 0,
+    "skips": 0,
+    "exit": 0,
+    "session": 9378
+  },
+  "compile": {
+    "command": "py_compile.compile(p,doraise=True) for every research/*.py",
+    "files": 743,
+    "wall_s": 0.7412052918225527,
+    "exit": 0
+  },
+  "moment": {
+    "command": "python3.13 research/moment_refinement.py",
+    "exit": 0
+  },
+  "diff_check": {
+    "command": "git diff --cached --check",
+    "exit": 0
+  },
+  "typecheck": "No separate configured typecheck.",
+  "development_findings": [
+    "Non-advancing record reads require non-advancing EOF check on tested runtime; minimal reproduction and corrected integration passed.",
+    "Legacy same-size reordering preserved native maxima but changed output; pinned Python writer rejects changed bytes before output. Native max/shape checks alone do not authenticate layout."
+  ],
+  "scope": "Synthetic native fixtures and make-plan source closure; actual public-QE material build, resource admission, full error/readback qualification and physical response remain unverified."
+}
