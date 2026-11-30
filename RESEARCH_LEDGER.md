@@ -11870,3 +11870,17 @@ then independentpersistedplan/output/architecture/library/cache/inputacceptance.
 Reuse pinned sourcebuiltQE/reference libraries; freshlycompilecustomobjects,
 notafullQE/coldstarttime claim. Fullscientificgoalactive/incomplete.
 Brave/Docker/OrbStack/unrelatedprocesses untouched; no liveownedjob.
+
+
+## Direct source-build quiet watcher live001
+
+Public c0a3952 admission+manifest downloaded-byteverified, source3a6c7e8 pinned
+unchanged, no active studyjobs andpressure1 beforeONElaunch. Exactsession56316
+owns launcher9172/guard9486/scopedcaffeinate9487, allobservedlive withcommands;
+watchwaitingnormalpressurewindow in snapshot direct_projection_build001_launch.json.
+FollowSAMEhandles toterminal; neverrestartforpolltimeout. Existing60sbuild/120s
+normalpressure/3GiB/disk/file/log policy unchanged; no materialkernel launched.
+Ledger346/new41616.82373191463/cap42000 unchanged untilterminal. PublishWHOLE
+347threceipt chargeBEFORE independentpersistedbuild acceptance. Source/inputpins
+mustremainunchanged; Brave/Docker/OrbStack/unrelatedprocesses untouched.
+Fullgoal active/incomplete; no norm/root/physicalacceptance.

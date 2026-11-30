@@ -10,6 +10,21 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct source-build quiet watcher LIVE: follow SAMEexecsession56316. Launcher9172,
+guard9486/scopedcaffeinate9487 observedlivewithexactcommands; snapshot research/
+direct_projection_build001_launch.json includes process evidence/watchwaiting.
+Public admission+manifest c0a3952 downloaded-byteverified BEFOREone launch.
+Root raw/native-direct-build-v1-001, normalpressurewindow required120continuouss,
+60sbuild/3GiBcaps, no newmaterialkernel. No terminalreceipt/acceptance yet.
+DO NOTrestartonpolltimeout, editpinnedfiles orrerunstage. Followguard/watch/receipt
+untilterminal; charge347threceiptWHOLEbefore publishing any acceptedbuild.
+Ledgeruntilterminal unchanged346/new41616.82373191463/cap42000s; historical
+11357.646588291973s. Exactcharge/acceptrecipes /tmp/sc-direct-build-001-*.py from
+publishedadmission. No capincrease/materialadmission. Fullgoal incomplete;
+Brave/Docker/OrbStack/unrelatedcaffeinate untouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Fresh direct native BUILD staged; no watcher/guard yet. Read research/
 DIRECT_PROJECTION_BUILD_ADMISSION001.md + direct_projection_build001_manifest/
 staging/local_checks/public_ciJSON. Root raw/native-direct-build-v1-001,3184pins,
