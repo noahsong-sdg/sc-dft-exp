@@ -1,0 +1,40 @@
+{
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_projection_control001_result.json",
+    "bytes": 2382,
+    "sha256": "9dd06f9bf4efd3a58f4f0e20d6e240114517c0259b270122ab7d75a0d8339b8b"
+  },
+  "records": [
+    {
+      "index": 0,
+      "direction": 58,
+      "complete_output_states": 67940,
+      "independent_interval": [
+        -0.003961879030498344,
+        -0.003961879030498338
+      ],
+      "contained_in_primary": true
+    },
+    {
+      "index": 66867,
+      "direction": 58,
+      "complete_output_states": 66867,
+      "independent_interval": [
+        0.0032724874884887466,
+        0.0032724874884887518
+      ],
+      "contained_in_primary": true
+    }
+  ],
+  "independent_exact_kernel_weight_denominator_reconstruction": true,
+  "independent_signed_endpoint_summation": true,
+  "shared_formed_basis_parent": true,
+  "signed_product_regressions": 36,
+  "supersedes_rejected_validation001": true,
+  "full_input_coverage": false,
+  "cost": {
+    "wall_s": 10.843966791871935,
+    "peak_rss_bytes": 64536576,
+    "additional_unguarded_cost": true
+  }
+}

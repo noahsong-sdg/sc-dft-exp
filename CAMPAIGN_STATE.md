@@ -10,6 +10,26 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct retained-kernel projection001 succeeds for two columns, direction58:
+L0 [-.003961879030498760,-.003961879030497921], R0global66867
+[.0032724874884883636,.0032724874884891347], widths<8.4e-16.
+Read research/DIRECT_PROJECTION_CONTROL_RESULT001.md and result/validation_v2.
+Exact primary+integer sums, independent exact K*w/(1+Z) normalization and
+sign-based replay PASS;36 signed-product regressions PASS,3818pins unchanged.
+Validation001 REJECTED (negative-negative upper endpoint bug), frozen/reported;
+002 corrects onlythat branch. Primaryfourcorner code unaffected. Fulloutput
+states percolumn67940/66867, NOT fullinputcoverage. Sourceunchanged.
+Costs primary12.40s/60.92MiB, rejected10.57s/60.19MiB, corrected10.89s/61.55MiB;
+zeroswaps; additionalunguarded. No kernel/helper/guard allocation/capincrease.
+Handles26057/23126/10460terminal0. Guard346total41616.82373191463/cap42000,
+383.176268s remain. Historical unchangedfullnative991.452s with kernelCPU524.911s
+has no supported forecast insideheadroom; not a universalruntime lowerbound.
+NEXT assess full58span with existing complete data before regeneration; ifnew
+contractions necessary, prospectivewholecost/value decision required. No new
+nativeaction admitted. Physicalresponse/fullgoal incomplete; unrelateduntouched.
+
+Earlier continuation, superseded onlywhere stated:
+
 Saved projection screen001 completed; read research/PROJECTION_SCREEN_RESULT001.md
 and projection_screen001_result/validation.json. Sixcolumns/all58directions,
 348 independent exact endpoint/Cauchy checks PASS; shared source readers stated.

@@ -1,0 +1,92 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/direct_projection_control001_manifest.json",
+    "bytes": 877891,
+    "sha256": "8a923d7a60cabbd99f53c069f28131b6f3cec509aee14445727e8f9ab861dc10"
+  },
+  "records": [
+    {
+      "input_side": 1,
+      "index": 0,
+      "direction": 58,
+      "complete_output_states": 67940,
+      "normalization_entry_error_upper": 2.012345182819218e-18,
+      "direct_interval": [
+        -0.00396187903049876,
+        -0.003961879030497921
+      ],
+      "direct_width_upper": 8.386862075061954e-16,
+      "old_interval": [
+        -1615.3968294845174,
+        1615.385022533048
+      ],
+      "contains_zero": false,
+      "integer_sum_replay_matches": true,
+      "samples": [
+        {
+          "local": 0,
+          "a": -0.000926754046146353,
+          "z_interval": [
+            0.01023089752781404,
+            0.010230897527814042
+          ]
+        },
+        {
+          "local": 67939,
+          "a": -6.192133855541506e-06,
+          "z_interval": [
+            -0.0002190489845826233,
+            -0.00021904898458262328
+          ]
+        }
+      ]
+    },
+    {
+      "input_side": 2,
+      "index": 66867,
+      "direction": 58,
+      "complete_output_states": 66867,
+      "normalization_entry_error_upper": 2.0140833660622053e-18,
+      "direct_interval": [
+        0.0032724874884883636,
+        0.0032724874884891347
+      ],
+      "direct_width_upper": 7.708316471650387e-16,
+      "old_interval": [
+        -2224.427148559642,
+        2224.4354188439384
+      ],
+      "contains_zero": false,
+      "integer_sum_replay_matches": true,
+      "samples": [
+        {
+          "local": 0,
+          "a": -0.0009276513970295677,
+          "z_interval": [
+            -0.013868867270569444,
+            -0.013868867270569442
+          ]
+        },
+        {
+          "local": 66866,
+          "a": -1.0530226942812727e-05,
+          "z_interval": [
+            -0.0018208411334824268,
+            -0.0018208411334824266
+          ]
+        }
+      ]
+    }
+  ],
+  "checked_input_identities": 3818,
+  "new_physical_kernel_calls": 0,
+  "new_native_helper_calls": 0,
+  "full_input_coverage": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 12.32834616722539,
+    "peak_rss_bytes": 59015168,
+    "additional_unguarded_cost": true
+  }
+}
