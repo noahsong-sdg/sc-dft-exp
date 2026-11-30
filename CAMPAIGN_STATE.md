@@ -10,7 +10,7 @@ historical, not completion of this objective.
 
 ## Current continuation
 
-Latest checkpoint: fresh projection/raw-column enclosures001 (last section below);
+Latest checkpoint: both block-N all-rounding enclosures001 (last section below);
 no native study active. Current native total35992.47109883124s/cap36500.
 
 ## Rank-major C D A benchmark accepted;1.58× saved-contraction speedup
@@ -2997,3 +2997,34 @@ Native35992.47109883124s/cap36500 unchanged;507.5289011687564sheadroom;
 historical11357.646588s separate. No ownedstudy/watcher/capincrease/fullrun or
 Brave/Docker/OrbStack/unrelatedchanges. Goal/current/reference/4K/grid/coldstart
 remainopen.
+
+
+### All-rounding archived-M / both block-N enclosures001
+
+Previous turn progress: freshP/rawcolumn intervals published7a9b8b4, CI46332914580
+SUCCESS. Rootpremisegap: archivedM runtime-nearest neverobserved. Newseparate
+all_rounding_matrix_enclosure.py covers ANYstandardIEEE direction and FTZ/DAZ
+partial sums usingeps2^-52/absolute3*leastNORMAL, withALLnormal C/D/U inputs,
+normalCD/CDU products and finiteintermediate checks. Strictarchived noFMA/
+ascendingreferenceDGEMM/sourceflags stillrequired. No retrospective nearestclaim.
+TwofocusedPASS0.004s/48independentFractiondirected/flush/cancellation/diagonal
+paths plusinvaliddomain/intermediate-overflow (evenzeroU) rejections; full
+968PASS170.337s/682compile/moment/diff. Source1d77f0c publicbeforeactualanalysis;
+newsourceCIpending atanalysis, mustgreenbeforefuture nativeuse.
+
+ALL_ROUNDING_N_RESULT001.md / all_rounding_N001_result.json: ALL6728M and6728N
+intervals,Ns=I+Ws(I-Ms) exactsignedFractiontransport, storedWs exactchosen
+notexactinverse/U=AQ.3423acceptedresolventpins +archivedproducer/refBLAS/build/
+flags beforeafter match. CompleteC/U/D0 minmaxscans passednormal/finitepremises
+forbothsides; fulloldmatrixreplay3364eachonlyprovenance, notnewerrorproof.
+N1uppersLEFT5.211362464374939/RIGHT5.183597963762999;
+Ninf11.493823003827979/11.163093620915609;
+N2uppers7.739410686500513/7.606904058989693 (correctearlierLEFTapproxcomment).
+DiagnosticMmaxwidth2.303315262824901e-08/1.5764290185737995e-08,
+Nwidth4.661312602571854e-08/3.909132084700673e-08, notseparateoutwardmetrics.
+Analysis10.967769000213593s/33669120B (~32.11MiB),0nativecalls;serialization/
+checks/publication/model extra. Native35992.47109883124s/cap36500 unchanged;
+507.5289011687564sheadroom,historical11357.646588s separate. No ownedstudy/
+watcher/unrelatedchanges/capincrease. Nextbothoutputblock correctedfirst64
+columnbounds usingfreshP/H/G/raw/Gram+Ns. Missinginputcoverage/truekernel/D/
+residual/K/q0/root/current/4K/grids/reference/coldstart remainopen; goalincomplete.
