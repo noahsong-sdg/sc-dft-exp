@@ -1,0 +1,34 @@
+{
+  "guard_seconds": 30.885444208513945,
+  "native_peak_rss_bytes": 1035796480,
+  "kernel_cpu_s": 0.4541560000000011,
+  "direct_and_summary_cpu_s": 0.20363000000000042,
+  "unattributed_wall_minus_measured_cpu_s": 30.227658208513944,
+  "unattributed_is_not_a_measured_setup_timer": true,
+  "linear_row_forecast_not_admission": {
+    "kernel_cpu_s": 474.50076956250115,
+    "direct_and_summary_cpu_s": 212.75198765625044,
+    "combined_cpu_s": 687.2527572187516
+  },
+  "remaining_guarded_s": 338.59650650201365,
+  "historical_native_v2_pilot": {
+    "guard_wall_s": 33.830442583188415,
+    "peak_rss_bytes": 1170046976,
+    "controlled_performance_comparison": false
+  },
+  "staging_whole_s": 18.79,
+  "staging_peak_rss_bytes": 43892736,
+  "accounting_whole_s": 0.12,
+  "accounting_peak_rss_bytes": 31277056,
+  "readback_whole_s": 23.66,
+  "readback_peak_rss_bytes": 210223104,
+  "persisted_recheck_whole_s": 27.35,
+  "persisted_recheck_peak_rss_bytes": 210386944,
+  "postchecks_swaps": 0,
+  "readback_exceeded_160MiB_planning_estimate": true,
+  "charge_publication_commit": "3b93ac91ce8aab5ffd7788a092a304f85eaa1730",
+  "charge_download_byte_verified_before_readback": true,
+  "source_checks_unchanged": true,
+  "full_run_admitted": false,
+  "exact_accept_recipe_sha256": "f3f5354b754027f2a69f986a6f9852d8a9f79d232f80f6c20a3c094effe80d6e"
+}

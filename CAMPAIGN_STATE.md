@@ -10,6 +10,26 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct point MATERIAL PILOT ACCEPTED (partial64LEFT), not norm/root/response.
+Read research/DIRECT_PROJECTION_PILOT_RESULT001.md + pilot001_result/acceptance.
+BothretainedKtiles/all134807weights hashmatchfullparent; allAmax/squares/rawD,
+Gfinite/unusedzeros/384thincontrols/18independentGcontrols/meta116boundpairs/
+progress PASS. Weightrelativeupper4.428254511642619e-16 inheritedqualifiedintervals.
+Firstreadback81185terminal0:23.66s/RSS210223104B/0swaps; independentpersisted
+recheck94676terminal0:27.35s/RSS210386944B/0swaps; standardaccepted3904pins.
+Postreadback~200.5MiB EXCEEDED160MiBestimate; native987.81MiB vsold~1.09GiB,
+notcontrolledperformancecomparison. Guard30.8854442085s; kernelCPU.454156s,
+direct+summaryCPU.203630s. OutsideCPUdifference NOT measuredsetuptimer.
+Charge3b93ac9 published+downloadverified BEFOREnumericalreadback. Ledger348/new
+41661.403493497986s/42000,remaining338.59650650201365; historical11357.646588291973,
+combined53019.05008178996s. Allownedprocessesgone. Source2954092CI46454226968
+qualified1119tests; unchanged. No furthermaterialrun/capincrease/fullrun admitted.
+NEXT scientific decision: trace realkernelcost and determine whether complete
+errorcontrolledprojection fits defensibleallocation or savedquantities admit
+strongalternativecertificate. Rowlinearforecast687.25CPU+sstartup exceeds
+remaining338.60; forecastNOTlowerbound. Stopaddingwrapperswithoutnewscience.
+Fullscientificgoal/current/functional/4K/1%/coldstart stillopen.
+
 Direct material pilot GUARD TERMINAL PASS, charge BEFORE numericalacceptance.
 Session27842terminal0; launcher99371/guard99685/scopedcaff99686/native4070 psabsent.
 Watchcompleted. Guard30.885444208513945s, individual1035796480B (~987.81MiB),

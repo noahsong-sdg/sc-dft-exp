@@ -11998,3 +11998,21 @@ native4070 observed psabsent. Exact prospective accounting charges WHOLE receipt
 348receipts/new41661.403493497986s/cap42000, remaining338.59650650201365s; historical
 11357.646588291973s separate; combined53019.05008178996s. No numericaloutput yet
 read/accepted. Publish charge then separate readback/persisted qualification.
+
+
+### Direct material partial pilot accepted after charge publication (2026-11-30)
+
+Charge3b93ac9 public/download-byteverified BEFORE numericalreadback. Exact
+prospective firstreadback81185terminal0:23.66s/RSS210223104B/0swaps; separate
+persistedrecheck94676terminal0:27.35s/RSS210386944B/0swaps; standardaccepted
+parent3904bindingsPASS. BothKtiles/allweights hashmatchfullparent; all ordered
+Amax/squares/rawD, allGfinite/unusedzero,384thincontrols,18independentGcontrols,
+checkpoint/progress/all116max-errorpairsPASS. Explicitthermalerrorbound retained.
+PartialLEFT64complete, RIGHT64outputrowsonly; no fullnorm/root/response accepted.
+KernelCPU.454156s/direct+summary.203630s versus30.8854442085s wholeguard warns
+against extrapolating contraction speed to end-to-end speed. Nativepeak987.81MiB
+lowerthan earlierpilot by128.03MiB, notcontrolledcomparison. Completeowner
+readback~200.5MiB exceeded160MiBforecast. See DIRECT_PROJECTION_PILOT_RESULT001.md
+and result/acceptanceJSON for exactcosts/limits. Ledger348/new41661.403493497986s/
+42000,remaining338.59650650201365s; no newrun/capincrease/fullsweep admitted.
+Next: scientifickernel-cost/certificate decision, not furtherwrapperproliferation.
