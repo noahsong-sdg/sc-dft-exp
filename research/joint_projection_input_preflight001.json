@@ -1,0 +1,56 @@
+{
+  "scope": "Read-only matched saved-input lineage preflight; not a benchmark or operator bound",
+  "counts": [
+    66867,
+    67940
+  ],
+  "rank": 58,
+  "beta": 78943.75620101669,
+  "temperature_kelvin": 2,
+  "checked_parent_identities": 3575,
+  "selected_inputs": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-q.bin",
+      "bytes": 62550448,
+      "sha256": "9b80a6f10016eb122eed0211c01d0e0e2ce7cf9d6e6edafd6b8cb424944f72f6"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-w.bin",
+      "bytes": 26912,
+      "sha256": "c251696a747493ff7744245f6b11e8ab535021b391f7a81c6bb94c8dc95247c5"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-u.bin",
+      "bytes": 62550448,
+      "sha256": "e2abf78cee51b1f39eb054e3c15c23be339093aff1afbe2cf0d03d8f3947692e"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/temperature-inverse-2k-001/compact-state.bin",
+      "bytes": 5392280,
+      "sha256": "a55c80a104520ba30de25998aa16ad71c1d35a6c3df54ca08b7bcfa5464f7975"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-weights.bin",
+      "bytes": 1078456,
+      "sha256": "542db749232afe1750366d41eda932a00f85f4d8ea5631b7126bdb2d01a2455b"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-kernel-1.bin",
+      "bytes": 34785280,
+      "sha256": "80b28970c86826dcc4320ef577145f1981026af141caee381d2b70b7a99003d9"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-cross-pilot-v2-001/cross-kernel-2.bin",
+      "bytes": 34785280,
+      "sha256": "9c2b2126acfa55c76aceb0f30a2f8e4d3a187c49282df09cff0e941a5fd074e3"
+    }
+  ],
+  "matching_Q_and_W0_present_in_accepted_parent": true,
+  "actual_native_weights_available": true,
+  "saved_first64_kernels_available": true,
+  "new_native_kernel_calls": 0,
+  "full_space_norm_certified": false,
+  "physical_response_verified": false,
+  "wall_s": 8.012382166925818,
+  "process_peak_rss_bytes": 31326208
+}

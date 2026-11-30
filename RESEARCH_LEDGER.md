@@ -10184,3 +10184,36 @@ notdoublekernelpass, reuseoldP asfreshP, oradmitfullrunwithoutcompleteerrors/
 CI/cost/value decision. Native35966.87766783158s/cap36500 unchanged;533.122332s
 headroom. No ownedstudy/watcher, capincrease, or unrelatedprocesschanges.
 Physicalcurrent/eta/q0/K/4K/grid/reference/coldstart stillopen; goalincomplete.
+
+
+### Joint projection core001 and actual saved-input preflight
+
+Prior turn was progress: sharper nonlinear bound/joint exact algebra published;
+cd005bd CI46330313895 now SUCCESS. Executiontrace: frozen summarynormalizes
+bothorientations and collectsH/G/weightedraw, but lacksfreshQ^TD0A and rawCOLUMN
+squares needed forjointq0/K. Newseparatecross_projection_joint.f90 adds qd/p/
+column_square tosameordered4columntilepath; preservesoldH/G/rawbits/index,
+streamingmaxima and allfrozenfiles. p=Q^TD0A, NOT W0*p; caller mustenclose
+qdformation/W0multiplication and all A/kernelerrors. No nativeowner/fullrun
+implemented/admitted. SourceJOINT_PROJECTION_CORE001.md documentsboundaries,
+coverage andnextcostgate. Existingfirst64pilotonlypartialRIGHTinputoutputs.
+
+3focusedPASS1.580s: independentorderednewcoefficients/squares on1/3,33/37,34/38,
+35/39 signedunequaltile/tails; frozenbits includingnondyadic;17stale/negative/
+nonfinite/missing/truncatedcontextsreject. Full961PASS172.380s/676compile/
+moment/diffPASS. No public/persistedformat/productionchange. Addedp output
+62550448B (~59.65MiB),qd inputsame unlessseparatelyprovedreuse,columns1078456B;
+no equivalentjobmemoryreduction/fullfitclaim beforemeasurement.
+
+joint_projection_input_preflight001.json: accepted3575pilotparentpins checked
+before/after, samecompactQ/W0/U/state shapes/hash, actualnativeweights andboth
+first32/next32kernelcontroltilesmatchacceptedoutputs. Savedbenchmarkinputs
+present; no thermalrecompute/kernelwork needed.8.012382166925818s/31326208B
+(~29.88MiB) read-onlyanalysis;serialization/publication/checks extra. Exactrecipe
+publicdoc. No physical/normqualification fromavailabilityalone. Next build
+versionedsavedtileowner/driver/readback withstrictIEEEarithmetic,actualweights,
+matchedQD/independentp/columnscontrols; sourcegreenCI/prospectivebounded
+admission beforetiming/chargingnativeguard. Thenpricejointfullpass, notdouble
+kernelsweep. Native35966.87766783158s/cap36500 unchanged;533.122332sheadroom.
+No ownedstudy/watcher,capincrease,unrelatedprocesschanges. Goalnotachieved;
+eta/q0/K/current/4K/grids/reference/coldstart remainopen.
