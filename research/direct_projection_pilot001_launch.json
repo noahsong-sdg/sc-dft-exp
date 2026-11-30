@@ -1,0 +1,35 @@
+{
+  "launcher_pid": 99371,
+  "guard_pid": 99685,
+  "scoped_caffeinate_pid": 99686,
+  "command": [
+    "/opt/homebrew/opt/python@3.13/bin/python3.13",
+    "/Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py",
+    "material",
+    "60",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-pilot-v1-001",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-pilot-v1-001/direct-native.x",
+    "-in",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-pilot-v1-001/native.in"
+  ],
+  "root": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-pilot-v1-001",
+  "launch_helper": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/scoped_guard_launch.py",
+    "bytes": 385,
+    "sha256": "12e5a34a8ab17b38cc0991b51043b934bf48f74a4c47dfbe6950a8f7356a7313"
+  },
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-pilot-v1-001/run-manifest.json",
+    "bytes": 897164,
+    "sha256": "802353caf3ec142991530efeec476dbe853634669561f580735a8baa8f473edf"
+  },
+  "publication_commit": "ac3a5142244e67d688ff8051a9ec337f80b0a76e",
+  "public_manifest_download_byte_verified_before_launch": true,
+  "watch_observed": {
+    "pid": 99685,
+    "phase": "waiting",
+    "pressure": "1",
+    "normal_seconds": 15.012576208915561
+  },
+  "process_observation": "99371 46153 99371  29712 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python -\n99685 99371 99371  25408 /opt/homebrew/Cellar/python@3.13/3.13.12_1/Frameworks/Python.framework/Versions/3.13/Resources/Python.app/Contents/MacOS/Python /Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py material 60 /Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-pilot-v1-001 /Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-pilot-v1-001/direct-native.x -in /Users/noahs/Developer/sc-dft-exp/research/raw/native-direct-pilot-v1-001/native.in\n99686 99371 99371   3136 /usr/bin/caffeinate -i -w 99685\n"
+}

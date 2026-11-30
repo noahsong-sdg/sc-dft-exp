@@ -10,6 +10,17 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Direct material pilot quiet watcher LIVE: SAMEexecsession27842. Launcher99371,
+guard99685/scopedcaffeinate99686 observedexactcommandslive. Root raw/
+native-direct-pilot-v1-001; launchsnapshot direct_projection_pilot001_launch.json.
+Publicmanifest/admission ac3a514 downloaded-byteverified BEFORElaunch. Guardmaterial
+60s, quiet120continuousnormal/20minceiling, onejob/3GiB. Followthesehandles to
+terminal; timeoutneverrestart. No numericaloutputsread/acceptance yet.
+AFTERterminal chargeWHOLEreceipt with admissionsecondcodeblock, publish/download
+chargeBEFORE firstnumericalreadback. Recipes /tmp/sc-direct-pilot-001-{charge,
+readback,accept}.py exactpublishedblocks. Guardledger347/new41630.51804928947s/
+42000 unchangeduntilterminalcharge. No retry/capincrease/fullrun admitted.
+
 Direct material PILOT STAGED, not launched. Public prospective admission
 DIRECT_PROJECTION_PILOT_ADMISSION001.md + budgetaudit347receipts published11c31f1
 and download-byteverified. Owner source2954092CI46454226968 SUCCESS1119tests
