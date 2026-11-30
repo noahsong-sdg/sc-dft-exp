@@ -1,3 +1,5 @@
+Absolute local checkout paths are redacted as <repo>; numerical values and failures are unchanged.
+
 Initial focused checks:
 test_gradient_energy_and_natural_boundary (research.test_srf_gl_reference.GLReferenceTests) ... ok
 test_london_and_large_kappa_field_normalization (research.test_srf_gl_reference.GLReferenceTests) ... ok
@@ -58,9 +60,9 @@ test_warm_probe_preserves_stale_receipt (research.test_srf_stability.StabilityTe
 ERROR: test_stack_jacobian_and_interface (research.test_srf_stability.StabilityTests)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/noahs/Developer/sc-dft-exp/research/test_srf_stability.py", line 85, in test_stack_jacobian_and_interface
+  File "<repo>/research/test_srf_stability.py", line 85, in test_stack_jacobian_and_interface
     profile=model.solve(.8)
-  File "/Users/noahs/Developer/sc-dft-exp/research/srf/stability.py", line 220, in solve
+  File "<repo>/research/srf/stability.py", line 220, in solve
     seed=np.r_[np.full(nc+1,self.film.bulk),np.full(self.ns,self.substrate.bulk),potential[1:n]]
 NameError: name 'nc' is not defined
 
@@ -68,9 +70,9 @@ NameError: name 'nc' is not defined
 ERROR: test_uniform_stack_preserves_published_background (research.test_srf_stability.StabilityTests)
 ----------------------------------------------------------------------
 Traceback (most recent call last):
-  File "/Users/noahs/Developer/sc-dft-exp/research/test_srf_stability.py", line 125, in test_uniform_stack_preserves_published_background
+  File "<repo>/research/test_srf_stability.py", line 125, in test_uniform_stack_preserves_published_background
     profile=model.solve(.5)
-  File "/Users/noahs/Developer/sc-dft-exp/research/srf/stability.py", line 220, in solve
+  File "<repo>/research/srf/stability.py", line 220, in solve
     seed=np.r_[np.full(nc+1,self.film.bulk),np.full(self.ns,self.substrate.bulk),potential[1:n]]
 NameError: name 'nc' is not defined
 

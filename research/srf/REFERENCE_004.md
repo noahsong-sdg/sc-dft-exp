@@ -49,3 +49,7 @@ Existing output receipts are refused; use a clean copy with those outputs moved 
 [Costs](costs_004.json): measured science **65.644773 s**, plus a conservative 18-second development/test allowance, gives **84 s charged**. Including checkpoint 003, **1,196 / 1,200 s** are charged; **4 seconds remain**. Cumulative native charge is **43,104.9638246228 s**; historical accounting is retained. Peak stage RSS **194,330,624 bytes (185.33 MiB)**, all zero swaps. No local packages installed or unrelated processes controlled. No scientific process remains running.
 
 Final focused checks: `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -W error -m unittest research/test_srf_gl_reference.py research/test_srf_stability.py -v` — **15 passed in 3.351 s**. Runtime-checked native test build and production `gfortran -O3 -Wall -Wextra -Werror` build passed. Python byte compilation and `git diff --check` passed; no separate typecheck exists. Required full CI follows publication; scientific acceptance remains separate.
+
+## Full code verification
+
+[CI run 46520602672](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46520602672) passed for code commit `f09e38c2aedb0fb88c2768f0d172c27ded14f979`: **1,193 tests in 186.948 s**, native compiler checks and committed moment replay passed. Job duration3m48s. Final follow-up edits only record verification, redact local checkout paths in the test transcript and clarify historical ledger wording; numerical sources and tests are unchanged. This verifies software checks, not the full physical goal.

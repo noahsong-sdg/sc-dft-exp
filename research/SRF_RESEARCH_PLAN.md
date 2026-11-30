@@ -34,19 +34,19 @@ Completion requires a coupled finite-k instability result, independently matched
 
 ## Resources and execution
 
-Preserve Brave and unrelated workloads. Use single-threaded jobs and streaming arrays; admit at most one heavy job after 120 seconds of normal memory pressure. Keep the inherited 3 GiB process-group cap, 1.5 GiB disk reserve, 256 MiB file cap and 16 MiB console cap. Existing native-study accounting is retained: 41,706.9638246228 / 42,000 seconds, leaving 293.0361753772 seconds; historical 11,357.646588292 seconds remain separately recorded. This pivot does not reset that ledger or authorize expensive full-scale work. Initial lightweight pilots must record actual costs and count runtime conservatively against the remaining allowance. Publish a new cost/value decision before any proposed expansion; obtain authorization if that expansion exceeds existing limits. No paid compute, outreach, browser disruption or unobserved background execution.
+Preserve Brave and unrelated workloads. Use single-threaded jobs and streaming arrays; admit at most one heavy job after 120 seconds of normal memory pressure. Keep the inherited 3 GiB process-group cap, 1.5 GiB disk reserve, 256 MiB file cap and 16 MiB console cap. At the direction pivot, before its measured pilots, inherited native-study accounting was: 41,706.9638246228 / 42,000 seconds, leaving 293.0361753772 seconds; historical 11,357.646588292 seconds remain separately recorded. This pivot does not reset that ledger or authorize expensive full-scale work. Initial lightweight pilots must record actual costs and count runtime conservatively against the remaining allowance. Publish a new cost/value decision before any proposed expansion; obtain authorization if that expansion exceeds existing limits. No paid compute, outreach, browser disruption or unobserved background execution.
 
 ## Previous work
 
 The SCDFT/SCTK benchmarks and niobium anisotropic-versus-isotropic stiffness study are parked, unfinished. Their evidence remains valid within its stated limits. The near-Tc exploratory anisotropy contrast survived the tested response-grid/interpolation controls, but shift dependence and upstream uncertainties prevented a material-accuracy claim. Those artifacts are historical evidence, not prerequisites or instructions to resume the former campaign. Pre-pivot active documents are preserved in research/archive/20261130_PRE_SRF_*.
 
-## Executed shortcut assessment
+## Checkpoint 002 shortcut assessment (historical)
 
-[Solver audit](srf/SOLVER_REUSE_AUDIT_002.md): direct Mac reuse was not found; SuperConga requires CUDA/HIP and dirty-limit solvers omit the clean substrate physics. [Nonlinear pilot 002](srf/MEISSNER_002.md) establishes second-to-tens-of-seconds screening solves with MiB memory and resolves the thermodynamic normalization distinction. Next implement linearized transport once for both k=0 and finite-k stability, then a single coupled stack. Current retained compute allowance after conservative pilot charges: 91.0361753772 s. Full stability/stack cost remains unmeasured.
+[Solver audit](srf/SOLVER_REUSE_AUDIT_002.md): direct Mac reuse was not found; SuperConga requires CUDA/HIP and dirty-limit solvers omit the clean substrate physics. [Nonlinear pilot 002](srf/MEISSNER_002.md) establishes second-to-tens-of-seconds screening solves with MiB memory and resolves the thermodynamic normalization distinction. Next implement linearized transport once for both k=0 and finite-k stability, then a single coupled stack. At checkpoint 002 the retained allowance was 91.0361753772 s and stability/stack cost remained unmeasured. Checkpoints 003–004 below supersede that execution status.
 
 ## Current bounded execution extension
 
-The user requested all five remaining steps on 30 November after disclosure of the retained 91.0361753772-second allowance. The announced interpretation caps this phase at 1,200 seconds additional numerical runtime, one scientific job at a time. Preserve the historical ledger and all other resource restrictions; record this extension separately. Preliminary controls and results are in the forthcoming checkpoint 003; none supersedes validation requirements.
+The user requested all five remaining steps on 30 November after disclosure of the retained 91.0361753772-second allowance. The announced interpretation caps this phase at 1,200 seconds additional numerical runtime, one scientific job at a time. Preserve the historical ledger and all other resource restrictions; record this extension separately. Checkpoint 003 below records that bounded phase; none of its provisional results supersedes validation requirements.
 
 ## Executed coupled stability checkpoint 003
 

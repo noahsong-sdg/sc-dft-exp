@@ -1,3 +1,5 @@
+> **Checkpoint 004 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46520602672) passed at `f09e38c`: 1,193 tests, native compiler checks and reference replay. Low-temperature matched-grid scientific runs remain pending budget authorization.
+
 > **Checkpoint 004 — 30 November:** near-Tc discrepancy greatly reduced with surface-focused nodes; independent GL and microscopic sampled intervals overlap. Matched low-temperature stack/control execution is prepared, not yet run. Fifteen focused checks pass. [Evidence, measured costs, failures and limitations](research/srf/REFERENCE_004.md).
 
 > **Checkpoint 003 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46517740695) passed at `b6d7052`: 1,188 tests, compiler checks and moment replay. This does not close the scientific convergence gate.
