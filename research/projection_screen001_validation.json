@@ -1,0 +1,271 @@
+{
+  "parent": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/projection_screen001_result.json",
+    "bytes": 159246,
+    "sha256": "1d122ce52002def4fc50a397eae13d79dd920a3a3c355c4913814a798b673da0"
+  },
+  "validated_rows": 348,
+  "exact_signed_endpoint_replay": true,
+  "exact_cauchy_square_inequalities": true,
+  "shared_source_reader": true,
+  "full_input_coverage": false,
+  "summary": [
+    {
+      "input_side": 1,
+      "index": 0,
+      "selected": [
+        {
+          "direction": 16,
+          "width": 8.546230147285983e-10,
+          "cap": 0.009890721074319705,
+          "contains_zero": false
+        },
+        {
+          "direction": 48,
+          "width": 7.78970167918011e-09,
+          "cap": 0.009890721074319684,
+          "contains_zero": false
+        },
+        {
+          "direction": 49,
+          "width": 8.209869959697843e-09,
+          "cap": 0.009890721074319713,
+          "contains_zero": false
+        },
+        {
+          "direction": 56,
+          "width": 0.00266979369634478,
+          "cap": 0.009890721078761709,
+          "contains_zero": true
+        },
+        {
+          "direction": 57,
+          "width": 3.8916529618194096,
+          "cap": 0.009890692193892155,
+          "contains_zero": true
+        },
+        {
+          "direction": 58,
+          "width": 3230.781852017565,
+          "cap": 0.010280362273304608,
+          "contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 1,
+      "index": 33433,
+      "selected": [
+        {
+          "direction": 16,
+          "width": 4.994766626010612e-13,
+          "cap": 1.2135311679931149e-05,
+          "contains_zero": false
+        },
+        {
+          "direction": 48,
+          "width": 4.5526204415537415e-12,
+          "cap": 1.2135311679931125e-05,
+          "contains_zero": false
+        },
+        {
+          "direction": 49,
+          "width": 4.798184002824409e-12,
+          "cap": 1.213531167993116e-05,
+          "contains_zero": false
+        },
+        {
+          "direction": 56,
+          "width": 1.560336686580323e-06,
+          "cap": 1.2135311685381218e-05,
+          "contains_zero": true
+        },
+        {
+          "direction": 57,
+          "width": 0.002274441206738792,
+          "cap": 1.2135276245407506e-05,
+          "contains_zero": true
+        },
+        {
+          "direction": 58,
+          "width": 1.888201146247271,
+          "cap": 1.261337767304673e-05,
+          "contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 1,
+      "index": 66866,
+      "selected": [
+        {
+          "direction": 16,
+          "width": 3.3431136412037685e-10,
+          "cap": 0.004227488956047341,
+          "contains_zero": false
+        },
+        {
+          "direction": 48,
+          "width": 3.047174897637394e-09,
+          "cap": 0.004227488956047332,
+          "contains_zero": false
+        },
+        {
+          "direction": 49,
+          "width": 3.211536292540278e-09,
+          "cap": 0.004227488956047345,
+          "contains_zero": false
+        },
+        {
+          "direction": 56,
+          "width": 0.0010443696894114629,
+          "cap": 0.004227488957945941,
+          "contains_zero": true
+        },
+        {
+          "direction": 57,
+          "width": 1.5223364949584923,
+          "cap": 0.0042274766119838915,
+          "contains_zero": true
+        },
+        {
+          "direction": 58,
+          "width": 1263.8169881881079,
+          "cap": 0.004394029277339641,
+          "contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 2,
+      "index": 66867,
+      "selected": [
+        {
+          "direction": 16,
+          "width": 7.585012141659187e-10,
+          "cap": 0.009895084543913885,
+          "contains_zero": false
+        },
+        {
+          "direction": 48,
+          "width": 6.583398943141761e-09,
+          "cap": 0.009895084543913862,
+          "contains_zero": false
+        },
+        {
+          "direction": 49,
+          "width": 8.299827016491253e-09,
+          "cap": 0.009895084543913923,
+          "contains_zero": false
+        },
+        {
+          "direction": 56,
+          "width": 0.004913126536171155,
+          "cap": 0.009895084473687022,
+          "contains_zero": true
+        },
+        {
+          "direction": 57,
+          "width": 6.088955197783936,
+          "cap": 0.009895077981287194,
+          "contains_zero": true
+        },
+        {
+          "direction": 58,
+          "width": 4448.86256740358,
+          "cap": 0.009983423709532606,
+          "contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 2,
+      "index": 100837,
+      "selected": [
+        {
+          "direction": 16,
+          "width": 7.604609040960623e-10,
+          "cap": 0.009922479830896959,
+          "contains_zero": false
+        },
+        {
+          "direction": 48,
+          "width": 6.6004080413356484e-09,
+          "cap": 0.009922479830896934,
+          "contains_zero": false
+        },
+        {
+          "direction": 49,
+          "width": 8.321270732273189e-09,
+          "cap": 0.009922479830896995,
+          "contains_zero": false
+        },
+        {
+          "direction": 56,
+          "width": 0.00492582026539152,
+          "cap": 0.009922479760475666,
+          "contains_zero": true
+        },
+        {
+          "direction": 57,
+          "width": 6.1046867948977495,
+          "cap": 0.00992247325010114,
+          "contains_zero": true
+        },
+        {
+          "direction": 58,
+          "width": 4460.356867164458,
+          "cap": 0.010011063570150521,
+          "contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 2,
+      "index": 134806,
+      "selected": [
+        {
+          "direction": 16,
+          "width": 3.471297386116932e-10,
+          "cap": 0.0034111769628554804,
+          "contains_zero": false
+        },
+        {
+          "direction": 48,
+          "width": 3.0129069139992356e-09,
+          "cap": 0.0034111769628554726,
+          "contains_zero": false
+        },
+        {
+          "direction": 49,
+          "width": 3.79843397431869e-09,
+          "cap": 0.0034111769628554934,
+          "contains_zero": false
+        },
+        {
+          "direction": 56,
+          "width": 0.0022485030885047827,
+          "cap": 0.0034111769386458582,
+          "contains_zero": true
+        },
+        {
+          "direction": 57,
+          "width": 2.786623639551356,
+          "cap": 0.0034111747004916893,
+          "contains_zero": true
+        },
+        {
+          "direction": 58,
+          "width": 2036.031687201073,
+          "cap": 0.003441630520411166,
+          "contains_zero": true
+        }
+      ]
+    }
+  ],
+  "cost": {
+    "wall_s": 9.156925417017192,
+    "peak_rss_bytes": 53985280,
+    "additional_unguarded_cost": true
+  }
+}

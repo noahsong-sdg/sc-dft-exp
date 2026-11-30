@@ -1,0 +1,4964 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/projection_screen001_manifest.json",
+    "bytes": 877735,
+    "sha256": "c11e90bae4e8753b63f9f09d8f75ef1b9d3dad20da41eb89d3608114e01c2032"
+  },
+  "records": [
+    {
+      "input_side": 1,
+      "output_side": 2,
+      "index": 0,
+      "derivative_interval": [
+        0.9999999989288961,
+        0.9999999989288962
+      ],
+      "column_square_upper": 9.782636357955514e-05,
+      "rows": [
+        {
+          "direction": 1,
+          "projected_interval": [
+            0.003810460535613122,
+            0.003810460589389579
+          ],
+          "independent_box_width_upper": 5.377645698624923e-11,
+          "cauchy_absolute_upper": 0.009890721074319613,
+          "intersected_interval": [
+            0.003810460535613122,
+            0.003810460589389579
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 2,
+          "projected_interval": [
+            0.001138988960573673,
+            0.0011389891442821769
+          ],
+          "independent_box_width_upper": 1.8370850355235875e-10,
+          "cauchy_absolute_upper": 0.009890721074319675,
+          "intersected_interval": [
+            0.001138988960573673,
+            0.0011389891442821769
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 3,
+          "projected_interval": [
+            -0.0011746290422580317,
+            -0.0011746288626093158
+          ],
+          "independent_box_width_upper": 1.7964871555524574e-10,
+          "cauchy_absolute_upper": 0.00989072107431966,
+          "intersected_interval": [
+            -0.0011746290422580317,
+            -0.0011746288626093158
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 4,
+          "projected_interval": [
+            -7.731878234303963e-05,
+            -7.731852285712819e-05
+          ],
+          "independent_box_width_upper": 2.5948591142348755e-10,
+          "cauchy_absolute_upper": 0.009890721074319733,
+          "intersected_interval": [
+            -7.731878234303963e-05,
+            -7.731852285712819e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 5,
+          "projected_interval": [
+            4.385792719847519e-05,
+            4.385822560465053e-05
+          ],
+          "independent_box_width_upper": 2.98406175327906e-10,
+          "cauchy_absolute_upper": 0.009890721074319668,
+          "intersected_interval": [
+            4.385792719847519e-05,
+            4.385822560465053e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 6,
+          "projected_interval": [
+            7.973877807716699e-05,
+            7.973916010576289e-05
+          ],
+          "independent_box_width_upper": 3.8202859589285267e-10,
+          "cauchy_absolute_upper": 0.009890721074319686,
+          "intersected_interval": [
+            7.973877807716699e-05,
+            7.973916010576289e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 7,
+          "projected_interval": [
+            -1.4785995939988964e-05,
+            -1.4785571088589413e-05
+          ],
+          "independent_box_width_upper": 4.24851399548947e-10,
+          "cauchy_absolute_upper": 0.009890721074319665,
+          "intersected_interval": [
+            -1.4785995939988964e-05,
+            -1.4785571088589413e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 8,
+          "projected_interval": [
+            7.714530693018775e-05,
+            7.714572367010299e-05
+          ],
+          "independent_box_width_upper": 4.167399152281581e-10,
+          "cauchy_absolute_upper": 0.009890721074319658,
+          "intersected_interval": [
+            7.714530693018775e-05,
+            7.714572367010299e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 9,
+          "projected_interval": [
+            -0.0022725315606133677,
+            -0.002272531052010203
+          ],
+          "independent_box_width_upper": 5.086031642893852e-10,
+          "cauchy_absolute_upper": 0.009890721074319684,
+          "intersected_interval": [
+            -0.0022725315606133677,
+            -0.002272531052010203
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 10,
+          "projected_interval": [
+            -9.187720607363351e-05,
+            -9.187665076387006e-05
+          ],
+          "independent_box_width_upper": 5.553097634406744e-10,
+          "cauchy_absolute_upper": 0.009890721074319677,
+          "intersected_interval": [
+            -9.187720607363351e-05,
+            -9.187665076387006e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 11,
+          "projected_interval": [
+            -0.0001434718308666469,
+            -0.00014347125137164894
+          ],
+          "independent_box_width_upper": 5.794949979518629e-10,
+          "cauchy_absolute_upper": 0.009890721074319675,
+          "intersected_interval": [
+            -0.0001434718308666469,
+            -0.00014347125137164894
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 12,
+          "projected_interval": [
+            -0.0005186097263577172,
+            -0.0005186089919593151
+          ],
+          "independent_box_width_upper": 7.343984020017612e-10,
+          "cauchy_absolute_upper": 0.009890721074319691,
+          "intersected_interval": [
+            -0.0005186097263577172,
+            -0.0005186089919593151
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 13,
+          "projected_interval": [
+            0.0006772393865699672,
+            0.0006772400617230415
+          ],
+          "independent_box_width_upper": 6.751530742055532e-10,
+          "cauchy_absolute_upper": 0.009890721074319694,
+          "intersected_interval": [
+            0.0006772393865699672,
+            0.0006772400617230415
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 14,
+          "projected_interval": [
+            -0.0011245060893974573,
+            -0.0011245054458563742
+          ],
+          "independent_box_width_upper": 6.43541082763934e-10,
+          "cauchy_absolute_upper": 0.009890721074319651,
+          "intersected_interval": [
+            -0.0011245060893974573,
+            -0.0011245054458563742
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 15,
+          "projected_interval": [
+            0.0010869454571778715,
+            0.0010869462845207946
+          ],
+          "independent_box_width_upper": 8.27342922906016e-10,
+          "cauchy_absolute_upper": 0.00989072107431969,
+          "intersected_interval": [
+            0.0010869454571778715,
+            0.0010869462845207946
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 16,
+          "projected_interval": [
+            0.0003736436221024174,
+            0.00037364447672543215
+          ],
+          "independent_box_width_upper": 8.546230147285983e-10,
+          "cauchy_absolute_upper": 0.009890721074319705,
+          "intersected_interval": [
+            0.0003736436221024174,
+            0.00037364447672543215
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 17,
+          "projected_interval": [
+            0.0010868796425197507,
+            0.0010868805280596725
+          ],
+          "independent_box_width_upper": 8.855399213688864e-10,
+          "cauchy_absolute_upper": 0.009890721074319687,
+          "intersected_interval": [
+            0.0010868796425197507,
+            0.0010868805280596725
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 18,
+          "projected_interval": [
+            -0.0001578961647443702,
+            -0.00015789510808591952
+          ],
+          "independent_box_width_upper": 1.0566584506654133e-09,
+          "cauchy_absolute_upper": 0.009890721074319687,
+          "intersected_interval": [
+            -0.0001578961647443702,
+            -0.00015789510808591952
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 19,
+          "projected_interval": [
+            -0.0014317886723646826,
+            -0.0014317876197338679
+          ],
+          "independent_box_width_upper": 1.0526308147000433e-09,
+          "cauchy_absolute_upper": 0.009890721074319677,
+          "intersected_interval": [
+            -0.0014317886723646826,
+            -0.0014317876197338679
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 20,
+          "projected_interval": [
+            0.0007253988072200724,
+            0.0007253999596210302
+          ],
+          "independent_box_width_upper": 1.152400957654698e-09,
+          "cauchy_absolute_upper": 0.009890721074319665,
+          "intersected_interval": [
+            0.0007253988072200724,
+            0.0007253999596210302
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 21,
+          "projected_interval": [
+            -0.0007261607563411744,
+            -0.0007261595000151969
+          ],
+          "independent_box_width_upper": 1.2563259774487866e-09,
+          "cauchy_absolute_upper": 0.00989072107431966,
+          "intersected_interval": [
+            -0.0007261607563411744,
+            -0.0007261595000151969
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 22,
+          "projected_interval": [
+            7.193419916953226e-05,
+            7.193533812892232e-05
+          ],
+          "independent_box_width_upper": 1.1389593900320697e-09,
+          "cauchy_absolute_upper": 0.009890721074319696,
+          "intersected_interval": [
+            7.193419916953226e-05,
+            7.193533812892232e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 23,
+          "projected_interval": [
+            -0.0006840171960047118,
+            -0.0006840160454899043
+          ],
+          "independent_box_width_upper": 1.1505148073256704e-09,
+          "cauchy_absolute_upper": 0.009890721074319672,
+          "intersected_interval": [
+            -0.0006840171960047118,
+            -0.0006840160454899043
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 24,
+          "projected_interval": [
+            0.0029597501895697155,
+            0.0029597515614566148
+          ],
+          "independent_box_width_upper": 1.3718868990518307e-09,
+          "cauchy_absolute_upper": 0.009890721074319686,
+          "intersected_interval": [
+            0.0029597501895697155,
+            0.0029597515614566148
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 25,
+          "projected_interval": [
+            0.00045543762427590554,
+            0.0004554390889016673
+          ],
+          "independent_box_width_upper": 1.464625761711283e-09,
+          "cauchy_absolute_upper": 0.00989072107431968,
+          "intersected_interval": [
+            0.00045543762427590554,
+            0.0004554390889016673
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 26,
+          "projected_interval": [
+            -0.0006253992246503157,
+            -0.000625397555695748
+          ],
+          "independent_box_width_upper": 1.6689545676962003e-09,
+          "cauchy_absolute_upper": 0.009890721074319656,
+          "intersected_interval": [
+            -0.0006253992246503157,
+            -0.000625397555695748
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 27,
+          "projected_interval": [
+            6.493239879201338e-06,
+            6.494574098964e-06
+          ],
+          "independent_box_width_upper": 1.3342197626605912e-09,
+          "cauchy_absolute_upper": 0.009890721074319687,
+          "intersected_interval": [
+            6.493239879201338e-06,
+            6.494574098964e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 28,
+          "projected_interval": [
+            0.0010284393321133042,
+            0.0010284410012121059
+          ],
+          "independent_box_width_upper": 1.669098801437635e-09,
+          "cauchy_absolute_upper": 0.009890721074319693,
+          "intersected_interval": [
+            0.0010284393321133042,
+            0.0010284410012121059
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 29,
+          "projected_interval": [
+            -0.00028314452882008005,
+            -0.000283143037489982
+          ],
+          "independent_box_width_upper": 1.491330097994901e-09,
+          "cauchy_absolute_upper": 0.009890721074319682,
+          "intersected_interval": [
+            -0.00028314452882008005,
+            -0.000283143037489982
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 30,
+          "projected_interval": [
+            0.00012563631365439173,
+            0.0001256380575877775
+          ],
+          "independent_box_width_upper": 1.7439333857463856e-09,
+          "cauchy_absolute_upper": 0.009890721074319677,
+          "intersected_interval": [
+            0.00012563631365439173,
+            0.0001256380575877775
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 31,
+          "projected_interval": [
+            5.227548541965037e-06,
+            5.2294891816843705e-06
+          ],
+          "independent_box_width_upper": 1.9406397193326717e-09,
+          "cauchy_absolute_upper": 0.009890721074319701,
+          "intersected_interval": [
+            5.227548541965037e-06,
+            5.2294891816843705e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 32,
+          "projected_interval": [
+            0.0004667223142171507,
+            0.0004667243911707574
+          ],
+          "independent_box_width_upper": 2.0769536066553338e-09,
+          "cauchy_absolute_upper": 0.009890721074319682,
+          "intersected_interval": [
+            0.0004667223142171507,
+            0.0004667243911707574
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 33,
+          "projected_interval": [
+            0.0008468290078657352,
+            0.0008468309764930474
+          ],
+          "independent_box_width_upper": 1.9686273120751264e-09,
+          "cauchy_absolute_upper": 0.009890721074319672,
+          "intersected_interval": [
+            0.0008468290078657352,
+            0.0008468309764930474
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 34,
+          "projected_interval": [
+            9.128317475066973e-05,
+            9.128586315540379e-05
+          ],
+          "independent_box_width_upper": 2.6884047340485955e-09,
+          "cauchy_absolute_upper": 0.009890721074319687,
+          "intersected_interval": [
+            9.128317475066973e-05,
+            9.128586315540379e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 35,
+          "projected_interval": [
+            0.00011157571540165052,
+            0.00011157838893377846
+          ],
+          "independent_box_width_upper": 2.6735321279287072e-09,
+          "cauchy_absolute_upper": 0.009890721074319648,
+          "intersected_interval": [
+            0.00011157571540165052,
+            0.00011157838893377846
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 36,
+          "projected_interval": [
+            0.0007358751418247081,
+            0.0007358781911396995
+          ],
+          "independent_box_width_upper": 3.0493149912610263e-09,
+          "cauchy_absolute_upper": 0.009890721074319632,
+          "intersected_interval": [
+            0.0007358751418247081,
+            0.0007358781911396995
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 37,
+          "projected_interval": [
+            -7.860456079243943e-05,
+            -7.860158528075222e-05
+          ],
+          "independent_box_width_upper": 2.9755116871860644e-09,
+          "cauchy_absolute_upper": 0.009890721074319675,
+          "intersected_interval": [
+            -7.860456079243943e-05,
+            -7.860158528075222e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 38,
+          "projected_interval": [
+            -0.00045755108775559944,
+            -0.00045754773773879805
+          ],
+          "independent_box_width_upper": 3.3500168013746213e-09,
+          "cauchy_absolute_upper": 0.009890721074319661,
+          "intersected_interval": [
+            -0.00045755108775559944,
+            -0.00045754773773879805
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 39,
+          "projected_interval": [
+            -7.087950721672875e-05,
+            -7.087630037612204e-05
+          ],
+          "independent_box_width_upper": 3.2068406066978504e-09,
+          "cauchy_absolute_upper": 0.009890721074319698,
+          "intersected_interval": [
+            -7.087950721672875e-05,
+            -7.087630037612204e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 40,
+          "projected_interval": [
+            0.00012449326756132438,
+            0.00012449709516558328
+          ],
+          "independent_box_width_upper": 3.827604258876281e-09,
+          "cauchy_absolute_upper": 0.009890721074319668,
+          "intersected_interval": [
+            0.00012449326756132438,
+            0.00012449709516558328
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 41,
+          "projected_interval": [
+            0.0003955331328120948,
+            0.0003955367639413809
+          ],
+          "independent_box_width_upper": 3.6311292860484337e-09,
+          "cauchy_absolute_upper": 0.009890721074319658,
+          "intersected_interval": [
+            0.0003955331328120948,
+            0.0003955367639413809
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 42,
+          "projected_interval": [
+            0.0001549598357077968,
+            0.00015496401561708868
+          ],
+          "independent_box_width_upper": 4.179909291845921e-09,
+          "cauchy_absolute_upper": 0.00989072107431965,
+          "intersected_interval": [
+            0.0001549598357077968,
+            0.00015496401561708868
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 43,
+          "projected_interval": [
+            -0.0009147206518573979,
+            -0.0009147158241834904
+          ],
+          "independent_box_width_upper": 4.827673907386342e-09,
+          "cauchy_absolute_upper": 0.009890721074319654,
+          "intersected_interval": [
+            -0.0009147206518573979,
+            -0.0009147158241834904
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 44,
+          "projected_interval": [
+            -0.0005486392775600173,
+            -0.0005486341637989223
+          ],
+          "independent_box_width_upper": 5.1137610948478405e-09,
+          "cauchy_absolute_upper": 0.009890721074319722,
+          "intersected_interval": [
+            -0.0005486392775600173,
+            -0.0005486341637989223
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 45,
+          "projected_interval": [
+            0.0005901207844823647,
+            0.0005901259805553587
+          ],
+          "independent_box_width_upper": 5.1960729939461215e-09,
+          "cauchy_absolute_upper": 0.009890721074319656,
+          "intersected_interval": [
+            0.0005901207844823647,
+            0.0005901259805553587
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 46,
+          "projected_interval": [
+            0.0001655371326564398,
+            0.00016554303696206078
+          ],
+          "independent_box_width_upper": 5.904305620955797e-09,
+          "cauchy_absolute_upper": 0.009890721074319727,
+          "intersected_interval": [
+            0.0001655371326564398,
+            0.00016554303696206078
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 47,
+          "projected_interval": [
+            -0.00040984894543418275,
+            -0.0004098420762204918
+          ],
+          "independent_box_width_upper": 6.869213690895063e-09,
+          "cauchy_absolute_upper": 0.009890721074319639,
+          "intersected_interval": [
+            -0.00040984894543418275,
+            -0.0004098420762204918
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 48,
+          "projected_interval": [
+            0.0008462633137758113,
+            0.0008462711034774907
+          ],
+          "independent_box_width_upper": 7.78970167918011e-09,
+          "cauchy_absolute_upper": 0.009890721074319684,
+          "intersected_interval": [
+            0.0008462633137758113,
+            0.0008462711034774907
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 49,
+          "projected_interval": [
+            4.6034063592184856e-05,
+            4.6042273462144555e-05
+          ],
+          "independent_box_width_upper": 8.209869959697843e-09,
+          "cauchy_absolute_upper": 0.009890721074319713,
+          "intersected_interval": [
+            4.6034063592184856e-05,
+            4.6042273462144555e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 50,
+          "projected_interval": [
+            -0.0003008999950834019,
+            -0.00030087759584204103
+          ],
+          "independent_box_width_upper": 2.239924136078249e-08,
+          "cauchy_absolute_upper": 0.009890721074319795,
+          "intersected_interval": [
+            -0.0003008999950834019,
+            -0.00030087759584204103
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 51,
+          "projected_interval": [
+            0.0006541719896942398,
+            0.0006549729651961092
+          ],
+          "independent_box_width_upper": 8.009755018693113e-07,
+          "cauchy_absolute_upper": 0.009890721074320227,
+          "intersected_interval": [
+            0.0006541719896942398,
+            0.0006549729651961092
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 52,
+          "projected_interval": [
+            -0.00046143421109034213,
+            -0.000458554059879237
+          ],
+          "independent_box_width_upper": 2.880151211105071e-06,
+          "cauchy_absolute_upper": 0.009890721074318966,
+          "intersected_interval": [
+            -0.00046143421109034213,
+            -0.000458554059879237
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 53,
+          "projected_interval": [
+            0.00025014684719639553,
+            0.0002553913442629765
+          ],
+          "independent_box_width_upper": 5.2444970665809304e-06,
+          "cauchy_absolute_upper": 0.009890721074316941,
+          "intersected_interval": [
+            0.00025014684719639553,
+            0.0002553913442629765
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 54,
+          "projected_interval": [
+            -6.344215575719216e-05,
+            -5.068334109649824e-05
+          ],
+          "independent_box_width_upper": 1.2758814660693907e-05,
+          "cauchy_absolute_upper": 0.009890721074316674,
+          "intersected_interval": [
+            -6.344215575719216e-05,
+            -5.068334109649824e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 55,
+          "projected_interval": [
+            0.0005840116487717031,
+            0.0006117362241098518
+          ],
+          "independent_box_width_upper": 2.772457533814852e-05,
+          "cauchy_absolute_upper": 0.00989072107433862,
+          "intersected_interval": [
+            0.0005840116487717031,
+            0.0006117362241098518
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 56,
+          "projected_interval": [
+            -0.00033168225511939005,
+            0.0023381114412253903
+          ],
+          "independent_box_width_upper": 0.00266979369634478,
+          "cauchy_absolute_upper": 0.009890721078761709,
+          "intersected_interval": [
+            -0.00033168225511939005,
+            0.0023381114412253903
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 57,
+          "projected_interval": [
+            -1.9455201533508193,
+            1.9461328084685903
+          ],
+          "independent_box_width_upper": 3.8916529618194096,
+          "cauchy_absolute_upper": 0.009890692193892155,
+          "intersected_interval": [
+            -0.009890692193892155,
+            0.009890692193892155
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 58,
+          "projected_interval": [
+            -1615.3968294845174,
+            1615.385022533048
+          ],
+          "independent_box_width_upper": 3230.781852017565,
+          "cauchy_absolute_upper": 0.010280362273304608,
+          "intersected_interval": [
+            -0.010280362273304608,
+            0.010280362273304608
+          ],
+          "intersected_contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 1,
+      "output_side": 2,
+      "index": 33433,
+      "derivative_interval": [
+        0.0028613076915355415,
+        0.002861307691535542
+      ],
+      "column_square_upper": 1.7987580295871914e-05,
+      "rows": [
+        {
+          "direction": 1,
+          "projected_interval": [
+            7.675187681404821e-06,
+            7.675187712833985e-06
+          ],
+          "independent_box_width_upper": 3.1429163025187967e-14,
+          "cauchy_absolute_upper": 1.2135311679931037e-05,
+          "intersected_interval": [
+            7.675187681404821e-06,
+            7.675187712833985e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 2,
+          "projected_interval": [
+            -2.122075756394583e-06,
+            -2.122075649027815e-06
+          ],
+          "independent_box_width_upper": 1.0736676737090809e-13,
+          "cauchy_absolute_upper": 1.2135311679931111e-05,
+          "intersected_interval": [
+            -2.122075756394583e-06,
+            -2.122075649027815e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 3,
+          "projected_interval": [
+            -9.562504918118348e-07,
+            -9.562503868177738e-07
+          ],
+          "independent_box_width_upper": 1.0499406094768814e-13,
+          "cauchy_absolute_upper": 1.2135311679931094e-05,
+          "intersected_interval": [
+            -9.562504918118348e-07,
+            -9.562503868177738e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 4,
+          "projected_interval": [
+            2.5791636225957744e-07,
+            2.579165139137623e-07
+          ],
+          "independent_box_width_upper": 1.5165418483014576e-13,
+          "cauchy_absolute_upper": 1.2135311679931182e-05,
+          "intersected_interval": [
+            2.5791636225957744e-07,
+            2.579165139137623e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 5,
+          "projected_interval": [
+            2.2521117387992887e-06,
+            2.252111913200069e-06
+          ],
+          "independent_box_width_upper": 1.7440078005178737e-13,
+          "cauchy_absolute_upper": 1.2135311679931105e-05,
+          "intersected_interval": [
+            2.2521117387992887e-06,
+            2.252111913200069e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 6,
+          "projected_interval": [
+            3.593927678881353e-06,
+            3.593927902154498e-06
+          ],
+          "independent_box_width_upper": 2.2327314479847242e-13,
+          "cauchy_absolute_upper": 1.2135311679931125e-05,
+          "intersected_interval": [
+            3.593927678881353e-06,
+            3.593927902154498e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 7,
+          "projected_interval": [
+            -1.3164528616032541e-06,
+            -1.3164526133027107e-06
+          ],
+          "independent_box_width_upper": 2.483005431677357e-13,
+          "cauchy_absolute_upper": 1.21353116799311e-05,
+          "intersected_interval": [
+            -1.3164528616032541e-06,
+            -1.3164526133027107e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 8,
+          "projected_interval": [
+            -2.3054154006968137e-06,
+            -2.305415157136953e-06
+          ],
+          "independent_box_width_upper": 2.4355986003436346e-13,
+          "cauchy_absolute_upper": 1.2135311679931091e-05,
+          "intersected_interval": [
+            -2.3054154006968137e-06,
+            -2.305415157136953e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 9,
+          "projected_interval": [
+            -8.814698965934441e-07,
+            -8.814695993449419e-07
+          ],
+          "independent_box_width_upper": 2.9724850218794256e-13,
+          "cauchy_absolute_upper": 1.2135311679931125e-05,
+          "intersected_interval": [
+            -8.814698965934441e-07,
+            -8.814695993449419e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 10,
+          "projected_interval": [
+            -1.0564221224577152e-06,
+            -1.0564217979119645e-06
+          ],
+          "independent_box_width_upper": 3.245457503197704e-13,
+          "cauchy_absolute_upper": 1.2135311679931116e-05,
+          "intersected_interval": [
+            -1.0564221224577152e-06,
+            -1.0564217979119645e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 11,
+          "projected_interval": [
+            -1.967122896397599e-06,
+            -1.967122557717008e-06
+          ],
+          "independent_box_width_upper": 3.386805906309279e-13,
+          "cauchy_absolute_upper": 1.2135311679931113e-05,
+          "intersected_interval": [
+            -1.967122896397599e-06,
+            -1.967122557717008e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 12,
+          "projected_interval": [
+            1.5330245436110313e-06,
+            1.533024972823511e-06
+          ],
+          "independent_box_width_upper": 4.292124793659276e-13,
+          "cauchy_absolute_upper": 1.2135311679931132e-05,
+          "intersected_interval": [
+            1.5330245436110313e-06,
+            1.533024972823511e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 13,
+          "projected_interval": [
+            -7.845231243000002e-07,
+            -7.845227297129148e-07
+          ],
+          "independent_box_width_upper": 3.9458708522747866e-13,
+          "cauchy_absolute_upper": 1.2135311679931137e-05,
+          "intersected_interval": [
+            -7.845231243000002e-07,
+            -7.845227297129148e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 14,
+          "projected_interval": [
+            9.748541736526368e-07,
+            9.748545497643807e-07
+          ],
+          "independent_box_width_upper": 3.761117438210625e-13,
+          "cauchy_absolute_upper": 1.2135311679931083e-05,
+          "intersected_interval": [
+            9.748541736526368e-07,
+            9.748545497643807e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 15,
+          "projected_interval": [
+            -2.291677709545472e-06,
+            -2.2916772260124105e-06
+          ],
+          "independent_box_width_upper": 4.835330608593877e-13,
+          "cauchy_absolute_upper": 1.213531167993113e-05,
+          "intersected_interval": [
+            -2.291677709545472e-06,
+            -2.2916772260124105e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 16,
+          "projected_interval": [
+            5.198145652617882e-07,
+            5.198150647384509e-07
+          ],
+          "independent_box_width_upper": 4.994766626010612e-13,
+          "cauchy_absolute_upper": 1.2135311679931149e-05,
+          "intersected_interval": [
+            5.198145652617882e-07,
+            5.198150647384509e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 17,
+          "projected_interval": [
+            -4.5141434096045215e-07,
+            -4.514138234146841e-07
+          ],
+          "independent_box_width_upper": 5.17545768057451e-13,
+          "cauchy_absolute_upper": 1.2135311679931128e-05,
+          "intersected_interval": [
+            -4.5141434096045215e-07,
+            -4.514138234146841e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 18,
+          "projected_interval": [
+            -1.5278888795799143e-06,
+            -1.5278882620254752e-06
+          ],
+          "independent_box_width_upper": 6.175544391128515e-13,
+          "cauchy_absolute_upper": 1.2135311679931128e-05,
+          "intersected_interval": [
+            -1.5278888795799143e-06,
+            -1.5278882620254752e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 19,
+          "projected_interval": [
+            7.388665360984228e-07,
+            7.38867151298946e-07
+          ],
+          "independent_box_width_upper": 6.152005231140382e-13,
+          "cauchy_absolute_upper": 1.2135311679931115e-05,
+          "intersected_interval": [
+            7.388665360984228e-07,
+            7.38867151298946e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 20,
+          "projected_interval": [
+            6.534432671010065e-08,
+            6.534500022037814e-08
+          ],
+          "independent_box_width_upper": 6.735102774830292e-13,
+          "cauchy_absolute_upper": 1.2135311679931101e-05,
+          "intersected_interval": [
+            6.534432671010065e-08,
+            6.534500022037814e-08
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 21,
+          "projected_interval": [
+            1.7667011420909707e-07,
+            1.7667084845740966e-07
+          ],
+          "independent_box_width_upper": 7.342483125619066e-13,
+          "cauchy_absolute_upper": 1.2135311679931094e-05,
+          "intersected_interval": [
+            1.7667011420909707e-07,
+            1.7667084845740966e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 22,
+          "projected_interval": [
+            -1.8972735868809935e-07,
+            -1.8972669303362262e-07
+          ],
+          "independent_box_width_upper": 6.656544767099872e-13,
+          "cauchy_absolute_upper": 1.2135311679931137e-05,
+          "intersected_interval": [
+            -1.8972735868809935e-07,
+            -1.8972669303362262e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 23,
+          "projected_interval": [
+            1.567546996054099e-06,
+            1.5675476684620338e-06
+          ],
+          "independent_box_width_upper": 6.724079344386919e-13,
+          "cauchy_absolute_upper": 1.2135311679931108e-05,
+          "intersected_interval": [
+            1.567546996054099e-06,
+            1.5675476684620338e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 24,
+          "projected_interval": [
+            8.821012636153648e-07,
+            8.821020654022099e-07
+          ],
+          "independent_box_width_upper": 8.017868449252517e-13,
+          "cauchy_absolute_upper": 1.2135311679931125e-05,
+          "intersected_interval": [
+            8.821012636153648e-07,
+            8.821020654022099e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 25,
+          "projected_interval": [
+            -2.657605732873742e-07,
+            -2.65759717300144e-07
+          ],
+          "independent_box_width_upper": 8.559872301612473e-13,
+          "cauchy_absolute_upper": 1.213531167993112e-05,
+          "intersected_interval": [
+            -2.657605732873742e-07,
+            -2.65759717300144e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 26,
+          "projected_interval": [
+            2.804443048542938e-07,
+            2.804452802596408e-07
+          ],
+          "independent_box_width_upper": 9.75405346898843e-13,
+          "cauchy_absolute_upper": 1.213531167993109e-05,
+          "intersected_interval": [
+            2.804443048542938e-07,
+            2.804452802596408e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 27,
+          "projected_interval": [
+            -2.2681787233546226e-07,
+            -2.2681709256283323e-07
+          ],
+          "independent_box_width_upper": 7.797726290066788e-13,
+          "cauchy_absolute_upper": 1.2135311679931128e-05,
+          "intersected_interval": [
+            -2.2681787233546226e-07,
+            -2.2681709256283323e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 28,
+          "projected_interval": [
+            -2.118688924164799e-07,
+            -2.1186791692683485e-07
+          ],
+          "independent_box_width_upper": 9.75489645012158e-13,
+          "cauchy_absolute_upper": 1.2135311679931133e-05,
+          "intersected_interval": [
+            -2.118688924164799e-07,
+            -2.1186791692683485e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 29,
+          "projected_interval": [
+            1.365621885896613e-06,
+            1.3656227574909506e-06
+          ],
+          "independent_box_width_upper": 8.715943375369628e-13,
+          "cauchy_absolute_upper": 1.2135311679931122e-05,
+          "intersected_interval": [
+            1.365621885896613e-06,
+            1.3656227574909506e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 30,
+          "projected_interval": [
+            6.923541261786549e-07,
+            6.923551454046928e-07
+          ],
+          "independent_box_width_upper": 1.0192260378458516e-12,
+          "cauchy_absolute_upper": 1.2135311679931115e-05,
+          "intersected_interval": [
+            6.923541261786549e-07,
+            6.923551454046928e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 31,
+          "projected_interval": [
+            -2.1440137870409384e-07,
+            -2.1440024451482533e-07
+          ],
+          "independent_box_width_upper": 1.1341892685044435e-12,
+          "cauchy_absolute_upper": 1.2135311679931145e-05,
+          "intersected_interval": [
+            -2.1440137870409384e-07,
+            -2.1440024451482533e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 32,
+          "projected_interval": [
+            -1.4005814423905707e-07,
+            -1.4005693038237667e-07
+          ],
+          "independent_box_width_upper": 1.2138566803743152e-12,
+          "cauchy_absolute_upper": 1.2135311679931122e-05,
+          "intersected_interval": [
+            -1.4005814423905707e-07,
+            -1.4005693038237667e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 33,
+          "projected_interval": [
+            1.9586068746728175e-07,
+            1.9586183801364293e-07
+          ],
+          "independent_box_width_upper": 1.150546361151044e-12,
+          "cauchy_absolute_upper": 1.2135311679931108e-05,
+          "intersected_interval": [
+            1.9586068746728175e-07,
+            1.9586183801364293e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 34,
+          "projected_interval": [
+            5.273066259120337e-07,
+            5.273081971257784e-07
+          ],
+          "independent_box_width_upper": 1.5712137444476068e-12,
+          "cauchy_absolute_upper": 1.2135311679931127e-05,
+          "intersected_interval": [
+            5.273066259120337e-07,
+            5.273081971257784e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 35,
+          "projected_interval": [
+            3.3412664566037896e-07,
+            3.3412820818196295e-07
+          ],
+          "independent_box_width_upper": 1.5625215839237222e-12,
+          "cauchy_absolute_upper": 1.213531167993108e-05,
+          "intersected_interval": [
+            3.3412664566037896e-07,
+            3.3412820818196295e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 36,
+          "projected_interval": [
+            4.4663400043472884e-07,
+            4.4663578257919814e-07
+          ],
+          "independent_box_width_upper": 1.782144469269988e-12,
+          "cauchy_absolute_upper": 1.2135311679931059e-05,
+          "intersected_interval": [
+            4.4663400043472884e-07,
+            4.4663578257919814e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 37,
+          "projected_interval": [
+            -2.787576437076749e-07,
+            -2.78755904696879e-07
+          ],
+          "independent_box_width_upper": 1.739010795845821e-12,
+          "cauchy_absolute_upper": 1.2135311679931113e-05,
+          "intersected_interval": [
+            -2.787576437076749e-07,
+            -2.78755904696879e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 38,
+          "projected_interval": [
+            6.873815450188139e-07,
+            6.873835029057228e-07
+          ],
+          "independent_box_width_upper": 1.957886908637937e-12,
+          "cauchy_absolute_upper": 1.2135311679931096e-05,
+          "intersected_interval": [
+            6.873815450188139e-07,
+            6.873835029057228e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 39,
+          "projected_interval": [
+            -4.446825071140503e-08,
+            -4.446637650252e-08
+          ],
+          "independent_box_width_upper": 1.874208885027536e-12,
+          "cauchy_absolute_upper": 1.2135311679931142e-05,
+          "intersected_interval": [
+            -4.446825071140503e-08,
+            -4.446637650252e-08
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 40,
+          "projected_interval": [
+            1.0716660365770392e-06,
+            1.0716682735856043e-06
+          ],
+          "independent_box_width_upper": 2.237008564920153e-12,
+          "cauchy_absolute_upper": 1.2135311679931105e-05,
+          "intersected_interval": [
+            1.0716660365770392e-06,
+            1.0716682735856043e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 41,
+          "projected_interval": [
+            1.475890251974459e-07,
+            1.4759114737799511e-07
+          ],
+          "independent_box_width_upper": 2.1221805491918705e-12,
+          "cauchy_absolute_upper": 1.2135311679931091e-05,
+          "intersected_interval": [
+            1.475890251974459e-07,
+            1.4759114737799511e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 42,
+          "projected_interval": [
+            -1.2377854713125142e-07,
+            -1.2377610422120698e-07
+          ],
+          "independent_box_width_upper": 2.4429100444028676e-12,
+          "cauchy_absolute_upper": 1.2135311679931081e-05,
+          "intersected_interval": [
+            -1.2377854713125142e-07,
+            -1.2377610422120698e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 43,
+          "projected_interval": [
+            -1.8113621341762715e-07,
+            -1.8113339192743506e-07
+          ],
+          "independent_box_width_upper": 2.8214901920543228e-12,
+          "cauchy_absolute_upper": 1.2135311679931086e-05,
+          "intersected_interval": [
+            -1.8113621341762715e-07,
+            -1.8113339192743506e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 44,
+          "projected_interval": [
+            -5.292516882546148e-07,
+            -5.292486995633616e-07
+          ],
+          "independent_box_width_upper": 2.9886912529398643e-12,
+          "cauchy_absolute_upper": 1.213531167993117e-05,
+          "intersected_interval": [
+            -5.292516882546148e-07,
+            -5.292486995633616e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 45,
+          "projected_interval": [
+            -8.039890977546894e-07,
+            -8.039860609569813e-07
+          ],
+          "independent_box_width_upper": 3.0367977079958655e-12,
+          "cauchy_absolute_upper": 1.213531167993109e-05,
+          "intersected_interval": [
+            -8.039890977546894e-07,
+            -8.039860609569813e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 46,
+          "projected_interval": [
+            -4.2117158247042566e-07,
+            -4.211681317526001e-07
+          ],
+          "independent_box_width_upper": 3.450717825468136e-12,
+          "cauchy_absolute_upper": 1.2135311679931177e-05,
+          "intersected_interval": [
+            -4.2117158247042566e-07,
+            -4.211681317526001e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 47,
+          "projected_interval": [
+            2.769374825836672e-07,
+            2.7694149723325606e-07
+          ],
+          "independent_box_width_upper": 4.014649588854915e-12,
+          "cauchy_absolute_upper": 1.2135311679931069e-05,
+          "intersected_interval": [
+            2.769374825836672e-07,
+            2.7694149723325606e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 48,
+          "projected_interval": [
+            -7.717845789697394e-08,
+            -7.717390527653237e-08
+          ],
+          "independent_box_width_upper": 4.5526204415537415e-12,
+          "cauchy_absolute_upper": 1.2135311679931125e-05,
+          "intersected_interval": [
+            -7.717845789697394e-08,
+            -7.717390527653237e-08
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 49,
+          "projected_interval": [
+            3.1263229278311263e-07,
+            3.126370909671155e-07
+          ],
+          "independent_box_width_upper": 4.798184002824409e-12,
+          "cauchy_absolute_upper": 1.213531167993116e-05,
+          "intersected_interval": [
+            3.1263229278311263e-07,
+            3.126370909671155e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 50,
+          "projected_interval": [
+            2.9121420058791006e-08,
+            2.913451109210331e-08
+          ],
+          "independent_box_width_upper": 1.3091033312301047e-11,
+          "cauchy_absolute_upper": 1.2135311679931259e-05,
+          "intersected_interval": [
+            2.9121420058791006e-08,
+            2.913451109210331e-08
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 51,
+          "projected_interval": [
+            8.334937867134633e-08,
+            8.381750153050927e-08
+          ],
+          "independent_box_width_upper": 4.681228591629324e-10,
+          "cauchy_absolute_upper": 1.213531167993179e-05,
+          "intersected_interval": [
+            8.334937867134633e-08,
+            8.381750153050927e-08
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 52,
+          "projected_interval": [
+            8.806156764373495e-09,
+            1.0489434987410197e-08
+          ],
+          "independent_box_width_upper": 1.6832782230367007e-09,
+          "cauchy_absolute_upper": 1.2135311679930242e-05,
+          "intersected_interval": [
+            8.806156764373495e-09,
+            1.0489434987410197e-08
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 53,
+          "projected_interval": [
+            5.564539591888581e-07,
+            5.595190578772103e-07
+          ],
+          "independent_box_width_upper": 3.065098688352049e-09,
+          "cauchy_absolute_upper": 1.2135311679927759e-05,
+          "intersected_interval": [
+            5.564539591888581e-07,
+            5.595190578772103e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 54,
+          "projected_interval": [
+            -1.994579296957042e-07,
+            -1.9200115632895095e-07
+          ],
+          "independent_box_width_upper": 7.456773366753216e-09,
+          "cauchy_absolute_upper": 1.213531167992743e-05,
+          "intersected_interval": [
+            -1.994579296957042e-07,
+            -1.9200115632895095e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 55,
+          "projected_interval": [
+            8.723343318896484e-07,
+            8.885377081818401e-07
+          ],
+          "independent_box_width_upper": 1.620337629219171e-08,
+          "cauchy_absolute_upper": 1.2135311679954356e-05,
+          "intersected_interval": [
+            8.723343318896484e-07,
+            8.885377081818401e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 56,
+          "projected_interval": [
+            -8.152262427746394e-07,
+            7.451104438056837e-07
+          ],
+          "independent_box_width_upper": 1.560336686580323e-06,
+          "cauchy_absolute_upper": 1.2135311685381218e-05,
+          "intersected_interval": [
+            -8.152262427746394e-07,
+            7.451104438056837e-07
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 57,
+          "projected_interval": [
+            -0.0011369719573597985,
+            0.0011374692493789937
+          ],
+          "independent_box_width_upper": 0.002274441206738792,
+          "cauchy_absolute_upper": 1.2135276245407506e-05,
+          "intersected_interval": [
+            -1.2135276245407506e-05,
+            1.2135276245407506e-05
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 58,
+          "projected_interval": [
+            -0.9441059962357246,
+            0.9440951500115465
+          ],
+          "independent_box_width_upper": 1.888201146247271,
+          "cauchy_absolute_upper": 1.261337767304673e-05,
+          "intersected_interval": [
+            -1.261337767304673e-05,
+            1.261337767304673e-05
+          ],
+          "intersected_contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 1,
+      "output_side": 2,
+      "index": 66866,
+      "derivative_interval": [
+        0.9999999993811931,
+        0.9999999993811932
+      ],
+      "column_square_upper": 1.7871662895620237e-05,
+      "rows": [
+        {
+          "direction": 1,
+          "projected_interval": [
+            0.0020351455127863636,
+            0.0020351455338226345
+          ],
+          "independent_box_width_upper": 2.103627025211196e-11,
+          "cauchy_absolute_upper": 0.004227488956047302,
+          "intersected_interval": [
+            0.0020351455127863636,
+            0.0020351455338226345
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 2,
+          "projected_interval": [
+            0.0008328276564853728,
+            0.0008328277283484508
+          ],
+          "independent_box_width_upper": 7.186307798256397e-11,
+          "cauchy_absolute_upper": 0.004227488956047329,
+          "intersected_interval": [
+            0.0008328276564853728,
+            0.0008328277283484508
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 3,
+          "projected_interval": [
+            9.484461001036506e-05,
+            9.484468028533553e-05
+          ],
+          "independent_box_width_upper": 7.027497045592998e-11,
+          "cauchy_absolute_upper": 0.004227488956047322,
+          "intersected_interval": [
+            9.484461001036506e-05,
+            9.484468028533553e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 4,
+          "projected_interval": [
+            5.6400166548647786e-05,
+            5.6400268054326364e-05
+          ],
+          "independent_box_width_upper": 1.015056785715187e-10,
+          "cauchy_absolute_upper": 0.004227488956047353,
+          "intersected_interval": [
+            5.6400166548647786e-05,
+            5.6400268054326364e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 5,
+          "projected_interval": [
+            9.762575769563105e-05,
+            9.762587442613545e-05
+          ],
+          "independent_box_width_upper": 1.1673050438017027e-10,
+          "cauchy_absolute_upper": 0.004227488956047325,
+          "intersected_interval": [
+            9.762575769563105e-05,
+            9.762587442613545e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 6,
+          "projected_interval": [
+            8.864430321645687e-05,
+            8.864445265837321e-05
+          ],
+          "independent_box_width_upper": 1.4944191634052255e-10,
+          "cauchy_absolute_upper": 0.004227488956047333,
+          "intersected_interval": [
+            8.864430321645687e-05,
+            8.864445265837321e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 7,
+          "projected_interval": [
+            -0.0002842785935171011,
+            -0.00028427842732376367
+          ],
+          "independent_box_width_upper": 1.661933373322697e-10,
+          "cauchy_absolute_upper": 0.004227488956047324,
+          "intersected_interval": [
+            -0.0002842785935171011,
+            -0.00028427842732376367
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 8,
+          "projected_interval": [
+            8.784404539259292e-05,
+            8.784420841288044e-05
+          ],
+          "independent_box_width_upper": 1.6302028751110486e-10,
+          "cauchy_absolute_upper": 0.004227488956047321,
+          "intersected_interval": [
+            8.784404539259292e-05,
+            8.784420841288044e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 9,
+          "projected_interval": [
+            8.922745570220421e-05,
+            8.922765465755034e-05
+          ],
+          "independent_box_width_upper": 1.9895534611866763e-10,
+          "cauchy_absolute_upper": 0.004227488956047332,
+          "intersected_interval": [
+            8.922745570220421e-05,
+            8.922765465755034e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 10,
+          "projected_interval": [
+            -7.047430538771474e-05,
+            -7.047408816168476e-05
+          ],
+          "independent_box_width_upper": 2.172260299721643e-10,
+          "cauchy_absolute_upper": 0.00422748895604733,
+          "intersected_interval": [
+            -7.047430538771474e-05,
+            -7.047408816168476e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 11,
+          "projected_interval": [
+            -2.292888602438788e-07,
+            -2.290621734358474e-07
+          ],
+          "independent_box_width_upper": 2.2668680803135486e-10,
+          "cauchy_absolute_upper": 0.004227488956047329,
+          "intersected_interval": [
+            -2.292888602438788e-07,
+            -2.290621734358474e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 12,
+          "projected_interval": [
+            -4.338839617981463e-05,
+            -4.3388108897904866e-05
+          ],
+          "independent_box_width_upper": 2.8728190975735395e-10,
+          "cauchy_absolute_upper": 0.004227488956047336,
+          "intersected_interval": [
+            -4.338839617981463e-05,
+            -4.3388108897904866e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 13,
+          "projected_interval": [
+            4.791912242450855e-06,
+            4.792176348777876e-06
+          ],
+          "independent_box_width_upper": 2.641063270201754e-10,
+          "cauchy_absolute_upper": 0.0042274889560473365,
+          "intersected_interval": [
+            4.791912242450855e-06,
+            4.792176348777876e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 14,
+          "projected_interval": [
+            -3.9629700307514117e-05,
+            -3.962944856716341e-05
+          ],
+          "independent_box_width_upper": 2.517403506951574e-10,
+          "cauchy_absolute_upper": 0.004227488956047318,
+          "intersected_interval": [
+            -3.9629700307514117e-05,
+            -3.962944856716341e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 15,
+          "projected_interval": [
+            -1.926375522777484e-05,
+            -1.9263431587834944e-05
+          ],
+          "independent_box_width_upper": 3.23639939893102e-10,
+          "cauchy_absolute_upper": 0.004227488956047335,
+          "intersected_interval": [
+            -1.926375522777484e-05,
+            -1.9263431587834944e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 16,
+          "projected_interval": [
+            6.253871609385177e-05,
+            6.25390504052159e-05
+          ],
+          "independent_box_width_upper": 3.3431136412037685e-10,
+          "cauchy_absolute_upper": 0.004227488956047341,
+          "intersected_interval": [
+            6.253871609385177e-05,
+            6.25390504052159e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 17,
+          "projected_interval": [
+            -1.166615129494272e-05,
+            -1.166580488950546e-05
+          ],
+          "independent_box_width_upper": 3.4640543725826685e-10,
+          "cauchy_absolute_upper": 0.004227488956047334,
+          "intersected_interval": [
+            -1.166615129494272e-05,
+            -1.166580488950546e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 18,
+          "projected_interval": [
+            -2.385336525863392e-05,
+            -2.3852951915063767e-05
+          ],
+          "independent_box_width_upper": 4.133435701518335e-10,
+          "cauchy_absolute_upper": 0.004227488956047334,
+          "intersected_interval": [
+            -2.385336525863392e-05,
+            -2.3852951915063767e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 19,
+          "projected_interval": [
+            3.2505022256998844e-05,
+            3.250543402503883e-05
+          ],
+          "independent_box_width_upper": 4.117680399783629e-10,
+          "cauchy_absolute_upper": 0.00422748895604733,
+          "intersected_interval": [
+            3.2505022256998844e-05,
+            3.250543402503883e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 20,
+          "projected_interval": [
+            -5.225543936215162e-06,
+            -5.2250931400985805e-06
+          ],
+          "independent_box_width_upper": 4.5079611658063585e-10,
+          "cauchy_absolute_upper": 0.004227488956047324,
+          "intersected_interval": [
+            -5.225543936215162e-06,
+            -5.2250931400985805e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 21,
+          "projected_interval": [
+            0.00013736674628078786,
+            0.0001373672377302858
+          ],
+          "independent_box_width_upper": 4.914494979196087e-10,
+          "cauchy_absolute_upper": 0.004227488956047322,
+          "intersected_interval": [
+            0.00013736674628078786,
+            0.0001373672377302858
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 22,
+          "projected_interval": [
+            0.00017159906429615364,
+            0.00017159950983419904
+          ],
+          "independent_box_width_upper": 4.455380453724403e-10,
+          "cauchy_absolute_upper": 0.004227488956047337,
+          "intersected_interval": [
+            0.00017159906429615364,
+            0.00017159950983419904
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 23,
+          "projected_interval": [
+            -8.098901045420192e-05,
+            -8.09885603959092e-05
+          ],
+          "independent_box_width_upper": 4.50058292701054e-10,
+          "cauchy_absolute_upper": 0.004227488956047327,
+          "intersected_interval": [
+            -8.098901045420192e-05,
+            -8.09885603959092e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 24,
+          "projected_interval": [
+            -0.0002752360341945601,
+            -0.00027523549753995
+          ],
+          "independent_box_width_upper": 5.366546100382373e-10,
+          "cauchy_absolute_upper": 0.004227488956047333,
+          "intersected_interval": [
+            -0.0002752360341945601,
+            -0.00027523549753995
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 25,
+          "projected_interval": [
+            -3.395294919472266e-05,
+            -3.3952376262531165e-05
+          ],
+          "independent_box_width_upper": 5.729321914930643e-10,
+          "cauchy_absolute_upper": 0.0042274889560473304,
+          "intersected_interval": [
+            -3.395294919472266e-05,
+            -3.3952376262531165e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 26,
+          "projected_interval": [
+            -8.383215382112516e-05,
+            -8.383150095960754e-05
+          ],
+          "independent_box_width_upper": 6.528615176031437e-10,
+          "cauchy_absolute_upper": 0.00422748895604732,
+          "intersected_interval": [
+            -8.383215382112516e-05,
+            -8.383150095960754e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 27,
+          "projected_interval": [
+            -4.162401240860305e-05,
+            -4.1623490488620224e-05
+          ],
+          "independent_box_width_upper": 5.219199828232042e-10,
+          "cauchy_absolute_upper": 0.004227488956047334,
+          "intersected_interval": [
+            -4.162401240860305e-05,
+            -4.1623490488620224e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 28,
+          "projected_interval": [
+            -1.594482396257387e-06,
+            -1.593829478318413e-06
+          ],
+          "independent_box_width_upper": 6.529179389739698e-10,
+          "cauchy_absolute_upper": 0.004227488956047336,
+          "intersected_interval": [
+            -1.594482396257387e-06,
+            -1.593829478318413e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 29,
+          "projected_interval": [
+            -7.590874094037486e-05,
+            -7.590815756198358e-05
+          ],
+          "independent_box_width_upper": 5.833783912597328e-10,
+          "cauchy_absolute_upper": 0.004227488956047331,
+          "intersected_interval": [
+            -7.590874094037486e-05,
+            -7.590815756198358e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 30,
+          "projected_interval": [
+            3.0061309711095758e-05,
+            3.0061991902821563e-05
+          ],
+          "independent_box_width_upper": 6.821917257984168e-10,
+          "cauchy_absolute_upper": 0.00422748895604733,
+          "intersected_interval": [
+            3.0061309711095758e-05,
+            3.0061991902821563e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 31,
+          "projected_interval": [
+            -2.6902175063707008e-05,
+            -2.690141592441229e-05
+          ],
+          "independent_box_width_upper": 7.591392947132036e-10,
+          "cauchy_absolute_upper": 0.00422748895604734,
+          "intersected_interval": [
+            -2.6902175063707008e-05,
+            -2.690141592441229e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 32,
+          "projected_interval": [
+            -4.280036802506031e-05,
+            -4.279955556251023e-05
+          ],
+          "independent_box_width_upper": 8.12462550071577e-10,
+          "cauchy_absolute_upper": 0.004227488956047331,
+          "intersected_interval": [
+            -4.280036802506031e-05,
+            -4.279955556251023e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 33,
+          "projected_interval": [
+            7.654754949425144e-06,
+            7.655525036903221e-06
+          ],
+          "independent_box_width_upper": 7.700874780774717e-10,
+          "cauchy_absolute_upper": 0.004227488956047327,
+          "intersected_interval": [
+            7.654754949425144e-06,
+            7.655525036903221e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 34,
+          "projected_interval": [
+            0.00014237992126697285,
+            0.0001423809729169278
+          ],
+          "independent_box_width_upper": 1.0516499548990487e-09,
+          "cauchy_absolute_upper": 0.004227488956047334,
+          "intersected_interval": [
+            0.00014237992126697285,
+            0.0001423809729169278
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 35,
+          "projected_interval": [
+            -2.2024041123340137e-05,
+            -2.2022995291250272e-05
+          ],
+          "independent_box_width_upper": 1.0458320898605782e-09,
+          "cauchy_absolute_upper": 0.0042274889560473174,
+          "intersected_interval": [
+            -2.2024041123340137e-05,
+            -2.2022995291250272e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 36,
+          "projected_interval": [
+            1.0465968385634789e-05,
+            1.0467161216435214e-05
+          ],
+          "independent_box_width_upper": 1.1928308004240274e-09,
+          "cauchy_absolute_upper": 0.00422748895604731,
+          "intersected_interval": [
+            1.0465968385634789e-05,
+            1.0467161216435214e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 37,
+          "projected_interval": [
+            -0.00012234950389360412,
+            -0.00012234833993317405
+          ],
+          "independent_box_width_upper": 1.163960430065816e-09,
+          "cauchy_absolute_upper": 0.004227488956047329,
+          "intersected_interval": [
+            -0.00012234950389360412,
+            -0.00012234833993317405
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 38,
+          "projected_interval": [
+            -3.583975941901775e-05,
+            -3.58384489597053e-05
+          ],
+          "independent_box_width_upper": 1.3104593124410733e-09,
+          "cauchy_absolute_upper": 0.004227488956047323,
+          "intersected_interval": [
+            -3.583975941901775e-05,
+            -3.58384489597053e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 39,
+          "projected_interval": [
+            0.00019995655582789743,
+            0.00019995781027955692
+          ],
+          "independent_box_width_upper": 1.2544516594813665e-09,
+          "cauchy_absolute_upper": 0.004227488956047338,
+          "intersected_interval": [
+            0.00019995655582789743,
+            0.00019995781027955692
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 40,
+          "projected_interval": [
+            -4.810470090702393e-05,
+            -4.810320362508724e-05
+          ],
+          "independent_box_width_upper": 1.4972819366813141e-09,
+          "cauchy_absolute_upper": 0.004227488956047325,
+          "intersected_interval": [
+            -4.810470090702393e-05,
+            -4.810320362508724e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 41,
+          "projected_interval": [
+            8.864578590766103e-05,
+            8.864720633253181e-05
+          ],
+          "independent_box_width_upper": 1.4204248707745359e-09,
+          "cauchy_absolute_upper": 0.004227488956047321,
+          "intersected_interval": [
+            8.864578590766103e-05,
+            8.864720633253181e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 42,
+          "projected_interval": [
+            0.0001920452462711671,
+            0.00019204688136775878
+          ],
+          "independent_box_width_upper": 1.6350965916531357e-09,
+          "cauchy_absolute_upper": 0.0042274889560473174,
+          "intersected_interval": [
+            0.0001920452462711671,
+            0.00019204688136775878
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 43,
+          "projected_interval": [
+            -0.00016747329750789027,
+            -0.00016747140901878603
+          ],
+          "independent_box_width_upper": 1.888489104224979e-09,
+          "cauchy_absolute_upper": 0.004227488956047319,
+          "intersected_interval": [
+            -0.00016747329750789027,
+            -0.00016747140901878603
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 44,
+          "projected_interval": [
+            -0.00019574795412690858,
+            -0.0001957459537262418
+          ],
+          "independent_box_width_upper": 2.0004006667430815e-09,
+          "cauchy_absolute_upper": 0.004227488956047349,
+          "intersected_interval": [
+            -0.00019574795412690858,
+            -0.0001957459537262418
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 45,
+          "projected_interval": [
+            -3.713367879743441e-05,
+            -3.7131646198004944e-05
+          ],
+          "independent_box_width_upper": 2.032599429461684e-09,
+          "cauchy_absolute_upper": 0.00422748895604732,
+          "intersected_interval": [
+            -3.713367879743441e-05,
+            -3.7131646198004944e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 46,
+          "projected_interval": [
+            -0.00012401027576619233,
+            -0.00012400796612037755
+          ],
+          "independent_box_width_upper": 2.3096458147404463e-09,
+          "cauchy_absolute_upper": 0.004227488956047351,
+          "intersected_interval": [
+            -0.00012401027576619233,
+            -0.00012400796612037755
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 47,
+          "projected_interval": [
+            -0.00014839441797534896,
+            -0.00014839173087687134
+          ],
+          "independent_box_width_upper": 2.6870984775893593e-09,
+          "cauchy_absolute_upper": 0.004227488956047313,
+          "intersected_interval": [
+            -0.00014839441797534896,
+            -0.00014839173087687134
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 48,
+          "projected_interval": [
+            7.237507747575662e-05,
+            7.237812465065428e-05
+          ],
+          "independent_box_width_upper": 3.047174897637394e-09,
+          "cauchy_absolute_upper": 0.004227488956047332,
+          "intersected_interval": [
+            7.237507747575662e-05,
+            7.237812465065428e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 49,
+          "projected_interval": [
+            0.0001351345397975363,
+            0.00013513775133382888
+          ],
+          "independent_box_width_upper": 3.211536292540278e-09,
+          "cauchy_absolute_upper": 0.004227488956047345,
+          "intersected_interval": [
+            0.0001351345397975363,
+            0.00013513775133382888
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 50,
+          "projected_interval": [
+            5.8410767751155414e-05,
+            5.8419529884642116e-05
+          ],
+          "independent_box_width_upper": 8.762133486698116e-09,
+          "cauchy_absolute_upper": 0.004227488956047379,
+          "intersected_interval": [
+            5.8410767751155414e-05,
+            5.8419529884642116e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 51,
+          "projected_interval": [
+            8.996014580516685e-05,
+            9.027347133940915e-05
+          ],
+          "independent_box_width_upper": 3.1332553424228113e-07,
+          "cauchy_absolute_upper": 0.004227488956047565,
+          "intersected_interval": [
+            8.996014580516685e-05,
+            9.027347133940915e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 52,
+          "projected_interval": [
+            -0.00012197928991057835,
+            -0.00012085263258473451
+          ],
+          "independent_box_width_upper": 1.1266573258438193e-06,
+          "cauchy_absolute_upper": 0.004227488956047025,
+          "intersected_interval": [
+            -0.00012197928991057835,
+            -0.00012085263258473451
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 53,
+          "projected_interval": [
+            -2.945238750531904e-05,
+            -2.7400845552872394e-05
+          ],
+          "independent_box_width_upper": 2.0515419524466433e-06,
+          "cauchy_absolute_upper": 0.00422748895604616,
+          "intersected_interval": [
+            -2.945238750531904e-05,
+            -2.7400845552872394e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 54,
+          "projected_interval": [
+            -1.2823327896408212e-05,
+            -7.832335774864946e-06
+          ],
+          "independent_box_width_upper": 4.990992121543264e-06,
+          "cauchy_absolute_upper": 0.004227488956046046,
+          "intersected_interval": [
+            -1.2823327896408212e-05,
+            -7.832335774864946e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 55,
+          "projected_interval": [
+            0.00010465942502824155,
+            0.00011550472224052727
+          ],
+          "independent_box_width_upper": 1.0845297212285697e-05,
+          "cauchy_absolute_upper": 0.0042274889560554255,
+          "intersected_interval": [
+            0.00010465942502824155,
+            0.00011550472224052727
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 56,
+          "projected_interval": [
+            -0.0006628275212216361,
+            0.00038154216818982677
+          ],
+          "independent_box_width_upper": 0.0010443696894114629,
+          "cauchy_absolute_upper": 0.004227488957945941,
+          "intersected_interval": [
+            -0.0006628275212216361,
+            0.00038154216818982677
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 57,
+          "projected_interval": [
+            -0.761331715156631,
+            0.7610047798018612
+          ],
+          "independent_box_width_upper": 1.5223364949584923,
+          "cauchy_absolute_upper": 0.0042274766119838915,
+          "intersected_interval": [
+            -0.0042274766119838915,
+            0.0042274766119838915
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 58,
+          "projected_interval": [
+            -631.9089951313032,
+            631.9079930568046
+          ],
+          "independent_box_width_upper": 1263.8169881881079,
+          "cauchy_absolute_upper": 0.004394029277339641,
+          "intersected_interval": [
+            -0.004394029277339641,
+            0.004394029277339641
+          ],
+          "intersected_contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 2,
+      "output_side": 1,
+      "index": 66867,
+      "derivative_interval": [
+        0.9999999990980519,
+        0.999999999098052
+      ],
+      "column_square_upper": 9.791269830782712e-05,
+      "rows": [
+        {
+          "direction": 1,
+          "projected_interval": [
+            0.0037888766300715917,
+            0.0037888766846741737
+          ],
+          "independent_box_width_upper": 5.460258160807562e-11,
+          "cauchy_absolute_upper": 0.009895084543913843,
+          "intersected_interval": [
+            0.0037888766300715917,
+            0.0037888766846741737
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 2,
+          "projected_interval": [
+            0.0011270645089501334,
+            0.0011270646904471002
+          ],
+          "independent_box_width_upper": 1.8149696650717368e-10,
+          "cauchy_absolute_upper": 0.009895084543913907,
+          "intersected_interval": [
+            0.0011270645089501334,
+            0.0011270646904471002
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 3,
+          "projected_interval": [
+            0.0012302728130417439,
+            0.0012302729647250608
+          ],
+          "independent_box_width_upper": 1.5168331669534536e-10,
+          "cauchy_absolute_upper": 0.009895084543913855,
+          "intersected_interval": [
+            0.0012302728130417439,
+            0.0012302729647250608
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 4,
+          "projected_interval": [
+            0.00016874105049915114,
+            0.00016874146964117746
+          ],
+          "independent_box_width_upper": 4.1914202629395133e-10,
+          "cauchy_absolute_upper": 0.009895084543913895,
+          "intersected_interval": [
+            0.00016874105049915114,
+            0.00016874146964117746
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 5,
+          "projected_interval": [
+            -5.891644960384447e-05,
+            -5.89160931381767e-05
+          ],
+          "independent_box_width_upper": 3.5646566776435394e-10,
+          "cauchy_absolute_upper": 0.009895084543913888,
+          "intersected_interval": [
+            -5.891644960384447e-05,
+            -5.89160931381767e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 6,
+          "projected_interval": [
+            6.987928073812918e-05,
+            6.987953067180698e-05
+          ],
+          "independent_box_width_upper": 2.4993367778696237e-10,
+          "cauchy_absolute_upper": 0.009895084543913866,
+          "intersected_interval": [
+            6.987928073812918e-05,
+            6.987953067180698e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 7,
+          "projected_interval": [
+            5.060577040863688e-06,
+            5.0609617148710406e-06
+          ],
+          "independent_box_width_upper": 3.8467400735165037e-10,
+          "cauchy_absolute_upper": 0.00989508454391387,
+          "intersected_interval": [
+            5.060577040863688e-06,
+            5.0609617148710406e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 8,
+          "projected_interval": [
+            6.664712665434254e-06,
+            6.665064517029259e-06
+          ],
+          "independent_box_width_upper": 3.518515950034817e-10,
+          "cauchy_absolute_upper": 0.009895084543913902,
+          "intersected_interval": [
+            6.664712665434254e-06,
+            6.665064517029259e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 9,
+          "projected_interval": [
+            0.0017332683854859835,
+            0.001733268884553897
+          ],
+          "independent_box_width_upper": 4.990679134120436e-10,
+          "cauchy_absolute_upper": 0.009895084543913862,
+          "intersected_interval": [
+            0.0017332683854859835,
+            0.001733268884553897
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 10,
+          "projected_interval": [
+            -0.0011174968514522398,
+            -0.0011174962837944902
+          ],
+          "independent_box_width_upper": 5.67657749249349e-10,
+          "cauchy_absolute_upper": 0.009895084543913869,
+          "intersected_interval": [
+            -0.0011174968514522398,
+            -0.0011174962837944902
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 11,
+          "projected_interval": [
+            -0.0007945153311056886,
+            -0.0007945147411905809
+          ],
+          "independent_box_width_upper": 5.899151077206734e-10,
+          "cauchy_absolute_upper": 0.009895084543913895,
+          "intersected_interval": [
+            -0.0007945153311056886,
+            -0.0007945147411905809
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 12,
+          "projected_interval": [
+            0.0011965046661319625,
+            0.0011965053162702934
+          ],
+          "independent_box_width_upper": 6.501383307678227e-10,
+          "cauchy_absolute_upper": 0.009895084543913905,
+          "intersected_interval": [
+            0.0011965046661319625,
+            0.0011965053162702934
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 13,
+          "projected_interval": [
+            0.00047263812496213666,
+            0.0004726388664812192
+          ],
+          "independent_box_width_upper": 7.415190824966903e-10,
+          "cauchy_absolute_upper": 0.009895084543913883,
+          "intersected_interval": [
+            0.00047263812496213666,
+            0.0004726388664812192
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 14,
+          "projected_interval": [
+            8.744946957406813e-05,
+            8.74501721352421e-05
+          ],
+          "independent_box_width_upper": 7.0256117394219e-10,
+          "cauchy_absolute_upper": 0.009895084543913864,
+          "intersected_interval": [
+            8.744946957406813e-05,
+            8.74501721352421e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 15,
+          "projected_interval": [
+            -0.00027213018121270363,
+            -0.00027212943219089654
+          ],
+          "independent_box_width_upper": 7.490218069943552e-10,
+          "cauchy_absolute_upper": 0.009895084543913881,
+          "intersected_interval": [
+            -0.00027213018121270363,
+            -0.00027212943219089654
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 16,
+          "projected_interval": [
+            0.0012341597198366526,
+            0.001234160478337867
+          ],
+          "independent_box_width_upper": 7.585012141659187e-10,
+          "cauchy_absolute_upper": 0.009895084543913885,
+          "intersected_interval": [
+            0.0012341597198366526,
+            0.001234160478337867
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 17,
+          "projected_interval": [
+            -0.0007938260971888724,
+            -0.0007938251948895569
+          ],
+          "independent_box_width_upper": 9.022993152718514e-10,
+          "cauchy_absolute_upper": 0.009895084543913881,
+          "intersected_interval": [
+            -0.0007938260971888724,
+            -0.0007938251948895569
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 18,
+          "projected_interval": [
+            0.00016787190034087994,
+            0.00016787293934342608
+          ],
+          "independent_box_width_upper": 1.0390025461011398e-09,
+          "cauchy_absolute_upper": 0.009895084543913888,
+          "intersected_interval": [
+            0.00016787190034087994,
+            0.00016787293934342608
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 19,
+          "projected_interval": [
+            -0.000569619531100495,
+            -0.0005696186460843581
+          ],
+          "independent_box_width_upper": 8.850161366838016e-10,
+          "cauchy_absolute_upper": 0.00989508454391387,
+          "intersected_interval": [
+            -0.000569619531100495,
+            -0.0005696186460843581
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 20,
+          "projected_interval": [
+            -0.0008178976937421705,
+            -0.0008178967573769227
+          ],
+          "independent_box_width_upper": 9.363652477507361e-10,
+          "cauchy_absolute_upper": 0.009895084543913886,
+          "intersected_interval": [
+            -0.0008178976937421705,
+            -0.0008178967573769227
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 21,
+          "projected_interval": [
+            0.0005209163743015559,
+            0.0005209174890163742
+          ],
+          "independent_box_width_upper": 1.1147148182508233e-09,
+          "cauchy_absolute_upper": 0.009895084543913885,
+          "intersected_interval": [
+            0.0005209163743015559,
+            0.0005209174890163742
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 22,
+          "projected_interval": [
+            0.0004321038718735922,
+            0.00043210496139574155
+          ],
+          "independent_box_width_upper": 1.0895221492894397e-09,
+          "cauchy_absolute_upper": 0.009895084543913846,
+          "intersected_interval": [
+            0.0004321038718735922,
+            0.00043210496139574155
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 23,
+          "projected_interval": [
+            0.00021831073487000926,
+            0.00021831189927402304
+          ],
+          "independent_box_width_upper": 1.1644040137272487e-09,
+          "cauchy_absolute_upper": 0.009895084543913869,
+          "intersected_interval": [
+            0.00021831073487000926,
+            0.00021831189927402304
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 24,
+          "projected_interval": [
+            0.002853435056614949,
+            0.0028534361771693543
+          ],
+          "independent_box_width_upper": 1.1205544051677325e-09,
+          "cauchy_absolute_upper": 0.009895084543913848,
+          "intersected_interval": [
+            0.002853435056614949,
+            0.0028534361771693543
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 25,
+          "projected_interval": [
+            0.000495083555552199,
+            0.0004950848741299412
+          ],
+          "independent_box_width_upper": 1.3185777420810657e-09,
+          "cauchy_absolute_upper": 0.009895084543913872,
+          "intersected_interval": [
+            0.000495083555552199,
+            0.0004950848741299412
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 26,
+          "projected_interval": [
+            0.0017746434958012614,
+            0.001774644812452928
+          ],
+          "independent_box_width_upper": 1.3166516664887025e-09,
+          "cauchy_absolute_upper": 0.009895084543913883,
+          "intersected_interval": [
+            0.0017746434958012614,
+            0.001774644812452928
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 27,
+          "projected_interval": [
+            0.00015083163230262297,
+            0.00015083309936306927
+          ],
+          "independent_box_width_upper": 1.4670604462702619e-09,
+          "cauchy_absolute_upper": 0.009895084543913876,
+          "intersected_interval": [
+            0.00015083163230262297,
+            0.00015083309936306927
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 28,
+          "projected_interval": [
+            0.0004778223491990037,
+            0.00047782403016591264
+          ],
+          "independent_box_width_upper": 1.6809669088776759e-09,
+          "cauchy_absolute_upper": 0.00989508454391388,
+          "intersected_interval": [
+            0.0004778223491990037,
+            0.00047782403016591264
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 29,
+          "projected_interval": [
+            -0.0003290878297151634,
+            -0.00032908587905708386
+          ],
+          "independent_box_width_upper": 1.9506580795101826e-09,
+          "cauchy_absolute_upper": 0.009895084543913905,
+          "intersected_interval": [
+            -0.0003290878297151634,
+            -0.00032908587905708386
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 30,
+          "projected_interval": [
+            -0.00019462349447344252,
+            -0.00019462133597137417
+          ],
+          "independent_box_width_upper": 2.158502068311998e-09,
+          "cauchy_absolute_upper": 0.009895084543913843,
+          "intersected_interval": [
+            -0.00019462349447344252,
+            -0.00019462133597137417
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 31,
+          "projected_interval": [
+            0.0005726664894173892,
+            0.0005726684896038336
+          ],
+          "independent_box_width_upper": 2.0001864442594216e-09,
+          "cauchy_absolute_upper": 0.00989508454391386,
+          "intersected_interval": [
+            0.0005726664894173892,
+            0.0005726684896038336
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 32,
+          "projected_interval": [
+            -0.0005171656625265104,
+            -0.0005171636931994814
+          ],
+          "independent_box_width_upper": 1.969327028961038e-09,
+          "cauchy_absolute_upper": 0.00989508454391386,
+          "intersected_interval": [
+            -0.0005171656625265104,
+            -0.0005171636931994814
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 33,
+          "projected_interval": [
+            -0.0003510023620534705,
+            -0.0003510002627964841
+          ],
+          "independent_box_width_upper": 2.0992569863310115e-09,
+          "cauchy_absolute_upper": 0.009895084543913859,
+          "intersected_interval": [
+            -0.0003510023620534705,
+            -0.0003510002627964841
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 34,
+          "projected_interval": [
+            0.00011996831202459006,
+            0.00011997080259413249
+          ],
+          "independent_box_width_upper": 2.490569542423651e-09,
+          "cauchy_absolute_upper": 0.00989508454391386,
+          "intersected_interval": [
+            0.00011996831202459006,
+            0.00011997080259413249
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 35,
+          "projected_interval": [
+            0.0006602199996756908,
+            0.0006602225227736779
+          ],
+          "independent_box_width_upper": 2.5230979869529632e-09,
+          "cauchy_absolute_upper": 0.009895084543913902,
+          "intersected_interval": [
+            0.0006602199996756908,
+            0.0006602225227736779
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 36,
+          "projected_interval": [
+            -0.00037489753375076533,
+            -0.00037489494104122673
+          ],
+          "independent_box_width_upper": 2.592709538504548e-09,
+          "cauchy_absolute_upper": 0.009895084543913888,
+          "intersected_interval": [
+            -0.00037489753375076533,
+            -0.00037489494104122673
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 37,
+          "projected_interval": [
+            0.00011592723775504679,
+            0.00011593027849351484
+          ],
+          "independent_box_width_upper": 3.0407384680468094e-09,
+          "cauchy_absolute_upper": 0.009895084543913914,
+          "intersected_interval": [
+            0.00011592723775504679,
+            0.00011593027849351484
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 38,
+          "projected_interval": [
+            -0.000379076059664772,
+            -0.0003790730274171384
+          ],
+          "independent_box_width_upper": 3.0322476335222526e-09,
+          "cauchy_absolute_upper": 0.009895084543913838,
+          "intersected_interval": [
+            -0.000379076059664772,
+            -0.0003790730274171384
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 39,
+          "projected_interval": [
+            -0.0005911610803429633,
+            -0.0005911579622423969
+          ],
+          "independent_box_width_upper": 3.1181005662385054e-09,
+          "cauchy_absolute_upper": 0.00989508454391386,
+          "intersected_interval": [
+            -0.0005911610803429633,
+            -0.0005911579622423969
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 40,
+          "projected_interval": [
+            0.0011165463168859898,
+            0.0011165497468242367
+          ],
+          "independent_box_width_upper": 3.4299382466237595e-09,
+          "cauchy_absolute_upper": 0.009895084543913869,
+          "intersected_interval": [
+            0.0011165463168859898,
+            0.0011165497468242367
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 41,
+          "projected_interval": [
+            0.0005837603969891837,
+            0.0005837640852165113
+          ],
+          "independent_box_width_upper": 3.688227327452001e-09,
+          "cauchy_absolute_upper": 0.009895084543913862,
+          "intersected_interval": [
+            0.0005837603969891837,
+            0.0005837640852165113
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 42,
+          "projected_interval": [
+            0.00019585208032666009,
+            0.0001958560613384658
+          ],
+          "independent_box_width_upper": 3.981011805698693e-09,
+          "cauchy_absolute_upper": 0.009895084543913872,
+          "intersected_interval": [
+            0.00019585208032666009,
+            0.0001958560613384658
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 43,
+          "projected_interval": [
+            -0.0004914476165866504,
+            -0.0004914436429871245
+          ],
+          "independent_box_width_upper": 3.973599525807074e-09,
+          "cauchy_absolute_upper": 0.00989508454391387,
+          "intersected_interval": [
+            -0.0004914476165866504,
+            -0.0004914436429871245
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 44,
+          "projected_interval": [
+            -1.9960460476827125e-05,
+            -1.995567091658416e-05
+          ],
+          "independent_box_width_upper": 4.789560242959417e-09,
+          "cauchy_absolute_upper": 0.009895084543913881,
+          "intersected_interval": [
+            -1.9960460476827125e-05,
+            -1.995567091658416e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 45,
+          "projected_interval": [
+            -0.00042298233068358617,
+            -0.00042297730779337146
+          ],
+          "independent_box_width_upper": 5.02289021463091e-09,
+          "cauchy_absolute_upper": 0.009895084543913892,
+          "intersected_interval": [
+            -0.00042298233068358617,
+            -0.00042297730779337146
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 46,
+          "projected_interval": [
+            -0.000413411933033983,
+            -0.00041340667768688795
+          ],
+          "independent_box_width_upper": 5.255347095014728e-09,
+          "cauchy_absolute_upper": 0.009895084543913866,
+          "intersected_interval": [
+            -0.000413411933033983,
+            -0.00041340667768688795
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 47,
+          "projected_interval": [
+            0.0001560137552777593,
+            0.0001560200442228646
+          ],
+          "independent_box_width_upper": 6.2889451052777986e-09,
+          "cauchy_absolute_upper": 0.009895084543913883,
+          "intersected_interval": [
+            0.0001560137552777593,
+            0.0001560200442228646
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 48,
+          "projected_interval": [
+            1.68015320991849e-05,
+            1.6808115498128045e-05
+          ],
+          "independent_box_width_upper": 6.583398943141761e-09,
+          "cauchy_absolute_upper": 0.009895084543913862,
+          "intersected_interval": [
+            1.68015320991849e-05,
+            1.6808115498128045e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 49,
+          "projected_interval": [
+            -0.00032729391769515813,
+            -0.0003272856178681416
+          ],
+          "independent_box_width_upper": 8.299827016491253e-09,
+          "cauchy_absolute_upper": 0.009895084543913923,
+          "intersected_interval": [
+            -0.00032729391769515813,
+            -0.0003272856178681416
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 50,
+          "projected_interval": [
+            -0.00046518521173178923,
+            -0.0004651626851891713
+          ],
+          "independent_box_width_upper": 2.252654261789208e-08,
+          "cauchy_absolute_upper": 0.00989508454391384,
+          "intersected_interval": [
+            -0.00046518521173178923,
+            -0.0004651626851891713
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 51,
+          "projected_interval": [
+            0.0005716562419533597,
+            0.0005725129780596778
+          ],
+          "independent_box_width_upper": 8.567361063179704e-07,
+          "cauchy_absolute_upper": 0.009895084543907019,
+          "intersected_interval": [
+            0.0005716562419533597,
+            0.0005725129780596778
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 52,
+          "projected_interval": [
+            -2.0820984769186868e-05,
+            -1.9076039839890764e-05
+          ],
+          "independent_box_width_upper": 1.7449449292960993e-06,
+          "cauchy_absolute_upper": 0.009895084543915005,
+          "intersected_interval": [
+            -2.0820984769186868e-05,
+            -1.9076039839890764e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 53,
+          "projected_interval": [
+            -0.00042620172836425326,
+            -0.00042006866599457877
+          ],
+          "independent_box_width_upper": 6.133062369674415e-06,
+          "cauchy_absolute_upper": 0.009895084543912754,
+          "intersected_interval": [
+            -0.00042620172836425326,
+            -0.00042006866599457877
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 54,
+          "projected_interval": [
+            -0.0006201225160387883,
+            -0.0006072413563207676
+          ],
+          "independent_box_width_upper": 1.2881159718020486e-05,
+          "cauchy_absolute_upper": 0.009895084543913087,
+          "intersected_interval": [
+            -0.0006201225160387883,
+            -0.0006072413563207676
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 55,
+          "projected_interval": [
+            0.0005997426743451477,
+            0.0006186385382118773
+          ],
+          "independent_box_width_upper": 1.889586386672949e-05,
+          "cauchy_absolute_upper": 0.009895084543942419,
+          "intersected_interval": [
+            0.0005997426743451477,
+            0.0006186385382118773
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 56,
+          "projected_interval": [
+            -0.002684409766363023,
+            0.0022287167698081312
+          ],
+          "independent_box_width_upper": 0.004913126536171155,
+          "cauchy_absolute_upper": 0.009895084473687022,
+          "intersected_interval": [
+            -0.002684409766363023,
+            0.0022287167698081312
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 57,
+          "projected_interval": [
+            -3.044431182205856,
+            3.0445240155780797
+          ],
+          "independent_box_width_upper": 6.088955197783936,
+          "cauchy_absolute_upper": 0.009895077981287194,
+          "intersected_interval": [
+            -0.009895077981287194,
+            0.009895077981287194
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 58,
+          "projected_interval": [
+            -2224.427148559642,
+            2224.4354188439384
+          ],
+          "independent_box_width_upper": 4448.86256740358,
+          "cauchy_absolute_upper": 0.009983423709532606,
+          "intersected_interval": [
+            -0.009983423709532606,
+            0.009983423709532606
+          ],
+          "intersected_contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 2,
+      "output_side": 1,
+      "index": 100837,
+      "derivative_interval": [
+        0.9999999991738846,
+        0.9999999991738847
+      ],
+      "column_square_upper": 9.845560615722763e-05,
+      "rows": [
+        {
+          "direction": 1,
+          "projected_interval": [
+            0.0037574496850075706,
+            0.003757449739751226
+          ],
+          "independent_box_width_upper": 5.474365489308301e-11,
+          "cauchy_absolute_upper": 0.009922479830896917,
+          "intersected_interval": [
+            0.0037574496850075706,
+            0.003757449739751226
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 2,
+          "projected_interval": [
+            0.0010972148809550075,
+            0.0010972150629208965
+          ],
+          "independent_box_width_upper": 1.8196588874815035e-10,
+          "cauchy_absolute_upper": 0.009922479830896981,
+          "intersected_interval": [
+            0.0010972148809550075,
+            0.0010972150629208965
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 3,
+          "projected_interval": [
+            0.0012575104273260212,
+            0.0012575105794012324
+          ],
+          "independent_box_width_upper": 1.520752108698706e-10,
+          "cauchy_absolute_upper": 0.009922479830896929,
+          "intersected_interval": [
+            0.0012575104273260212,
+            0.0012575105794012324
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 4,
+          "projected_interval": [
+            0.0001546656829736802,
+            0.00015466610319861602
+          ],
+          "independent_box_width_upper": 4.202249357920127e-10,
+          "cauchy_absolute_upper": 0.009922479830896967,
+          "intersected_interval": [
+            0.0001546656829736802,
+            0.00015466610319861602
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 5,
+          "projected_interval": [
+            -6.132820028003312e-05,
+            -6.132784289338849e-05
+          ],
+          "independent_box_width_upper": 3.573866446221615e-10,
+          "cauchy_absolute_upper": 0.00992247983089696,
+          "intersected_interval": [
+            -6.132820028003312e-05,
+            -6.132784289338849e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 6,
+          "projected_interval": [
+            5.400356010177747e-05,
+            5.4003810681192326e-05
+          ],
+          "independent_box_width_upper": 2.5057941484981787e-10,
+          "cauchy_absolute_upper": 0.009922479830896938,
+          "intersected_interval": [
+            5.400356010177747e-05,
+            5.4003810681192326e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 7,
+          "projected_interval": [
+            1.2135629493528216e-05,
+            1.2136015161392356e-05
+          ],
+          "independent_box_width_upper": 3.856678641402504e-10,
+          "cauchy_absolute_upper": 0.009922479830896943,
+          "intersected_interval": [
+            1.2135629493528216e-05,
+            1.2136015161392356e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 8,
+          "projected_interval": [
+            9.013377307060844e-07,
+            9.016904913568091e-07
+          ],
+          "independent_box_width_upper": 3.527606507247215e-10,
+          "cauchy_absolute_upper": 0.009922479830896974,
+          "intersected_interval": [
+            9.013377307060844e-07,
+            9.016904913568091e-07
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 9,
+          "projected_interval": [
+            0.001759876324809365,
+            0.0017598768251666879
+          ],
+          "independent_box_width_upper": 5.003573226550076e-10,
+          "cauchy_absolute_upper": 0.009922479830896934,
+          "intersected_interval": [
+            0.001759876324809365,
+            0.0017598768251666879
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 10,
+          "projected_interval": [
+            -0.001133243140502299,
+            -0.0011332425713779298
+          ],
+          "independent_box_width_upper": 5.691243688970728e-10,
+          "cauchy_absolute_upper": 0.009922479830896943,
+          "intersected_interval": [
+            -0.001133243140502299,
+            -0.0011332425713779298
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 11,
+          "projected_interval": [
+            -0.0008078624027719254,
+            -0.0008078618113326928
+          ],
+          "independent_box_width_upper": 5.914392325076984e-10,
+          "cauchy_absolute_upper": 0.009922479830896967,
+          "intersected_interval": [
+            -0.0008078624027719254,
+            -0.0008078618113326928
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 12,
+          "projected_interval": [
+            0.0012208427290705099,
+            0.0012208433808885602
+          ],
+          "independent_box_width_upper": 6.518180502490535e-10,
+          "cauchy_absolute_upper": 0.009922479830896978,
+          "intersected_interval": [
+            0.0012208427290705099,
+            0.0012208433808885602
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 13,
+          "projected_interval": [
+            0.00048212293272575484,
+            0.00048212367616065106
+          ],
+          "independent_box_width_upper": 7.434348961885305e-10,
+          "cauchy_absolute_upper": 0.009922479830896957,
+          "intersected_interval": [
+            0.00048212293272575484,
+            0.00048212367616065106
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 14,
+          "projected_interval": [
+            8.228975217123918e-05,
+            8.22904565475743e-05
+          ],
+          "independent_box_width_upper": 7.04376335108474e-10,
+          "cauchy_absolute_upper": 0.009922479830896936,
+          "intersected_interval": [
+            8.228975217123918e-05,
+            8.22904565475743e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 15,
+          "projected_interval": [
+            -0.00026260011943174134,
+            -0.0002625993684747361
+          ],
+          "independent_box_width_upper": 7.509570051900849e-10,
+          "cauchy_absolute_upper": 0.009922479830896955,
+          "intersected_interval": [
+            -0.00026260011943174134,
+            -0.0002625993684747361
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 16,
+          "projected_interval": [
+            0.00126252565222289,
+            0.0012625264126837944
+          ],
+          "independent_box_width_upper": 7.604609040960623e-10,
+          "cauchy_absolute_upper": 0.009922479830896959,
+          "intersected_interval": [
+            0.00126252565222289,
+            0.0012625264126837944
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 17,
+          "projected_interval": [
+            -0.0007880116893500514,
+            -0.000788010784719525
+          ],
+          "independent_box_width_upper": 9.046305261524084e-10,
+          "cauchy_absolute_upper": 0.009922479830896955,
+          "intersected_interval": [
+            -0.0007880116893500514,
+            -0.000788010784719525
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 18,
+          "projected_interval": [
+            0.00016703589578418498,
+            0.0001670369374711335
+          ],
+          "independent_box_width_upper": 1.0416869485262528e-09,
+          "cauchy_absolute_upper": 0.00992247983089696,
+          "intersected_interval": [
+            0.00016703589578418498,
+            0.0001670369374711335
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 19,
+          "projected_interval": [
+            -0.0005849317487425164,
+            -0.000584930861439822
+          ],
+          "independent_box_width_upper": 8.873026941386673e-10,
+          "cauchy_absolute_upper": 0.009922479830896943,
+          "intersected_interval": [
+            -0.0005849317487425164,
+            -0.000584930861439822
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 20,
+          "projected_interval": [
+            -0.0008336184195523818,
+            -0.0008336174807679092
+          ],
+          "independent_box_width_upper": 9.387844724170232e-10,
+          "cauchy_absolute_upper": 0.00992247983089696,
+          "intersected_interval": [
+            -0.0008336184195523818,
+            -0.0008336174807679092
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 21,
+          "projected_interval": [
+            0.0005052557333666244,
+            0.0005052568509614582
+          ],
+          "independent_box_width_upper": 1.1175948337673011e-09,
+          "cauchy_absolute_upper": 0.009922479830896957,
+          "intersected_interval": [
+            0.0005052557333666244,
+            0.0005052568509614582
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 22,
+          "projected_interval": [
+            0.0004322527799430636,
+            0.00043225387228013897
+          ],
+          "independent_box_width_upper": 1.0923370753265737e-09,
+          "cauchy_absolute_upper": 0.00992247983089692,
+          "intersected_interval": [
+            0.0004322527799430636,
+            0.00043225387228013897
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 23,
+          "projected_interval": [
+            0.00021716532659217066,
+            0.00021716649400457827
+          ],
+          "independent_box_width_upper": 1.1674124075994522e-09,
+          "cauchy_absolute_upper": 0.009922479830896941,
+          "intersected_interval": [
+            0.00021716532659217066,
+            0.00021716649400457827
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 24,
+          "projected_interval": [
+            0.002871198498982711,
+            0.002871199622432219
+          ],
+          "independent_box_width_upper": 1.1234495072916527e-09,
+          "cauchy_absolute_upper": 0.00992247983089692,
+          "intersected_interval": [
+            0.002871198498982711,
+            0.002871199622432219
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 25,
+          "projected_interval": [
+            0.0004989114173579296,
+            0.0004989127393423945
+          ],
+          "independent_box_width_upper": 1.321984464833105e-09,
+          "cauchy_absolute_upper": 0.009922479830896945,
+          "intersected_interval": [
+            0.0004989114173579296,
+            0.0004989127393423945
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 26,
+          "projected_interval": [
+            0.001792368065172045,
+            0.0017923693852254586
+          ],
+          "independent_box_width_upper": 1.320053413212855e-09,
+          "cauchy_absolute_upper": 0.009922479830896957,
+          "intersected_interval": [
+            0.001792368065172045,
+            0.0017923693852254586
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 27,
+          "projected_interval": [
+            0.0001624845340892556,
+            0.00016248600494004874
+          ],
+          "independent_box_width_upper": 1.4708507931051094e-09,
+          "cauchy_absolute_upper": 0.00992247983089695,
+          "intersected_interval": [
+            0.0001624845340892556,
+            0.00016248600494004874
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 28,
+          "projected_interval": [
+            0.0004966061544227526,
+            0.0004966078397326644
+          ],
+          "independent_box_width_upper": 1.6853099117589237e-09,
+          "cauchy_absolute_upper": 0.009922479830896952,
+          "intersected_interval": [
+            0.0004966061544227526,
+            0.0004966078397326644
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 29,
+          "projected_interval": [
+            -0.0003248269046653723,
+            -0.0003248249489675033
+          ],
+          "independent_box_width_upper": 1.9556978689757622e-09,
+          "cauchy_absolute_upper": 0.009922479830896978,
+          "intersected_interval": [
+            -0.0003248269046653723,
+            -0.0003248249489675033
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 30,
+          "projected_interval": [
+            -0.00019610732307367472,
+            -0.000196105158994828
+          ],
+          "independent_box_width_upper": 2.1640788466750093e-09,
+          "cauchy_absolute_upper": 0.009922479830896915,
+          "intersected_interval": [
+            -0.00019610732307367472,
+            -0.000196105158994828
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 31,
+          "projected_interval": [
+            0.000570808718523788,
+            0.0005708107238779811
+          ],
+          "independent_box_width_upper": 2.0053541931175632e-09,
+          "cauchy_absolute_upper": 0.009922479830896934,
+          "intersected_interval": [
+            0.000570808718523788,
+            0.0005708107238779811
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 32,
+          "projected_interval": [
+            -0.0005175548268508031,
+            -0.0005175528524357511
+          ],
+          "independent_box_width_upper": 1.974415051912253e-09,
+          "cauchy_absolute_upper": 0.009922479830896933,
+          "intersected_interval": [
+            -0.0005175548268508031,
+            -0.0005175528524357511
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 33,
+          "projected_interval": [
+            -0.00033695641087026394,
+            -0.0003369543061895659
+          ],
+          "independent_box_width_upper": 2.1046806979664088e-09,
+          "cauchy_absolute_upper": 0.009922479830896933,
+          "intersected_interval": [
+            -0.00033695641087026394,
+            -0.0003369543061895659
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 34,
+          "projected_interval": [
+            9.753754400263128e-05,
+            9.754004100689518e-05
+          ],
+          "independent_box_width_upper": 2.497004263873319e-09,
+          "cauchy_absolute_upper": 0.009922479830896934,
+          "intersected_interval": [
+            9.753754400263128e-05,
+            9.754004100689518e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 35,
+          "projected_interval": [
+            0.0006513959177726037,
+            0.0006513984473893545
+          ],
+          "independent_box_width_upper": 2.5296167507062125e-09,
+          "cauchy_absolute_upper": 0.009922479830896974,
+          "intersected_interval": [
+            0.0006513959177726037,
+            0.0006513984473893545
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 36,
+          "projected_interval": [
+            -0.0003610043325187602,
+            -0.00036100173311061123
+          ],
+          "independent_box_width_upper": 2.5994081489239125e-09,
+          "cauchy_absolute_upper": 0.009922479830896962,
+          "intersected_interval": [
+            -0.0003610043325187602,
+            -0.00036100173311061123
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 37,
+          "projected_interval": [
+            0.0001416763081330677,
+            0.00014167935672769136
+          ],
+          "independent_box_width_upper": 3.048594623632551e-09,
+          "cauchy_absolute_upper": 0.009922479830896986,
+          "intersected_interval": [
+            0.0001416763081330677,
+            0.00014167935672769136
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 38,
+          "projected_interval": [
+            -0.00039690591892767876,
+            -0.0003969028788458263
+          ],
+          "independent_box_width_upper": 3.0400818524241015e-09,
+          "cauchy_absolute_upper": 0.00992247983089691,
+          "intersected_interval": [
+            -0.00039690591892767876,
+            -0.0003969028788458263
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 39,
+          "projected_interval": [
+            -0.0005711069017067331,
+            -0.000571103775550136
+          ],
+          "independent_box_width_upper": 3.1261565969891255e-09,
+          "cauchy_absolute_upper": 0.009922479830896933,
+          "intersected_interval": [
+            -0.0005711069017067331,
+            -0.000571103775550136
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 40,
+          "projected_interval": [
+            0.001151964344011754,
+            0.0011519677828117085
+          ],
+          "independent_box_width_upper": 3.43879995412328e-09,
+          "cauchy_absolute_upper": 0.009922479830896941,
+          "intersected_interval": [
+            0.001151964344011754,
+            0.0011519677828117085
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 41,
+          "projected_interval": [
+            0.0005860529776029005,
+            0.0005860566753592608
+          ],
+          "independent_box_width_upper": 3.6977563601245037e-09,
+          "cauchy_absolute_upper": 0.009922479830896934,
+          "intersected_interval": [
+            0.0005860529776029005,
+            0.0005860566753592608
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 42,
+          "projected_interval": [
+            0.00017746256902408127,
+            0.00017746656032136606
+          ],
+          "independent_box_width_upper": 3.99129728475549e-09,
+          "cauchy_absolute_upper": 0.009922479830896946,
+          "intersected_interval": [
+            0.00017746256902408127,
+            0.00017746656032136606
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 43,
+          "projected_interval": [
+            -0.00048194597454271064,
+            -0.00048194199067685956
+          ],
+          "independent_box_width_upper": 3.983865851057001e-09,
+          "cauchy_absolute_upper": 0.009922479830896943,
+          "intersected_interval": [
+            -0.00048194597454271064,
+            -0.00048194199067685956
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 44,
+          "projected_interval": [
+            -9.371678136792079e-06,
+            -9.366876202074786e-06
+          ],
+          "independent_box_width_upper": 4.801934717290996e-09,
+          "cauchy_absolute_upper": 0.009922479830896953,
+          "intersected_interval": [
+            -9.371678136792079e-06,
+            -9.366876202074786e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 45,
+          "projected_interval": [
+            -0.00043551130465336636,
+            -0.00043550626878584276
+          ],
+          "independent_box_width_upper": 5.03586752354174e-09,
+          "cauchy_absolute_upper": 0.009922479830896965,
+          "intersected_interval": [
+            -0.00043551130465336636,
+            -0.00043550626878584276
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 46,
+          "projected_interval": [
+            -0.00042360659857652226,
+            -0.0004236013296515279
+          ],
+          "independent_box_width_upper": 5.268924994322649e-09,
+          "cauchy_absolute_upper": 0.00992247983089694,
+          "intersected_interval": [
+            -0.00042360659857652226,
+            -0.0004236013296515279
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 47,
+          "projected_interval": [
+            0.00013519157028467888,
+            0.00013519787547811702
+          ],
+          "independent_box_width_upper": 6.305193438100271e-09,
+          "cauchy_absolute_upper": 0.009922479830896957,
+          "intersected_interval": [
+            0.00013519157028467888,
+            0.00013519787547811702
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 48,
+          "projected_interval": [
+            8.202972823053562e-06,
+            8.2095732310949e-06
+          ],
+          "independent_box_width_upper": 6.6004080413356484e-09,
+          "cauchy_absolute_upper": 0.009922479830896934,
+          "intersected_interval": [
+            8.202972823053562e-06,
+            8.2095732310949e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 49,
+          "projected_interval": [
+            -0.00030943036875768685,
+            -0.00030942204748695453
+          ],
+          "independent_box_width_upper": 8.321270732273189e-09,
+          "cauchy_absolute_upper": 0.009922479830896995,
+          "intersected_interval": [
+            -0.00030943036875768685,
+            -0.00030942204748695453
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 50,
+          "projected_interval": [
+            -0.0004914796247952798,
+            -0.0004914570400523471
+          ],
+          "independent_box_width_upper": 2.2584742932560406e-08,
+          "cauchy_absolute_upper": 0.009922479830896912,
+          "intersected_interval": [
+            -0.0004914796247952798,
+            -0.0004914570400523471
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 51,
+          "projected_interval": [
+            0.0005838244841527996,
+            0.0005846834337514303
+          ],
+          "independent_box_width_upper": 8.589495986305841e-07,
+          "cauchy_absolute_upper": 0.009922479830890072,
+          "intersected_interval": [
+            0.0005838244841527996,
+            0.0005846834337514303
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 52,
+          "projected_interval": [
+            1.8144539651740972e-05,
+            1.9893992879639563e-05
+          ],
+          "independent_box_width_upper": 1.7494532278985878e-06,
+          "cauchy_absolute_upper": 0.009922479830898081,
+          "intersected_interval": [
+            1.8144539651740972e-05,
+            1.9893992879639563e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 53,
+          "projected_interval": [
+            -0.00044094956885135865,
+            -0.00043480066089477966
+          ],
+          "independent_box_width_upper": 6.148907956578963e-06,
+          "cauchy_absolute_upper": 0.009922479830895822,
+          "intersected_interval": [
+            -0.00044094956885135865,
+            -0.00043480066089477966
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 54,
+          "projected_interval": [
+            -0.000577531458671198,
+            -0.0005646170187542404
+          ],
+          "independent_box_width_upper": 1.2914439916957587e-05,
+          "cauchy_absolute_upper": 0.009922479830896157,
+          "intersected_interval": [
+            -0.000577531458671198,
+            -0.0005646170187542404
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 55,
+          "projected_interval": [
+            0.0006165630608207065,
+            0.0006355077446790249
+          ],
+          "independent_box_width_upper": 1.8944683858318237e-05,
+          "cauchy_absolute_upper": 0.009922479830925571,
+          "intersected_interval": [
+            0.0006165630608207065,
+            0.0006355077446790249
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 56,
+          "projected_interval": [
+            -0.002709494263302214,
+            0.0022163260020893064
+          ],
+          "independent_box_width_upper": 0.00492582026539152,
+          "cauchy_absolute_upper": 0.009922479760475666,
+          "intersected_interval": [
+            -0.002709494263302214,
+            0.0022163260020893064
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 57,
+          "projected_interval": [
+            -3.0522773903847558,
+            3.0524094045129933
+          ],
+          "independent_box_width_upper": 6.1046867948977495,
+          "cauchy_absolute_upper": 0.00992247325010114,
+          "intersected_interval": [
+            -0.00992247325010114,
+            0.00992247325010114
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 58,
+          "projected_interval": [
+            -2230.172530876412,
+            2230.184336288046
+          ],
+          "independent_box_width_upper": 4460.356867164458,
+          "cauchy_absolute_upper": 0.010011063570150521,
+          "intersected_interval": [
+            -0.010011063570150521,
+            0.010011063570150521
+          ],
+          "intersected_contains_zero": true
+        }
+      ]
+    },
+    {
+      "input_side": 2,
+      "output_side": 1,
+      "index": 134806,
+      "derivative_interval": [
+        0.9999999995664614,
+        0.9999999995664615
+      ],
+      "column_square_upper": 1.1636128282005283e-05,
+      "rows": [
+        {
+          "direction": 1,
+          "projected_interval": [
+            0.001691491185216829,
+            0.0016914912102058198
+          ],
+          "independent_box_width_upper": 2.4988990803889557e-11,
+          "cauchy_absolute_upper": 0.003411176962855466,
+          "intersected_interval": [
+            0.001691491185216829,
+            0.0016914912102058198
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 2,
+          "projected_interval": [
+            0.0007157192262873545,
+            0.000715719309349838
+          ],
+          "independent_box_width_upper": 8.306248337820019e-11,
+          "cauchy_absolute_upper": 0.003411176962855488,
+          "intersected_interval": [
+            0.0007157192262873545,
+            0.000715719309349838
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 3,
+          "projected_interval": [
+            -0.00021151882774498568,
+            -0.00021151875832678445
+          ],
+          "independent_box_width_upper": 6.941820121145546e-11,
+          "cauchy_absolute_upper": 0.0034111769628554704,
+          "intersected_interval": [
+            -0.00021151882774498568,
+            -0.00021151875832678445
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 4,
+          "projected_interval": [
+            9.738921092255507e-05,
+            9.738940274381951e-05
+          ],
+          "independent_box_width_upper": 1.9182126443251007e-10,
+          "cauchy_absolute_upper": 0.003411176962855484,
+          "intersected_interval": [
+            9.738921092255507e-05,
+            9.738940274381951e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 5,
+          "projected_interval": [
+            -4.7206721528411185e-05,
+            -4.720655839111918e-05
+          ],
+          "independent_box_width_upper": 1.631372919965931e-10,
+          "cauchy_absolute_upper": 0.0034111769628554812,
+          "intersected_interval": [
+            -4.7206721528411185e-05,
+            -4.720655839111918e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 6,
+          "projected_interval": [
+            -9.540940963905784e-06,
+            -9.540826581211899e-06
+          ],
+          "independent_box_width_upper": 1.143826938833577e-10,
+          "cauchy_absolute_upper": 0.003411176962855474,
+          "intersected_interval": [
+            -9.540940963905784e-06,
+            -9.540826581211899e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 7,
+          "projected_interval": [
+            4.55852535153121e-05,
+            4.558542956221236e-05
+          ],
+          "independent_box_width_upper": 1.7604690024776954e-10,
+          "cauchy_absolute_upper": 0.0034111769628554756,
+          "intersected_interval": [
+            4.55852535153121e-05,
+            4.558542956221236e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 8,
+          "projected_interval": [
+            -0.00010782505772307364,
+            -0.0001078248966974221
+          ],
+          "independent_box_width_upper": 1.6102565152413632e-10,
+          "cauchy_absolute_upper": 0.003411176962855486,
+          "intersected_interval": [
+            -0.00010782505772307364,
+            -0.0001078248966974221
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 9,
+          "projected_interval": [
+            3.9213649690118285e-05,
+            3.9213878089639546e-05
+          ],
+          "independent_box_width_upper": 2.283995212584103e-10,
+          "cauchy_absolute_upper": 0.0034111769628554726,
+          "intersected_interval": [
+            3.9213649690118285e-05,
+            3.9213878089639546e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 10,
+          "projected_interval": [
+            9.253594549812337e-05,
+            9.2536205287933e-05
+          ],
+          "independent_box_width_upper": 2.597898096219796e-10,
+          "cauchy_absolute_upper": 0.003411176962855475,
+          "intersected_interval": [
+            9.253594549812337e-05,
+            9.2536205287933e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 11,
+          "projected_interval": [
+            1.1879103786715197e-05,
+            1.1879373762653595e-05
+          ],
+          "independent_box_width_upper": 2.6997593839603604e-10,
+          "cauchy_absolute_upper": 0.003411176962855484,
+          "intersected_interval": [
+            1.1879103786715197e-05,
+            1.1879373762653595e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 12,
+          "projected_interval": [
+            -6.63987971745969e-05,
+            -6.6398499637369e-05
+          ],
+          "independent_box_width_upper": 2.975372278886631e-10,
+          "cauchy_absolute_upper": 0.0034111769628554873,
+          "intersected_interval": [
+            -6.63987971745969e-05,
+            -6.6398499637369e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 13,
+          "projected_interval": [
+            1.1899619547465408e-06,
+            1.190301312575287e-06
+          ],
+          "independent_box_width_upper": 3.393578287458311e-10,
+          "cauchy_absolute_upper": 0.0034111769628554795,
+          "intersected_interval": [
+            1.1899619547465408e-06,
+            1.190301312575287e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 14,
+          "projected_interval": [
+            -3.7135452554022213e-06,
+            -3.7132237267454946e-06
+          ],
+          "independent_box_width_upper": 3.215286567261559e-10,
+          "cauchy_absolute_upper": 0.003411176962855473,
+          "intersected_interval": [
+            -3.7135452554022213e-06,
+            -3.7132237267454946e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 15,
+          "projected_interval": [
+            -7.487691294647961e-06,
+            -7.48734850318096e-06
+          ],
+          "independent_box_width_upper": 3.427914670009265e-10,
+          "cauchy_absolute_upper": 0.0034111769628554795,
+          "intersected_interval": [
+            -7.487691294647961e-06,
+            -7.48734850318096e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 16,
+          "projected_interval": [
+            -1.851833153044025e-05,
+            -1.8517984400701635e-05
+          ],
+          "independent_box_width_upper": 3.471297386116932e-10,
+          "cauchy_absolute_upper": 0.0034111769628554804,
+          "intersected_interval": [
+            -1.851833153044025e-05,
+            -1.8517984400701635e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 17,
+          "projected_interval": [
+            4.03946520360693e-05,
+            4.039506497532299e-05
+          ],
+          "independent_box_width_upper": 4.129392536783109e-10,
+          "cauchy_absolute_upper": 0.0034111769628554795,
+          "intersected_interval": [
+            4.03946520360693e-05,
+            4.039506497532299e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 18,
+          "projected_interval": [
+            -9.889908247194846e-06,
+            -9.889432745408877e-06
+          ],
+          "independent_box_width_upper": 4.755017859686871e-10,
+          "cauchy_absolute_upper": 0.0034111769628554812,
+          "intersected_interval": [
+            -9.889908247194846e-06,
+            -9.889432745408877e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 19,
+          "projected_interval": [
+            5.370881760094854e-05,
+            5.370922263051771e-05
+          ],
+          "independent_box_width_upper": 4.050295691636582e-10,
+          "cauchy_absolute_upper": 0.0034111769628554756,
+          "intersected_interval": [
+            5.370881760094854e-05,
+            5.370922263051771e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 20,
+          "projected_interval": [
+            0.00013667985306324237,
+            0.00013668028159284464
+          ],
+          "independent_box_width_upper": 4.2852960224781456e-10,
+          "cauchy_absolute_upper": 0.003411176962855481,
+          "intersected_interval": [
+            0.00013667985306324237,
+            0.00013668028159284464
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 21,
+          "projected_interval": [
+            2.18617799923588e-05,
+            2.186229014403182e-05
+          ],
+          "independent_box_width_upper": 5.101516730146717e-10,
+          "cauchy_absolute_upper": 0.0034111769628554804,
+          "intersected_interval": [
+            2.18617799923588e-05,
+            2.186229014403182e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 22,
+          "projected_interval": [
+            -4.134232838247541e-05,
+            -4.134182976028273e-05
+          ],
+          "independent_box_width_upper": 4.986221926784436e-10,
+          "cauchy_absolute_upper": 0.0034111769628554674,
+          "intersected_interval": [
+            -4.134232838247541e-05,
+            -4.134182976028273e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 23,
+          "projected_interval": [
+            -7.073057747040836e-05,
+            -7.073004457836653e-05
+          ],
+          "independent_box_width_upper": 5.328920418186044e-10,
+          "cauchy_absolute_upper": 0.0034111769628554747,
+          "intersected_interval": [
+            -7.073057747040836e-05,
+            -7.073004457836653e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 24,
+          "projected_interval": [
+            -0.0002250736745593548,
+            -0.0002250731617351821
+          ],
+          "independent_box_width_upper": 5.128241726710679e-10,
+          "cauchy_absolute_upper": 0.0034111769628554674,
+          "intersected_interval": [
+            -0.0002250736745593548,
+            -0.0002250731617351821
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 25,
+          "projected_interval": [
+            -7.224347061525151e-05,
+            -7.224286716526588e-05
+          ],
+          "independent_box_width_upper": 6.034499856250353e-10,
+          "cauchy_absolute_upper": 0.003411176962855476,
+          "intersected_interval": [
+            -7.224347061525151e-05,
+            -7.224286716526588e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 26,
+          "projected_interval": [
+            -0.00014877748880116453,
+            -0.0001487768862326519
+          ],
+          "independent_box_width_upper": 6.025685126131165e-10,
+          "cauchy_absolute_upper": 0.0034111769628554795,
+          "intersected_interval": [
+            -0.00014877748880116453,
+            -0.0001487768862326519
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 27,
+          "projected_interval": [
+            -5.1963587840547815e-05,
+            -5.196291643712853e-05
+          ],
+          "independent_box_width_upper": 6.714034192763967e-10,
+          "cauchy_absolute_upper": 0.0034111769628554773,
+          "intersected_interval": [
+            -5.1963587840547815e-05,
+            -5.196291643712853e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 28,
+          "projected_interval": [
+            -4.7537752821537404e-05,
+            -4.7536983523357564e-05
+          ],
+          "independent_box_width_upper": 7.692981798363732e-10,
+          "cauchy_absolute_upper": 0.003411176962855478,
+          "intersected_interval": [
+            -4.7537752821537404e-05,
+            -4.7536983523357564e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 29,
+          "projected_interval": [
+            8.089705733331251e-06,
+            8.090598456264844e-06
+          ],
+          "independent_box_width_upper": 8.92722933591551e-10,
+          "cauchy_absolute_upper": 0.0034111769628554873,
+          "intersected_interval": [
+            8.089705733331251e-06,
+            8.090598456264844e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 30,
+          "projected_interval": [
+            1.958219504482154e-05,
+            1.9583182888010185e-05
+          ],
+          "independent_box_width_upper": 9.878431886424693e-10,
+          "cauchy_absolute_upper": 0.0034111769628554656,
+          "intersected_interval": [
+            1.958219504482154e-05,
+            1.9583182888010185e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 31,
+          "projected_interval": [
+            2.2681074242982224e-05,
+            2.2681989632679944e-05
+          ],
+          "independent_box_width_upper": 9.153896977197166e-10,
+          "cauchy_absolute_upper": 0.003411176962855472,
+          "intersected_interval": [
+            2.2681074242982224e-05,
+            2.2681989632679944e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 32,
+          "projected_interval": [
+            -1.613991639653261e-05,
+            -1.6139015129713074e-05
+          ],
+          "independent_box_width_upper": 9.01266819533835e-10,
+          "cauchy_absolute_upper": 0.0034111769628554717,
+          "intersected_interval": [
+            -1.613991639653261e-05,
+            -1.6139015129713074e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 33,
+          "projected_interval": [
+            5.4271398954875906e-05,
+            5.427235968442362e-05
+          ],
+          "independent_box_width_upper": 9.607295477096894e-10,
+          "cauchy_absolute_upper": 0.0034111769628554717,
+          "intersected_interval": [
+            5.4271398954875906e-05,
+            5.427235968442362e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 34,
+          "projected_interval": [
+            -0.00010558109725851934,
+            -0.00010557995744392492
+          ],
+          "independent_box_width_upper": 1.1398145944190027e-09,
+          "cauchy_absolute_upper": 0.003411176962855472,
+          "intersected_interval": [
+            -0.00010558109725851934,
+            -0.00010557995744392492
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 35,
+          "projected_interval": [
+            1.1827454498524022e-05,
+            1.1828609199832343e-05
+          ],
+          "independent_box_width_upper": 1.1547013083203436e-09,
+          "cauchy_absolute_upper": 0.003411176962855486,
+          "intersected_interval": [
+            1.1827454498524022e-05,
+            1.1828609199832343e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 36,
+          "projected_interval": [
+            -1.1412863006462728e-05,
+            -1.1411676447276069e-05
+          ],
+          "independent_box_width_upper": 1.1865591866582302e-09,
+          "cauchy_absolute_upper": 0.0034111769628554817,
+          "intersected_interval": [
+            -1.1412863006462728e-05,
+            -1.1411676447276069e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 37,
+          "projected_interval": [
+            1.7081593246292695e-05,
+            1.708298484689841e-05
+          ],
+          "independent_box_width_upper": 1.3916006057122847e-09,
+          "cauchy_absolute_upper": 0.0034111769628554904,
+          "intersected_interval": [
+            1.7081593246292695e-05,
+            1.708298484689841e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 38,
+          "projected_interval": [
+            7.4117329783136306e-06,
+            7.41312069307098e-06
+          ],
+          "independent_box_width_upper": 1.3877147573487448e-09,
+          "cauchy_absolute_upper": 0.003411176962855464,
+          "intersected_interval": [
+            7.4117329783136306e-06,
+            7.41312069307098e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 39,
+          "projected_interval": [
+            3.843746198121574e-05,
+            3.8438888986754714e-05
+          ],
+          "independent_box_width_upper": 1.427005538969065e-09,
+          "cauchy_absolute_upper": 0.0034111769628554717,
+          "intersected_interval": [
+            3.843746198121574e-05,
+            3.8438888986754714e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 40,
+          "projected_interval": [
+            8.256952950212037e-05,
+            8.257109922085563e-05
+          ],
+          "independent_box_width_upper": 1.5697187352460733e-09,
+          "cauchy_absolute_upper": 0.0034111769628554747,
+          "intersected_interval": [
+            8.256952950212037e-05,
+            8.257109922085563e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 41,
+          "projected_interval": [
+            -2.2345974956762208e-05,
+            -2.2344287031464594e-05
+          ],
+          "independent_box_width_upper": 1.6879252976109797e-09,
+          "cauchy_absolute_upper": 0.0034111769628554726,
+          "intersected_interval": [
+            -2.2345974956762208e-05,
+            -2.2344287031464594e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 42,
+          "projected_interval": [
+            -0.00013110419203826335,
+            -0.00013110237011950974
+          ],
+          "independent_box_width_upper": 1.8219187535649469e-09,
+          "cauchy_absolute_upper": 0.0034111769628554765,
+          "intersected_interval": [
+            -0.00013110419203826335,
+            -0.00013110237011950974
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 43,
+          "projected_interval": [
+            0.00011251388033905943,
+            0.00011251569886556719
+          ],
+          "independent_box_width_upper": 1.8185265077385321e-09,
+          "cauchy_absolute_upper": 0.0034111769628554756,
+          "intersected_interval": [
+            0.00011251388033905943,
+            0.00011251569886556719
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 44,
+          "projected_interval": [
+            -1.7347316174856653e-05,
+            -1.7345124222141983e-05
+          ],
+          "independent_box_width_upper": 2.1919527146674836e-09,
+          "cauchy_absolute_upper": 0.003411176962855479,
+          "intersected_interval": [
+            -1.7347316174856653e-05,
+            -1.7345124222141983e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 45,
+          "projected_interval": [
+            -0.00012570110049484517,
+            -0.00012569880175816118
+          ],
+          "independent_box_width_upper": 2.2987366839684267e-09,
+          "cauchy_absolute_upper": 0.0034111769628554825,
+          "intersected_interval": [
+            -0.00012570110049484517,
+            -0.00012569880175816118
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 46,
+          "projected_interval": [
+            -0.00010104238470492093,
+            -0.00010103997958383563
+          ],
+          "independent_box_width_upper": 2.4051210852787026e-09,
+          "cauchy_absolute_upper": 0.003411176962855474,
+          "intersected_interval": [
+            -0.00010104238470492093,
+            -0.00010103997958383563
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 47,
+          "projected_interval": [
+            -0.00011807530478439282,
+            -0.00011807242663492052
+          ],
+          "independent_box_width_upper": 2.8781494722789595e-09,
+          "cauchy_absolute_upper": 0.0034111769628554795,
+          "intersected_interval": [
+            -0.00011807530478439282,
+            -0.00011807242663492052
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 48,
+          "projected_interval": [
+            -3.702610522660049e-05,
+            -3.702309231968648e-05
+          ],
+          "independent_box_width_upper": 3.0129069139992356e-09,
+          "cauchy_absolute_upper": 0.0034111769628554726,
+          "intersected_interval": [
+            -3.702610522660049e-05,
+            -3.702309231968648e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 49,
+          "projected_interval": [
+            9.87036902066713e-05,
+            9.870748864064563e-05
+          ],
+          "independent_box_width_upper": 3.79843397431869e-09,
+          "cauchy_absolute_upper": 0.0034111769628554934,
+          "intersected_interval": [
+            9.87036902066713e-05,
+            9.870748864064563e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 50,
+          "projected_interval": [
+            8.16315367065724e-06,
+            8.173462992090396e-06
+          ],
+          "independent_box_width_upper": 1.0309321433155187e-08,
+          "cauchy_absolute_upper": 0.0034111769628554643,
+          "intersected_interval": [
+            8.16315367065724e-06,
+            8.173462992090396e-06
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 51,
+          "projected_interval": [
+            -1.7327932510730426e-05,
+            -1.6935845359072023e-05
+          ],
+          "independent_box_width_upper": 3.9208715165840003e-07,
+          "cauchy_absolute_upper": 0.003411176962853113,
+          "intersected_interval": [
+            -1.7327932510730426e-05,
+            -1.6935845359072023e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 52,
+          "projected_interval": [
+            6.236000957774366e-05,
+            6.315858743859307e-05
+          ],
+          "independent_box_width_upper": 7.985778608494024e-07,
+          "cauchy_absolute_upper": 0.0034111769628558664,
+          "intersected_interval": [
+            6.236000957774366e-05,
+            6.315858743859307e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 53,
+          "projected_interval": [
+            -9.453631924773716e-05,
+            -9.172950984899638e-05
+          ],
+          "independent_box_width_upper": 2.806809398740767e-06,
+          "cauchy_absolute_upper": 0.00341117696285509,
+          "intersected_interval": [
+            -9.453631924773716e-05,
+            -9.172950984899638e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 54,
+          "projected_interval": [
+            -4.564227709103775e-05,
+            -3.9747186191426146e-05
+          ],
+          "independent_box_width_upper": 5.895090899611602e-06,
+          "cauchy_absolute_upper": 0.0034111769628552054,
+          "intersected_interval": [
+            -4.564227709103775e-05,
+            -3.9747186191426146e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 55,
+          "projected_interval": [
+            8.040130870120397e-05,
+            8.904904210041489e-05
+          ],
+          "independent_box_width_upper": 8.647733399210911e-06,
+          "cauchy_absolute_upper": 0.003411176962865317,
+          "intersected_interval": [
+            8.040130870120397e-05,
+            8.904904210041489e-05
+          ],
+          "intersected_contains_zero": false
+        },
+        {
+          "direction": 56,
+          "projected_interval": [
+            -0.001241102860536643,
+            0.0010074002279681397
+          ],
+          "independent_box_width_upper": 0.0022485030885047827,
+          "cauchy_absolute_upper": 0.0034111769386458582,
+          "intersected_interval": [
+            -0.001241102860536643,
+            0.0010074002279681397
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 57,
+          "projected_interval": [
+            -1.3934333275904704,
+            1.3931903119608855
+          ],
+          "independent_box_width_upper": 2.786623639551356,
+          "cauchy_absolute_upper": 0.0034111747004916893,
+          "intersected_interval": [
+            -0.0034111747004916893,
+            0.0034111747004916893
+          ],
+          "intersected_contains_zero": true
+        },
+        {
+          "direction": 58,
+          "projected_interval": [
+            -1018.0145357739261,
+            1018.017151427147
+          ],
+          "independent_box_width_upper": 2036.031687201073,
+          "cauchy_absolute_upper": 0.003441630520411166,
+          "intersected_interval": [
+            -0.003441630520411166,
+            0.003441630520411166
+          ],
+          "intersected_contains_zero": true
+        }
+      ]
+    }
+  ],
+  "checked_input_identities": 3816,
+  "scope": "Six declared source columns only. Exact interval application of stored S to qualified G boxes, then derivative interval. Cauchy cap uses independently qualified exact-basis Gram diagonal and same A column-square bound. No sampled result is a full operator upper or lower bound.",
+  "new_kernel_calls": 0,
+  "full_input_coverage": false,
+  "conditioned_equilibrium_verified": false,
+  "physical_response_verified": false,
+  "cost": {
+    "wall_s": 9.735264000017196,
+    "peak_rss_bytes": 54083584,
+    "additional_unguarded_cost": true
+  }
+}

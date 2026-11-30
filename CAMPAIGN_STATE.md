@@ -10,6 +10,21 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Saved projection screen001 completed; read research/PROJECTION_SCREEN_RESULT001.md
+and projection_screen001_result/validation.json. Sixcolumns/all58directions,
+348 independent exact endpoint/Cauchy checks PASS; shared source readers stated.
+Direction58 marginal interval widths1.89–4460; Cauchycaps1.26e-5–.0103,
+late56–58 intersections allcontainzero. This is enclosure uncertainty, not an
+actualoperator lowerbound/failure. Full116Gram remainsqualified;96familyfloor
+unchanged. Do not blindly launch full116moments fromthese boxes. Next determine
+whether a complete bound tolerates unsigned late projections or needs accurate
+direct transformed projections within remaining383.176268s guardedbudget.
+No further nativeaction/capincrease admitted. Main9.88s/51.58MiB, independent
+9.25s/56.23MiB, zeroswaps, extraunguardedcosts. Allhandles84327/31263terminal0;
+no liveownedjob. Sourceunchanged; objective incomplete. Unrelatedworkuntouched.
+
+Previous full-Gram continuation (still valid):
+
 FULL58-per-side Gram QUALIFIED (116-direction block basis): eigenvalue lower
 >0.125/>0.0625, upper2.22753283/2.44945359, conditionupper17.8203/39.1913.
 Read research/DIRECT_GRAM_RESULT001.md and direct_gram001_result/spectral/
