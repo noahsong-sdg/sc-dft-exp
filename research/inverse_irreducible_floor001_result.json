@@ -1,0 +1,80 @@
+{
+  "manifest": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full001_manifest.json",
+    "bytes": 3069477,
+    "sha256": "4341ed7a4ddbe0c2fdb6196f1d857baedb26a8002653cdc34e22d37bf1050f09"
+  },
+  "accepted_result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full001_result.json",
+    "bytes": 340587,
+    "sha256": "9b7c17ac8251e3366a055ae23666179a3b861cf19321736b7fe6a6415a2cf5c0"
+  },
+  "source_pins": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_irreducible_floor.py",
+      "bytes": 1884,
+      "sha256": "4cded440f18aaba7848fa30fc5470ce0d2b6f147892bf84df4c0ea60ae61726f"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/test_inverse_irreducible_floor.py",
+      "bytes": 2956,
+      "sha256": "8dd3515b2c91963356848d11cb53a71b1cf0754e26aee5828bee2a58d6bcc37c"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/INVERSE_IRREDUCIBLE_FLOOR001.md",
+      "bytes": 3046,
+      "sha256": "6ffefcbd067e68d00a027d36ab47ed9696fb967e9bdaa2735a9be65670bbff99"
+    }
+  ],
+  "recipe": {
+    "path": "/private/tmp/sc-dft-floor001-analyze.py",
+    "bytes": 3891,
+    "sha256": "76cbe49f37895bb3db42ce5796b0df462395cad02527ecbaa038d4a9397a99bf"
+  },
+  "source_commit": "815af9c4ae2bcb35d2a71004dbf07f94623edde3",
+  "source_ci": {
+    "conclusion": "success",
+    "headSha": "815af9c4ae2bcb35d2a71004dbf07f94623edde3",
+    "status": "completed",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46402074973"
+  },
+  "parent_source_commit": "224efe064a6561ef3070b70b5379c07cdedc2b6b",
+  "accepted_parent_pins": 3779,
+  "full_columns": 134807,
+  "selected_rows": 32,
+  "gram_lower": 0.9999997652095893,
+  "gram_lower_hex": "0x1.fffff81f2a6d4p-1",
+  "raw_square": [
+    84.78013613140422,
+    84.7801361342188
+  ],
+  "trace_projected_square_upper": 66.62765517132476,
+  "trace_upper_exact": {
+    "numerator": "1200257132008592159",
+    "denominator": "18014398509481984"
+  },
+  "floor_exact": {
+    "numerator": "359546533615271703627750753421",
+    "denominator": "19807035978062881075715112960"
+  },
+  "independent_exact_scalar_witness": true,
+  "inputs_unchanged": true,
+  "decision": {
+    "squared_frobenius_lower": 18.152465316541278,
+    "family_frobenius_certificate_excluded": true,
+    "input_moment_and_gram_provenance_required": true,
+    "operator_norm_failure_proved": false,
+    "physical_response_verified": false
+  },
+  "material_inverse_adopted": false,
+  "equilibrium_certified": false,
+  "physical_response_verified": false,
+  "native_kernels_evaluated": 0,
+  "guarded_native_total_s": 40794.46045278991,
+  "guarded_native_cap_s": 41000,
+  "cost": {
+    "wall_s": 72.86855208268389,
+    "peak_rss_bytes": 81543168,
+    "additional_unguarded_saved_analysis": true
+  }
+}

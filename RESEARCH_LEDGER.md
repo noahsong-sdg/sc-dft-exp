@@ -11025,3 +11025,8 @@ Conditional lower R-trace(C)/a from actual H>=aI>0, complete C>=0 and orthogonal
 ## Early inverse floor exact public CI passed; prospective saved audit
 
 Source815af9c CI46402074973SUCCESS. Publish exact recipe/manifest before saved analysis of accepted full moments and actual reconstructed Gram. Recipe verifies qualified source, standard accepted parent, complete134807columns/33792controls, exact transforms/Gram, before/after input pins and independent rational scalar witness. No kernels, full producer rerun, new guard allocation or cap increase. This audit is additional unguarded cost and will record actual timing/RSS; guarded ledger40794.46045278991/cap41000 unchanged. Download public bytes before execution. No material result yet; goal incomplete.
+
+
+## Fixed32-direction family Frobenius certificate excluded
+
+Exact sourceCI46402074973SUCCESS1070tests162.965s/9platform skips, all4new tests ran/momentPASS. Public recipe/manifest/result bytes verified atb73587d before audit96053; terminal0,72.95s/81543168B. Standard full closure/actual selected Gram reconstructed, before/after pins match. Exact independent scalar replay0.0041991667822003365s/28344320B confirms lower18.152465316541278>1 from Rlo84.78013613140422, trace(C)upper66.62765517132476, actuala0.9999997652095893. Stop THIS fixed-family Frobenius-certificate fitting, not operator norm/equilibrium/other-basis work. No kernels, guard allocation/capincrease; all audit/replay/model/publication extra unguarded costs. Next cheap prerequisite: measure positive-Gram viability of additional selected directions with existing accepted original Gram intervals; no new moments or tighter-arithmetic run admitted. Physical goal incomplete.

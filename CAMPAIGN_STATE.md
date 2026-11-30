@@ -10,6 +10,18 @@ historical, not completion of this objective.
 
 ## Current continuation
 
+Fixed32-direction inverse family Frobenius certificate EXCLUDED: qualified
+saved audit and independent exact replay lower18.152465316541278>1. Stop
+Frobenius fitting for this fixed family; no broader operator/root failure.
+Read research/INVERSE_IRREDUCIBLE_FLOOR_RESULT001.md. Audit96053 terminal0
+72.95s/81543168B additional unguarded; exact public sourceCI46402074973
+PASS1070tests162.965s/9platform skips/all4new ran, momentPASS. No kernel,
+new guard/cap allocation or retry. Ledger40794.46045278991/cap41000 unchanged.
+Next measure which larger selected bases can be positively bounded using
+existing accepted original Gram intervals before considering a new moment
+pass or tighter Gram arithmetic. No such new run admitted. Goal incomplete.
+
+
 Early inverse floor source815af9c exact publicCI46402074973 SUCCESS.
 Prospective saved-analysis manifest and INVERSE_IRREDUCIBLE_FLOOR_ADMISSION001.md
 now concrete; verify public recipe/manifest/accepted result bytes before running

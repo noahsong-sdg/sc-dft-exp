@@ -1,0 +1,26 @@
+{
+  "result": {
+    "path": "research/inverse_irreducible_floor001_result.json",
+    "bytes": 2821,
+    "sha256": "6f85f8203df3bdd9e37d9d0d0122bc0b23ceba4de455ecc552dd8cff6a1a87a6"
+  },
+  "accepted_full_result": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_moment_full001_result.json",
+    "bytes": 340587,
+    "sha256": "9b7c17ac8251e3366a055ae23666179a3b861cf19321736b7fe6a6415a2cf5c0"
+  },
+  "independent_exact_witness_replayed": true,
+  "exact_floor_at_least_one": true,
+  "trace_upper_outward": true,
+  "family_frobenius_certificate_excluded": true,
+  "operator_norm_failure_proved": false,
+  "physical_response_verified": false,
+  "analysis_outer_wall_s": 72.95,
+  "analysis_outer_peak_rss_bytes": 81543168,
+  "analysis_exit": 0,
+  "cost": {
+    "wall_s": 0.0041991667822003365,
+    "peak_rss_bytes": 28344320,
+    "additional_unguarded_cost": true
+  }
+}
