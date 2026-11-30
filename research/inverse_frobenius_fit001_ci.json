@@ -1,0 +1,23 @@
+{
+  "source_commit": "8f04eafa9cdc427d264f87460b839ecca87e990f",
+  "source_ci": {
+    "databaseId": 46389750396,
+    "headSha": "8f04eafa9cdc427d264f87460b839ecca87e990f",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46389750396",
+    "tests": 1054,
+    "skipped": 9,
+    "test_wall_s": 257.614,
+    "moment_replay_passed": true,
+    "all_four_new_tests_passed": true
+  },
+  "local_qualification": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/inverse_frobenius_fit001_qualification.json",
+    "sha256": "2aab864eedcc7c6a537e756177bd74db343bf78eca9646b4efc4888308d16f8b"
+  },
+  "additional_exact_floor_control": "Nonorthogonal 2x1 Z and nonsymmetric 2x2 L: R-tr(H^-1 C)=||(I-P)L||F^2=17/250; fitted minimum >= floor",
+  "material_run_admitted": false,
+  "material_norm_certified": false,
+  "physical_response_verified": false
+}
