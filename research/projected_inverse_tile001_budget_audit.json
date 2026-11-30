@@ -1,0 +1,13 @@
+{
+  "prior_ledger": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_columns001_budget_audit.json",
+    "bytes": 125613,
+    "sha256": "3bc811af1d6627e85a56e70f171c696e5883aec617fd295649d0df8a8fc19987"
+  },
+  "rehashed_receipts": 350,
+  "new_guarded_before_s": 41706.7020919146,
+  "historical_guarded_s": 11357.646588291973,
+  "reservation_s": 60,
+  "cap_s": 42000,
+  "reservation_fits": true
+}

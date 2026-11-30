@@ -1,0 +1,111 @@
+{
+  "cwd": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-tile-001",
+  "command": [
+    "/opt/homebrew/opt/python@3.13/bin/python3.13",
+    "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-tile-001/run-column-probe.py"
+  ],
+  "files": [
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-tile-001/run-column-probe.py",
+      "bytes": 898,
+      "sha256": "39fec3c4c2c40feb1fc783392abbc80e36945d932fa6a7728e706850689531c0"
+    },
+    {
+      "path": "/opt/homebrew/opt/python@3.13/bin/python3.13",
+      "bytes": 52448,
+      "sha256": "adf39d061c306b4bd72ff4d96a8d475bccbcef12f432bcd2429fcfc5cef26284"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/interval-transport-pilot-001/interval-tile-product.x",
+      "bytes": 34184,
+      "sha256": "6c820b7dfe1b8ac898c4303052ec3a55f3ae6525718a4b0508716e3441bd01d8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-inputs-001/column-inputs.json",
+      "bytes": 429059,
+      "sha256": "ffbc6f402b8ccfe162586e8f5b779c259e0fee3178750421ccdca43965446a26"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/PROJECTED_INVERSE_TILE_ADMISSION001.md",
+      "bytes": 2911,
+      "sha256": "ea9ad4df55fdbfa44a1ee9c0f3ce3b62f2f9d7b3300bbae9da26b3c4211b60ec"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_inputs001_result.json",
+      "bytes": 2811,
+      "sha256": "80b3db54447ba91a2dbf093fbbdfef2bf67a9552cd4acf2a77c858728731a89d"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_inputs001_exact_controls.json",
+      "bytes": 2507,
+      "sha256": "533e0f392c375b72e5d6284e466232bd58573a0599d8be36ae3945711965efa8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_inputs001_structure_validation.json",
+      "bytes": 469,
+      "sha256": "e0a93fc5b2b297827363d6b69dd3483e1f202231b6183f830febd4b32b521a23"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_columns001_ci.json",
+      "bytes": 366,
+      "sha256": "632bcfc3cc002fbe2ddbf9b04b2160ee90023c3aa20f3f89f440c4bc623f0ddb"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_columns001_budget_audit.json",
+      "bytes": 125613,
+      "sha256": "3bc811af1d6627e85a56e70f171c696e5883aec617fd295649d0df8a8fc19987"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/interval_transport_defect_pilot001_validation.json",
+      "bytes": 3605,
+      "sha256": "eed97bb8d440bc05a16b31151ecf8b1a5986f405031efb7301a3a1bbbfb3ee06"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/projected_inverse_columns_v1.py",
+      "bytes": 4418,
+      "sha256": "f31aa22816e74464f783872ab84988aa61c5ff516f4f1f8f7e224a2b0544a128"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/interval_tile_transport.py",
+      "bytes": 2869,
+      "sha256": "f8267dd1b10c1fad5dd5d10a7cf741d39b233bb7eb1101e509f5e1e8511605e8"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/block_frobenius_enclosure.py",
+      "bytes": 3320,
+      "sha256": "9119402d1287e90b35eb2b0c63c0dd95f96ad6fa694249ca836506b027f9e3f3"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/macos_native_guard_v2.py",
+      "bytes": 8403,
+      "sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    {
+      "path": "/Users/noahs/Developer/sc-dft-exp/research/scoped_guard_launch.py",
+      "bytes": 385,
+      "sha256": "12e5a34a8ab17b38cc0991b51043b934bf48f74a4c47dfbe6950a8f7356a7313"
+    }
+  ],
+  "tile": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/projected-inverse-inputs-001/column-inputs.json",
+    "bytes": 429059,
+    "sha256": "ffbc6f402b8ccfe162586e8f5b779c259e0fee3178750421ccdca43965446a26"
+  },
+  "executable": {
+    "path": "/Users/noahs/Developer/sc-dft-exp/research/raw/interval-transport-pilot-001/interval-tile-product.x",
+    "bytes": 34184,
+    "sha256": "6c820b7dfe1b8ac898c4303052ec3a55f3ae6525718a4b0508716e3441bd01d8"
+  },
+  "guard_seconds": 60,
+  "launch_normal_seconds": 120,
+  "group_rss_cap_bytes": 3221225472,
+  "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+  "source_commit": "379bd7a5a7c6bcfbd668e1714757b97dde66a5e9",
+  "source_ci": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46468986770",
+  "scope": "Two complete saved LEFT columns, diagnostic sparse K only; no material inverse/root/response acceptance",
+  "prior_receipt_count": 350,
+  "new_guarded_before_s": 41706.7020919146,
+  "historical_guarded_s": 11357.646588291973,
+  "new_guarded_cap_s": 42000,
+  "reserved_s": 60
+}
