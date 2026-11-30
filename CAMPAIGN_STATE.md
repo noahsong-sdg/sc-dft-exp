@@ -24,13 +24,13 @@ Saved spectral pilot001 accepted: exact selected spectral-square upper
 0.2787429152792885 < selected trace lower0.39683400695966653; old Gershgorin
 upper0.42241791322743893. Guard7.619329s/~31.49MiB, both saved rechecks and
 standard3783-pin accepted-parent validation pass. Exactf1ee59f CI46378457543 PASS.
-No owned job active. Complete projected owner locally qualified:1050tests,
-713Pythoncompile/moment/diff pass. Exact public source CI needed before staging.
+No owned job active. Exactbd427e7 publicCI46380941733 PASS1050tests.
+Fresh complete projected stage3792pins,83.32s/~63.14MiB outer peak.
+Public prospective manifest/admission precede launch; sources unchanged.
 Conditional ONE1950s value decision:1387.31s measured linear tile forecast,
 1.30variation factor +100s fixed allowance =1903.50s; remaining after nominal
 maximum144.17s under unchanged cap41000.338receipts rehashed/reconciled.
-Next successful exact source CI, fresh staging/public admission/manifest before
-launch. No automatic retry/extension/cap increase. See JOINT_PROJECTED_FULL001.md
+Next verify exact public manifest/admission bytes then ONE1950s guard. No automatic retry/extension/cap increase. See JOINT_PROJECTED_FULL001.md
 and JOINT_PROJECTED_FULL_VALUE_DECISION001.md. Complete norm, kernel construction,
 eta/root and physical goal remain open.
 
