@@ -1,4 +1,5 @@
 """Milestone-two constrained spectra; does not use determinant parity."""
+import argparse
 import hashlib
 import json
 import math
@@ -13,17 +14,17 @@ from gl_reference import GL
 from bcs_reference import free_energy_field_ratio
 
 
-def main():
-    root=Path(__file__).parent;output=root/'spectral_validation.json'
+def main(folds=False):
+    root=Path(__file__).parent;output=root/('fold_wave_validation.json' if folds else 'spectral_validation.json')
     if output.exists():raise SystemExit('Existing receipt retained.')
-    started=time.monotonic();source=root/'quadrature_validation.json'
+    started=time.monotonic();source=root/('turning_validation.json' if folds else 'quadrature_validation.json')
     parent=json.loads(source.read_text())
     if hashlib.sha256((root/'response.f90').read_bytes()).hexdigest()!=parent['sources']['response.f90']:
         raise ValueError('Changed retained profile kernel.')
     result=dict(seed=source.name,seed_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
         sources={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in
                  ['spectral_validation.py','stability.py','response.f90','gl_reference.py','bcs_reference.py']},
-        bare_nb=[],near_tc=[])
+        bare_nb=[],near_tc=[],folds=folds)
     def save():
         result['wall_seconds']=time.monotonic()-started
         temporary=output.with_suffix('.tmp')
@@ -41,6 +42,20 @@ def main():
             libraries=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
             subprocess.run(['gfortran','-O3','-Wall','-Wextra','-Werror','-shared','-fPIC','-J',tmp,
                 str(root/'response.f90'),'-o',str(library),*libraries],check=True,timeout=30)
+            if folds:
+                # Reuse only converged, kernel-matched field-maximum profiles.
+                for old in parent['cases']:
+                    point=old['turning_point']
+                    if max(point['profile']['history'][-1],abs(point['slope']))>1e-8:
+                        raise ValueError('Unqualified retained field maximum.')
+                    model=HalfSpace(Transport(library,old['nmu'],64,azimuths=32),64,8,.2,KAPPA,2)
+                    profile={key:np.array(value) for key,value in point['profile'].items()}
+                    row=dict(nmu=old['nmu'],qs=point['qs'],field=point['field'],modes=[])
+                    result['bare_nb'].append(row)
+                    for wave in [.03125,.0625,.125]:
+                        mode=spectrum(model,profile,wave);row['modes'].append(mode);save()
+                        print('fold',old['nmu'],wave,mode['values_real'][:3],mode['values_imag'][:3],flush=True)
+                return
             for old in parent['bare_nb']:
                 model=HalfSpace(Transport(library,old['nmu'],64,azimuths=32),64,8,.2,KAPPA,2)
                 profile={key:np.array(value) for key,value in old['profile'].items()}
@@ -74,8 +89,15 @@ def main():
 
 
 if __name__=='__main__':
-    if sys.argv[1:]==['--worker']:main()
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--folds',action='store_true',help='Check retained field maxima at three small finite waves.')
+    parser.add_argument('--worker',action='store_true',help=argparse.SUPPRESS)
+    args=parser.parse_args()
+    if args.worker:main(args.folds)
     else:
-        if Path(__file__).with_name('spectral_validation.json').exists():raise SystemExit('Existing receipt retained.')
+        output='fold_wave_validation.json' if args.folds else 'spectral_validation.json'
+        if Path(__file__).with_name(output).exists():raise SystemExit('Existing receipt retained.')
         from stack_modes_025 import run_with_deadline
-        raise SystemExit(run_with_deadline([sys.executable,str(Path(__file__).resolve()),'--worker'],1800))
+        command=[sys.executable,str(Path(__file__).resolve()),'--worker']
+        if args.folds:command.append('--folds')
+        raise SystemExit(run_with_deadline(command,1800))

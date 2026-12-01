@@ -14,14 +14,17 @@ solve=module.constrained_eigenmodes
 
 class SpectrumTests(unittest.TestCase):
     def test_stale_stability_receipts_are_preserved(self):
-        for stem in ['spectral_validation','turning_validation']:
-            with self.subTest(runner=stem),tempfile.TemporaryDirectory() as directory:
+        cases=[('spectral_validation',[],'spectral_validation'),
+               ('turning_validation',[],'turning_validation'),
+               ('spectral_validation',['--folds'],'fold_wave_validation')]
+        for stem,arguments,receipt in cases:
+            with self.subTest(runner=stem,arguments=arguments),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory);root=Path(__file__).parent/'srf'
                 for name in [stem+'.py','stability.py','gl_reference.py','bcs_reference.py']:
                     (target/name).write_bytes((root/name).read_bytes())
-                output=target/(stem+'.json');stale=b'{"old_schema":true}\n'
+                output=target/(receipt+'.json');stale=b'{"old_schema":true}\n'
                 output.write_bytes(stale)
-                result=subprocess.run([sys.executable,str(target/(stem+'.py'))],capture_output=True,text=True)
+                result=subprocess.run([sys.executable,str(target/(stem+'.py')),*arguments],capture_output=True,text=True)
                 self.assertNotEqual(result.returncode,0)
                 self.assertIn('Existing receipt retained',result.stderr)
                 self.assertEqual(output.read_bytes(),stale)
