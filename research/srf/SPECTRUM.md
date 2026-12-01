@@ -31,7 +31,7 @@ At the retained maximum, kxi0=.25/.5 have minimum real parts.00952853/.01979839 
 
 ## Verification and reproduction
 
-40 focused tests pass in13.306s, including classification without nonlinear solves, component/retained-frame layout, stale-output preservation and previous spectrum controls. Final public CI for06ceecb is pending. Byte compilation and diff checks pass; no separate typecheck target exists.
+40 focused tests pass in13.306s, including classification without nonlinear solves, component/retained-frame layout, stale-output preservation and previous spectrum controls. [Full CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46595038804) at 06ceecb passes 1,218 tests in 295.080s (10 skipped), native compiler checks and moment replay. Byte compilation and diff checks pass; no separate typecheck target exists.
 
 `mode_classification.json` has verified source/input hashes at06ceecb. Four native spectra took123.70s/182.25MiB peak RSS, zero swaps; frame conditions≤336, duality errors≤2.38×10⁻¹⁴ and backward errors≤7.10×10⁻¹⁶. It stores all eigenvalues/component metrics and the lowest32 right/dual pairs per wave, avoiding native reruns for offline classification (2,997,078bytes). Earlier sampled connection:309.68s/183.27MiB atf6ff8a9; its full CI passed1,218 tests,10 skipped.
 
