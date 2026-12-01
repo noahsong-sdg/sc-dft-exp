@@ -1,0 +1,80 @@
+{
+  "sources": {
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "response.f90": "92d0b449a9effc7dcde30d9b506b9b34707d16a6c25d7b9977caf61afd7e0210"
+  },
+  "formula": "E_n=sqrt(Omega_n^2+1); K(Gamma)=factor*sum[1/(E_n^2*(E_n+Gamma))]; lambda_eff=lambda_clean*sqrt(K(0)/K(Gamma)); xi_f=xi_Nb/(lambda_ratio*Bc_ratio). Delta=1, 8192 direct Matsubara terms, factor=2*(.2*9.25/18)*exp(EulerGamma). Bisection 45 iterations on Gamma in [0,100] matches lambda_target.",
+  "inputs": {
+    "lambda_nb_nm": 32.0,
+    "kappa_nb": 0.7310923628,
+    "ratio": 0.10277777777777779,
+    "frequencies": 8192
+  },
+  "original_grid": [
+    {
+      "ell_over_xi": 1.0,
+      "gamma": 1.5707963267948966,
+      "xi0_nm": 4.322974753909567,
+      "ell_nm": 4.322974753909567,
+      "lambda_effective_nm": 176.49860671198783
+    },
+    {
+      "ell_over_xi": 0.1,
+      "gamma": 15.707963267948966,
+      "xi0_nm": 4.322974753909567,
+      "ell_nm": 0.43229747539095675,
+      "lambda_effective_nm": 409.1864793317507
+    },
+    {
+      "ell_over_xi": 0.03,
+      "gamma": 52.35987755982989,
+      "xi0_nm": 4.322974753909567,
+      "ell_nm": 0.129689242617287,
+      "lambda_effective_nm": 713.2869863502968
+    }
+  ],
+  "screening_only_calibrations": [
+    {
+      "lambda_clean_nm": 65.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 7.980876468756124,
+      "gamma": 7.26907807800643,
+      "ell_over_xi": 0.2160929226427697,
+      "ell_nm": 1.724610921384418,
+      "model_lambda_nm": 159.999999999995
+    },
+    {
+      "lambda_clean_nm": 80.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 6.484462130864351,
+      "gamma": 4.214605639755575,
+      "ell_over_xi": 0.3727030382102356,
+      "ell_nm": 2.416778737332362,
+      "model_lambda_nm": 160.0000000000083
+    },
+    {
+      "lambda_clean_nm": 89.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 5.828730005271327,
+      "gamma": 3.095321319166544,
+      "ell_over_xi": 0.5074743992064301,
+      "ell_nm": 2.9579312575615586,
+      "model_lambda_nm": 160.00000000000063
+    }
+  ],
+  "references": [
+    {
+      "url": "https://journals.aps.org/prab/pdf/10.1103/2hv4-v8wf",
+      "evidence": "Defines lambda0 as clean-limit London depth and ell as a separate impurity parameter."
+    },
+    {
+      "url": "https://lss.fnal.gov/archive/2018/pub/fermilab-pub-18-778-td.pdf",
+      "evidence": "Keckert et al., Table I: lambda_L=65\u201389 nm, xi0=5.7(0.6) nm. Section IV.A: measured lambda(0)=160.0(3.9) nm for the studied coating; intrinsic and measured lengths are explicitly distinguished."
+    }
+  ],
+  "scope": "Material-calibration diagnostic only. Fits low-field screening of one published sample, not all Nb3Sn. Does not fit Tc, strong coupling, xi0 and Bc independently; no Bsh prediction or replacement sweep inputs accepted.",
+  "wall_seconds": 0.11200195900000001
+}

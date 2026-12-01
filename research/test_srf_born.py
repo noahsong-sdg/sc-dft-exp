@@ -74,6 +74,14 @@ class BornTests(unittest.TestCase):
                     analytic=np.einsum('ij,j->i',base[jac],direction)
                     np.testing.assert_allclose(analytic,numeric,atol=2e-8,rtol=2e-7)
 
+    def test_zero_gap_normal_state_has_no_screening_current(self):
+        gap=np.zeros(3);q=np.array([.4,.2,0.])
+        # A film has no imposed superconducting reservoir at the far boundary.
+        for gamma in [0.,3.,math.pi/.06]:
+            values=self.transport(gamma).evaluate(gap,q,1.,wave=.3,film=True)
+            for value in [values[0],values[1],values[3],values[4],values[5][:,6:]]:
+                self.assertLess(float(np.max(abs(value))),1e-12)
+
     def test_anderson_zero_current_gap_and_uniform_gap_tangent(self):
         gap=np.full(4,.8);q=np.zeros(4);clean=self.transport(0).evaluate(gap,q,1.,film=True)
         for gamma in [.1,10.,100.]:
@@ -276,6 +284,16 @@ class BornTests(unittest.TestCase):
             model=stability.Transport(self.library,4,azimuths=8,gamma=gamma,frequency_rule=rule)
             compressed=model.evaluate(gap,q,1.,wave=.3,film=True)
             for a,b in zip(compressed,direct):np.testing.assert_allclose(a,b,atol=2e-8,rtol=2e-7)
+
+    def test_calibrated_static_screening_matches_native_response(self):
+        ratio=.2*9.25/18;factor=2*ratio*math.exp(.5772156649015329)
+        energy=np.hypot(factor*(np.arange(8192)+.5),1.)
+        clean=-math.sqrt(6)*math.pi/6*factor*np.sum(1/energy**3)
+        model=stability.Transport(self.library,4,azimuths=8,gamma=3.095321319166544,
+            frequency_rule=stability.matsubara_rule(8))
+        values=model.evaluate(np.ones(3),np.zeros(3),1.,ratio,film=True)
+        measured=values[4][0,6:].sum()
+        self.assertAlmostEqual(89*math.sqrt(clean/measured),160.,places=5)
 
     def test_quadrature_rejects_invalid_native_inputs(self):
         for gamma,rule in [(0.,([0.,1.],[1.,1.])),(1.,([0.,1.],[1.])),

@@ -91,6 +91,48 @@ def retry_jobs(prior,settings):
     return [(r['kind'],r['thickness'],r['ell_over_xi']) for r in prior['cases'] if 'failure' in r]
 
 
+def fixed_pilot(arguments):
+    """Two fixed, calibrated states before expanding the material sweep."""
+    import argparse
+    from stability import matsubara_rule
+    parser=argparse.ArgumentParser(description=fixed_pilot.__doc__)
+    parser.add_argument('--qs',type=float,nargs='+',default=[8.,8.5])
+    parser.add_argument('--output',type=Path,required=True);args=parser.parse_args(arguments)
+    root=Path(__file__).parent;calibration=root/'born_material_calibration.json'
+    if args.output.exists():raise SystemExit('Existing receipt retained.')
+    material=json.loads(calibration.read_text())['screening_only_calibrations'][-1]
+    started=time.monotonic();result=dict(settings=dict(material=material,thickness_xi_nb=3.,
+        film_cells=32,substrate_cells=64,angles=8,azimuths=16,substrate_angles=16,
+        substrate_frequencies=64,exact_prefix=8,tail_order=6,tail_cutoff=8192),cases=[],
+        sources={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in
+            ['born_sweep.py','response.f90','stability.py','born_material_calibration.json']},
+        scope='Fixed-state calibrated weak-coupling model pilot; sampled modes are not a global Bsh bound.')
+    def save():
+        result['wall_seconds']=time.monotonic()-started;args.output.write_text(json.dumps(result,indent=2)+'\n')
+    with tempfile.TemporaryDirectory(prefix='srf-born-pilot-') as tmp:
+        library=Path(tmp)/'response.so';libs=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
+        subprocess.run(['gfortran','-O3','-Wall','-Wextra','-Werror','-shared','-fPIC','-J',tmp,
+            str(root/'response.f90'),'-o',str(library),*libs],check=True)
+        clean=Transport(library,16,64,azimuths=16)
+        dirty=Transport(library,8,8,azimuths=16,gamma=material['gamma'],frequency_rule=matsubara_rule(8))
+        model=Stack(clean,3.,32,64,lambda_ratio=material['lambda_clean_nm']/32,
+            film_grading=4,substrate_grading=2,film_transport=dirty)
+        # London screening is only an initial guess; reconverge the full Born/nonlocal equations.
+        screening=material['lambda_target_nm']/(32/KAPPA);x=model.film.x*model.xi_ratio
+        shape=np.cosh((3-x)/screening)+screening/KAPPA*np.sinh((3-x)/screening)
+        potential=args.qs[0]*np.r_[shape,np.exp(-model.substrate.x[1:]/KAPPA)]/shape[0]
+        seed=np.r_[np.full(33,model.film.bulk),np.full(64,model.substrate.bulk),potential[1:model.np]]
+        for qs in args.qs:
+            row=dict(qs=qs);result['cases'].append(row);save()
+            try:
+                profile=model.solve(qs,seed);seed=profile['state']
+                row.update(field=float(profile['field']),history=profile['history'],
+                    profile={k:np.asarray(profile[k]).tolist() for k in ['state']});save()
+                row['metrics']=metrics(model,profile)
+            except (RuntimeError,np.linalg.LinAlgError) as error:row['failure']=str(error)
+            save();print(json.dumps({k:v for k,v in row.items() if k!='profile'}),flush=True)
+
+
 def main(retry=False):
     root=Path(__file__).parent;output=root/('born_sweep_retry.json' if retry else 'born_sweep.json')
     prior=json.loads((root/'born_sweep.json').read_text()) if retry else None
@@ -141,7 +183,8 @@ def main(retry=False):
 
 if __name__=='__main__':
     args=sys.argv[1:];retry='--retry-failed' in args
-    if args in [['--worker'],['--retry-failed','--worker']]:main(retry)
+    if args and args[0]=='--pilot':fixed_pilot(args[1:])
+    elif args in [['--worker'],['--retry-failed','--worker']]:main(retry)
     elif args in [[],['--retry-failed']]:
         name='born_sweep_retry.json' if retry else 'born_sweep.json'
         if Path(__file__).with_name(name).exists():raise SystemExit('Existing receipt retained.')
