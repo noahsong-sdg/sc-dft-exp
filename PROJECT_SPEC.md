@@ -1,3 +1,5 @@
+> **Current directive — 1 December 2026:** Milestone 2 is frozen at `78d90bd`, with scientific acceptance open. Milestone 3 is active: self-consistent Born coating, exact implicit tangent, clean/dirty controls and the thickness/mean-free-path sweep. No new continuation/admission/classification scripts or pre-SRF archival. [Implementation, evidence and remaining limits](research/srf/BORN.md).
+
 > **Active milestones (supersede the checkpoint loop):** (1) Gauss–Legendre μ quadrature with unchanged periodic φ rule, RK4/GL controls and μ-only bare-Nb study; (2) physically normalized eigenvalue continuation and wave minimization; (3) dirty/scattering coating on nonlocal clean Nb, with both bulk controls. No further midpoint/parity acceptance runs. Existing clean-film enhancements are exploratory and not publishable material predictions. Archive parked pre-SRF files only after milestones 1–2 pass. See [milestone-one note](research/srf/QUADRATURE.md).
 
 # Project specification

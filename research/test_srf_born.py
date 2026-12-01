@@ -15,7 +15,7 @@ ROOT=Path(__file__).parent/'srf'
 def source(name):
     spec=importlib.util.spec_from_file_location(name,ROOT/(name+'.py'))
     result=importlib.util.module_from_spec(spec);spec.loader.exec_module(result);return result
-stability=source('stability');reference=source('usadel_reference')
+stability=source('stability');reference=source('usadel_reference');bulk_reference=source('dirty_bulk_reference')
 with patch.dict(sys.modules,{'stability':stability}):sweep=source('born_sweep')
 
 
@@ -154,3 +154,7 @@ class BornTests(unittest.TestCase):
         self.assertEqual(sweep.retry_jobs(prior,dict(angles=6)),[('stack',10.,1.)])
         with self.assertRaisesRegex(ValueError,'settings differ'):
             sweep.retry_jobs(prior,dict(angles=12))
+
+    def test_independent_local_dirty_bulk_field_scale(self):
+        value=bulk_reference.local_dirty_bulk(256,171)['field_over_bc']
+        self.assertLess(abs(value-.795),.015)
