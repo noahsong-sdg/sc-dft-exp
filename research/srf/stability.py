@@ -102,6 +102,35 @@ def assess_mode_match(previous_values,current_values,index,scores):
 
 
 
+def adaptive_mode_step(start,index,target,evaluate,max_depth=4):
+    """Match a parameter step directly and via its midpoint; halve on conflict.
+
+    Agreement is a sampled consistency check, not a no-missed-roots theorem.
+    Unresolved eigenvalue clusters terminate rather than invent a mode label.
+    The evaluation callback owns caching and scientific resource admission.
+    """
+    if target==start['parameter']:raise ValueError('A nonzero parameter step is required.')
+    attempts=[]
+    def walk(before,label,end,depth):
+        middle=(before['parameter']+end)/2
+        after=evaluate(end);mid=evaluate(middle)
+        direct=biorthogonal_match(before,after,label)
+        first=biorthogonal_match(before,mid,label)
+        second=biorthogonal_match(mid,after,first['index'])
+        valid=not any(x['ambiguous'] for x in [direct,first,second]) and direct['index']==second['index']
+        attempts.append(dict(start=before['parameter'],end=end,midpoint=middle,depth=depth,
+            direct_index=direct['index'],via_index=second['index'],admitted=valid,
+            contrasts=[direct['contrast'],first['contrast'],second['contrast']]))
+        if valid:return [dict(frame=mid,index=first['index'],match=first),
+                         dict(frame=after,index=second['index'],match=second)]
+        if depth>=max_depth:raise RuntimeError('Unresolved mode/cluster at the adaptive step limit.')
+        lower=walk(before,label,middle,depth+1)
+        upper=walk(lower[-1]['frame'],lower[-1]['index'],end,depth+1)
+        return lower+upper
+    nodes=walk(start,index,target,0)
+    return dict(nodes=nodes,attempts=attempts)
+
+
 class Transport:
     def __init__(self, library, angles=8, frequencies=32, azimuths=None):
         self.library=ctypes.CDLL(str(library))

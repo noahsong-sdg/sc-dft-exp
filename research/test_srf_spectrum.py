@@ -89,6 +89,30 @@ class SpectrumTests(unittest.TestCase):
         self.assertEqual(match['index'],0)
         self.assertFalse(match['ambiguous'])
 
+    def test_adaptive_step_halves_when_direct_and_midpoint_labels_disagree(self):
+        seen=[]
+        def evaluate(q):
+            seen.append(q);theta=np.deg2rad(70*q)
+            basis=np.array([[np.cos(theta),-np.sin(theta)],[np.sin(theta),np.cos(theta)]])
+            return dict(parameter=q,values=np.array([1.,2.]),vectors=basis,dual_vectors=basis)
+        result=module.adaptive_mode_step(evaluate(0),0,1,evaluate)
+        self.assertFalse(result['attempts'][0]['admitted'])
+        self.assertTrue(all(row['admitted'] for row in result['attempts'][1:]))
+        self.assertEqual(result['nodes'][-1]['index'],0)
+        self.assertIn(.25,seen)
+
+    def test_adaptive_midpoint_retains_even_root(self):
+        def evaluate(q):
+            return dict(parameter=q,**solve(np.diag([q*q,3.]),np.eye(2),duals=True))
+        result=module.adaptive_mode_step(evaluate(-1),0,1,evaluate)
+        self.assertTrue(any(node['frame']['values'][node['index']]==0 for node in result['nodes']))
+
+    def test_adaptive_step_stops_at_unresolved_degeneracy(self):
+        def evaluate(q):
+            return dict(parameter=q,**solve(np.diag([q,-q]),np.eye(2),duals=True))
+        with self.assertRaisesRegex(RuntimeError,'Unresolved mode/cluster'):
+            module.adaptive_mode_step(evaluate(-1),0,1,evaluate,max_depth=1)
+
     def test_generalized_symmetric_problem(self):
         mass=np.diag([2.,3.]);operator=np.array([[4.,1.],[1.,6.]])
         result=solve(operator,mass)
