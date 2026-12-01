@@ -1,0 +1,136 @@
+"""Sampled first-zero sweep: dirty Born film, ideal insulator, clean Nb.
+
+This coarse science pilot retains frozen stability limitations. A sampled
+pencil zero is not a certified global thermodynamic instability.
+"""
+import hashlib
+import json
+import math
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import time
+import numpy as np
+from stability import Transport,Stack,HalfSpace,KAPPA,PI,constrained_eigenmodes
+
+
+def metrics(model,profile,channel=None):
+    result={}
+    if channel is None or channel[0]=='zero':
+        if isinstance(model,Stack):
+            state=np.r_[profile['state'][:model.ng],profile['qs'],profile['state'][model.ng:]]
+            jac=model.assemble(state,profile['qs'],True)[1];free=np.delete(np.arange(len(state)),model.ng)
+            tangent=np.linalg.solve(jac[:-1,free],-jac[:-1,model.ng])
+            slope=-PI*KAPPA/math.sqrt(6)*(jac[-1,model.ng]+np.einsum('i,i->',jac[-1,free],tangent))
+        else:slope=model.branch_tangent(profile)['field_slope']
+        result['zero:0']=dict(value=float(slope))
+    targets=([('film',w) for w in [.05,.1,.2,.4,.8]]+[('substrate',w) for w in [.0625,.25,1.]]) if isinstance(model,Stack) else [('bulk',w) for w in ([.05,.1,.2,.4,.8] if model.kappa>2 else [.0625,.25,1.])]
+    for block,wave in targets:
+        if channel is not None and channel!=(block,wave):continue
+        if block=='film':
+            part=model.film;s=part.size;matrix=part.stability(profile['film'],wave)
+            mass=np.diag(np.r_[np.ones(s),np.full(2*s,12/(PI*part.kappa)**2)])
+            rows=[s,2*s-1,2*s,3*s-1];mass[rows]=0
+            modes=constrained_eigenmodes(matrix,mass,rows)
+        else:
+            part=model.substrate if block=='substrate' else model
+            modes=part.eigenmodes(profile['substrate'] if block=='substrate' else profile,wave)
+        values=modes['values'];real=values[abs(values.imag)<1e-8]
+        if not len(real):raise RuntimeError('No real mode for sampled zero search.')
+        result[f'{block}:{wave}']=dict(value=float(min(real.real)),
+            closest=float(min(abs(values))),smallest_singular=modes['smallest_singular'],
+            backward_error=float(max(modes['backward_errors'])),complex_count=int(sum(abs(values.imag)>=1e-8)))
+    return result
+
+
+def threshold(model,record,save,step,maximum):
+    def packed(profile):
+        if isinstance(model,Stack):
+            return dict(state=profile['state'].tolist(),film={k:np.asarray(v).tolist() for k,v in profile['film'].items()},
+                substrate={k:np.asarray(v).tolist() for k,v in profile['substrate'].items()})
+        return {k:np.asarray(profile[k]).tolist() for k in ['state','gap','q']}
+    lower=model.solve(0.);lower_metrics=metrics(model,lower)
+    if any(v['value']<=0 for v in lower_metrics.values()):raise RuntimeError('Zero-field sampled reference is not positive.')
+    record['trace']=[];original_step=step
+    while lower['qs']<maximum:
+        target=min(lower['qs']+step,maximum)
+        try:upper=model.solve(target,lower['state'])
+        except RuntimeError:
+            step/=2
+            if step<original_step/16:raise
+            continue
+        upper_metrics=metrics(model,upper)
+        record['trace'].append(dict(qs=target,field=float(upper['field']),history=upper['history'],metrics=upper_metrics))
+        save()
+        crossed=[key for key in upper_metrics if upper_metrics[key]['value']<=0<lower_metrics[key]['value']]
+        if crossed:
+            record['roots']=[]
+            for key in crossed:
+                block,w=key.split(':');channel=(block,float(w));low=lower;high=upper
+                for _ in range(8):
+                    mid=model.solve((low['qs']+high['qs'])/2,low['state']);value=metrics(model,mid,channel)[key]
+                    if value['value']>0:low=mid
+                    else:high=mid
+                check=metrics(model,high,channel)[key]
+                if block!='zero' and check['closest']>.002:raise RuntimeError('A sign change did not resolve to a near-zero eigenvalue.')
+                record['roots'].append(dict(channel=key,qs=[low['qs'],high['qs']],
+                    fields=[float(low['field']),float(high['field'])],metric=check,profile=packed(high)))
+                save()
+            record['candidate']=min(record['roots'],key=lambda row:row['qs'][1])
+            record['scope']='First observed root among sampled waves on increasing-Qs path; no no-missed-roots or mesh bound.'
+            return
+        lower=upper;lower_metrics=upper_metrics;step=min(step*1.3,2*original_step)
+    raise RuntimeError('No sampled crossing before the stated Qs limit.')
+
+
+def main():
+    root=Path(__file__).parent;output=root/'born_sweep.json'
+    if output.exists():raise SystemExit('Existing receipt retained.')
+    started=time.monotonic();result=dict(sources={name:hashlib.sha256((root/name).read_bytes()).hexdigest()
+        for name in ['born_sweep.py','response.f90','stability.py','usadel_reference.py']},
+        settings=dict(angles=6,azimuths=12,frequencies=16,film_cells=8,substrate_cells=16,
+            thickness_xi_nb=[3.,10.,20.],ell_over_clean_xi_film=[1.,.1,.03],temperature_over_tc_nb=.2,
+            bare_lambda_ratio=3.75,critical_field_ratio=2.7,tc_ratio=18/9.25),cases=[],
+        scope='Coarse Born-model candidate map; frozen stability/convergence/material gates remain open.')
+    def save():
+        result['wall_seconds']=time.monotonic()-started
+        tmp=output.with_suffix('.tmp');tmp.write_text(json.dumps(result,indent=2)+'\n');tmp.replace(output)
+    try:
+        with tempfile.TemporaryDirectory(prefix='srf-born-sweep-') as tmp:
+            library=Path(tmp)/'response.so';libs=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
+            subprocess.run(['gfortran','-O3','-Wall','-Wextra','-Werror','-shared','-fPIC','-J',tmp,
+                str(root/'response.f90'),'-o',str(library),*libs],check=True,timeout=30)
+            clean=Transport(library,6,16,azimuths=12)
+            jobs=[('nb',None,None)]+[('bulk',None,ell) for ell in result['settings']['ell_over_clean_xi_film']]
+            jobs += [('stack',d,ell) for ell in result['settings']['ell_over_clean_xi_film'] for d in result['settings']['thickness_xi_nb']]
+            for kind,d,ell in jobs:
+                row=dict(kind=kind,thickness=d,ell_over_xi=ell);result['cases'].append(row);save();tick=time.monotonic()
+                try:
+                    if kind=='nb':model=HalfSpace(clean,16,grading=2);step=.15;limit=3.
+                    else:
+                        gamma=PI/(2*ell);dirty=Transport(library,6,16,azimuths=12,gamma=gamma);row['gamma']=gamma
+                        if kind=='stack':
+                            model=Stack(clean,d,8,16,film_grading=2,substrate_grading=2,film_transport=dirty)
+                            step=1.;limit=50.
+                        else:
+                            kappa=KAPPA*3.75**2*2.7;length=8*kappa*math.sqrt(1+2*gamma/PI)
+                            model=HalfSpace(dirty,16,length,.2*9.25/18,kappa,4)
+                            step=.15*math.sqrt(1+gamma);limit=8*math.sqrt(1+gamma)
+                    threshold(model,row,save,step,limit)
+                except (RuntimeError,np.linalg.LinAlgError) as error:
+                    row['failure']=dict(type=type(error).__name__,message=str(error))
+                finally:
+                    row['wall_seconds']=time.monotonic()-tick;save()
+                print(json.dumps({k:v for k,v in row.items() if k not in ['trace','roots','candidate']}),flush=True)
+    except Exception as error:
+        result['failure']=dict(type=type(error).__name__,message=str(error));raise
+    finally:save()
+
+
+if __name__=='__main__':
+    if sys.argv[1:]==['--worker']:main()
+    else:
+        if Path(__file__).with_name('born_sweep.json').exists():raise SystemExit('Existing receipt retained.')
+        from stack_modes_025 import run_with_deadline
+        raise SystemExit(run_with_deadline([sys.executable,str(Path(__file__).resolve()),'--worker'],1800))

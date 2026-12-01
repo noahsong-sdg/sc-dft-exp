@@ -132,11 +132,14 @@ def adaptive_mode_step(start,index,target,evaluate,max_depth=4):
 
 
 class Transport:
-    def __init__(self, library, angles=8, frequencies=32, azimuths=None):
+    def __init__(self, library, angles=8, frequencies=32, azimuths=None, gamma=0.):
+        if not np.isfinite(gamma) or gamma<0:raise ValueError('Finite nonnegative Born rate required.')
         self.library=ctypes.CDLL(str(library))
-        self.call=self.library.response
+        self.gamma=gamma
+        self.call=self.library.response_born if gamma else self.library.response
         integer,real,pointer=ctypes.c_int,ctypes.c_double,ctypes.POINTER(ctypes.c_double)
         self.call.argtypes=[integer]*4+[real,real,integer,real,real]+[pointer]*9+[ctypes.POINTER(integer)]
+        if gamma:self.call.argtypes=self.call.argtypes[:9]+[real]+self.call.argtypes[9:]
         self.call.restype=None
         self.angles=angles;self.frequencies=frequencies
         self.azimuths=angles if azimuths is None else azimuths
@@ -160,9 +163,10 @@ class Transport:
         arrays=[gap,q,x,residual,current,*matrices]
         status=ctypes.c_int()
         pointers=[a.ctypes.data_as(ctypes.POINTER(ctypes.c_double)) for a in arrays]
-        self.call(size-1,self.angles,self.azimuths,self.frequencies,ratio,length,int(film),wave,
-                  bulk_gap(ratio),*pointers,ctypes.byref(status))
-        if status.value:raise RuntimeError('Reflected film trajectory failed to contract.')
+        parameters=[size-1,self.angles,self.azimuths,self.frequencies,ratio,length,int(film),wave,bulk_gap(ratio)]
+        if self.gamma:parameters.append(self.gamma)
+        self.call(*parameters,*pointers,ctypes.byref(status))
+        if status.value:raise RuntimeError(f'Transport failed with status {status.value} (Born rate {self.gamma}).')
         if not all(np.isfinite(a).all() for a in arrays):raise RuntimeError('Non-finite response.')
         return residual,current,*matrices
 
@@ -311,11 +315,11 @@ class Stack:
     """
     def __init__(self,transport,thickness,film_cells=12,substrate_cells=24,
                  lambda_ratio=120/32,critical_field_ratio=.54/.2,tc_ratio=18/9.25,
-                 film_grading=0,substrate_grading=0):
+                 film_grading=0,substrate_grading=0,film_transport=None):
         self.transport=transport;self.nc=film_cells;self.ns=substrate_cells
         self.lambda_ratio=lambda_ratio;self.bc_ratio=critical_field_ratio
         self.xi_ratio=1/(lambda_ratio*critical_field_ratio)
-        self.film=Film(transport,film_cells,thickness/self.xi_ratio,
+        self.film=Film(transport if film_transport is None else film_transport,film_cells,thickness/self.xi_ratio,
                        .2/tc_ratio,KAPPA*lambda_ratio/self.xi_ratio)
         if film_grading:
             # Resolve both specular film surfaces, rather than just its outer face.
@@ -333,7 +337,7 @@ class Stack:
         potential=np.r_[state[ng:],0.] if fixed_field else np.r_[qs,state[ng:],0.]
         pc=potential[:sc];ps=potential[nc:]
         gc=gaps[:sc];gs=np.r_[gaps[sc:],self.substrate.bulk]
-        rc,jc,jgc,_,jyc,_=self.transport.evaluate(gc,self.xi_ratio*pc,self.film.length,self.film.ratio,film=True,coordinates=self.film.x)
+        rc,jc,jgc,_,jyc,_=self.film.transport.evaluate(gc,self.xi_ratio*pc,self.film.length,self.film.ratio,film=True,coordinates=self.film.x)
         rs,js,jgs,_,jys,_=self.transport.evaluate(gs,ps,self.substrate.length,coordinates=self.substrate.x)
         count=len(state);mc=np.zeros((3*sc,count));ms=np.zeros((3*ss,count))
         mc[:sc,:sc]=np.eye(sc);ms[:ns,sc:ng]=np.eye(ns)

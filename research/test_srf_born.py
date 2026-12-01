@@ -1,0 +1,136 @@
+"""Self-consistent spatial Born transport, exact tangent and dirty limits."""
+import ctypes
+import importlib.util
+import math
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+import numpy as np
+
+ROOT=Path(__file__).parent/'srf'
+def source(name):
+    spec=importlib.util.spec_from_file_location(name,ROOT/(name+'.py'))
+    result=importlib.util.module_from_spec(spec);spec.loader.exec_module(result);return result
+stability=source('stability');reference=source('usadel_reference')
+with patch.dict(sys.modules,{'stability':stability}):sweep=source('born_sweep')
+
+
+class BornTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp=tempfile.TemporaryDirectory(prefix='srf-born-test-');cls.library=Path(cls.tmp.name)/'response.so'
+        libraries=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
+        subprocess.run(['gfortran','-O2','-Wall','-Wextra','-Werror','-fcheck=all','-shared','-fPIC',
+            '-J',cls.tmp.name,str(ROOT/'response.f90'),'-o',str(cls.library),*libraries],check=True,capture_output=True,text=True)
+    @classmethod
+    def tearDownClass(cls):cls.tmp.cleanup()
+    def transport(self,gamma,frequencies=8,angles=4,azimuths=8):
+        return stability.Transport(self.library,angles,frequencies,azimuths=azimuths,gamma=gamma)
+
+    def test_rate_boundary_and_explicit_native_clean_dispatch(self):
+        for gamma in [-1.,float('nan'),float('inf')]:
+            with self.assertRaisesRegex(ValueError,'nonnegative'):self.transport(gamma)
+        gap=np.array([.8,.9,.95,stability.bulk_gap(.2)]);q=np.array([.3,.2,.1,0.]);x=np.linspace(0,1,4)
+        clean=self.transport(0).evaluate(gap,q,1.,wave=.3,film=True)
+        born=self.transport(1.);ptr=ctypes.POINTER(ctypes.c_double)
+        arrays=[np.empty(4),np.empty(4),*[np.empty((4,12),order='F') for _ in range(4)]]
+        status=ctypes.c_int()
+        born.call(3,4,8,8,.2,1.,1,.3,stability.bulk_gap(.2),0.,
+            *[a.ctypes.data_as(ptr) for a in [gap,q,x,*arrays]],ctypes.byref(status))
+        self.assertEqual(status.value,0)
+        for a,b in zip(clean,arrays):np.testing.assert_array_equal(a,b)
+
+    def test_small_rate_clean_limit_all_outputs_at_finite_wave(self):
+        gap=np.array([.8,.9,.95,stability.bulk_gap(.2)]);q=np.array([.35,.25,.1,0.])
+        for film in [False,True]:
+            for wave in [0.,.3]:
+                clean=self.transport(0).evaluate(gap,q,1.,wave=wave,film=film)
+                errors=[]
+                for gamma in [1e-6,1e-8]:
+                    actual=self.transport(gamma).evaluate(gap,q,1.,wave=wave,film=film)
+                    errors.append(max(np.max(abs(a-b)) for a,b in zip(clean,actual)))
+                self.assertLess(errors[1],1e-8);self.assertLess(errors[1],errors[0]/90)
+
+    def test_implicit_tangent_reconverges_self_energy(self):
+        gap=np.array([.8,.9,.95,stability.bulk_gap(.2)]);q=np.array([.35,.25,.1,0.])
+        direction=np.array([.2,-.3,.4,0.,0.,0.,0.,0.,.3,.2,-.2,0.]);step=1e-5
+        for film in [False,True]:
+            for gamma in [.3,3.]:
+                model=self.transport(gamma);base=model.evaluate(gap,q,1.,film=film)
+                plus=model.evaluate(gap+step*direction[:4],q+step*direction[8:],1.,film=film)
+                minus=model.evaluate(gap-step*direction[:4],q-step*direction[8:],1.,film=film)
+                for output,jac in [(0,2),(1,4)]:
+                    numeric=(plus[output]-minus[output])/(2*step)
+                    analytic=np.einsum('ij,j->i',base[jac],direction)
+                    np.testing.assert_allclose(analytic,numeric,atol=2e-8,rtol=2e-7)
+
+    def test_anderson_zero_current_gap_and_uniform_gap_tangent(self):
+        gap=np.full(4,.8);q=np.zeros(4);clean=self.transport(0).evaluate(gap,q,1.,film=True)
+        for gamma in [.1,10.,100.]:
+            actual=self.transport(gamma).evaluate(gap,q,1.,film=True)
+            np.testing.assert_allclose(actual[0],clean[0],atol=2e-10,rtol=0)
+            np.testing.assert_allclose(actual[2][:,:4].sum(axis=1),clean[2][:,:4].sum(axis=1),atol=2e-10,rtol=0)
+            self.assertLess(np.max(abs(actual[1])),1e-13)
+
+    def test_usadel_current_and_exact_tangent_dirty_convergence(self):
+        gap=.8;ratio=.2;nw=32;errors=[]
+        for gamma in [20.,80.,320.]:
+            q=math.sqrt(12*gamma*.1)/math.pi
+            expected=reference.uniform(gap,q,ratio,gamma,nw,stability.bulk_gap(ratio))
+            actual=self.transport(gamma,nw,8,16).evaluate(np.full(4,gap),np.full(4,q),1.,film=True)
+            measured=[actual[0][0],actual[1][0],actual[4][0,8:].sum(),actual[2][0,8:].sum()]
+            targets=[expected[k] for k in ['residual','current','current_tangent','q_gap_tangent']]
+            errors.append(max(abs(a/b-1) for a,b in zip(measured,targets)))
+        self.assertLess(errors[-1],.012)
+        self.assertTrue(all(b<a/3 for a,b in zip(errors,errors[1:])))
+
+    def test_finite_wave_usadel_gap_tangent(self):
+        gap=.8;ratio=.2;nw=32;errors=[]
+        for gamma in [20.,80.,320.]:
+            wave=math.sqrt(12*gamma*.1)/math.pi
+            target=reference.uniform(gap,0.,ratio,gamma,nw,stability.bulk_gap(ratio),wave)['gap_tangent']
+            actual=self.transport(gamma,nw,8,16).evaluate(np.full(4,gap),np.zeros(4),1.,wave=wave,film=True)
+            errors.append(abs(actual[2][0,:4].sum()/target-1))
+        self.assertLess(errors[-1],.0011)
+        self.assertTrue(all(b<a/3 for a,b in zip(errors,errors[1:])))
+
+    def test_nam_static_limit_matches_infinite_usadel_sum(self):
+        gap=.8;ratio=.2;gamma=320.
+        summed=reference.uniform(gap,0.,ratio,gamma,4096,stability.bulk_gap(ratio))['current_tangent']
+        self.assertLess(abs(summed/reference.nam_static_stiffness(gap,ratio,gamma)-1),.0002)
+
+    def test_dirty_film_clean_substrate_stack_jacobian(self):
+        clean=self.transport(0);dirty=self.transport(3.)
+        stack=stability.Stack(clean,.3,3,4,film_transport=dirty)
+        self.assertEqual(stack.substrate.transport.gamma,0.)
+        self.assertEqual(stack.film.transport.gamma,3.)
+        profile=stack.solve(.5);state=profile['state'];step=1e-5
+        direction=np.sin(np.arange(len(state))+.5)*.1
+        before=stack.assemble(state-step*direction,.5)[0]
+        after=stack.assemble(state+step*direction,.5)[0]
+        jacobian=stack.assemble(state,.5)[1]
+        np.testing.assert_allclose(np.einsum('ij,j->i',jacobian,direction),(after-before)/(2*step),atol=3e-8,rtol=2e-7)
+
+    def test_stack_field_slope_matches_reconverged_difference(self):
+        model=stability.Stack(self.transport(0),.3,3,4,film_transport=self.transport(3.))
+        profile=model.solve(.5);h=1e-4
+        analytic=sweep.metrics(model,profile,('zero',0.))['zero:0']['value']
+        numeric=(model.solve(.5+h,profile['state'])['field']-model.solve(.5-h,profile['state'])['field'])/(2*h)
+        self.assertAlmostEqual(analytic,numeric,places=8)
+
+    def test_sweep_selects_accessible_qs_before_lower_postfold_field(self):
+        class Model:
+            def solve(self,q,seed=None):
+                return dict(qs=q,field=q-q*q/10,state=np.array([q]),gap=np.ones(2),q=np.array([q,0.]),history=[0.])
+        def metric(model,profile,channel=None):
+            q=profile['qs'];rows={'zero:0':dict(value=5-q),'film:0.1':dict(value=6-q,closest=abs(6-q))}
+            if channel is not None:return {'zero:0' if channel[0]=='zero' else 'film:0.1':rows['zero:0' if channel[0]=='zero' else 'film:0.1']}
+            return rows
+        record={}
+        with patch.object(sweep,'metrics',metric):sweep.threshold(Model(),record,lambda:None,3.,12.)
+        self.assertEqual(record['candidate']['channel'],'zero:0')
+        self.assertLess(record['candidate']['qs'][1],record['roots'][1]['qs'][1])
+        self.assertGreater(record['candidate']['fields'][1],record['roots'][1]['fields'][1])

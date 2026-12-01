@@ -1,3 +1,11 @@
+# Current milestone directive — 1 December 2026
+
+Milestone 2 is frozen at78d90bd with scientific acceptance open. Do not add
+continuation, admission or branch-classification scripts. Execute Milestone 3:
+self-consistent Born impurity scattering with its implicit variational tangent,
+clean and dirty-limit checks, then the Nb3Sn–insulator–Nb thickness/mean-free-path
+sweep. Preserve all prior evidence; no pre-SRF archival is authorized by freezing.
+
 # Active mandate
 
 The user authorized the 30 November 2026 scientific pivot and execution. Read CAMPAIGN_STATE.md, research/SRF_RESEARCH_PLAN.md, PROJECT_SPEC.md and research/TWO_WEEK_ACCEPTANCE.md. The active objective is low-temperature coupled Nb3Sn–insulator–clean-Nb magnetic stability on this Mac. Old SCDFT campaign records are historical; do not resume them automatically or reset their budgets. TWO_WEEK_GOAL_PROMPT.md is the reusable execution prompt, not a scheduler.
