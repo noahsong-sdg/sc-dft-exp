@@ -1,0 +1,22 @@
+{
+  "authorization": "User continue: announced300-second isolated32x32 angular endpoint pilot",
+  "phase_cap_seconds": 300,
+  "measured_science_seconds": 226.603654792,
+  "development_and_check_allowance_seconds": 20,
+  "charge_increment_seconds": 247,
+  "remaining_seconds": 53,
+  "previous_remainders_seconds": [
+    33,
+    4,
+    5,
+    7,
+    5
+  ],
+  "remainders_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 46510.9638246228,
+  "cumulative_native_charge_seconds": 46757.9638246228,
+  "receipt_sha256": "8859f4094ea21a02082df5536817fe48725f7b554f43036ee37a38dc497bb956",
+  "max_rss_bytes": 192593920,
+  "swaps": 0,
+  "timer": "      226.70 real       219.60 user         0.54 sys\n           192593920  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               24003  page reclaims\n                4267  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 898  voluntary context switches\n               50027  involuntary context switches\n       1987304022831  instructions retired\n        699723350479  cycles elapsed\n            19071264  peak memory footprint\n"
+}
