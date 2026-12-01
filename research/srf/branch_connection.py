@@ -108,7 +108,7 @@ def main(classify=False,refine=False):
                         for column in columns:
                             u=old_vectors[:,column]
                             prolonged=np.concatenate([np.interp(model.x[:-1],x,np.r_[u[i*64:(i+1)*64],0.]) for i in range(3)])
-                            scores=abs(modes['dual_vectors'].conj().T@prolonged);winner=int(np.argmax(scores))
+                            scores=abs(np.einsum('ij,i->j',modes['dual_vectors'].conj(),prolonged));winner=int(np.argmax(scores))
                             row['mesh_projections'].append(dict(coarse_index=coarse['retained_indices'][column],
                                 fine_index=winner,scores=scores.tolist(),scope='One-way interpolated basis coefficients, not certified mode identity.'))
                     save();print(json.dumps(dict(qs=qs,wave=wave,min_real=float(min(modes['values'].real)),

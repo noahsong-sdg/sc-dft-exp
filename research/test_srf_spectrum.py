@@ -241,10 +241,14 @@ class SpectrumTests(unittest.TestCase):
                     np.testing.assert_allclose(seed,np.r_[1+self.x[:-1]/8,q*(1-self.x[1:-1]/8)],atol=1e-14)
                     return dict(gap=np.r_[seed[:96],2.],q=np.r_[q,seed[96:],0.],state=seed,history=[0.],field=2.5)
                 def eigenmodes(self,p,wave,duals=False):
-                    return solve(np.diag(np.arange(1.,3*self.cells+1)),np.eye(3*self.cells),duals=duals)
+                    size=3*self.cells;modes=solve(np.diag(np.arange(1.,size+1)),np.eye(size),duals=duals)
+                    basis=np.cos(np.pi*(np.arange(size)[:,None]+.5)*np.arange(size)/size)*np.sqrt(2/size)
+                    basis[:,0]/=np.sqrt(2)
+                    modes.update(vectors=basis,dual_vectors=basis.astype(complex))
+                    return modes
             refined_fake=types.SimpleNamespace(HalfSpace=RefinedHalfSpace,Transport=lambda *a,**k:None,
                 KAPPA=.7,adaptive_mode_step=module.adaptive_mode_step)
-            with patch.dict(sys.modules,{'stability':refined_fake}),patch.object(sys,'argv',['runner','--worker','--refine']),patch('subprocess.run'),contextlib.redirect_stdout(io.StringIO()):
+            with patch.dict(sys.modules,{'stability':refined_fake}),patch.object(sys,'argv',['runner','--worker','--refine']),patch('subprocess.run'),contextlib.redirect_stdout(io.StringIO()),np.errstate(all='raise'):
                 runpy.run_path(str(target/'branch_connection.py'),run_name='__main__')
             refined=json.loads((target/'mode_refinement.json').read_text())
             self.assertNotIn('failure',refined);self.assertEqual(solved,[1.5125])
