@@ -1,38 +1,19 @@
-# Milestone 3 — Born coating on clean Nb
+# Milestone 3 — conserving Born coating on clean Nb
 
-Milestone 2 remains frozen at `78d90bd`, acceptance open. No new continuation/classification framework or archival. [Draft PR #4](https://github.com/noahsong-sdg/sc-dft-exp/pull/4).
+Milestone 2 remains frozen at `78d90bd`, acceptance open. [Draft PR #4](https://github.com/noahsong-sdg/sc-dft-exp/pull/4). No continuation/classification framework or archival.
 
-**Root-cause repair; historical dirty map withdrawn.** The old kernel averaged nodal Born self-energies into constant cells, then imposed closure at vertices. This amplified artificial depth coupling with impurity strength: in plain terms, impurities made the grid resist variations that the material permits. At Gamma=320, the old depth tangent was 2.89585 versus Usadel 0.86100; parallel controls missed it. The old bulk candidate has corrected gap residual 0.12628 versus its original 1.68e-9. All historical Born sweep candidates are withdrawn, with immutable receipts preserved.
+**Two spatial errors isolated; all earlier Born candidates superseded.** The first kernel averaged nodal impurity self-energies into cells but closed them at vertices, producing artificial depth coupling. Its replacement retained a clean-reference forcing to reproduce the old clean map on the same coarse grid. That forcing is an unphysical source in the impurity equations: it breaks the current/phase identity, increasingly severely at strong scattering. In plain terms, exact agreement with the old discretization was preserving the wrong constraint.
 
-The fix uses pointwise collisions and second-order streaming of the correction to the exact clean trajectory, including its defect derivative. It preserves the clean map/limit and six-channel implicit tangent without substituting Usadel or weakening tolerances. Zero scattering dispatches to the unchanged clean kernel; substrate transport stays clean. Gamma=hbar/(2tau_imp Delta0)=pi xi0/(2ell); Maxwell normalization B²=−(2pi/sqrt(6)) integral j dq agrees with the independent reference. [Source-pinned diagnosis](born_spatial_diagnosis.json).
+For real background gap, continuum conservation requires `D_x delta j_x − k delta j_y = (2 sqrt(6)/pi) Delta delta R_phase` in these conventions. On a uniform reflecting film with smooth perturbations, the old Gamma=80 relative residual is 126%/32% at 16/32 cells. Removing only the clean forcing reduces it to about 2e-13 on the same 32-cell grid. The new regression fails on the old kernel (27.8% at Gamma=3) and passes on the repaired kernel.
 
-**Why field-only refinement failed.** At Qs=4.6, increasing/concentrating the grid from 16 cells/grading 4 to 32/grading 8 changes B from 0.86904 to 0.86692 Bc, just 0.24%, but flips both sampled real modes negative. Field convergence concealed a false stability decision.
+**Fix at `2b261a7`.** Solve the physical pointwise Riccati streaming/collision equations and their full implicit tangent, without external clean-flow forcing or its derivative. Remove the now-unused clean-reference variational maps. No fitted correction, tolerance relaxation or Usadel substitution. Zero-rate dispatch remains bitwise unchanged; positive-rate collocation and the exact-cell clean solver converge to the same continuum limit under depth refinement, rather than sharing identical coarse-grid errors. A resolved-response convergence test replaces the former coarse-grid equality requirement.
 
-**New bulk controls.** Gamma=52.36, T/Tc=.10278, kappa=27.76, grading 8, 6×12 angles, 16 frequencies, same domain and equations. Fields use the coating's own Bc(0).
+The six self-energy/Fourier channels remain in `(I−Gamma K)deltaSigma=Gamma P`; current includes collision feedback. Gamma=hbar/(2 tau_imp Delta0)=pi xi0/(2ell). Film and clean substrate retain separate transports. Maxwell normalization gives `B²=−(2pi/sqrt(6)) integral j dq`, consistent with the independent dirty reference.
 
-| Cells | Qs | B/Bc | kxi0 | Smallest real eigenvalue |
-|---|---:|---:|---|---|
-| 32 | 4.2 | 0.8065764 | .8 / 1.6 | +.0006214 / +.0012815 |
-| 32 | 4.4 | 0.8374390 | .8 / 1.6 | −.0020219 / −.0013544 |
-| 48 | 4.2 | 0.8044009 | .4 / .8 | +.0004805 / +.0005623 |
-| 48 | 4.25 | 0.8121958 | .2 / .4 / .8 | +.0001275 / −.0001414 / −.0000565 |
+**Verification.** 33 focused Born/stability tests passed in 45.606 s, including strict native bounds checks, conservation, clean limits, Anderson invariance, reconverged tangents and dirty-film/clean-substrate assembly. Strict Fortran syntax checks passed. The directional refinement test now compares at matched finite Gamma; a separate check retains the independent Usadel limit, avoiding a finite-Gamma floor masquerading as depth error. Explicit contractions avoid the previously observed Mac BLAS matvec warnings. Nonuniform conservation controls and a fresh bulk benchmark follow before sweep expansion.
 
-[32-cell bracket](born_bulk_bracket.json); [48-cell lower control](born_bulk_depth48.json); [48-cell upper control](born_bulk_upper48.json). At Qs=4.2 the field changes 0.27% and the shared k=.8 eigenvalue changes 9.5%, preserving its sign. The 48-cell pencil contains complex modes (44 at this lower endpoint); real-mode signs and tiny eigenpair backward errors do not establish a positive energy Hessian or global physical stability.
+**Historical field evidence is not current acceptance.** The earlier 48-cell/16-frequency sampled bracket 0.80440–0.81220 Bc used the nonconserving forcing. Doubling frequencies at Qs=4.25 moved B from 0.81220 to 0.82797 and the sampled k=.4 mode from −.0001414 to −.0015851; that run cost 657.43 s/~251 MiB including compilation, zero swaps. These source-pinned receipts remain failure/sensitivity evidence, not physical Bsh estimates. The independent local dirty reference gives 0.797660 at 16 frequencies and 0.794223 at 512; finite Gamma/kappa prevent treating these as error bounds.
 
-The independent local dirty/high-kappa reference is 0.797660 Bc at the matched 16-frequency cutoff, or 0.794223 with 512 frequencies. The 48-cell lower field is 0.85% above the matched reference. Finite Gamma/kappa, sampled k, depth, angular and Matsubara effects prevent interpreting agreement as an accuracy bound. No physical discovery, Nb3Sn prediction or validated Bsh map is claimed.
+**Next gate.** Regenerate the bulk response with the conserving kernel, then establish frequency/depth/angular and wave sensitivity before the multilayer comparison. Complex pencil modes, frozen physical-energy qualification and real Nb3Sn material assumptions remain open. A passing component test is not completion of the scientific goal. The fixed-state runner accepts `--frequencies`, `--angles`, `--azimuths`, `--cells`, `--grading`, `--qs`, `--waves`, `--seed`, and a fresh `--output`; old commands/receipt protection remain. Resolution changes reuse a seed only as a fully reconverged initial guess; material/geometry changes are rejected.
 
-**Verification and reproduction.** [Final-source CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46717297044), source `583a3b0`: `python3 -m unittest discover -s research -p 'test_*.py' -v` passed 1,234 tests in 299.462 s (10 skipped), native fixtures and committed moment replay. The stale-seed/receipt regression passed separately (4.595 s); byte-compilation and source/seed hash checks passed. Kernel tests cover depth refinement and reconverged strong-scattering tangents.
-
-Run single-thread BLAS with `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/born_bulk_spatial.py`; supply `--cells`, `--grading`, `--qs`, `--waves`, `--seed` and a fresh `--output`. Existing commands and receipts remain protected. Use these argument sets with the command above and fresh output paths:
-
-```text
---cells 32 --grading 8 --qs 4.2 4.4 --seed research/srf/born_bulk_spatial_refined.json --output /tmp/srf-new-32.json
---cells 48 --grading 8 --qs 4.2 --waves .4 .8 --seed research/srf/born_bulk_seed48.json --output /tmp/srf-new-48-lower.json
---cells 48 --grading 8 --qs 4.25 --waves .2 .4 .8 --seed research/srf/born_bulk_depth48.json --output /tmp/srf-new-48-upper.json
-```
-
-The [seed](born_bulk_seed48.json) records interpolation of the 32-cell lower state as a reconverged Newton guess. System Python initially lacked NumPy; preparation was rerun in the project environment, with no scientific result lost.
-
-**Decision: continue targeted qualification, not the multilayer map yet.** The 48-cell shared real-mode crossing is bracketed at Qs=4.2–4.25, B=0.80440–0.81220 Bc; this interval is not a global Bsh bound. At the upper endpoint, k=.4 is the lowest of the three samples, flanked by higher sampled values. The old 1.068 Bc candidate is withdrawn. Next decisive test: frequency sensitivity of the near-zero response at fixed concentrated grid, then a second near-zero depth control; angular/global-k and physical energy qualification remain open. The 32-cell pair cost 288.90 s, the 48-cell lower 369.14 s, and upper 448.14 s: 18m26s total/~315 MiB maximum RSS including compilation, zero swaps. Refinement is materially slower than the coarse pilot. No full-map time/accuracy estimate is justified yet.
-
-References: [Kubo 2022 Born conventions](https://doi.org/10.1103/PhysRevApplied.17.014018); [Kubo 2021 dirty/Usadel field reference](https://doi.org/10.1088/1361-6668/abdedd). Static Nam-limit stiffness is checked; full AC Nam conductivity is not implemented.
+References: [Kubo 2022 Born conventions](https://doi.org/10.1103/PhysRevApplied.17.014018); [Kubo 2021 dirty field reference](https://doi.org/10.1088/1361-6668/abdedd). Static Nam-limit stiffness is checked; full AC Nam conductivity is not implemented.
