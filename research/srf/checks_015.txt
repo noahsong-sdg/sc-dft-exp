@@ -1,0 +1,6 @@
+test_stale_receipts_survive_without_seed_inputs (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.786s
+
+OK

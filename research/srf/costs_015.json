@@ -1,0 +1,20 @@
+{
+  "authorization": "User continue: announced140-second pilot for angular Qs1.525 upper endpoint",
+  "phase_cap_seconds": 140,
+  "measured_science_seconds": 75.441722208,
+  "development_and_check_allowance_seconds": 20,
+  "charge_increment_seconds": 96,
+  "remaining_seconds": 44,
+  "previous_remainders_seconds": [
+    5,
+    7,
+    5
+  ],
+  "remainders_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 46307.9638246228,
+  "cumulative_native_charge_seconds": 46403.9638246228,
+  "receipt_sha256": "df9666aa844f67025152a3803c40ababe113c1808adcd8663c8647dc3cb0ad1f",
+  "max_rss_bytes": 191922176,
+  "swaps": 0,
+  "timer": "       75.55 real        66.67 user         0.51 sys\n           191922176  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               23620  page reclaims\n                4263  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 662  voluntary context switches\n               38523  involuntary context switches\n        559594857786  instructions retired\n        207118344235  cycles elapsed\n            19759392  peak memory footprint\n"
+}

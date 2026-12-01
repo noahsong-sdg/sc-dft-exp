@@ -1,3 +1,5 @@
+> **Checkpoint015:**24×24-angle k=0 sign is negative at Qs1.525, restoring a shifted sampled bracket **1.51875–1.525** (~1.4381Bc(T)). Angular convergence and finite waves near that shifted crossing remain open. [Evidence and next test](research/srf/ANGULAR_BRACKET_015.md). Science75.44s/~183MiB, zero swaps; phase96/140s,44s remain, older5s/7s/5s separate; no scientific job running.
+
 > **Checkpoint014 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46548917054) passed at0d4e3f1: 1194 tests in 298.506s, required native compiler checks and moment replay. Angular threshold bracket requires revision.
 
 > **Checkpoint014:** spatial refinement retains the inherited zero-wave sign bracket;24×24angular refinement has positive signs at both endpoints, so the old bracket is not angularly converged. [Evidence and revised next test](research/srf/UPPER_ENDPOINTS_014.md). Science200.40s total/~185MiB, zero swaps; charge215s across180s+40s allocations,5s extension remainder, older7s/5s separate; no scientific job running.
