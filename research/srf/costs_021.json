@@ -1,0 +1,26 @@
+{
+  "authorization": "User continue: announced420-second joint upper endpoint and representative matched-wave pilot",
+  "phase_cap_seconds": 420,
+  "measured_science_seconds": 338.44706545900004,
+  "development_and_check_allowance_seconds": 20,
+  "charge_increment_seconds": 359,
+  "remaining_seconds": 61,
+  "previous_remainders_seconds": [
+    112,
+    30,
+    30,
+    53,
+    33,
+    4,
+    5,
+    7,
+    5
+  ],
+  "remainders_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 47265.9638246228,
+  "cumulative_native_charge_seconds": 47624.9638246228,
+  "receipt_sha256": "1bd2870900d195210718775b0d170f9d1c6fecd0f10c139d5422bb0cc28da357",
+  "max_rss_bytes": 190562304,
+  "swaps": 0,
+  "timer": "      338.53 real       337.08 user         0.48 sys\n           190562304  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25519  page reclaims\n                2597  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 333  voluntary context switches\n               69423  involuntary context switches\n       3079681789376  instructions retired\n       1114383398796  cycles elapsed\n            23413024  peak memory footprint\n"
+}

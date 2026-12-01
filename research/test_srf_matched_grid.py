@@ -37,6 +37,7 @@ class MatchedGridReceiptTests(unittest.TestCase):
             ('nb_lower_018.py',[],'nb_lower_018.json'),
             ('nb_modes_019.py',[],'nb_modes_019.json'),
             ('nb_joint_020.py',[],'nb_joint_020.json'),
+            ('nb_joint_021.py',[],'nb_joint_021.json'),
         ]:
             with self.subTest(script=script,args=args),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory)
