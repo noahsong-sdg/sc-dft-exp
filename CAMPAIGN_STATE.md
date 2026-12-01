@@ -1,3 +1,5 @@
+> **Checkpoint022 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46574592687) passed atc55f8ad: 1194 tests in 273.232s, required native compiler checks and moment replay. Bare-Nb scientific reference gate remains unaccepted.
+
 > **Checkpoint022 acceptance decision:** joint kxi0=.5loaded/zero-field pair positive; two representative joint-wave controls complete. **Bare-Nb reference not accepted yet:** angular uncertainty and threshold minimization over wave remain open. Continue with a bounded threshold/wave search, not more isolated favorable signs. [Evidence, gate assessment and revised critical path](research/srf/REFERENCE_DECISION_022.md). Science102.95s/~185MiB, zero swaps; phase123/160s,37s remain; older remainders separate; no scientific job running.
 
 > **Checkpoint021 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46558008995) passed at7d7fde7: 1194 tests in 238.943s, required native compiler checks and moment replay. Full reference acceptance remains open.
