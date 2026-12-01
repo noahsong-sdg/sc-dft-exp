@@ -1,0 +1,17 @@
+{
+  "authorization": "User do it authorizes the requested saved-state finite-wave test; separately announced bounded120-second pilot, no reset of historical charges",
+  "phase_cap_seconds": 120,
+  "measured_science_seconds": 99.52153287499999,
+  "development_and_test_allowance_seconds": 20,
+  "charge_increment_seconds": 120,
+  "remaining_seconds": 0,
+  "previous_phase_remaining_seconds": 7,
+  "older_phase_remaining_seconds": 5,
+  "remainders_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 45672.9638246228,
+  "cumulative_native_charge_seconds": 45792.9638246228,
+  "receipt_sha256": "ed05489461708ffe9211e0f093be37ae1953b1e9f048df4b9b40fbfac9b3001d",
+  "max_rss_bytes": 198148096,
+  "swaps": 0,
+  "timer": "       99.67 real        91.90 user         0.47 sys\n           198148096  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               24009  page reclaims\n                4305  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                1053  voluntary context switches\n               21966  involuntary context switches\n        747849499620  instructions retired\n        276974550910  cycles elapsed\n            20005152  peak memory footprint\n"
+}

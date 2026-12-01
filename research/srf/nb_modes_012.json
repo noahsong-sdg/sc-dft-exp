@@ -1,0 +1,108 @@
+{
+  "seed": "nb_reference_011.json",
+  "seed_sha256": "414accbac5f803230f29f4f866c102dd77288b9c256a9e953930f81743aa62c3",
+  "qs": 1.5125,
+  "field_bc0": 1.3759117616458878,
+  "field_bct": 1.4380347062755454,
+  "settings": {
+    "cells": 64,
+    "grading": 2,
+    "length": 8,
+    "angles": 16,
+    "frequencies": 64,
+    "ratio": 0.2,
+    "kappa0": 0.7310923627802507
+  },
+  "sources": {
+    "nb_modes_012.py": "8e4c66a508931a213c219f0204f9fac053543f55f6298a5c31bea8b23d4b17b8",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "modes": [
+    {
+      "wave": 0.0625,
+      "loaded": {
+        "sign": 1,
+        "logabs": 129.63377942237952,
+        "wall_seconds": 8.150136
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 141.18025483395667,
+        "wall_seconds": 8.156963667
+      },
+      "relative_sign": 1
+    },
+    {
+      "wave": 0.125,
+      "loaded": {
+        "sign": 1,
+        "logabs": 161.09584531529305,
+        "wall_seconds": 7.124695415999998
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 170.87098169941754,
+        "wall_seconds": 7.953219125
+      },
+      "relative_sign": 1
+    },
+    {
+      "wave": 0.25,
+      "loaded": {
+        "sign": 1,
+        "logabs": 204.40347086718225,
+        "wall_seconds": 7.90287
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 212.11867514939357,
+        "wall_seconds": 7.997883000000002
+      },
+      "relative_sign": 1
+    },
+    {
+      "wave": 0.5,
+      "loaded": {
+        "sign": 1,
+        "logabs": 259.09062025689366,
+        "wall_seconds": 8.318745166999996
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 264.6588485800681,
+        "wall_seconds": 8.11404287500001
+      },
+      "relative_sign": 1
+    },
+    {
+      "wave": 1,
+      "loaded": {
+        "sign": 1,
+        "logabs": 323.64644654646,
+        "wall_seconds": 8.614843125000007
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 327.2358686711726,
+        "wall_seconds": 8.273963999999992
+      },
+      "relative_sign": 1
+    },
+    {
+      "wave": 2,
+      "loaded": {
+        "sign": 1,
+        "logabs": 396.5170848278122,
+        "wall_seconds": 8.087381541999989
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 398.6144712527135,
+        "wall_seconds": 8.282251583999994
+      },
+      "relative_sign": 1
+    }
+  ],
+  "wall_seconds": 99.52153287499999
+}

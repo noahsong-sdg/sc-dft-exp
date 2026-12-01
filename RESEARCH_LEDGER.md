@@ -1,3 +1,5 @@
+> **Checkpoint012:** all six saved-state bare-Nb finite waves (.0625,.125,.25,.5,1,2)/xi0 retain positive signs against matched zero-field baselines. No sampled earlier instability found; reference convergence and stack enhancement remain unqualified. [Result and next gate](research/srf/FINITE_WAVES_012.md). Science99.52s/~189MiB, zero swaps; new120s pilot fully charged, older7s/5s separate. No scientific job running.
+
 > **Checkpoint011:** bare-Nb zero-wave sign change narrowed to Qs1.5125–1.51875, fields ~1.4380 Bc(T), consistent with the primary figure’s approximate scale. The finite-wave control timed out: reference gate remains open; no certified enhancement. [Results and costs](research/srf/REFERENCE_NB_011.md). Phase **1193/1200s**, **7s remain**, older5s separate; no scientific job running.
 
 # Research restart ledger
