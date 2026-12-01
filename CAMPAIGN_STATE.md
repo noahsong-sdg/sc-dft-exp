@@ -1,3 +1,5 @@
+> **Checkpoint023 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46576326986) passed at4825bbe: 1195 tests in 245.473s, required native compiler checks and moment replay. Zero-/long-wave crossing order remains unresolved.
+
 > **Checkpoint023:** coarse3-state/8-wave search finds first observed negative signs for kxi0=0,.015625,.03125,.0625in Qs**1.515625–1.51875**; larger sampled waves stay positive. Crossing order unresolved. AdaptiveQs1.5171875profile converged; signatures timed out. [Evidence, fix, costs and next two-signature test](research/srf/WAVE_SEARCH_023.md). Total science269.83s;phase290/300s,10s remain; older remainders separate; no scientific job running.
 
 > **Checkpoint022 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46574592687) passed atc55f8ad: 1194 tests in 273.232s, required native compiler checks and moment replay. Bare-Nb scientific reference gate remains unaccepted.
