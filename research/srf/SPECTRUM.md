@@ -6,39 +6,33 @@
 
 Determinant parity loses multiplicity and crossing order. The gap/Maxwell matrix also mixes equation units with boundary constraints; it is not a verified energy Hessian. `constrained_eigenmodes` eliminates homogeneous constraints before solving Jv=λMv, retaining complex modes, backward errors and singular-value diagnostics. Mass normalization fixes a continuation convention: exact zeros are invariant, nonzero magnitudes are not energy bounds. Film methods reject unqualified two-surface use.
 
-`branch_tangent` differentiates the nonlinear fixed-Qs equations. Reconverged field differences agree with dB/dQs within2.3×10⁻⁹. At local field maxima the tangent becomes the fixed-field k=0 zero mode:
+`branch_tangent` differentiates the nonlinear fixed-Qs equations; reconverged field differences agree within 2.3×10⁻⁹. At μ=16/24 local field maxima, B/Bc(0)=1.375024885/1.375588023 and the k=0 zero mode aligns with the tangent. The 0.04095% spread is sensitivity, not an error bound. Selected near-Tc zero-mode changes agree with independent GL controls.
 
-|μ|Maximum Qs|B/Bc(0)|Closest eigenvalue|
+Near-parallel right modes defeat overlap-only labels. Complete reduced-frame duals, endpoint cluster checks and direct/midpoint consistency support sampled continuation without assuming symmetry. Ambiguous steps are halved; unsampled roots remain possible.
+
+The μ=24 kxi0=.0625 local zero at Qs=1.518464530–1.518559686 is beyond the k=0 maximum. Its lower field on the descending branch is not an earlier accessible instability. At kxi0=.0078125 the projected mode aligns with the k=0 tangent (overlap .999999999841). At Qs=1.5125, dB/dQs=.009851>0 and the tracked eigenvalue .004098 approaches the positive k=0 value .004079. Its sorted index changes 0→27: other positive branches require classification.
+
+## Low-mode classification and decision
+
+The four-spectrum classification pilot reuses the saved increasing-field and maximum profiles; no nonlinear solves or full kernel sweep are needed. At Qs=1.5125:
+
+|kxi0|Smallest real eigenvalue|Normal-component fraction|Normal roughness|
 |---|---:|---:|---:|
-|16|1.5196906622|1.3750248851|+1.62×10⁻¹⁰|
-|24|1.5172274913|1.3755880234|−4.95×10⁻¹⁰|
+|.015625|.0001098402|.8803|.99698|
+|.0625|.0016477557|.1919|.68131|
 
-Mode/tangent alignment is unity to roundoff. The0.04095% field spread is sensitivity, not an angular error bound. Selected near-Tc zero-mode changes agree with independent GL controls at.98/.99 Tc.
+Fractions use the chosen Euclidean nodal norm, not energy. Roughness is sum|u[i+1]−u[i]|²/(4 sum|u[i]|²); an alternating constant-amplitude sequence approaches1. Gap/tangential roughness of the first row is below.00067/.00048. The lowest normal component overlaps the weakest cell-averaging direction by.97687; its cell-average/nodal norm ratio is.02454. For bulk-normal boundary value0, the exact averaging matrix is C=(I+superdiag(1))/2; its smallest singular value at64 cells is.0121764. These quantities are reproducible from the retained vectors using ordinary NumPy SVD.
 
-## Continuation and scientific result
+The soft family occupies a nearly alternating direction weakly seen by endpoint averages. **This does not prove it is spurious or may be discarded**: Maxwell coupling and continuum high-frequency behavior still matter. A penalty or filter would be premature.
 
-Near-parallel right modes defeat overlap-only matching. Complete reduced-frame duals satisfy LᴴR=I; symmetric dual/right scores are phase/scaling invariant. Endpoint eigenvalue clusters and match contrast reject unresolved labels. Direct-versus-midpoint label disagreement triggers step halving. These operational checks do not exclude unsampled roots or give energy bounds.
+At the retained maximum, kxi0=.25/.5 have minimum real parts.00952853/.01979839 and minimum absolute eigenvalues.00953937/.01986803. They include34/50 complex modes; positive real parts of this non-Hermitian pencil are not a thermodynamic stability theorem. No sampled zero or negative-real mode was found in these two larger-wave checks, and no unsampled interval is excluded.
 
-At μ=24, φ=32,64 cells/64 frequencies, the kxi0=.0625 mode crosses locally at Qs=1.518464530–1.518559686 (λ=+1.4713×10⁻⁵/−6.6873×10⁻⁵). This is **beyond the k=0 field maximum**; a lower applied field on the descending branch does not establish an earlier accessible instability.
+**Recommendation: revise the next numerical step.** Before expanding the wave search, perform a finer-grid control of the soft family at fixed Qs/wave, checking its spatial pattern, cell-average suppression and relation to the smooth connected mode. Then decide whether the present nodal representation is adequate or needs a reviewable discretization change. This is more informative than refining another post-fold zero. Global k minimization, first-instability order, numerical convergence and dirty-coating/model gates remain open.
 
-The new control follows the saved kxi0=.03125 anchor toward smaller waves and decreasing Qs. The finite-k matrix includes a normal component absent at k=0, so direct cross-dimensional label matching would be invalid. Projecting gap/tangential components allows a separate endpoint comparison without altering either operator:
+## Verification and reproduction
 
-|Qs|kxi0|Tracked λ|Reference|
-|---|---:|---:|---|
-|1.517227491|.01953125|.000104756|field maximum|
-|1.517227491|.0078125|.000016113|overlap.999999999841 with k=0 tangent|
-|1.5125|.03125|.004381579|continued from maximum|
-|1.5125|.0078125|.004098264|overlap.999999999865 with k=0 mode|
-|1.5125|0|.004079442|positive zero-wave control|
+40 focused tests pass in13.306s, including classification without nonlinear solves, component/retained-frame layout, stale-output preservation and previous spectrum controls. Final public CI for06ceecb is pending. Byte compilation and diff checks pass; no separate typecheck target exists.
 
-At Qs=1.5125, B=1.375564748 Bc(0) and dB/dQs=.0098510>0. The omitted normal-component fractions are.00393/.00419 in the chosen Euclidean normalization, not energy fractions. All direct/midpoint labels agree (contrast≥.665). The tracked mode changes sorted index0→27: other positive branches lie below it. Thus a lowest-eigenvalue label alone can silently switch branches. The current fix uses existing biorthogonal matching plus component comparison; it avoids imposing unjustified symmetry or equating different-dimensional frames. Sampled connection is supported, not mathematically proved for all parameters.
+`mode_classification.json` has verified source/input hashes at06ceecb. Four native spectra took123.70s/182.25MiB peak RSS, zero swaps; frame conditions≤336, duality errors≤2.38×10⁻¹⁴ and backward errors≤7.10×10⁻¹⁶. It stores all eigenvalues/component metrics and the lowest32 right/dual pairs per wave, avoiding native reruns for offline classification (2,997,078bytes). Earlier sampled connection:309.68s/183.27MiB atf6ff8a9; its full CI passed1,218 tests,10 skipped.
 
-## Verification, cost and next decision
-
-40 focused tests pass in9.359s, covering projection/component ordering, saved-anchor reuse, mismatched persisted profile rejection, stale outputs and prior spectrum controls. [Full CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46592669645) atf6ff8a9 passes1,218 tests in214.670s (10 skipped), native compiler checks and moment replay. Byte compilation and diff checks pass; no separate typecheck target exists.
-
-`branch_connection.json` has verified input/source hashes atf6ff8a9. Seven native spectra took309.68s/183.27MiB peak RSS, zero swaps; profile residuals≤5.19×10⁻¹⁰, duality errors≤1.91×10⁻¹³, frame conditions≤1,525. Earlier local-zero pilot:399.86s/181.42MiB, producer4b17bf7. Later anchor-field/exact-zero driver fixes preserve that historical run.
-
-Reproduce with `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/branch_connection.py`, first relocating its overwrite-protected output. Parent deadline30minutes, cap8 spectra; output75,239bytes. Generated inputs require no external dataset/setup beyond the existing environment and native compiler.
-
-Next: classify the additional low branches and search finite waves on the increasing-field branch before further post-fold refinement. First-instability order, global k minimization, angular/depth/frequency convergence and physical/model gates remain open. No scientific worker remains; parked pre-SRF files stay untouched.
+Reproduce with `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/branch_connection.py --classify`, first relocating the overwrite-protected output. Parent deadline30minutes; inherited cap8 spectra, four planned. No scientific worker remains; parked pre-SRF files stay untouched.
