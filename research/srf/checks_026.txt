@@ -1,0 +1,8 @@
+test_field_wave_search_reuses_persisted_zero_wave (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+test_native_worker_deadline_terminates_owned_process (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+test_stale_receipts_survive_without_seed_inputs (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 10.248s
+
+OK

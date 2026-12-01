@@ -1,0 +1,24 @@
+{
+  "seed": "cutoff_control_010.json",
+  "seed_sha256": "2bde48a3aff1f1ef3baec1897d08dd8b3c3866427cb295dd5c8ff978d08e2c31",
+  "sources": {
+    "substrate_026.py": "9e2ec304c33ea2fb831447e49d1c21c352be80c592cc1f01c0072a6e58136014",
+    "stack_modes_025.py": "49fdc362abcd57a9c2ed4abe5cc07692f43cf2816bee3571e2f42d1343c6c6f2",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "qs": 7.5375,
+  "field": 2.824920723575234,
+  "angles": 24,
+  "frequencies": 128,
+  "cells": [
+    36,
+    72
+  ],
+  "trace": [],
+  "wall_seconds": 95.05454462499999,
+  "failure": {
+    "type": "ProcessDeadlineExceeded",
+    "message": "95-second owned-worker deadline reached."
+  }
+}
