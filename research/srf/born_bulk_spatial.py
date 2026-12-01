@@ -3,7 +3,6 @@ import hashlib,json,math,subprocess,sys,tempfile,time
 from pathlib import Path
 import numpy as np
 from stability import Transport,HalfSpace,KAPPA,bulk_gap
-from born_sweep import metrics
 from dirty_bulk_reference import local_dirty_bulk
 from usadel_reference import uniform
 
@@ -34,8 +33,11 @@ if __name__=='__main__':
             row=dict(qs=qs);result['cases'].append(row);save()
             try:
                 p=model.solve(qs,seed);seed=p['state'];row.update(field=p['field'],gap_surface=float(p['gap'][0]),history=p['history'])
-                row['modes']={str(k):metrics(model,p,('bulk',k))[f'bulk:{k}'] for k in [.8,1.6]}
-                row['profile']={key:np.asarray(p[key]).tolist() for key in ['state','gap','q']}
+                row['profile']={key:np.asarray(p[key]).tolist() for key in ['state','gap','q']};save()
+                row['modes']={}
+                for k in [.8,1.6]:
+                    values=model.eigenmodes(p,k)['values'];real=values.real[abs(values.imag)<1e-8]
+                    row['modes'][str(k)]=dict(value=float(min(real)),closest=float(min(abs(values))))
             except (RuntimeError,np.linalg.LinAlgError) as error:row['failure']=str(error)
             save();print(json.dumps({k:v for k,v in row.items() if k!='profile'}),flush=True)
     save()
