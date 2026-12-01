@@ -85,6 +85,22 @@ class MatchedGridReceiptTests(unittest.TestCase):
             for name in ['nb_search_023.py','stability.py','response.f90','nb_reference_011.json',
                          'nb_modes_012.json','nb_search_023_failed.json']:
                 (target/name).write_bytes((root/name).read_bytes())
+            # This is synthetic runner plumbing, not reuse of scientific results
+            # with a changed operator. Repin only the temporary mocked fixtures.
+            import hashlib
+            names=['nb_reference_011.json','nb_modes_012.json']
+            pins={name:hashlib.sha256((target/name).read_bytes()).hexdigest()
+                  for name in ['stability.py','response.f90']}
+            for name in names:
+                fixture=json.loads((target/name).read_text())
+                fixture['sources'].update(pins)
+                if name==names[1]:
+                    fixture['seed_sha256']=hashlib.sha256((target/names[0]).read_bytes()).hexdigest()
+                (target/name).write_text(json.dumps(fixture))
+            baseline=target/'nb_search_023_failed.json'
+            fixture=json.loads(baseline.read_text());fixture['sources'].update(pins)
+            fixture['inputs']={name:hashlib.sha256((target/name).read_bytes()).hexdigest() for name in names}
+            baseline.write_text(json.dumps(fixture))
             with patch.dict(sys.modules,{'stability':module}),patch('subprocess.run'),patch('signal.signal'),patch('signal.alarm'),contextlib.redirect_stdout(io.StringIO()):
                 runpy.run_path(str(target/'nb_search_023.py'),run_name='__main__')
             receipt=json.loads((target/'nb_search_023.json').read_text())
@@ -95,6 +111,11 @@ class MatchedGridReceiptTests(unittest.TestCase):
             for row in [receipt['states'][0],receipt['states'][2]]:
                 self.assertTrue(row['modes'][0]['reused'])
                 self.assertEqual(row['modes'][0]['wave'],0)
+            # A pre-change persisted receipt must still fail operator admission.
+            (target/'nb_search_023.json').unlink()
+            (target/'response.f90').write_text('changed operator')
+            with patch.dict(sys.modules,{'stability':module}),self.assertRaisesRegex(ValueError,'Changed retained operator'):
+                runpy.run_path(str(target/'nb_search_023.py'),run_name='__main__')
 
     def test_native_worker_deadline_terminates_owned_process(self):
         import runpy
