@@ -26,7 +26,8 @@ class SpectrumTests(unittest.TestCase):
                ('spectral_validation',['--folds'],'fold_wave_validation'),
                ('mode_continuation',[],'mode_continuation'),
                ('mode_continuation',['--audit'],'mode_continuation_admission'),
-               ('adaptive_continuation',[],'adaptive_continuation')]
+               ('adaptive_continuation',[],'adaptive_continuation'),
+               ('branch_connection',[],'branch_connection')]
         for stem,arguments,receipt in cases:
             with self.subTest(runner=stem,arguments=arguments),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory);root=Path(__file__).parent/'srf'
@@ -156,6 +157,65 @@ class SpectrumTests(unittest.TestCase):
                 low,high=result['local_zero_qs']
                 self.assertLessEqual(low,threshold);self.assertGreaterEqual(high,threshold)
                 if threshold==1.5:self.assertEqual([low,high],[1.5,1.5])
+
+    def test_small_wave_projection_keeps_normal_component_separate(self):
+        with patch.dict(sys.modules,{'stability':module}):
+            driver=runpy.run_path(str(Path(__file__).parent/'srf/branch_connection.py'))
+        compare=driver['projected_alignment']
+        measured=compare(np.array([2j,6j,4j]),np.array([1.,2.]))
+        self.assertAlmostEqual(measured['overlap'],1.)
+        self.assertAlmostEqual(measured['normal_fraction'],6/np.sqrt(56))
+        with self.assertRaisesRegex(ValueError,'frames'):
+            compare(np.ones(4),np.ones(2))
+
+    def test_branch_connection_driver_reuses_anchor_and_checks_increasing_field(self):
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory);root=Path(__file__).parent/'srf';fold=1.5172274912735864
+            for name in ['branch_connection.py','stability.py','response.f90']:
+                (target/name).write_bytes((root/name).read_bytes())
+            def profile(q):
+                return dict(gap=[1.,1.],q=[q,0.],state=[q],history=[0.],field=2-(q-fold)**2)
+            calls=[]
+            class FakeHalfSpace:
+                def __init__(self,*a,**k):pass
+                def solve(self,q,seed):return profile(q)
+                def branch_tangent(self,p):
+                    return dict(gap=np.array([1.,0.]),q=np.array([0.,0.]),
+                        field_slope=2*(fold-p['q'][0]),interior_residual=0.)
+                def eigenmodes(self,p,wave,duals=False):
+                    calls.append((p['q'][0],wave));values=[fold-p['q'][0]+wave**2,3.,4.] if wave else [fold-p['q'][0],3.]
+                    return solve(np.diag(values),np.eye(len(values)),duals=duals)
+            pins={'response.f90':hashlib.sha256((target/'response.f90').read_bytes()).hexdigest()}
+            raw=dict(sources=pins,nmu=24,nphi=32,qs=fold,trace=[dict(wave=.03125,index=0,values_real=[.03125**2,3.,4.],
+                values_imag=[0.,0.,0.],vector_real=[1.,0.,0.],vector_imag=[0.,0.,0.],
+                dual_real=[1.,0.,0.],dual_imag=[0.,0.,0.])])
+            (target/'mode_continuation.json').write_text(json.dumps(raw))
+            (target/'mode_continuation_admission.json').write_text(json.dumps(dict(pilot_admitted=True,
+                input_sha256=hashlib.sha256((target/'mode_continuation.json').read_bytes()).hexdigest())))
+            p=profile(fold);p.pop('field')
+            (target/'turning_validation.json').write_text(json.dumps(dict(sources=pins,
+                cases=[dict(nmu=24,turning_point=dict(qs=fold,field=2.,profile=p))])))
+            fake=types.SimpleNamespace(HalfSpace=FakeHalfSpace,Transport=lambda *a,**k:None,
+                KAPPA=.7,adaptive_mode_step=module.adaptive_mode_step)
+            with patch.dict(sys.modules,{'stability':fake}),patch.object(sys,'argv',['runner','--worker']),patch('subprocess.run'),contextlib.redirect_stdout(io.StringIO()):
+                runpy.run_path(str(target/'branch_connection.py'),run_name='__main__')
+            result=json.loads((target/'branch_connection.json').read_text())
+            self.assertNotIn('failure',result);self.assertEqual(len(calls),7)
+            self.assertNotIn((fold,.03125),calls)
+            self.assertEqual(len(set(calls)),len(calls))
+            self.assertGreater(result['profiles'][1]['slope'],0.)
+            self.assertGreater(result['stable_k0']['real'],0.)
+            self.assertEqual(result['profiles'][0]['small_wave_comparison']['overlap'],1.)
+            self.assertEqual([p['name'] for p in result['paths']],
+                ['fold_small_wave','decreasing_qs','increasing_field_small_wave'])
+            (target/'branch_connection.json').unlink();raw['qs']-=.01
+            (target/'mode_continuation.json').write_text(json.dumps(raw))
+            (target/'mode_continuation_admission.json').write_text(json.dumps(dict(pilot_admitted=True,
+                input_sha256=hashlib.sha256((target/'mode_continuation.json').read_bytes()).hexdigest())))
+            with patch.dict(sys.modules,{'stability':fake}),patch.object(sys,'argv',['runner','--worker']),patch('subprocess.run') as compiler:
+                with self.assertRaisesRegex(ValueError,'same discretization and Qs'):
+                    runpy.run_path(str(target/'branch_connection.py'),run_name='__main__')
+                compiler.assert_not_called()
 
     def test_generalized_symmetric_problem(self):
         mass=np.diag([2.,3.]);operator=np.array([[4.,1.],[1.,6.]])
