@@ -1,3 +1,5 @@
+> **Checkpoint012 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46543872242) passed at68fb1b8: 1194 tests in 306.938s, required native compiler checks and moment replay. Scientific convergence remains open.
+
 > **Checkpoint012:** all six saved-state bare-Nb finite waves (.0625,.125,.25,.5,1,2)/xi0 retain positive signs against matched zero-field baselines. No sampled earlier instability found; reference convergence and stack enhancement remain unqualified. [Result and next gate](research/srf/FINITE_WAVES_012.md). Science99.52s/~189MiB, zero swaps; new120s pilot fully charged, older7s/5s separate. No scientific job running.
 
 > **Checkpoint011 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46540177772) passed at f7cf1f3:1,194tests, native compiler checks and moment replay. Physical reference gate remains open.
