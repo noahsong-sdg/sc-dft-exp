@@ -3,6 +3,7 @@ import ctypes
 import importlib.util
 import json
 import math
+import runpy
 from pathlib import Path
 import subprocess
 import sys
@@ -193,3 +194,26 @@ class BornTests(unittest.TestCase):
                 '--qs','4.2','--seed',str(seed),'--output',str(output)],capture_output=True,text=True)
             self.assertNotEqual(stale.returncode,0);self.assertIn('Seed settings differ',stale.stderr)
             self.assertFalse(output.exists())
+
+    def test_resolution_changed_seed_is_only_a_reconverged_initial_guess(self):
+        receipt=json.loads((ROOT/'born_bulk_upper48.json').read_text())
+        saved=receipt['cases'][0]['profile']
+        with tempfile.TemporaryDirectory() as directory:
+            output=Path(directory)/'result.json'
+            argv=[str(ROOT/'born_bulk_spatial.py'),'--cells','48','--grading','8',
+                '--frequencies','32','--qs','4.25','--waves','.4',
+                '--seed',str(ROOT/'born_bulk_upper48.json'),'--output',str(output)]
+            with patch.dict(sys.modules,{'stability':stability}),patch.object(sys,'argv',argv), \
+                 patch.object(subprocess,'run'),patch.object(stability,'Transport') as transport, \
+                 patch.object(stability,'HalfSpace') as halfspace,patch('builtins.print'):
+                model=halfspace.return_value
+                model.solve.return_value=dict(field=.123,gap=np.array(saved['gap']),q=np.array(saved['q']),
+                    state=np.array(saved['state']),history=[0.])
+                model.eigenmodes.return_value=dict(values=np.array([1.+0.j]),backward_errors=np.array([0.]))
+                runpy.run_path(str(ROOT/'born_bulk_spatial.py'),run_name='__main__')
+            self.assertEqual(transport.call_args.args[1:],(6,32))
+            self.assertEqual(model.solve.call_count,1)
+            np.testing.assert_array_equal(model.solve.call_args.args[1],saved['state'])
+            result=json.loads(output.read_text())
+            self.assertEqual(result['cases'][0]['field'],.123)
+            self.assertEqual(result['settings']['frequencies'],32)

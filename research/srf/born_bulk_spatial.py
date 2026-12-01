@@ -10,6 +10,9 @@ if __name__=='__main__':
     parser.add_argument('--cells',type=int);parser.add_argument('--grading',type=float)
     parser.add_argument('--qs',type=float,nargs='+');parser.add_argument('--output',type=Path)
     parser.add_argument('--waves',type=float,nargs='+',default=[.8,1.6])
+    parser.add_argument('--frequencies',type=int,default=16)
+    parser.add_argument('--angles',type=int,default=6)
+    parser.add_argument('--azimuths',type=int,default=12)
     parser.add_argument('--seed',type=Path);args=parser.parse_args()
     root=Path(__file__).parent;output=args.output or root/('born_bulk_spatial_refined.json' if args.refined else 'born_bulk_spatial.json')
     if output.exists():raise SystemExit('Existing receipt retained.')
@@ -18,17 +21,17 @@ if __name__=='__main__':
     def save():
         result['wall_seconds']=time.monotonic()-tick;output.write_text(json.dumps(result,indent=2)+'\n')
     gamma=math.pi/.06;kappa=KAPPA*3.75**2*2.7;ratio=.2*9.25/18
-    result['settings']=dict(gamma=gamma,kappa=kappa,ratio=ratio,cells=args.cells if args.cells is not None else (32 if args.refined else 16),grading=args.grading if args.grading is not None else (8 if args.refined else 4),frequencies=16,angles=6,azimuths=12)
+    result['settings']=dict(gamma=gamma,kappa=kappa,ratio=ratio,cells=args.cells if args.cells is not None else (32 if args.refined else 16),grading=args.grading if args.grading is not None else (8 if args.refined else 4),frequencies=args.frequencies,angles=args.angles,azimuths=args.azimuths)
     seed=None
     if args.seed:
         previous=json.loads(args.seed.read_text())
-        if previous['settings']!=result['settings']:raise ValueError('Seed settings differ')
+        if any(previous['settings'][k]!=v for k,v in result['settings'].items() if k not in ['frequencies','angles','azimuths']):raise ValueError('Seed settings differ')
         seed=np.array(previous['cases'][-1]['profile']['state']);result['seed_sha256']=hashlib.sha256(args.seed.read_bytes()).hexdigest()
     with tempfile.TemporaryDirectory(prefix='srf-bulk-spatial-') as tmp:
         library=Path(tmp)/'response.so';libs=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
         subprocess.run(['gfortran','-O3','-Wall','-Wextra','-Werror','-shared','-fPIC','-J',tmp,
             str(root/'response.f90'),'-o',str(library),*libs],check=True)
-        model=HalfSpace(Transport(library,6,16,azimuths=12,gamma=gamma),result['settings']['cells'],8*kappa*math.sqrt(1+2*gamma/math.pi),ratio,kappa,result['settings']['grading'])
+        model=HalfSpace(Transport(library,args.angles,args.frequencies,azimuths=args.azimuths,gamma=gamma),result['settings']['cells'],8*kappa*math.sqrt(1+2*gamma/math.pi),ratio,kappa,result['settings']['grading'])
         for qs in (args.qs if args.qs is not None else ([4.6] if args.refined else [3.8,4.2,4.6])):
             row=dict(qs=qs);result['cases'].append(row);save()
             try:
