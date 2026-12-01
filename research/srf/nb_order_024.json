@@ -1,0 +1,29 @@
+{
+  "seed": "nb_order_023.json",
+  "seed_sha256": "9489342b1a399a58c39d5281874ec7f67e291d2847a83fbf8ea87c0142c6fdef",
+  "sources": {
+    "nb_order_024.py": "0364fa15e2473e5749d535d7f538acb6202102628d8c5fbc17fa35c8c68775ed",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "baseline_receipt_sha256": "b70ecdb10f80f6e88114d7d66b402b17189b060dd96beb7c7eeb490596eff592",
+  "qs": 1.5171875,
+  "field_bc0": 1.375923843255558,
+  "field_bct": 1.4380473333745338,
+  "modes": [
+    {
+      "wave": 0,
+      "sign": -1,
+      "logabs": 358.756771156887,
+      "wall_seconds": 12.399572166000002
+    },
+    {
+      "wave": 0.0625,
+      "sign": -1,
+      "logabs": 125.48896004682422,
+      "wall_seconds": 12.350588249999998,
+      "relative_sign": -1
+    }
+  ],
+  "wall_seconds": 29.273614374999998
+}
