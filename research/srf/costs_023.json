@@ -1,0 +1,50 @@
+{
+  "authorization": "User continue: announced300-second targeted coarse field/wave reconnaissance and adaptive ordering test",
+  "phase_cap_seconds": 300,
+  "stages": [
+    {
+      "receipt": "nb_search_023_failed.json",
+      "sha256": "42913798de4cebe844101c7218276ee302eae7e5031e60a208ee0b40395b8efe",
+      "wall_seconds": 21.266573291,
+      "max_rss_bytes": 197312512,
+      "swaps": 0,
+      "timer": "       21.44 real        17.42 user         0.48 sys\n           197312512  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25015  page reclaims\n                4259  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                1111  voluntary context switches\n               56600  involuntary context switches\n        124496298183  instructions retired\n         49542571203  cycles elapsed\n            19824928  peak memory footprint\n"
+    },
+    {
+      "receipt": "nb_search_023.json",
+      "sha256": "b70ecdb10f80f6e88114d7d66b402b17189b060dd96beb7c7eeb490596eff592",
+      "wall_seconds": 202.46002770799998,
+      "max_rss_bytes": 194379776,
+      "swaps": 0,
+      "timer": "      202.56 real       180.30 user         1.40 sys\n           194379776  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25918  page reclaims\n                2253  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 214  voluntary context switches\n              316636  involuntary context switches\n       1382935396978  instructions retired\n        551805522774  cycles elapsed\n            20300064  peak memory footprint\n"
+    },
+    {
+      "receipt": "nb_order_023.json",
+      "sha256": "9489342b1a399a58c39d5281874ec7f67e291d2847a83fbf8ea87c0142c6fdef",
+      "wall_seconds": 46.106874708999996,
+      "max_rss_bytes": 191774720,
+      "swaps": 0,
+      "timer": "       46.23 real        40.94 user         0.29 sys\n           191774720  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25609  page reclaims\n                2262  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                 115  voluntary context switches\n               36995  involuntary context switches\n        312027534958  instructions retired\n        121203146420  cycles elapsed\n            19775776  peak memory footprint\n"
+    }
+  ],
+  "measured_science_seconds": 269.833475708,
+  "development_and_check_allowance_seconds": 20,
+  "charge_increment_seconds": 290,
+  "remaining_seconds": 10,
+  "previous_remainders_seconds": [
+    37,
+    61,
+    112,
+    30,
+    30,
+    53,
+    33,
+    4,
+    5,
+    7,
+    5
+  ],
+  "remainders_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 47747.9638246228,
+  "cumulative_native_charge_seconds": 48037.9638246228
+}

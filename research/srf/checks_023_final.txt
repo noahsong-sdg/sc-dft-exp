@@ -1,0 +1,7 @@
+test_field_wave_search_reuses_persisted_zero_wave (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+test_stale_receipts_survive_without_seed_inputs (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 3.948s
+
+OK

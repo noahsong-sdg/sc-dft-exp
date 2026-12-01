@@ -39,6 +39,8 @@ class MatchedGridReceiptTests(unittest.TestCase):
             ('nb_joint_020.py',[],'nb_joint_020.json'),
             ('nb_joint_021.py',[],'nb_joint_021.json'),
             ('nb_mode_022.py',[],'nb_mode_022.json'),
+            ('nb_search_023.py',[],'nb_search_023.json'),
+            ('nb_order_023.py',[],'nb_order_023.json'),
         ]:
             with self.subTest(script=script,args=args),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory)
@@ -52,6 +54,44 @@ class MatchedGridReceiptTests(unittest.TestCase):
                 self.assertIn('Existing receipt retained',result.stderr)
                 self.assertEqual(receipt.read_bytes(),stale)
                 self.assertEqual(sorted(p.name for p in target.iterdir() if p.suffix=='.json'),[output])
+
+    def test_field_wave_search_reuses_persisted_zero_wave(self):
+        import contextlib
+        import io
+        import json
+        import runpy
+        import types
+        import numpy as np
+        from unittest.mock import patch
+
+        root=Path(__file__).parent/'srf'
+        parent=json.loads((root/'nb_reference_011.json').read_text())
+        retained=parent['trace'][0]
+        class FakeTransport:
+            def __init__(self,*args):pass
+            def signature(self,matrix):return 1,0.
+        class FakeHalfSpace:
+            bulk=1.
+            def __init__(self,transport,*args):self.transport=transport
+            def stability(self,profile,wave):return None
+            def solve(self,qs,seed):
+                return dict(field=1.,gap=np.array(retained['gap']),q=np.array(retained['q']),state=seed,history=[0.])
+        module=types.SimpleNamespace(HalfSpace=FakeHalfSpace,Transport=FakeTransport,KAPPA=parent['kappa0'])
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory)
+            for name in ['nb_search_023.py','stability.py','response.f90','nb_reference_011.json',
+                         'nb_modes_012.json','nb_search_023_failed.json']:
+                (target/name).write_bytes((root/name).read_bytes())
+            with patch.dict(sys.modules,{'stability':module}),patch('subprocess.run'),contextlib.redirect_stdout(io.StringIO()):
+                runpy.run_path(str(target/'nb_search_023.py'),run_name='__main__')
+            receipt=json.loads((target/'nb_search_023.json').read_text())
+            self.assertNotIn('failure',receipt)
+            self.assertEqual(len(receipt['states']),3)
+            for row in receipt['states']:
+                self.assertEqual([mode['wave'] for mode in row['modes']], [0,.015625,.03125,.0625,.125,.25,.5,1,2])
+            for row in [receipt['states'][0],receipt['states'][2]]:
+                self.assertTrue(row['modes'][0]['reused'])
+                self.assertEqual(row['modes'][0]['wave'],0)
 
 
 if __name__=='__main__':unittest.main()
