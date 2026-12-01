@@ -1,3 +1,5 @@
+> **Active milestones (supersede the checkpoint loop):** (1) Gauss–Legendre μ quadrature with unchanged periodic φ rule, RK4/GL controls and μ-only bare-Nb study; (2) physically normalized eigenvalue continuation and wave minimization; (3) dirty/scattering coating on nonlocal clean Nb, with both bulk controls. No further midpoint/parity acceptance runs. Existing clean-film enhancements are exploratory and not publishable material predictions. Archive parked pre-SRF files only after milestones 1–2 pass. See [milestone-one note](research/srf/QUADRATURE.md).
+
 # Project specification
 
 Active direction (authorized 30 November 2026): determine whether a low-temperature Nb3Sn–insulator–clean-Nb stack has a defensible ideal magnetic stability advantage over both bulk materials, with a public calculation that runs on this Mac.

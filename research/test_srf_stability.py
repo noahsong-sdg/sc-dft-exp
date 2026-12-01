@@ -28,6 +28,35 @@ class StabilityTests(unittest.TestCase):
     @classmethod
     def tearDownClass(cls):cls.tmp.cleanup()
 
+    def test_quadrature_validation_preserves_stale_receipt(self):
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory)
+            root=Path(__file__).parent/'srf'
+            for name in ['quadrature_validation.py','stability.py','bcs_reference.py','gl_reference.py']:
+                (target/name).write_bytes((root/name).read_bytes())
+            receipt=target/'quadrature_validation.json'
+            stale=b'{"old_schema":true,"status":"unfinished"}\n'
+            receipt.write_bytes(stale)
+            result=subprocess.run([sys.executable,str(target/'quadrature_validation.py')],capture_output=True,text=True)
+            self.assertNotEqual(result.returncode,0)
+            self.assertIn('Existing receipt retained',result.stderr)
+            self.assertEqual(receipt.read_bytes(),stale)
+
+    def test_mu_gauss_legendre_moments(self):
+        pointer=ctypes.POINTER(ctypes.c_double)
+        quadrature=self.transport.library.mu_quadrature
+        quadrature.argtypes=[ctypes.c_int,pointer,pointer]
+        for n in [1,2,12,16,24]:
+            nodes=np.empty(n);weights=np.empty(n)
+            quadrature(n,nodes.ctypes.data_as(pointer),weights.ctypes.data_as(pointer))
+            expected,w=np.polynomial.legendre.leggauss(n)
+            np.testing.assert_allclose(nodes,(expected+1)/2,atol=2e-15,rtol=0)
+            np.testing.assert_allclose(weights,w/2,atol=2e-15,rtol=0)
+            self.assertTrue(np.all((nodes>0)&(nodes<1)))
+            self.assertTrue(np.all(weights>0))
+            for degree in range(2*n):
+                self.assertAlmostEqual(float(np.sum(weights*nodes**degree)),1/(degree+1),places=13)
+
     def test_cell_against_independent_runge_kutta(self):
         values=np.array([.2,.03,.9,.4,.35,.6,.5,.3,.8,-1.,1.])
         for normal_sign,rotation in [(-1,1),(1,1),(-1,-1),(1,-1)]:
@@ -106,7 +135,7 @@ class StabilityTests(unittest.TestCase):
         transport=stability.Transport(self.library,8,32)
         model=stability.HalfSpace(transport,32)
         profile=model.solve(1.5)
-        self.assertAlmostEqual(profile['field'],1.3951408292,places=8)
+        self.assertAlmostEqual(profile['field'],1.3888402660177164,places=8)
         # Independent branch tangent must satisfy every interior fixed-field row.
         eps=1e-5
         plus=model.solve(1.5+eps,profile['state'])
@@ -119,11 +148,11 @@ class StabilityTests(unittest.TestCase):
         self.assertAlmostEqual(abs(residual[model.cells])*math.pi*model.kappa/math.sqrt(6),
                                abs(derivative),places=6)
 
-    def test_uniform_stack_preserves_published_background(self):
+    def test_uniform_stack_gauss_legendre_background(self):
         transport=stability.Transport(self.library,8,32)
         model=stability.Stack(transport,3,12,24)
         profile=model.solve(.5)
-        self.assertAlmostEqual(profile['field'],.19286302362867766,places=9)
+        self.assertAlmostEqual(profile['field'],.1927316271621428,places=9)
 
     def test_normal_film_has_no_supercurrent(self):
         # A film has no superconducting bulk seed imposed at its back surface.
