@@ -82,7 +82,7 @@ class MatchedGridReceiptTests(unittest.TestCase):
             for name in ['nb_search_023.py','stability.py','response.f90','nb_reference_011.json',
                          'nb_modes_012.json','nb_search_023_failed.json']:
                 (target/name).write_bytes((root/name).read_bytes())
-            with patch.dict(sys.modules,{'stability':module}),patch('subprocess.run'),contextlib.redirect_stdout(io.StringIO()):
+            with patch.dict(sys.modules,{'stability':module}),patch('subprocess.run'),patch('signal.signal'),patch('signal.alarm'),contextlib.redirect_stdout(io.StringIO()):
                 runpy.run_path(str(target/'nb_search_023.py'),run_name='__main__')
             receipt=json.loads((target/'nb_search_023.json').read_text())
             self.assertNotIn('failure',receipt)

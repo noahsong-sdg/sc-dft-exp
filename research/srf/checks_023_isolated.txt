@@ -1,0 +1,6 @@
+test_field_wave_search_reuses_persisted_zero_wave (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.117s
+
+OK
