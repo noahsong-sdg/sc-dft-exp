@@ -224,52 +224,7 @@ end subroutine
 ! Born rate gamma = hbar/(2 tau_imp Delta0) = pi xi0/(2 ell).
 ! Three Nambu self-energies, each with cosine/sine harmonics. Their
 ! frequency-local implicit derivative is solved, never frozen in the tangent.
-subroutine born_cell(v,d,w,mu,h,k,vy,rot,transfer,source)
-complex(dp),intent(in)::v,w
-real(dp),intent(in)::d,mu,h,k,vy,rot
-complex(dp),intent(out)::transfer(2,2),source(2,6)
-complex(dp)::s,r,e,ap,am,bp,bm,den,ip(3),im(3),ic(3),is(3),poly(3,3),c,z
-real(dp)::beta
-integer::j
-s=sqrt(w*w+d*d);r=s/(pi*mu);e=exp(-2*r*h)
-ap=(v+(d-w*v)/s)/2;am=(v-(d-w*v)/s)/2
-bp=(1+(w+d*v)/s)/2;bm=(1-(w+d*v)/s)/2;den=(bp+bm*e)**2
-beta=rot*k*vy/mu;ip=integrals(r,h,beta);im=integrals(r,h,-beta)
-ic=(ip+im)/2;is=(ip-im)/cmplx(0,2,dp)
-poly(:,1)=-2*[ap*bp,ap*bm+am*bp,am*bm]
-poly(:,2)=[bp*bp,2*bp*bm,bm*bm]
-poly(:,3)=-[ap*ap,2*ap*am,am*am]
-do j=1,3
- c=sum(poly(:,j)*ic)/(pi*mu*den);z=sum(poly(:,j)*is)/(pi*mu*den)
- source(:,j)=[c,z];source(:,j+3)=[-z,c]
-enddo
-transfer=e/den*reshape([cos(beta*h),sin(beta*h),-sin(beta*h),cos(beta*h)],[2,2])
-end subroutine
-subroutine born_step(n,ix,v,gap,q,x,omega,sigma,mu,vy,wave,sgn,rot,conjugate,ta,source)
-integer,intent(in)::n,ix
-complex(dp),intent(in)::v
-real(dp),intent(in)::gap(0:n),q(0:n),x(0:n),omega,sigma(2,0:n),mu,vy,wave,sgn,rot
-logical,intent(in)::conjugate
-complex(dp),intent(out)::ta(2,2),source(2,9*(n+1))
-complex(dp)::local(2,6),w
-real(dp)::d
-integer::j,node,nn,order(6)
-nn=n+1;d=(gap(ix)+gap(ix+1)+sigma(2,ix)+sigma(2,ix+1))/2
-w=cmplx(omega+(sigma(1,ix)+sigma(1,ix+1))/2,pi*vy*(q(ix)+q(ix+1))/4,dp)
-call born_cell(v,d,w,mu,x(ix+1)-x(ix),wave,vy,rot,ta,local)
-order=[1,2,3,4,5,6]
-if(conjugate)order=[1,3,2,4,6,5]
-source=0
-do node=ix,ix+1
- do j=1,6
-  source(:,(j-1)*nn+node+1)=local(:,order(j))/2
- enddo
- source(:,6*nn+node+1)=(local(:,2)+local(:,3))/2
- source(:,7*nn+node+1)=local(:,4)*cmplx(0,pi*sgn*mu/4,dp)
- source(:,8*nn+node+1)=local(:,1)*cmplx(0,pi*vy/4,dp)
-enddo
-end subroutine
-! Pointwise collision solve; the clean-flow defect retains the exact clean map.
+! Pointwise Born collisions and streaming; no external clean-flow forcing.
 subroutine born_boundary(n,film,a)
 integer,intent(in)::n,film
 complex(dp),intent(inout)::a(:,:)
@@ -281,17 +236,16 @@ do h=0,size(a,1)/m-1
  if(film/=0)a(row,h*m+nn)=-1
 enddo
 end subroutine
-subroutine born_collocation(n,film,omega,gap,q,x,sigma,mu,vy,wave,full,v0,ca,cb,v,da,db,status)
+subroutine born_collocation(n,film,omega,gap,q,x,sigma,mu,vy,wave,full,v0,v,da,db,status)
 integer,intent(in)::n,film
 logical,intent(in)::full
 real(dp),intent(in)::omega,gap(0:n),q(0:n),x(0:n),sigma(2,0:n),mu,vy,wave
-complex(dp),intent(in)::v0(0:n,2),ca(2,9*(n+1),0:n,2),cb(2,9*(n+1),0:n,2)
+complex(dp),intent(in)::v0(0:n,2)
 complex(dp),intent(out)::v(0:n,2),da(2,9*(n+1),0:n,2),db(2,9*(n+1),0:n,2)
 integer,intent(out)::status
 complex(dp)::stream(2*(n+1),2*(n+1)),a(2*(n+1),2*(n+1)),step(2*(n+1),1), &
- res(2*(n+1)),f0(0:n,2),w(0:n),w0(0:n),local(0:n),trial(0:n,2), &
- op(4*(n+1),4*(n+1)),op0(4*(n+1),4*(n+1)),rhs(4*(n+1),9*(n+1)), &
- rhs0(4*(n+1),9*(n+1)),clean(4*(n+1),9*(n+1)),vv
+ res(2*(n+1)),w(0:n),w0(0:n),local(0:n),trial(0:n,2), &
+ op(4*(n+1),4*(n+1)),rhs(4*(n+1),9*(n+1)),vv
 real(dp)::d(0:n),norm,oldnorm,derivative,sgn,rot
 integer::nn,m,i,j,l,b,c,dir,h,row,col,iteration,backtrack,info,species,piv(4*(n+1))
 nn=n+1;m=2*nn;status=0;stream=0;backtrack=0
@@ -307,10 +261,10 @@ enddo
 d=gap+sigma(2,:);w0=cmplx(omega,pi*vy*q/2,dp);w=w0+sigma(1,:)
 local=d/(w+sqrt(w*w+d*d))-gap/(w0+sqrt(w0*w0+gap*gap))
 do dir=1,2
- v(:,dir)=v0(:,dir)+local;f0(:,dir)=gap*(1-v0(:,dir)**2)-2*w0*v0(:,dir)
+ v(:,dir)=v0(:,dir)+local
 enddo
 do iteration=1,20
- res=matmul(stream,reshape(v-v0,[m]))-reshape(spread(d,2,2)*(1-v*v)-2*spread(w,2,2)*v-f0,[m])
+ res=matmul(stream,reshape(v,[m]))-reshape(spread(d,2,2)*(1-v*v)-2*spread(w,2,2)*v,[m])
  res(1)=v(0,1)-v(0,2);res(m)=v(n,2)-v0(n,2)
  if(film/=0)res(m)=v(n,2)-v(n,1)
  norm=maxval(abs(res))
@@ -329,8 +283,8 @@ do iteration=1,20
  oldnorm=norm
  do backtrack=0,12
   trial=v+reshape(step(:,1),[nn,2])/2**backtrack
-  res=matmul(stream,reshape(trial-v0,[m])) &
-   -reshape(spread(d,2,2)*(1-trial*trial)-2*spread(w,2,2)*trial-f0,[m])
+  res=matmul(stream,reshape(trial,[m])) &
+   -reshape(spread(d,2,2)*(1-trial*trial)-2*spread(w,2,2)*trial,[m])
   res(1)=trial(0,1)-trial(0,2);res(m)=trial(n,2)-v0(n,2)
   if(film/=0)res(m)=trial(n,2)-trial(n,1)
   if(maxval(abs(res))<oldnorm)exit
@@ -364,17 +318,15 @@ if(.not.full)then
  db=da;return
 endif
 do species=1,2
- rot=real(3-2*species,dp);op=0;op0=0;rhs=0;rhs0=0;clean=0
+ rot=real(3-2*species,dp);op=0;rhs=0
  do h=0,1
   op(h*m+1:(h+1)*m,h*m+1:(h+1)*m)=stream
-  op0(h*m+1:(h+1)*m,h*m+1:(h+1)*m)=stream
   do dir=1,2
    sgn=rot*real(3-2*dir,dp)
    do i=0,n
     row=h*m+(dir-1)*nn+i+1;col=mod(h+1,2)*m+(dir-1)*nn+i+1;vv=v(i,dir)
     op(row,row)=op(row,row)+2*w(i)+2*d(i)*vv
-    op0(row,row)=op0(row,row)+2*w0(i)+2*gap(i)*v0(i,dir)
-    op(row,col)=real(1-2*h,dp)*pi*rot*wave*vy;op0(row,col)=op(row,col)
+    op(row,col)=real(1-2*h,dp)*pi*rot*wave*vy
     rhs(row,h*3*nn+i+1)=-2*vv
     if(species==1)then
      rhs(row,(h*3+1)*nn+i+1)=1;rhs(row,(h*3+2)*nn+i+1)=-vv*vv
@@ -382,19 +334,14 @@ do species=1,2
      rhs(row,(h*3+2)*nn+i+1)=1;rhs(row,(h*3+1)*nn+i+1)=-vv*vv
     endif
     if(h==0)then
-     rhs(row,6*nn+i+1)=1-vv*vv;rhs0(row,6*nn+i+1)=1-v0(i,dir)**2
+     rhs(row,6*nn+i+1)=1-vv*vv
      rhs(row,8*nn+i+1)=cmplx(0,-pi*vy,dp)*vv
-     rhs0(row,8*nn+i+1)=cmplx(0,-pi*vy,dp)*v0(i,dir)
     else
      rhs(row,7*nn+i+1)=cmplx(0,-pi*sgn*mu,dp)*vv
-     rhs0(row,7*nn+i+1)=cmplx(0,-pi*sgn*mu,dp)*v0(i,dir)
     endif
-    if(species==1)clean(row,:)=ca(h+1,:,i,dir)
-    if(species==2)clean(row,:)=cb(h+1,:,i,dir)
    enddo
   enddo
  enddo
- clean(:,:6*nn)=0;rhs=rhs-rhs0+matmul(op0,clean)
  call born_boundary(n,film,op)
  do h=0,1
   rhs(h*m+1,:)=0;rhs((h+1)*m,:)=0
@@ -422,16 +369,14 @@ complex(dp),intent(out)::av(3,0:n),jac(6*(n+1),9*(n+1)), &
  jnormal(0:n,9*(n+1)),jcurrent(0:n,9*(n+1))
 real(dp),intent(out)::current(0:n)
 integer,intent(out)::status
-complex(dp)::v0(0:n,2),vnew(0:n,2),ca(2,9*(n+1),0:n,2),cb(2,9*(n+1),0:n,2), &
+complex(dp)::v0(0:n,2),vnew(0:n,2), &
  da(2,9*(n+1),0:n,2),dborn(2,9*(n+1),0:n,2)
 complex(dp)::incoming(0:n),outgoing(0:n),ia(2,9*(n+1),0:n),ib(2,9*(n+1),0:n)
-complex(dp)::oa(2,9*(n+1)),ob(2,9*(n+1)),sa(2,9*(n+1)),sb(2,9*(n+1)), &
- a_seed(2,9*(n+1)),b_seed(2,9*(n+1)),ta(2,2),tb(2,2),pa(2,2),pb(2,2),ident(2,2)
+complex(dp)::oa(2,9*(n+1)),ob(2,9*(n+1))
 complex(dp)::v,old,ab,g,den,df(2,9*(n+1)),db(2,9*(n+1)),dg(2,9*(n+1)),dx(9*(n+1))
-real(dp)::zero(2,0:n),nodes(nmu),weights(nmu),mu,vy,phi,weight,h,d,om
+real(dp)::nodes(nmu),weights(nmu),mu,vy,phi,weight,h,d,om
 integer::im,ip,ix,j,repeat,nn,harm
-status=0;zero=0;nn=n+1;av=0;current=0;jac=0;jnormal=0;jcurrent=0
-ident=0;ident(1,1)=1;ident(2,2)=1
+status=0;nn=n+1;av=0;current=0;jac=0;jnormal=0;jcurrent=0
 call mu_quadrature(nmu,nodes,weights)
 do im=1,nmu
  mu=nodes(im)
@@ -470,50 +415,8 @@ do im=1,nmu
    d=(gap(ix)+gap(ix+1))/2;om=omega
    outgoing(ix+1)=base(outgoing(ix),d,(q(ix)+q(ix+1))/2,om,mu,vy,x(ix+1)-x(ix))
   enddo
-  ca=0;cb=0
-  if(full)then
-  a_seed=0;b_seed=0
-  if(film/=0)then
-   oa=0;ob=0;pa=ident;pb=ident
-   do repeat=1,2
-    do j=0,n-1
-     ix=j;v=outgoing(ix)
-     if(repeat==2)then
-      ix=n-1-j;v=incoming(ix+1)
-     endif
-     call born_step(n,ix,v,gap,q,x,omega,zero,mu,vy,wave, &
-      real(3-2*repeat,dp),1._dp,.false.,ta,sa)
-     call born_step(n,ix,v,gap,q,x,omega,zero,mu,vy,wave, &
-      real(2*repeat-3,dp),-1._dp,.true.,tb,sb)
-     oa=matmul(ta,oa)+sa;ob=matmul(tb,ob)+sb;pa=matmul(ta,pa);pb=matmul(tb,pb)
-    enddo
-   enddo
-   call solve_two(ident-pa,oa,a_seed);call solve_two(ident-pb,ob,b_seed)
-   oa=a_seed;ob=b_seed
-   do ix=0,n-1
-    call born_step(n,ix,outgoing(ix),gap,q,x,omega,zero,mu,vy,wave,1._dp,1._dp,.false.,ta,sa)
-    call born_step(n,ix,outgoing(ix),gap,q,x,omega,zero,mu,vy,wave,-1._dp,-1._dp,.true.,tb,sb)
-    oa=matmul(ta,oa)+sa;ob=matmul(tb,ob)+sb
-   enddo
-   a_seed=oa;b_seed=ob
-  endif
-  ia(:,:,n)=a_seed;ib(:,:,n)=b_seed
-  do ix=n-1,0,-1
-   call born_step(n,ix,incoming(ix+1),gap,q,x,omega,zero,mu,vy,wave,-1._dp,1._dp,.false.,ta,sa)
-   call born_step(n,ix,incoming(ix+1),gap,q,x,omega,zero,mu,vy,wave,1._dp,-1._dp,.true.,tb,sb)
-   ia(:,:,ix)=matmul(ta,ia(:,:,ix+1))+sa;ib(:,:,ix)=matmul(tb,ib(:,:,ix+1))+sb
-  enddo
-  oa=ia(:,:,0);ob=ib(:,:,0)
-  do ix=0,n
-   ca(:,:,ix,1)=oa;ca(:,:,ix,2)=ia(:,:,ix);cb(:,:,ix,1)=ob;cb(:,:,ix,2)=ib(:,:,ix)
-   if(ix==n)exit
-   call born_step(n,ix,outgoing(ix),gap,q,x,omega,zero,mu,vy,wave,1._dp,1._dp,.false.,ta,sa)
-   call born_step(n,ix,outgoing(ix),gap,q,x,omega,zero,mu,vy,wave,-1._dp,-1._dp,.true.,tb,sb)
-   oa=matmul(ta,oa)+sa;ob=matmul(tb,ob)+sb
-  enddo
-  endif
   v0(:,1)=outgoing;v0(:,2)=incoming
-  call born_collocation(n,film,omega,gap,q,x,sigma,mu,vy,wave,full,v0,ca,cb,vnew,da,dborn,status)
+  call born_collocation(n,film,omega,gap,q,x,sigma,mu,vy,wave,full,v0,vnew,da,dborn,status)
   if(status/=0)return
   outgoing=vnew(:,1);incoming=vnew(:,2);ia=da(:,:,:,2);ib=dborn(:,:,:,2)
   do ix=0,n

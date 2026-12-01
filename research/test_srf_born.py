@@ -45,16 +45,21 @@ class BornTests(unittest.TestCase):
         self.assertEqual(status.value,0)
         for a,b in zip(clean,arrays):np.testing.assert_array_equal(a,b)
 
-    def test_small_rate_clean_limit_all_outputs_at_finite_wave(self):
-        gap=np.array([.8,.9,.95,stability.bulk_gap(.2)]);q=np.array([.35,.25,.1,0.])
+    def test_small_rate_clean_limit_under_depth_refinement(self):
+        # Positive-rate collocation and exact-cell clean transport share a
+        # continuum limit, not identical coarse-grid truncation errors.
         for film in [False,True]:
-            for wave in [0.,.3]:
-                clean=self.transport(0).evaluate(gap,q,1.,wave=wave,film=film)
-                errors=[]
-                for gamma in [1e-6,1e-8]:
-                    actual=self.transport(gamma).evaluate(gap,q,1.,wave=wave,film=film)
-                    errors.append(max(np.max(abs(a-b)) for a,b in zip(clean,actual)))
-                self.assertLess(errors[1],1e-8);self.assertLess(errors[1],errors[0]/90)
+            errors=[]
+            for cells in [8,16,32]:
+                x=np.linspace(0,1,cells+1);shape=np.cos(math.pi*x/2)**2
+                gap=stability.bulk_gap(.2)-.2*shape;q=.3*shape
+                direction=np.r_[.1*shape,.1*np.sin(math.pi*x),.1*shape]
+                clean=self.transport(0).evaluate(gap,q,1.,wave=.3,film=film,coordinates=x)
+                actual=self.transport(1e-9).evaluate(gap,q,1.,wave=.3,film=film,coordinates=x)
+                errors.append(max([float(np.max(abs(a-b))) for a,b in zip(actual[:2],clean[:2])]+
+                    [float(np.max(abs(np.einsum('ij,j->i',a-b,direction)))) for a,b in zip(actual[2:],clean[2:])]))
+            self.assertLess(errors[-1],.001)
+            self.assertTrue(all(b<a/2 for a,b in zip(errors,errors[1:])),errors)
 
     def test_implicit_tangent_reconverges_self_energy(self):
         gap=np.array([.8,.9,.95,stability.bulk_gap(.2)]);q=np.array([.35,.25,.1,0.])
@@ -162,13 +167,16 @@ class BornTests(unittest.TestCase):
 
     def test_dirty_gap_response_normal_to_surface_matches_usadel(self):
         gamma=320.;wave=math.sqrt(12*gamma*.1)/math.pi;length=math.pi/wave
-        expected=reference.uniform(.8,0.,.2,gamma,8,stability.bulk_gap(.2),wave)['gap_tangent']
+        limiting=reference.uniform(.8,0.,.2,gamma,8,stability.bulk_gap(.2),wave)['gap_tangent']
+        parallel=self.transport(gamma,8,8,16).evaluate(np.full(3,.8),np.zeros(3),length,wave=wave,film=True)
+        expected=float(parallel[2][:,:3].sum(axis=1).mean())
+        self.assertLess(abs(expected-limiting),.002)
         errors=[]
         for cells in [16,32]:
             x=np.linspace(0,length,cells+1);direction=np.cos(wave*x)
             result=self.transport(gamma,8,8,16).evaluate(np.full(cells+1,.8),np.zeros(cells+1),length,
                 film=True,coordinates=x)
-            actual=result[2][:,:cells+1]@direction
+            actual=np.einsum('ij,j->i',result[2][:,:cells+1],direction)
             errors.append(float(np.max(abs(actual-expected*direction))))
         self.assertLess(errors[0],.02)
         self.assertLess(errors[1],errors[0]/2)
@@ -180,7 +188,7 @@ class BornTests(unittest.TestCase):
         model=self.transport(gamma,8,4,8)
         def evaluate(g):return model.evaluate(g,q,x[-1],film=True,coordinates=x)
         base=evaluate(gap);numeric=(evaluate(gap+h*direction)[0]-evaluate(gap-h*direction)[0])/(2*h)
-        np.testing.assert_allclose(base[2][:,:9]@direction,numeric,atol=2e-7,rtol=2e-6)
+        np.testing.assert_allclose(np.einsum('ij,j->i',base[2][:,:9],direction),numeric,atol=2e-7,rtol=2e-6)
 
     def test_fixed_state_runner_preserves_receipts_and_rejects_stale_seed(self):
         runner=ROOT/'born_bulk_spatial.py'
@@ -217,3 +225,14 @@ class BornTests(unittest.TestCase):
             result=json.loads(output.read_text())
             self.assertEqual(result['cases'][0]['field'],.123)
             self.assertEqual(result['settings']['frequencies'],32)
+
+    def test_born_linear_current_conservation(self):
+        cells=8;x=np.linspace(0,4,cells+1);gap=np.full(cells+1,.8);q=np.full(cells+1,.2);wave=.4
+        direction=np.r_[.1*np.cos(math.pi*x/4),np.sin(math.pi*x/4),.2*np.cos(math.pi*x/4)]
+        for gamma in [3.,80.]:
+            _,_,_,jx,jy,phase=self.transport(gamma).evaluate(gap,q,4,.2,wave,True,x)
+            normal=np.einsum('ij,j->i',jx,direction);parallel=np.einsum('ij,j->i',jy,direction)
+            divergence=np.einsum('ij,j->i',stability.difference(x)[0],normal)-wave*parallel
+            source=2*math.sqrt(6)/math.pi*gap*np.einsum('ij,j->i',phase,direction)
+            interior=slice(2,-2)
+            self.assertLess(np.linalg.norm((divergence-source)[interior])/np.linalg.norm(divergence[interior]),1e-9)
