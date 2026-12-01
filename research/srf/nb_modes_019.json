@@ -1,0 +1,43 @@
+{
+  "seed": "nb_lower_018.json",
+  "seed_sha256": "83ee991774db9a43470460c5476801519753c03ad84aee3134a7977d7a89c963",
+  "qs": 1.5125,
+  "field_bc0": 1.3756310994219663,
+  "field_bct": 1.4377413720443903,
+  "sources": {
+    "nb_modes_019.py": "ead35aa5f17a6bb49697125e96e8b9ee333d5c0b56c5fa04301050930e83f477",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "wall_seconds": 109.567191041,
+  "modes": [
+    {
+      "wave": 0.125,
+      "loaded": {
+        "sign": 1,
+        "logabs": 161.30444520033114,
+        "wall_seconds": 27.989025624999996
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 170.86521273918072,
+        "wall_seconds": 26.912736833
+      },
+      "relative_sign": 1
+    },
+    {
+      "wave": 0.5,
+      "loaded": {
+        "sign": 1,
+        "logabs": 259.1191518915624,
+        "wall_seconds": 26.511130416999997
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 264.6627800786013,
+        "wall_seconds": 26.173193708
+      },
+      "relative_sign": 1
+    }
+  ]
+}
