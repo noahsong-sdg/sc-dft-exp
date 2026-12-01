@@ -1,0 +1,58 @@
+{
+  "parent_sha256": "6baef01912a7f6d7853b20d038575215238741feae3a9cbb43a174af5a6a1013",
+  "derivation": "Enforce the weak-coupling SI identity Bc0*lambda0*xi0=sqrt(3/2)*hbar/(pi*e), derived from Kubo 2026 Bc0, lambda0 and xi0 definitions. Keep kappa_Nb=.7310923628 and Bc_Nb=.2 T, derive lambda_Nb rather than also fixing 32 nm. The independent screening fits and Gamma are unchanged; update model xi and ell consistently.",
+  "si_constant_tesla_nm_squared": 256.60287868419,
+  "nominal_prior_product_tesla_nm_squared": 280.12876405334,
+  "screening_only_calibrations": [
+    {
+      "lambda_clean_nm": 65.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 7.3106233243358965,
+      "gamma": 7.26907807800643,
+      "ell_over_xi": 0.2160929226427697,
+      "ell_nm": 1.5797739604961447,
+      "model_lambda_nm": 159.999999999995,
+      "lambda_nb_nm": 30.626818711588886,
+      "bc_nb_tesla": 0.2,
+      "xi_nb_nm": 41.89185972931201
+    },
+    {
+      "lambda_clean_nm": 80.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 5.939881451022916,
+      "gamma": 4.214605639755575,
+      "ell_over_xi": 0.3727030382102356,
+      "ell_nm": 2.2138118634048634,
+      "model_lambda_nm": 160.0000000000083,
+      "lambda_nb_nm": 30.626818711588886,
+      "bc_nb_tesla": 0.2,
+      "xi_nb_nm": 41.89185972931201
+    },
+    {
+      "lambda_clean_nm": 89.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 5.339219281818352,
+      "gamma": 3.095321319166544,
+      "ell_over_xi": 0.5074743992064301,
+      "ell_nm": 2.709517097272155,
+      "model_lambda_nm": 160.00000000000063,
+      "lambda_nb_nm": 30.626818711588886,
+      "bc_nb_tesla": 0.2,
+      "xi_nb_nm": 41.89185972931201
+    }
+  ],
+  "references": [
+    {
+      "url": "https://journals.aps.org/prab/pdf/10.1103/2hv4-v8wf",
+      "evidence": "Defines lambda0 as clean-limit London depth and ell as a separate impurity parameter."
+    },
+    {
+      "url": "https://lss.fnal.gov/archive/2018/pub/fermilab-pub-18-778-td.pdf",
+      "evidence": "Keckert et al., Table I: lambda_L=65\u201389 nm, xi0=5.7(0.6) nm. Section IV.A: measured lambda(0)=160.0(3.9) nm for the studied coating; intrinsic and measured lengths are explicitly distinguished."
+    }
+  ],
+  "scope": "Self-consistent SI anchors for an isotropic weak-coupling model candidate. Fits one sample screening and nominal critical fields; not a strong-coupling or experimental material prediction."
+}

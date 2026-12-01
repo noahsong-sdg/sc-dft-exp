@@ -285,6 +285,26 @@ class BornTests(unittest.TestCase):
             compressed=model.evaluate(gap,q,1.,wave=.3,film=True)
             for a,b in zip(compressed,direct):np.testing.assert_allclose(a,b,atol=2e-8,rtol=2e-7)
 
+    def test_fixed_pilot_preserves_prior_receipt_and_rejects_invalid_thickness(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            output=Path(tmp)/'prior.json';old='{"prior_run":true}';output.write_text(old)
+            with self.assertRaisesRegex(SystemExit,'retained'):
+                sweep.fixed_pilot(['--output',str(output)])
+            self.assertEqual(output.read_text(),old);output.unlink()
+            for thickness in ['0','-1','nan','inf']:
+                with patch('sys.stderr'),self.assertRaises(SystemExit) as error:
+                    sweep.fixed_pilot(['--output',str(output),'--thickness',thickness])
+                self.assertEqual(error.exception.code,2);self.assertFalse(output.exists())
+
+    def test_material_si_anchors_and_superseded_nominal_case(self):
+        data=json.loads((ROOT/'born_material_calibration_si.json').read_text())
+        constant=math.sqrt(1.5)*(6.62607015e-34/(2*math.pi))/(math.pi*1.602176634e-19)*1e18
+        self.assertGreater(abs(data['nominal_prior_product_tesla_nm_squared']/constant-1),.09)
+        for material in data['screening_only_calibrations']:
+            self.assertAlmostEqual(material['bc_tesla']*material['lambda_clean_nm']*material['xi0_model_nm'],constant,places=11)
+            self.assertAlmostEqual(material['bc_nb_tesla']*material['lambda_nb_nm']*material['xi_nb_nm'],constant,places=11)
+            self.assertAlmostEqual(material['lambda_nb_nm']/material['xi_nb_nm'],stability.KAPPA,places=10)
+
     def test_calibrated_static_screening_matches_native_response(self):
         ratio=.2*9.25/18;factor=2*ratio*math.exp(.5772156649015329)
         energy=np.hypot(factor*(np.arange(8192)+.5),1.)

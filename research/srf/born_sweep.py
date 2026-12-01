@@ -12,7 +12,7 @@ import sys
 import tempfile
 import time
 import numpy as np
-from stability import Transport,Stack,HalfSpace,KAPPA,PI,constrained_eigenmodes
+from stability import Transport,Stack,HalfSpace,KAPPA,PI,constrained_eigenmodes,matsubara_rule
 
 
 def metrics(model,profile,channel=None):
@@ -92,20 +92,21 @@ def retry_jobs(prior,settings):
 
 
 def fixed_pilot(arguments):
-    """Two fixed, calibrated states before expanding the material sweep."""
+    """Fixed calibrated states; sample modes only at the final current."""
     import argparse
-    from stability import matsubara_rule
     parser=argparse.ArgumentParser(description=fixed_pilot.__doc__)
-    parser.add_argument('--qs',type=float,nargs='+',default=[8.,8.5])
+    parser.add_argument('--qs',type=float,nargs='+',default=[4.,6.,8.])
+    parser.add_argument('--thickness',type=float,default=4.)
     parser.add_argument('--output',type=Path,required=True);args=parser.parse_args(arguments)
-    root=Path(__file__).parent;calibration=root/'born_material_calibration.json'
+    if not math.isfinite(args.thickness) or args.thickness<=0:parser.error('Positive finite thickness required.')
+    root=Path(__file__).parent;calibration=root/'born_material_calibration_si.json'
     if args.output.exists():raise SystemExit('Existing receipt retained.')
     material=json.loads(calibration.read_text())['screening_only_calibrations'][-1]
-    started=time.monotonic();result=dict(settings=dict(material=material,thickness_xi_nb=3.,
+    started=time.monotonic();result=dict(settings=dict(material=material,thickness_xi_nb=args.thickness,
         film_cells=32,substrate_cells=64,angles=8,azimuths=16,substrate_angles=16,
         substrate_frequencies=64,exact_prefix=8,tail_order=6,tail_cutoff=8192),cases=[],
         sources={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in
-            ['born_sweep.py','response.f90','stability.py','born_material_calibration.json']},
+            ['born_sweep.py','response.f90','stability.py','born_material_calibration_si.json']},
         scope='Fixed-state calibrated weak-coupling model pilot; sampled modes are not a global Bsh bound.')
     def save():
         result['wall_seconds']=time.monotonic()-started;args.output.write_text(json.dumps(result,indent=2)+'\n')
@@ -115,11 +116,11 @@ def fixed_pilot(arguments):
             str(root/'response.f90'),'-o',str(library),*libs],check=True)
         clean=Transport(library,16,64,azimuths=16)
         dirty=Transport(library,8,8,azimuths=16,gamma=material['gamma'],frequency_rule=matsubara_rule(8))
-        model=Stack(clean,3.,32,64,lambda_ratio=material['lambda_clean_nm']/32,
+        model=Stack(clean,args.thickness,32,64,lambda_ratio=material['lambda_clean_nm']/material['lambda_nb_nm'],
             film_grading=4,substrate_grading=2,film_transport=dirty)
         # London screening is only an initial guess; reconverge the full Born/nonlocal equations.
-        screening=material['lambda_target_nm']/(32/KAPPA);x=model.film.x*model.xi_ratio
-        shape=np.cosh((3-x)/screening)+screening/KAPPA*np.sinh((3-x)/screening)
+        screening=material['lambda_target_nm']/material['xi_nb_nm'];x=model.film.x*model.xi_ratio
+        shape=np.cosh((args.thickness-x)/screening)+screening/KAPPA*np.sinh((args.thickness-x)/screening)
         potential=args.qs[0]*np.r_[shape,np.exp(-model.substrate.x[1:]/KAPPA)]/shape[0]
         seed=np.r_[np.full(33,model.film.bulk),np.full(64,model.substrate.bulk),potential[1:model.np]]
         for qs in args.qs:
@@ -128,7 +129,7 @@ def fixed_pilot(arguments):
                 profile=model.solve(qs,seed);seed=profile['state']
                 row.update(field=float(profile['field']),history=profile['history'],
                     profile={k:np.asarray(profile[k]).tolist() for k in ['state']});save()
-                row['metrics']=metrics(model,profile)
+                if qs==args.qs[-1]:row['metrics']=metrics(model,profile)
             except (RuntimeError,np.linalg.LinAlgError) as error:row['failure']=str(error)
             save();print(json.dumps({k:v for k,v in row.items() if k!='profile'}),flush=True)
 
