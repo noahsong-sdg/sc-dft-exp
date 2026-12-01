@@ -59,6 +59,28 @@ class BornTests(unittest.TestCase):
     def transport(self,gamma,frequencies=8,angles=4,azimuths=8):
         return stability.Transport(self.library,angles,frequencies,azimuths=azimuths,gamma=gamma)
 
+    def test_folded_born_azimuths_match_full_periodic_rule(self):
+        code=(ROOT/'response.f90').read_text()
+        folded=' do ip=1,(nphi+1)/2\n';weight='weight=2*weights(im)/nphi'
+        unpaired='  if(2*ip==nphi+1)weight=weights(im)/nphi\n'
+        for text in [folded,weight,unpaired]:self.assertEqual(code.count(text),1)
+        code=code.replace(folded,' do ip=1,nphi\n').replace(weight,'weight=weights(im)/nphi').replace(unpaired,'')
+        control=Path(self.tmp.name)/'unfolded.f90';library=Path(self.tmp.name)/'unfolded.so'
+        control.write_text(code)
+        libraries=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
+        subprocess.run(['gfortran','-O2','-Wall','-Wextra','-Werror','-ffree-line-length-132','-fcheck=all',
+            '-shared','-fPIC','-J',self.tmp.name,str(control),'-o',str(library),*libraries],check=True,capture_output=True,text=True)
+        gap=np.array([.8,.85,.93,stability.bulk_gap(.2)]);q=np.array([.3,.2,.1,0.]);x=np.array([0.,.17,.6,1.2])
+        for azimuths in [1,2,3,8,9]:
+            full=stability.Transport(library,4,8,azimuths=azimuths,gamma=3.)
+            folded_transport=self.transport(3.,8,4,azimuths)
+            for film in [False,True]:
+                for wave in [0.,.3]:
+                    expected=full.evaluate(gap,q,1.2,.2,wave,film,x)
+                    measured=folded_transport.evaluate(gap,q,1.2,.2,wave,film,x)
+                    for actual,target in zip(measured,expected):
+                        np.testing.assert_allclose(actual,target,rtol=2e-10,atol=2e-10)
+
     def test_rate_boundary_and_explicit_native_clean_dispatch(self):
         for gamma in [-1.,float('nan'),float('inf')]:
             with self.assertRaisesRegex(ValueError,'nonnegative'):self.transport(gamma)

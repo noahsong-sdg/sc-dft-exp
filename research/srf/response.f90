@@ -380,8 +380,10 @@ status=0;nn=n+1;av=0;current=0;jac=0;jnormal=0;jcurrent=0
 call mu_quadrature(nmu,nodes,weights)
 do im=1,nmu
  mu=nodes(im)
- do ip=1,nphi
-  phi=2*pi*(ip-.5_dp)/nphi;vy=sqrt(1-mu*mu)*cos(phi);weight=weights(im)/nphi
+ ! Pair identical vy at phi and 2*pi-phi; retain the unpaired pi node when odd.
+ do ip=1,(nphi+1)/2
+  phi=2*pi*(ip-.5_dp)/nphi;vy=sqrt(1-mu*mu)*cos(phi);weight=2*weights(im)/nphi
+  if(2*ip==nphi+1)weight=weights(im)/nphi
   v=cmplx(bulk/(omega+sqrt(omega*omega+bulk*bulk)),0,dp)
   if(film/=0)then
    do repeat=1,128
