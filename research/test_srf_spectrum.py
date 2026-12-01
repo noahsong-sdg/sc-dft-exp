@@ -28,7 +28,8 @@ class SpectrumTests(unittest.TestCase):
                ('mode_continuation',['--audit'],'mode_continuation_admission'),
                ('adaptive_continuation',[],'adaptive_continuation'),
                ('branch_connection',[],'branch_connection'),
-               ('branch_connection',['--classify'],'mode_classification')]
+               ('branch_connection',['--classify'],'mode_classification'),
+               ('branch_connection',['--refine'],'mode_refinement')]
         for stem,arguments,receipt in cases:
             with self.subTest(runner=stem,arguments=arguments),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory);root=Path(__file__).parent/'srf'
@@ -219,6 +220,40 @@ class SpectrumTests(unittest.TestCase):
                 np.testing.assert_allclose(row['component_roughness'],0.)
                 np.testing.assert_allclose(row['vectors_real'],np.eye(3))
                 np.testing.assert_allclose(row['duals_real'],np.eye(3))
+            coarse_x=8*np.expm1(2*np.linspace(0,1,65))/np.expm1(2)
+            saved=json.loads((target/'branch_connection.json').read_text())
+            saved['profiles'][1]['profile'].update(gap=(1+coarse_x/8).tolist(),
+                q=(1.5125*(1-coarse_x/8)).tolist())
+            (target/'branch_connection.json').write_text(json.dumps(saved))
+            coarse_vectors=np.zeros((192,2));coarse_vectors[64:128,0]=(-1.)**np.arange(64)
+            coarse_vectors[:64,1]=1
+            classified['evaluations'][0].update(vectors_real=coarse_vectors.tolist(),
+                vectors_imag=np.zeros_like(coarse_vectors).tolist(),retained_indices=[0,27],
+                component_fractions=[np.zeros(28).tolist() for _ in range(3)])
+            classified['evaluations'][0]['component_fractions'][1][0]=1.
+            (target/'mode_classification.json').write_text(json.dumps(classified))
+            solved=[]
+            class RefinedHalfSpace:
+                def __init__(self,transport,cells,*a):
+                    self.cells=cells;self.x=8*np.expm1(2*np.linspace(0,1,cells+1))/np.expm1(2)
+                def solve(self,q,seed):
+                    solved.append(q);self.assert_seed=seed
+                    np.testing.assert_allclose(seed,np.r_[1+self.x[:-1]/8,q*(1-self.x[1:-1]/8)],atol=1e-14)
+                    return dict(gap=np.r_[seed[:96],2.],q=np.r_[q,seed[96:],0.],state=seed,history=[0.],field=2.5)
+                def eigenmodes(self,p,wave,duals=False):
+                    return solve(np.diag(np.arange(1.,3*self.cells+1)),np.eye(3*self.cells),duals=duals)
+            refined_fake=types.SimpleNamespace(HalfSpace=RefinedHalfSpace,Transport=lambda *a,**k:None,
+                KAPPA=.7,adaptive_mode_step=module.adaptive_mode_step)
+            with patch.dict(sys.modules,{'stability':refined_fake}),patch.object(sys,'argv',['runner','--worker','--refine']),patch('subprocess.run'),contextlib.redirect_stdout(io.StringIO()):
+                runpy.run_path(str(target/'branch_connection.py'),run_name='__main__')
+            refined=json.loads((target/'mode_refinement.json').read_text())
+            self.assertNotIn('failure',refined);self.assertEqual(solved,[1.5125])
+            self.assertEqual(refined['cells'],96);self.assertEqual(len(refined['evaluations']),1)
+            self.assertEqual(refined['evaluations'][0]['field'],2.5)
+            self.assertEqual(len(refined['evaluations'][0]['retained_indices']),64)
+            projections=refined['evaluations'][0]['mesh_projections']
+            self.assertEqual([p['coarse_index'] for p in projections],[0,27])
+            self.assertTrue(all(len(p['scores'])==288 for p in projections))
             (target/'branch_connection.json').unlink();raw['qs']-=.01
             (target/'mode_continuation.json').write_text(json.dumps(raw))
             (target/'mode_continuation_admission.json').write_text(json.dumps(dict(pilot_admitted=True,

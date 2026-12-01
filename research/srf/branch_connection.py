@@ -20,11 +20,12 @@ def projected_alignment(vector,reference):
                 normal_fraction=float(np.linalg.norm(vector[n:2*n])/np.linalg.norm(vector)))
 
 
-def main(classify=False):
-    root=Path(__file__).parent;output=root/('mode_classification.json' if classify else 'branch_connection.json')
+def main(classify=False,refine=False):
+    root=Path(__file__).parent;output=root/('mode_refinement.json' if refine else 'mode_classification.json' if classify else 'branch_connection.json')
     if output.exists():raise SystemExit('Existing receipt retained.')
     names=['turning_validation.json','mode_continuation.json','mode_continuation_admission.json']
     if classify:names.append('branch_connection.json')
+    if refine:names.append('mode_classification.json')
     inputs={name:json.loads((root/name).read_text()) for name in names}
     pins={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in names}
     raw=inputs[names[1]];audit=inputs[names[2]]
@@ -62,7 +63,14 @@ def main(classify=False):
             library=Path(tmp)/'response.so';libraries=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
             subprocess.run(['gfortran','-O3','-Wall','-Wextra','-Werror','-shared','-fPIC','-J',tmp,
                 str(root/'response.f90'),'-o',str(library),*libraries],check=True,timeout=30)
-            model=HalfSpace(Transport(library,24,64,azimuths=32),64,8,.2,KAPPA,2)
+            model=HalfSpace(Transport(library,24,64,azimuths=32),96 if refine else 64,8,.2,KAPPA,2)
+            if refine:
+                if inputs['mode_classification.json']['sources']['response.f90']!=kernel:raise ValueError('Changed coarse classification kernel.')
+                old=profiles[1.5125];x=8*np.expm1(2*np.linspace(0,1,65))/np.expm1(2)
+                seed=np.r_[np.interp(model.x[:-1],x,old['gap']),np.interp(model.x[1:-1],x,old['q'])]
+                profiles[1.5125]=model.solve(1.5125,seed);result['cells']=96
+                result['refined_profile']={k:np.asarray(v).tolist() for k,v in profiles[1.5125].items() if k in ['gap','q','state','history','field']}
+                save()
             cache={(point['qs'],.03125):anchor}
             def evaluate(qs,wave):
                 if (qs,wave) in cache:return cache[qs,wave]
@@ -80,17 +88,29 @@ def main(classify=False):
                 cache[qs,wave]=modes;return modes
             if classify:
                 result['scope']='Component/roughness diagnostics and sampled larger-wave checks, not mode exclusion or global stability.'
-                for qs,wave in [(1.5125,.015625),(1.5125,.0625),(point['qs'],.25),(point['qs'],.5)]:
+                cases=[(1.5125,.015625)] if refine else [(1.5125,.015625),(1.5125,.0625),(point['qs'],.25),(point['qs'],.5)]
+                for qs,wave in cases:
                     modes=evaluate(qs,wave);v=modes['vectors'];n=model.cells
                     fractions=np.array([np.linalg.norm(v[i*n:(i+1)*n],axis=0) for i in range(3)])
                     roughness=np.array([np.sum(abs(np.diff(v[i*n:(i+1)*n],axis=0))**2,axis=0)/
                         np.maximum(4*fractions[i]**2,np.finfo(float).tiny) for i in range(3)])
-                    keep=np.argsort(abs(modes['values']))[:32]
+                    keep=np.argsort(abs(modes['values']))[:64 if refine else 32]
                     row=result['evaluations'][-1];row.update(component_fractions=fractions.tolist(),
                         component_roughness=roughness.tolist(),retained_indices=keep.tolist(),
                         vectors_real=v[:,keep].real.tolist(),vectors_imag=v[:,keep].imag.tolist(),
                         duals_real=modes['dual_vectors'][:,keep].real.tolist(),
                         duals_imag=modes['dual_vectors'][:,keep].imag.tolist())
+                    if refine:
+                        coarse=inputs['mode_classification.json']['evaluations'][0]
+                        if (inputs['mode_classification.json']['cells'],coarse['qs'],coarse['wave'])!=(64,qs,wave):raise ValueError('Matching 64-cell wave control required.')
+                        columns=[0,int(np.argmin(np.asarray(coarse['component_fractions'])[1,coarse['retained_indices']]))]
+                        old_vectors=np.array(coarse['vectors_real'])+1j*np.array(coarse['vectors_imag']);row['mesh_projections']=[]
+                        for column in columns:
+                            u=old_vectors[:,column]
+                            prolonged=np.concatenate([np.interp(model.x[:-1],x,np.r_[u[i*64:(i+1)*64],0.]) for i in range(3)])
+                            scores=abs(modes['dual_vectors'].conj().T@prolonged);winner=int(np.argmax(scores))
+                            row['mesh_projections'].append(dict(coarse_index=coarse['retained_indices'][column],
+                                fine_index=winner,scores=scores.tolist(),scope='One-way interpolated basis coefficients, not certified mode identity.'))
                     save();print(json.dumps(dict(qs=qs,wave=wave,min_real=float(min(modes['values'].real)),
                         lowest_component_fractions=fractions[:,0].tolist(),lowest_roughness=roughness[:,0].tolist())),flush=True)
                 return
@@ -126,12 +146,12 @@ def main(classify=False):
 
 
 if __name__=='__main__':
-    classify='--classify' in sys.argv[1:]
-    if '--worker' in sys.argv[1:]:main(classify)
+    refine='--refine' in sys.argv[1:];classify=refine or '--classify' in sys.argv[1:]
+    if '--worker' in sys.argv[1:]:main(classify,refine)
     else:
-        output='mode_classification.json' if classify else 'branch_connection.json'
+        output='mode_refinement.json' if refine else 'mode_classification.json' if classify else 'branch_connection.json'
         if Path(__file__).with_name(output).exists():raise SystemExit('Existing receipt retained.')
         from stack_modes_025 import run_with_deadline
         command=[sys.executable,str(Path(__file__).resolve()),'--worker']
-        if classify:command.append('--classify')
+        if classify:command.append('--refine' if refine else '--classify')
         raise SystemExit(run_with_deadline(command,1800))
