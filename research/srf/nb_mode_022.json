@@ -1,0 +1,29 @@
+{
+  "seed": "nb_joint_020.json",
+  "seed_sha256": "caf30b998cdfd77eb44770477a6c61d37b3d8c654fbddfb26dd8ec154c0662a9",
+  "qs": 1.5125,
+  "field_bc0": 1.3751142184274183,
+  "field_bct": 1.4372011536743656,
+  "sources": {
+    "nb_mode_022.py": "1e20074bdaf6c40d60b60242cb16d9298e620ca01fbf3295739b118310277827",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "wall_seconds": 102.9497905,
+  "modes": [
+    {
+      "wave": 0.5,
+      "loaded": {
+        "sign": 1,
+        "logabs": 454.1490133227086,
+        "wall_seconds": 55.818642542
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 460.3473604618405,
+        "wall_seconds": 44.665170292
+      },
+      "relative_sign": 1
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "authorization": "User continue: announced160-second second joint-wave pilot and reference acceptance assessment",
+  "phase_cap_seconds": 160,
+  "measured_science_seconds": 102.9497905,
+  "development_and_check_allowance_seconds": 20,
+  "charge_increment_seconds": 123,
+  "remaining_seconds": 37,
+  "previous_remainders_seconds": [
+    61,
+    112,
+    30,
+    30,
+    53,
+    33,
+    4,
+    5,
+    7,
+    5
+  ],
+  "remainders_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 47624.9638246228,
+  "cumulative_native_charge_seconds": 47747.9638246228,
+  "receipt_sha256": "61e6566bc5f3d9121ff313ed12be94d20ac905eff9fe204443f7464f998c7d26",
+  "max_rss_bytes": 193560576,
+  "swaps": 0,
+  "timer": "      103.08 real        96.14 user         1.13 sys\n           193560576  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               24737  page reclaims\n                4223  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 958  voluntary context switches\n              237219  involuntary context switches\n       1030502284374  instructions retired\n        346326099411  cycles elapsed\n            19906848  peak memory footprint\n"
+}
