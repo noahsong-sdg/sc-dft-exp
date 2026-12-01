@@ -180,3 +180,16 @@ class BornTests(unittest.TestCase):
         def evaluate(g):return model.evaluate(g,q,x[-1],film=True,coordinates=x)
         base=evaluate(gap);numeric=(evaluate(gap+h*direction)[0]-evaluate(gap-h*direction)[0])/(2*h)
         np.testing.assert_allclose(base[2][:,:9]@direction,numeric,atol=2e-7,rtol=2e-6)
+
+    def test_fixed_state_runner_preserves_receipts_and_rejects_stale_seed(self):
+        runner=ROOT/'born_bulk_spatial.py'
+        old=subprocess.run([sys.executable,str(runner),'--refined'],capture_output=True,text=True)
+        self.assertNotEqual(old.returncode,0);self.assertIn('Existing receipt retained',old.stderr)
+        with tempfile.TemporaryDirectory() as directory:
+            seed=Path(directory)/'seed.json';output=Path(directory)/'output.json'
+            previous=json.loads((ROOT/'born_bulk_spatial_refined.json').read_text())
+            previous['settings']['gamma']*=2;seed.write_text(json.dumps(previous))
+            stale=subprocess.run([sys.executable,str(runner),'--cells','32','--grading','8',
+                '--qs','4.2','--seed',str(seed),'--output',str(output)],capture_output=True,text=True)
+            self.assertNotEqual(stale.returncode,0);self.assertIn('Seed settings differ',stale.stderr)
+            self.assertFalse(output.exists())
