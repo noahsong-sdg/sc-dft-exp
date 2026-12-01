@@ -35,7 +35,7 @@ Biorthogonality errors stay below5.1×10⁻¹⁴. Both matches survive the corre
 
 ## Verification and reproduction
 
-34 focused tests pass in8.951s: generalized/constraint spectra, even roots, nonnormal duals, phase/rescaling invariance, defective frames, rotated and unchanged degeneracies, native derivatives and stale receipts. Final public CI is recorded after completion; byte compilation/diff checks pass. No separate typecheck target exists.
+34 focused tests pass in8.951s: generalized/constraint spectra, even roots, nonnormal duals, phase/rescaling invariance, defective frames, rotated and unchanged degeneracies, native derivatives and stale receipts. [Full CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46589233489) at `3f67cdb` passes1,212 tests in216.981s (10 skipped), native compiler checks and moment replay; byte compilation/diff checks pass. No separate typecheck target exists.
 
 The native pilot cost77.07s/178.56MiB peak RSS,zero swaps. `mode_continuation.json` was produced at67f18be with source pins verified before the admission correction. `mode_continuation_admission.json` rechecks its saved scores and full eigenvalues with corrected source pins; no native recomputation is needed. Reproduce with single-threaded `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/mode_continuation.py`, then `--audit`, deliberately relocating existing outputs first. Use the producing commit for exact historical source replay. Parent deadline30minutes; outputs are atomic and overwrite-protected.
 
