@@ -317,5 +317,11 @@
     "parallel": 0.8601047883943393,
     "usadel": 0.8610041182849634
   },
-  "wall_seconds": 109.30542004200001
+  "wall_seconds": 109.30542004200001,
+  "external_process_cost": {
+    "wall_seconds": 109.47,
+    "peak_rss_bytes": 328679424,
+    "swaps": 0,
+    "method": "macOS /usr/bin/time -l; includes compilation"
+  }
 }
