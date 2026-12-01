@@ -12,16 +12,19 @@ if __name__=='__main__':
     parser.add_argument('--waves',type=float,nargs='+',default=[.8,1.6])
     parser.add_argument('--frequencies',type=int,default=16)
     parser.add_argument('--tail-order',type=int,default=0);parser.add_argument('--tail-cutoff',type=int,default=8192)
+    parser.add_argument('--gamma',type=float,default=math.pi/.06)
+    parser.add_argument('--lambda-ratio',type=float,default=3.75)
     parser.add_argument('--angles',type=int,default=6)
     parser.add_argument('--azimuths',type=int,default=12)
     parser.add_argument('--seed',type=Path);args=parser.parse_args()
+    if not math.isfinite(args.lambda_ratio) or args.lambda_ratio<=0:parser.error('Positive finite clean-limit lambda ratio required.')
     root=Path(__file__).parent;output=args.output or root/('born_bulk_spatial_refined.json' if args.refined else 'born_bulk_spatial.json')
     if output.exists():raise SystemExit('Existing receipt retained.')
     tick=time.monotonic();result=dict(sources={name:hashlib.sha256((root/name).read_bytes()).hexdigest()
         for name in ['response.f90','stability.py',Path(__file__).name]},cases=[])
     def save():
         result['wall_seconds']=time.monotonic()-tick;output.write_text(json.dumps(result,indent=2)+'\n')
-    gamma=math.pi/.06;kappa=KAPPA*3.75**2*2.7;ratio=.2*9.25/18
+    gamma=args.gamma;kappa=KAPPA*args.lambda_ratio**2*2.7;ratio=.2*9.25/18
     result['settings']=dict(gamma=gamma,kappa=kappa,ratio=ratio,cells=args.cells if args.cells is not None else (32 if args.refined else 16),grading=args.grading if args.grading is not None else (8 if args.refined else 4),frequencies=args.frequencies,angles=args.angles,azimuths=args.azimuths)
     rule=matsubara_rule(args.frequencies,args.tail_cutoff,args.tail_order) if args.tail_order else None
     if rule is not None:result['frequency_rule']=dict(cutoff=args.tail_cutoff,order=args.tail_order,indices=rule[0].tolist(),weights=rule[1].tolist())
