@@ -32,3 +32,5 @@ Local focused check: `python -m unittest research.test_srf_matched_grid -v` with
 ## Cheapest next decisive test
 
 The retained refined lower states avoid repeating these nonlinear solves. First finish the refined upper zero-wave endpoint at Qs1.51875 for each resolution, checking whether the inherited crossing bracket survives. If not, locate the shifted crossing before interpreting wave ordering. Then test the small-k neighborhood with matched zero-field baselines on whichever refinement moves the threshold most. A refined signature now costs~18–19s, more than twice checkpoint012's~8s; nonlinear solves add several such evaluations. These observations make a several-minute targeted next pilot plausible, but do not tightly bound full validated-goal cost. No stack calculation was repeated and its earlier ~11.60% selected-point separation remains provisional.
+
+Final source verification: [CI46545741192](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46545741192) passed at af1a993: 1194 tests in 305.946s. Required native compiler checks and committed moment replay passed. No physical convergence conclusion follows from code regressions.
