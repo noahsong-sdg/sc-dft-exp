@@ -1,0 +1,36 @@
+{
+  "input": "mode_continuation.json",
+  "input_sha256": "f59470109302214049f0a9b4ebd1239e3f272b72aa3b8a4e9d97b53fc5818da1",
+  "sources": {
+    "mode_continuation.py": "98d17b137838e19b2fd4272d2ca05c4ca1288ce13cd5e896139e45921eb46a11",
+    "stability.py": "940f02e5209942568f74f38f0685ca830529ca3dabef3528324f1aefc5dafd8d"
+  },
+  "matches": [
+    {
+      "wave": 0.0625,
+      "index": 0,
+      "contrast": 0.9564410176979761,
+      "cluster": [
+        0
+      ],
+      "previous_cluster": [
+        0
+      ],
+      "ambiguous": false
+    },
+    {
+      "wave": 0.125,
+      "index": 0,
+      "contrast": 0.7012748959726809,
+      "cluster": [
+        0
+      ],
+      "previous_cluster": [
+        0
+      ],
+      "ambiguous": false
+    }
+  ],
+  "pilot_admitted": true,
+  "scope": "Only the saved finite-wave anchor and sampled steps; no k=0 connection, root order or global minimum."
+}

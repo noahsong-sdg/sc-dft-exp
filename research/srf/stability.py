@@ -22,6 +22,115 @@ def bulk_gap(ratio):
     return (low+high)/2
 
 
+def constrained_eigenmodes(matrix, mass, boundary_rows=(), duals=False):
+    """Finite eigenpairs of J v = lambda M v with homogeneous constraints.
+
+    Boundary rows of M must vanish. Eliminate the variables with the same
+    indices as those rows, retaining the constraints exactly. No symmetrization
+    or real-part truncation is performed. Eigenvalues describe this pencil,
+    not a free-energy Hessian unless the caller independently establishes that.
+    """
+    matrix=np.asarray(matrix,dtype=float);mass=np.asarray(mass,dtype=float)
+    if matrix.ndim!=2 or matrix.shape[0]!=matrix.shape[1] or mass.shape!=matrix.shape:
+        raise ValueError('Matching square operator and mass matrices required.')
+    if not np.isfinite(matrix).all() or not np.isfinite(mass).all():
+        raise ValueError('Finite operator and mass required.')
+    boundary=np.array(boundary_rows,dtype=int)
+    if len(set(boundary))!=len(boundary) or np.any(boundary<0) or np.any(boundary>=len(matrix)):
+        raise ValueError('Distinct boundary row indices required.')
+    interior=np.array([i for i in range(len(matrix)) if i not in boundary],dtype=int)
+    if not len(interior):raise ValueError('At least one unconstrained variable required.')
+    if np.any(mass[boundary]):raise ValueError('Boundary constraints must have zero mass rows.')
+    lift=np.zeros((len(matrix),len(interior)));lift[interior]=np.eye(len(interior))
+    if len(boundary):
+        lift[boundary]=-np.linalg.solve(matrix[np.ix_(boundary,boundary)],matrix[np.ix_(boundary,interior)])
+    operator=np.einsum('ij,jk->ik',matrix[interior],lift)
+    metric=np.einsum('ij,jk->ik',mass[interior],lift)
+    values,reduced=np.linalg.eig(np.linalg.solve(metric,operator))
+    order=np.lexsort((values.imag,values.real));values=values[order]
+    reduced=reduced[:,order]
+    vectors=np.einsum('ij,jk->ik',lift,reduced)
+    normalization=np.linalg.norm(vectors,axis=0)
+    vectors/=normalization
+    reduced=reduced/normalization
+    action=np.einsum('ij,jk->ik',matrix,vectors)
+    measured=np.einsum('ij,jk->ik',mass,vectors)*values
+    denominator=np.linalg.norm(matrix)+np.abs(values)*np.linalg.norm(mass)
+    errors=np.linalg.norm(action-measured,axis=0)/np.maximum(denominator,np.finfo(float).tiny)
+    result=dict(values=values,vectors=vectors,backward_errors=errors,
+                smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),
+                constraint_error=float(np.max(np.abs(action[boundary]))) if len(boundary) else 0.,
+                mass_condition=float(np.linalg.cond(metric)))
+    if duals:
+        # Duals act on free coordinates: L^H R = I. They are not assumed
+        # equal to the right vectors of this non-Hermitian pencil.
+        left=np.linalg.solve(reduced,np.eye(len(reduced))).conj().T
+        dual_vectors=np.zeros_like(vectors,dtype=complex);dual_vectors[interior]=left
+        weights=np.einsum('ji,jk->ik',dual_vectors.conj(),vectors)
+        result.update(dual_vectors=dual_vectors,
+            basis_condition=float(np.linalg.cond(reduced)),
+            biorthogonality_error=float(np.max(np.abs(weights-np.eye(len(values))))))
+    return result
+
+
+def biorthogonal_match(previous,current,index):
+    """Symmetric dual/right weights, invariant to eigenvector scaling/phase.
+
+    Scores are not probabilities or energy overlaps. Near ties indicate that
+    individual modes are unresolved; callers must refine or track a cluster.
+    """
+    forward=np.einsum('i,ij->j',previous['dual_vectors'][:,index].conj(),current['vectors'])
+    backward=np.einsum('ij,i->j',current['dual_vectors'].conj(),previous['vectors'][:,index])
+    scores=np.sqrt(np.abs(forward*backward))
+    return assess_mode_match(previous['values'],current['values'],index,scores)
+
+
+def assess_mode_match(previous_values,current_values,index,scores):
+    """Apply pilot match contrast and 1e-8 absolute/relative cluster limits.
+
+    These are admission criteria, not rigorous uncertainty bounds. Degenerate
+    eigenvalues leave individual labels undefined even for unchanged vectors.
+    """
+    previous_values=np.asarray(previous_values);current_values=np.asarray(current_values)
+    scores=np.asarray(scores);order=np.argsort(scores)[::-1];best=int(order[0])
+    contrast=float((scores[best]-scores[order[1]])/max(scores[best],np.finfo(float).tiny)) if len(order)>1 else 1.
+    cluster=np.flatnonzero(np.abs(current_values-current_values[best])<=1e-8*(1+abs(current_values[best])))
+    previous_cluster=np.flatnonzero(np.abs(previous_values-previous_values[index])<=1e-8*(1+abs(previous_values[index])))
+    return dict(index=best,scores=scores,contrast=contrast,cluster=cluster.tolist(),
+                previous_cluster=previous_cluster.tolist(),
+                ambiguous=bool(contrast<1e-3 or len(cluster)>1 or len(previous_cluster)>1))
+
+
+
+def adaptive_mode_step(start,index,target,evaluate,max_depth=4):
+    """Match a parameter step directly and via its midpoint; halve on conflict.
+
+    Agreement is a sampled consistency check, not a no-missed-roots theorem.
+    Unresolved eigenvalue clusters terminate rather than invent a mode label.
+    The evaluation callback owns caching and scientific resource admission.
+    """
+    if target==start['parameter']:raise ValueError('A nonzero parameter step is required.')
+    attempts=[]
+    def walk(before,label,end,depth):
+        middle=(before['parameter']+end)/2
+        after=evaluate(end);mid=evaluate(middle)
+        direct=biorthogonal_match(before,after,label)
+        first=biorthogonal_match(before,mid,label)
+        second=biorthogonal_match(mid,after,first['index'])
+        valid=not any(x['ambiguous'] for x in [direct,first,second]) and direct['index']==second['index']
+        attempts.append(dict(start=before['parameter'],end=end,midpoint=middle,depth=depth,
+            direct_index=direct['index'],via_index=second['index'],admitted=valid,
+            contrasts=[direct['contrast'],first['contrast'],second['contrast']]))
+        if valid:return [dict(frame=mid,index=first['index'],match=first),
+                         dict(frame=after,index=second['index'],match=second)]
+        if depth>=max_depth:raise RuntimeError('Unresolved mode/cluster at the adaptive step limit.')
+        lower=walk(before,label,middle,depth+1)
+        upper=walk(lower[-1]['frame'],lower[-1]['index'],end,depth+1)
+        return lower+upper
+    nodes=walk(start,index,target,0)
+    return dict(nodes=nodes,attempts=attempts)
+
+
 class Transport:
     def __init__(self, library, angles=8, frequencies=32, azimuths=None):
         self.library=ctypes.CDLL(str(library))
@@ -119,6 +228,44 @@ class HalfSpace:
     def matrices(self,profile,wave):
         return [self.stability(profile,wave)]
 
+    def branch_tangent(self,profile):
+        """Differentiate the fixed-Qs branch; no spectral sign is assumed."""
+        n=self.cells;s=self.size
+        _,_,jg,_,jy,_=self.transport.evaluate(profile['gap'],profile['q'],self.length,
+                                             self.ratio,coordinates=self.x)
+        maxwell=np.c_[np.zeros((s,2*s)),self.second]+self.coefficient*jy
+        columns=np.r_[np.arange(n),2*s+np.arange(1,n)]
+        jacobian=np.vstack([jg[:n,columns],maxwell[1:n,columns]])
+        forcing=np.r_[jg[:n,2*s],maxwell[1:n,2*s]]
+        tangent=np.linalg.solve(jacobian,-forcing)
+        dg=np.r_[tangent[:n],0.];dq=np.r_[1.,tangent[n:],0.]
+        surface=float(np.einsum('i,i->',self.first[0],dq))
+        signed_field=float(np.einsum('i,i->',self.first[0],profile['q']))
+        # At zero field report the positive-Qs one-sided field derivative.
+        orientation=math.copysign(1.,signed_field) if signed_field else -1.
+        slope=orientation*PI*self.kappa/math.sqrt(6)*surface
+        return dict(gap=dg,q=dq,field_slope=slope,surface_derivative=surface,
+                    interior_residual=float(np.max(np.abs(np.einsum('ij,j->i',jacobian,tangent)+forcing))))
+
+    def eigenmodes(self,profile,wave,duals=False):
+        """Constrained zero-mode continuation pencil, not a variational bound.
+
+        Positive gap convention; Maxwell sign follows -d²/dx² at k=0.
+        The positive scale pi²*kappa²/12 fixes a continuation convention.
+        Only zero locations/multiplicity are invariant to that scale. Complex
+        modes are returned explicitly and must be assessed before acceptance.
+        """
+        if wave<0:raise ValueError('Nonnegative in-plane wave number required.')
+        n=self.cells
+        matrix=self.stability(profile,wave)
+        scale=PI**2*self.kappa**2/12
+        if wave==0:
+            mass=np.diag(np.r_[np.ones(n),-np.ones(n)/scale]);boundary=[n]
+        else:
+            mass=np.diag(np.r_[np.ones(n),np.ones(2*n)/scale]);boundary=[n,2*n]
+        mass[boundary]=0
+        return constrained_eigenmodes(matrix,mass,boundary,duals=duals)
+
     def stability(self,profile,wave):
         n=self.cells;s=self.size
         rg,current,jg,jx,jy,phase=self.transport.evaluate(profile['gap'],profile['q'],self.length,self.ratio,wave,coordinates=self.x)
@@ -137,6 +284,12 @@ class HalfSpace:
 
 
 class Film(HalfSpace):
+    def branch_tangent(self,profile):
+        raise NotImplementedError('The film needs a separately qualified two-surface branch tangent.')
+
+    def eigenmodes(self,profile,wave,duals=False):
+        raise NotImplementedError('The film needs a separately qualified two-surface pencil.')
+
     def stability(self,profile,wave):
         s=self.size
         _,_,jg,jx,jy,phase=self.transport.evaluate(profile['gap'],profile['q'],self.length,self.ratio,wave,True,coordinates=self.x)
