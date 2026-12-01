@@ -20,7 +20,7 @@ class StabilityTests(unittest.TestCase):
         cls.tmp=tempfile.TemporaryDirectory(prefix='srf-tangent-tests-')
         cls.library=Path(cls.tmp.name)/'response.so'
         libraries=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
-        subprocess.run(['gfortran','-O2','-Wall','-Wextra','-Werror','-fcheck=all','-shared','-fPIC',
+        subprocess.run(['gfortran','-O2','-Wall','-Wextra','-Werror','-ffree-line-length-132','-fcheck=all','-shared','-fPIC',
             '-J',cls.tmp.name,str(Path(__file__).parent/'srf/response.f90'),'-o',str(cls.library),*libraries],
             check=True,capture_output=True,text=True)
         cls.transport=stability.Transport(cls.library,4,16)

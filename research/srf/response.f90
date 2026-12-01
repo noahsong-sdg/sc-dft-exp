@@ -462,7 +462,8 @@ omega=[(factor*(iw+.5_dp),iw=0,nw-1)]
 call response_born_quadrature(n,nmu,nphi,nw,tr,length,film,wave,bulk,gamma,gap,q,x, &
  rg,jy,jg,jx,jyy,phase,omega,weights,status)
 end subroutine
-subroutine response_born_quadrature(n,nmu,nphi,nw,tr,length,film,wave,bulk,gamma,gap,q,x,rg,jy,jg,jx,jyy,phase,omega,weights,status) bind(C)
+subroutine response_born_quadrature(n,nmu,nphi,nw,tr,length,film,wave,bulk,gamma,gap,q,x, &
+ rg,jy,jg,jx,jyy,phase,omega,weights,status) bind(C)
 integer(c_int),value::n,nmu,nphi,nw,film
 real(dp),value::tr,length,wave,bulk,gamma
 real(dp),intent(in)::gap(0:n),q(0:n),x(0:n),omega(0:nw-1),weights(0:nw-1)

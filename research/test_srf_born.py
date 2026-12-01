@@ -25,7 +25,7 @@ class BornTests(unittest.TestCase):
     def setUpClass(cls):
         cls.tmp=tempfile.TemporaryDirectory(prefix='srf-born-test-');cls.library=Path(cls.tmp.name)/'response.so'
         libraries=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
-        subprocess.run(['gfortran','-O2','-Wall','-Wextra','-Werror','-fcheck=all','-shared','-fPIC',
+        subprocess.run(['gfortran','-O2','-Wall','-Wextra','-Werror','-ffree-line-length-132','-fcheck=all','-shared','-fPIC',
             '-J',cls.tmp.name,str(ROOT/'response.f90'),'-o',str(cls.library),*libraries],check=True,capture_output=True,text=True)
     @classmethod
     def tearDownClass(cls):cls.tmp.cleanup()
