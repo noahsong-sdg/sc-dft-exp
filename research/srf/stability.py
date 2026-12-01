@@ -23,13 +23,14 @@ def bulk_gap(ratio):
 
 
 class Transport:
-    def __init__(self, library, angles=8, frequencies=32):
+    def __init__(self, library, angles=8, frequencies=32, azimuths=None):
         self.library=ctypes.CDLL(str(library))
         self.call=self.library.response
         integer,real,pointer=ctypes.c_int,ctypes.c_double,ctypes.POINTER(ctypes.c_double)
         self.call.argtypes=[integer]*4+[real,real,integer,real,real]+[pointer]*9+[ctypes.POINTER(integer)]
         self.call.restype=None
         self.angles=angles;self.frequencies=frequencies
+        self.azimuths=angles if azimuths is None else azimuths
 
     def signature(self,matrix):
         data=np.array(matrix,order='F',dtype=float)
@@ -50,7 +51,7 @@ class Transport:
         arrays=[gap,q,x,residual,current,*matrices]
         status=ctypes.c_int()
         pointers=[a.ctypes.data_as(ctypes.POINTER(ctypes.c_double)) for a in arrays]
-        self.call(size-1,self.angles,self.angles,self.frequencies,ratio,length,int(film),wave,
+        self.call(size-1,self.angles,self.azimuths,self.frequencies,ratio,length,int(film),wave,
                   bulk_gap(ratio),*pointers,ctypes.byref(status))
         if status.value:raise RuntimeError('Reflected film trajectory failed to contract.')
         if not all(np.isfinite(a).all() for a in arrays):raise RuntimeError('Non-finite response.')

@@ -4,6 +4,36 @@ implicit none
 integer,parameter:: dp=c_double
 real(dp),parameter:: pi=3.1415926535897932384626433832795_dp
 contains
+! Gauss-Legendre nodes and normalized weights on the incoming hemisphere.
+subroutine mu_quadrature(n,nodes,weights) bind(C)
+integer(c_int),value::n
+real(dp),intent(out)::nodes(n),weights(n)
+real(dp)::z,previous,p0,p1,p2,derivative
+integer::i,j,iteration
+do i=1,(n+1)/2
+ z=cos(pi*(i-.25_dp)/(n+.5_dp))
+ do iteration=1,100
+  p0=1;p1=z
+  do j=2,n
+   p2=((2*j-1)*z*p1-(j-1)*p0)/j
+   p0=p1;p1=p2
+  enddo
+  derivative=n*(z*p1-p0)/(z*z-1)
+  previous=z;z=z-p1/derivative
+  if(abs(z-previous)<4*epsilon(z))exit
+ enddo
+ ! Recompute the derivative at the final root for its weight.
+ p0=1;p1=z
+ do j=2,n
+  p2=((2*j-1)*z*p1-(j-1)*p0)/j
+  p0=p1;p1=p2
+ enddo
+ derivative=n*(z*p1-p0)/(z*z-1)
+ nodes(i)=(1-z)/2;nodes(n+1-i)=(1+z)/2
+ weights(i)=1/((1-z*z)*derivative*derivative)
+ weights(n+1-i)=weights(i)
+enddo
+end subroutine
 function base(v,d,q,omega,mu,vy,h) result(out)
 complex(dp),intent(in)::v
 real(dp),intent(in)::d,q,omega,mu,vy,h
@@ -74,10 +104,11 @@ complex(dp)::incoming(0:n),outgoing(0:n),ia(2,3*(n+1),0:n),ib(2,3*(n+1),0:n)
 complex(dp)::oa(2,3*(n+1)),ob(2,3*(n+1)),ta(2,2),tb(2,2),sa(2,3),sb(2,3)
 complex(dp)::pa(2,2),pb(2,2),ident(2,2),a_seed(2,3*(n+1)),b_seed(2,3*(n+1))
 complex(dp)::dummy,v,old,ab,g,fc,df(2,3*(n+1)),dg(2,3*(n+1)),dx(3*(n+1))
-real(dp)::t,h,om,mu,vy,phi,weight,dc,qc,factor
+real(dp)::t,h,om,mu,vy,phi,weight,dc,qc,factor,mu_nodes(nmu),mu_weights(nmu)
 integer::iw,im,ip,ix,repeat,j,nn
 status=0;nn=n+1;h=length/n;t=tr*exp(.5772156649015329_dp)/pi
 rg=0;jy=0;jg=0;jx=0;jyy=0;phase=0
+call mu_quadrature(nmu,mu_nodes,mu_weights)
 ident=0;ident(1,1)=1;ident(2,2)=1
 do iw=0,nw-1
  om=(2*iw+1)*pi*t;factor=2*pi*t
@@ -86,9 +117,9 @@ do iw=0,nw-1
   jg(ix,ix+1)=jg(ix,ix+1)+factor/sqrt(om*om+bulk*bulk)
  enddo
  do im=1,nmu
-  mu=(im-.5_dp)/nmu
+  mu=mu_nodes(im)
   do ip=1,nphi
-   phi=2*pi*(ip-.5_dp)/nphi;vy=sqrt(1-mu*mu)*cos(phi);weight=1._dp/(nmu*nphi)
+   phi=2*pi*(ip-.5_dp)/nphi;vy=sqrt(1-mu*mu)*cos(phi);weight=mu_weights(im)/nphi
    v=cmplx(bulk/(om+sqrt(om*om+bulk*bulk)),0,dp)
    if(film/=0)then
     ! Positive Matsubara frequencies make the reflected round trip contractive.
