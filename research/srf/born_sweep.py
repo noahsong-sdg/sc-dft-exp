@@ -73,7 +73,9 @@ def threshold(model,record,save,step,maximum):
                     if value['value']>0:low=mid
                     else:high=mid
                 check=metrics(model,high,channel)[key]
-                if block!='zero' and check['closest']>.002:raise RuntimeError('A sign change did not resolve to a near-zero eigenvalue.')
+                if block!='zero' and check['closest']>.002:
+                    record['rejected_root']=dict(channel=key,qs=[low['qs'],high['qs']],metric=check,profile=packed(high));save()
+                    raise RuntimeError('A sign change did not resolve to a near-zero eigenvalue.')
                 record['roots'].append(dict(channel=key,qs=[low['qs'],high['qs']],
                     fields=[float(low['field']),float(high['field'])],metric=check,profile=packed(high)))
                 save()
@@ -84,8 +86,14 @@ def threshold(model,record,save,step,maximum):
     raise RuntimeError('No sampled crossing before the stated Qs limit.')
 
 
-def main():
-    root=Path(__file__).parent;output=root/'born_sweep.json'
+def retry_jobs(prior,settings):
+    if prior['settings']!=settings:raise ValueError('Prior sweep settings differ; matched retry required.')
+    return [(r['kind'],r['thickness'],r['ell_over_xi']) for r in prior['cases'] if 'failure' in r]
+
+
+def main(retry=False):
+    root=Path(__file__).parent;output=root/('born_sweep_retry.json' if retry else 'born_sweep.json')
+    prior=json.loads((root/'born_sweep.json').read_text()) if retry else None
     if output.exists():raise SystemExit('Existing receipt retained.')
     started=time.monotonic();result=dict(sources={name:hashlib.sha256((root/name).read_bytes()).hexdigest()
         for name in ['born_sweep.py','response.f90','stability.py','usadel_reference.py']},
@@ -93,6 +101,8 @@ def main():
             thickness_xi_nb=[3.,10.,20.],ell_over_clean_xi_film=[1.,.1,.03],temperature_over_tc_nb=.2,
             bare_lambda_ratio=3.75,critical_field_ratio=2.7,tc_ratio=18/9.25),cases=[],
         scope='Coarse Born-model candidate map; frozen stability/convergence/material gates remain open.')
+    if retry:
+        result['prior_receipt']=dict(path='born_sweep.json',sha256=hashlib.sha256((root/'born_sweep.json').read_bytes()).hexdigest())
     def save():
         result['wall_seconds']=time.monotonic()-started
         tmp=output.with_suffix('.tmp');tmp.write_text(json.dumps(result,indent=2)+'\n');tmp.replace(output)
@@ -104,6 +114,7 @@ def main():
             clean=Transport(library,6,16,azimuths=12)
             jobs=[('nb',None,None)]+[('bulk',None,ell) for ell in result['settings']['ell_over_clean_xi_film']]
             jobs += [('stack',d,ell) for ell in result['settings']['ell_over_clean_xi_film'] for d in result['settings']['thickness_xi_nb']]
+            if retry:jobs=retry_jobs(prior,result['settings'])
             for kind,d,ell in jobs:
                 row=dict(kind=kind,thickness=d,ell_over_xi=ell);result['cases'].append(row);save();tick=time.monotonic()
                 try:
@@ -129,8 +140,11 @@ def main():
 
 
 if __name__=='__main__':
-    if sys.argv[1:]==['--worker']:main()
-    else:
-        if Path(__file__).with_name('born_sweep.json').exists():raise SystemExit('Existing receipt retained.')
+    args=sys.argv[1:];retry='--retry-failed' in args
+    if args in [['--worker'],['--retry-failed','--worker']]:main(retry)
+    elif args in [[],['--retry-failed']]:
+        name='born_sweep_retry.json' if retry else 'born_sweep.json'
+        if Path(__file__).with_name(name).exists():raise SystemExit('Existing receipt retained.')
         from stack_modes_025 import run_with_deadline
-        raise SystemExit(run_with_deadline([sys.executable,str(Path(__file__).resolve()),'--worker'],1800))
+        raise SystemExit(run_with_deadline([sys.executable,str(Path(__file__).resolve()),*args,'--worker'],1800))
+    else:raise SystemExit('Usage: born_sweep.py [--retry-failed]')

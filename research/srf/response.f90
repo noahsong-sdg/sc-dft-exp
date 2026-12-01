@@ -387,7 +387,7 @@ real(dp),intent(out)::rg(0:n),jy(0:n),jg(0:n,3*(n+1)),jx(0:n,3*(n+1)), &
  jyy(0:n,3*(n+1)),phase(0:n,3*(n+1))
 integer(c_int),intent(out)::status
 real(dp)::sigma(2,0:n),trial(2,0:n),res(2*(n+1)),rhs(2*(n+1)),a(2*(n+1),2*(n+1)), &
- cur(0:n),factor,om,norm,oldnorm
+ cur(0:n),factor,om,norm,oldnorm,seed_scale
 complex(dp)::av(3,0:n),jac(6*(n+1),9*(n+1)),jn(0:n,9*(n+1)),jc(0:n,9*(n+1)), &
  z(6*(n+1),6*(n+1)),ds(6*(n+1),3*(n+1)),total(6*(n+1),3*(n+1))
 integer::nn,iw,iteration,backtrack,i,j,info,piv(6*(n+1))
@@ -401,10 +401,17 @@ endif
 status=0
 nn=n+1;factor=2*tr*exp(.5772156649015329_dp)
 rg=0;jy=0;jg=0;jx=0;jyy=0;phase=0
-do iw=0,nw-1
+! Seed low frequencies from the neighboring converged high-frequency state.
+do iw=nw-1,0,-1
  om=(iw+.5_dp)*factor
- sigma(1,:)=gamma*om/sqrt(om*om+bulk*bulk)
- sigma(2,:)=gamma*gap/sqrt(om*om+bulk*bulk)
+ if(iw==nw-1)then
+  sigma(1,:)=gamma*om/sqrt(om*om+bulk*bulk)
+  sigma(2,:)=gamma*gap/sqrt(om*om+bulk*bulk)
+ else
+  seed_scale=sqrt(((om+factor)**2+bulk*bulk)/(om*om+bulk*bulk))
+  sigma(1,:)=sigma(1,:)*seed_scale*om/(om+factor)
+  sigma(2,:)=sigma(2,:)*seed_scale
+ endif
  do iteration=1,30
   call born_frequency(n,nmu,nphi,film,0._dp,om,bulk,gap,q,x,sigma,av,cur,jac,jn,jc,status)
   if(status/=0)return

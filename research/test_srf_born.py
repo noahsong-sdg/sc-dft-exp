@@ -1,6 +1,7 @@
 """Self-consistent spatial Born transport, exact tangent and dirty limits."""
 import ctypes
 import importlib.util
+import json
 import math
 from pathlib import Path
 import subprocess
@@ -134,3 +135,22 @@ class BornTests(unittest.TestCase):
         self.assertEqual(record['candidate']['channel'],'zero:0')
         self.assertLess(record['candidate']['qs'][1],record['roots'][1]['qs'][1])
         self.assertGreater(record['candidate']['fields'][1],record['roots'][1]['fields'][1])
+
+    def test_low_frequency_self_energy_regression(self):
+        data=json.loads((ROOT.parent/'fixtures/srf_born_low_frequency.json').read_text())
+        gap=np.array(data['gap']);q=np.array(data['q']);size=len(gap);h=1e-5
+        model=self.transport(math.pi/2,16,6,12)
+        def evaluate(g,p):
+            return model.evaluate(g,p,data['length'],data['ratio'],coordinates=np.array(data['coordinates']))
+        base=evaluate(gap,q);direction=np.sin(np.arange(size))*.01
+        plus=evaluate(gap+h*direction,q);minus=evaluate(gap-h*direction,q)
+        for output,jac in [(0,2),(1,4)]:
+            np.testing.assert_allclose(np.einsum('ij,j->i',base[jac][:,:size],direction),
+                (plus[output]-minus[output])/(2*h),atol=3e-8,rtol=2e-6)
+
+    def test_retry_preserves_success_and_rejects_stale_settings(self):
+        prior=dict(settings=dict(angles=6),cases=[dict(kind='nb',thickness=None,ell_over_xi=None),
+            dict(kind='stack',thickness=10.,ell_over_xi=1.,failure=dict(message='Born failure'))])
+        self.assertEqual(sweep.retry_jobs(prior,dict(angles=6)),[('stack',10.,1.)])
+        with self.assertRaisesRegex(ValueError,'settings differ'):
+            sweep.retry_jobs(prior,dict(angles=12))
