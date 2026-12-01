@@ -7,14 +7,14 @@ from dirty_bulk_reference import local_dirty_bulk
 from usadel_reference import uniform
 
 if __name__=='__main__':
-    root=Path(__file__).parent;output=root/'born_bulk_spatial.json'
+    root=Path(__file__).parent;output=root/('born_bulk_spatial_refined.json' if '--refined' in sys.argv else 'born_bulk_spatial.json')
     if output.exists():raise SystemExit('Existing receipt retained.')
     tick=time.monotonic();result=dict(sources={name:hashlib.sha256((root/name).read_bytes()).hexdigest()
         for name in ['response.f90','stability.py','born_sweep.py','dirty_bulk_reference.py',Path(__file__).name]},cases=[])
     def save():
         result['wall_seconds']=time.monotonic()-tick;output.write_text(json.dumps(result,indent=2)+'\n')
     gamma=math.pi/.06;kappa=KAPPA*3.75**2*2.7;ratio=.2*9.25/18
-    result['settings']=dict(gamma=gamma,kappa=kappa,ratio=ratio,cells=16,frequencies=16,angles=6,azimuths=12)
+    result['settings']=dict(gamma=gamma,kappa=kappa,ratio=ratio,cells=32 if '--refined' in sys.argv else 16,grading=8 if '--refined' in sys.argv else 4,frequencies=16,angles=6,azimuths=12)
     result['usadel_matched_cutoff']=local_dirty_bulk(16,341)
     with tempfile.TemporaryDirectory(prefix='srf-bulk-spatial-') as tmp:
         library=Path(tmp)/'response.so';libs=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
@@ -27,9 +27,9 @@ if __name__=='__main__':
         result['rotation_check']=dict(gamma=320.,cells=8,frequencies=32,normal=float(normal@direction/(direction@direction)),
             parallel=float(parallel.mean()),usadel=uniform(.8,0.,.2,320.,32,bulk_gap(.2),wave)['gap_tangent'])
         save()
-        model=HalfSpace(Transport(library,6,16,azimuths=12,gamma=gamma),16,8*kappa*math.sqrt(1+2*gamma/math.pi),ratio,kappa,4)
+        model=HalfSpace(Transport(library,6,16,azimuths=12,gamma=gamma),result['settings']['cells'],8*kappa*math.sqrt(1+2*gamma/math.pi),ratio,kappa,result['settings']['grading'])
         seed=None
-        for qs in [3.8,4.2,4.6]:
+        for qs in ([4.6] if '--refined' in sys.argv else [3.8,4.2,4.6]):
             row=dict(qs=qs);result['cases'].append(row);save()
             try:
                 p=model.solve(qs,seed);seed=p['state'];row.update(field=p['field'],gap_surface=float(p['gap'][0]),history=p['history'])
