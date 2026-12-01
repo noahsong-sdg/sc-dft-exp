@@ -17,7 +17,8 @@ class SpectrumTests(unittest.TestCase):
         cases=[('spectral_validation',[],'spectral_validation'),
                ('turning_validation',[],'turning_validation'),
                ('spectral_validation',['--folds'],'fold_wave_validation'),
-               ('mode_continuation',[],'mode_continuation')]
+               ('mode_continuation',[],'mode_continuation'),
+               ('mode_continuation',['--audit'],'mode_continuation_admission')]
         for stem,arguments,receipt in cases:
             with self.subTest(runner=stem,arguments=arguments),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory);root=Path(__file__).parent/'srf'
@@ -40,6 +41,7 @@ class SpectrumTests(unittest.TestCase):
         defect=np.einsum('ij,jk->ik',left,operator)-previous['values'][:,None]*left
         self.assertLess(np.linalg.norm(defect)/(np.linalg.norm(operator)*np.linalg.norm(left)),1e-14)
         current={key:value[:,::-1].copy() for key,value in previous.items() if key in ['vectors','dual_vectors']}
+        current['values']=previous['values'][::-1]
         match=module.biorthogonal_match(previous,current,0)
         self.assertEqual(match['index'],1)
         self.assertFalse(match['ambiguous'])
@@ -56,10 +58,26 @@ class SpectrumTests(unittest.TestCase):
     def test_rotated_degenerate_subspace_flags_individual_ambiguity(self):
         previous=solve(np.eye(2),np.eye(2),duals=True)
         rotation=np.array([[1.,-1.],[1.,1.]])/np.sqrt(2)
-        current=dict(vectors=rotation,dual_vectors=rotation)
+        current=dict(vectors=rotation,dual_vectors=rotation,values=np.ones(2))
         match=module.biorthogonal_match(previous,current,0)
         self.assertTrue(match['ambiguous'])
         self.assertLess(match['contrast'],1e-14)
+
+    def test_unchanged_degenerate_basis_is_still_ambiguous(self):
+        modes=solve(np.eye(2),np.eye(2),duals=True)
+        match=module.biorthogonal_match(modes,modes,0)
+        self.assertTrue(match['ambiguous'])
+        self.assertEqual(match['cluster'],[0,1])
+
+    def test_continuation_retains_even_root_without_sign_change(self):
+        previous=solve(np.diag([.01,2.]),np.eye(2),duals=True)
+        for q in [0.,.1]:
+            current=solve(np.diag([q*q,2.]),np.eye(2),duals=True)
+            match=module.biorthogonal_match(previous,current,0)
+            self.assertFalse(match['ambiguous'])
+            self.assertEqual(match['index'],0)
+            self.assertAlmostEqual(float(current['values'][0]),q*q)
+            previous=current
 
     def test_constraint_duals_and_residual_units(self):
         operator=np.array([[2.,1.,0.],[1.,2.,0.],[1.,-1.,1.]])

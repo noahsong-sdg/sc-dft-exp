@@ -1,4 +1,5 @@
 """Biorthogonal continuation pilot on three finite waves, not a global search."""
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -7,7 +8,31 @@ import sys
 import tempfile
 import time
 import numpy as np
-from stability import HalfSpace, Transport, KAPPA, biorthogonal_match
+from stability import HalfSpace, Transport, KAPPA, biorthogonal_match, assess_mode_match
+
+
+def audit():
+    root=Path(__file__).parent;source=root/'mode_continuation.json'
+    output=root/'mode_continuation_admission.json'
+    if output.exists():raise SystemExit('Existing receipt retained.')
+    raw=json.loads(source.read_text())
+    if 'failure' in raw or [row['wave'] for row in raw['trace']]!=[.03125,.0625,.125]:
+        raise ValueError('A complete successful three-wave pilot is required.')
+    rows=[]
+    for previous,current in zip(raw['trace'],raw['trace'][1:]):
+        before=np.array(previous['values_real'])+1j*np.array(previous['values_imag'])
+        after=np.array(current['values_real'])+1j*np.array(current['values_imag'])
+        match=assess_mode_match(before,after,previous['index'],current['match']['scores'])
+        rows.append(dict(wave=current['wave'],index=match['index'],contrast=match['contrast'],
+            cluster=match['cluster'],previous_cluster=match['previous_cluster'],ambiguous=match['ambiguous']))
+    accepted=all(not row['ambiguous'] for row in rows) and all(
+        row['basis_condition']<=1e12 and row['biorthogonality_error']<=1e-8 for row in raw['trace'])
+    result=dict(input=source.name,input_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+        sources={name:hashlib.sha256((root/name).read_bytes()).hexdigest()
+                 for name in ['mode_continuation.py','stability.py']},matches=rows,
+        pilot_admitted=accepted,scope='Only the saved finite-wave anchor and sampled steps; no k=0 connection, root order or global minimum.')
+    temporary=output.with_suffix('.tmp');temporary.write_text(json.dumps(result,indent=2)+'\n');temporary.replace(output)
+    print(json.dumps(result,indent=2))
 
 
 def main():
@@ -61,7 +86,12 @@ def main():
 
 
 if __name__=='__main__':
-    if sys.argv[1:]==['--worker']:main()
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--audit',action='store_true',help='Reassess saved match scores without native recomputation.')
+    parser.add_argument('--worker',action='store_true',help=argparse.SUPPRESS)
+    args=parser.parse_args()
+    if args.audit:audit()
+    elif args.worker:main()
     else:
         if Path(__file__).with_name('mode_continuation.json').exists():raise SystemExit('Existing receipt retained.')
         from stack_modes_025 import run_with_deadline

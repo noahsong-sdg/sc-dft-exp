@@ -82,10 +82,24 @@ def biorthogonal_match(previous,current,index):
     forward=np.einsum('i,ij->j',previous['dual_vectors'][:,index].conj(),current['vectors'])
     backward=np.einsum('ij,i->j',current['dual_vectors'].conj(),previous['vectors'][:,index])
     scores=np.sqrt(np.abs(forward*backward))
-    order=np.argsort(scores)[::-1];best=int(order[0])
+    return assess_mode_match(previous['values'],current['values'],index,scores)
+
+
+def assess_mode_match(previous_values,current_values,index,scores):
+    """Apply pilot match contrast and 1e-8 absolute/relative cluster limits.
+
+    These are admission criteria, not rigorous uncertainty bounds. Degenerate
+    eigenvalues leave individual labels undefined even for unchanged vectors.
+    """
+    previous_values=np.asarray(previous_values);current_values=np.asarray(current_values)
+    scores=np.asarray(scores);order=np.argsort(scores)[::-1];best=int(order[0])
     contrast=float((scores[best]-scores[order[1]])/max(scores[best],np.finfo(float).tiny)) if len(order)>1 else 1.
-    return dict(index=best,scores=scores,contrast=contrast,
-                ambiguous=bool(contrast<1e-3))
+    cluster=np.flatnonzero(np.abs(current_values-current_values[best])<=1e-8*(1+abs(current_values[best])))
+    previous_cluster=np.flatnonzero(np.abs(previous_values-previous_values[index])<=1e-8*(1+abs(previous_values[index])))
+    return dict(index=best,scores=scores,contrast=contrast,cluster=cluster.tolist(),
+                previous_cluster=previous_cluster.tolist(),
+                ambiguous=bool(contrast<1e-3 or len(cluster)>1 or len(previous_cluster)>1))
+
 
 
 class Transport:
