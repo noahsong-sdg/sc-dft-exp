@@ -1,50 +1,44 @@
-# Milestone 2 — constrained spectra and conditioned continuation
+# Milestone 2 — constrained spectra and mode connection
 
-**Status: local finite-wave zero bracketed; full stability acceptance open.** This builds on the Gauss–Legendre PR. No dirty-coating prediction, energy-eigenvalue interpretation or archival is claimed.
+**Status: sampled connection to the zero-wave mode supported; global stability acceptance open.** This builds on the Gauss–Legendre PR. No dirty-coating prediction, energy-eigenvalue interpretation or archival is claimed.
 
-## Root cause and focused implementation
+## Root cause and formulation
 
-Determinant parity loses multiplicity/crossing order. The raw gap/Maxwell matrix also mixes equation units with boundary constraints; it is not a verified energy Hessian. `constrained_eigenmodes(J,M,boundary_rows)` eliminates those constraints before solving Jv=λMv, retaining complex modes, backward errors and singular-value diagnostics. Half-space mass normalization fixes a continuation convention; exact zeros are invariant, nonzero eigenvalue magnitudes are not physical energy bounds. Film methods reject unqualified two-surface use.
+Determinant parity loses multiplicity and crossing order. The gap/Maxwell matrix also mixes equation units with boundary constraints; it is not a verified energy Hessian. `constrained_eigenmodes` eliminates homogeneous constraints before solving Jv=λMv, retaining complex modes, backward errors and singular-value diagnostics. Mass normalization fixes a continuation convention: exact zeros are invariant, nonzero magnitudes are not energy bounds. Film methods reject unqualified two-surface use.
 
-`branch_tangent` differentiates the fixed-Qs nonlinear equations to obtain dB/dQs. Separately reconverged central differences agree within2.3×10⁻⁹. At local field maxima, that tangent becomes the fixed-field k=0 zero mode:
+`branch_tangent` differentiates the nonlinear fixed-Qs equations. Reconverged field differences agree with dB/dQs within2.3×10⁻⁹. At local field maxima the tangent becomes the fixed-field k=0 zero mode:
 
-|μ|Local-maximum Qs|B/Bc(0)|Closest eigenvalue|
+|μ|Maximum Qs|B/Bc(0)|Closest eigenvalue|
 |---|---:|---:|---:|
 |16|1.5196906622|1.3750248851|+1.62×10⁻¹⁰|
 |24|1.5172274913|1.3755880234|−4.95×10⁻¹⁰|
 
-Mode/tangent alignment is unity to roundoff. The0.04095% field spread is observed sensitivity, not an angular error bound. Selected near-Tc zero-mode changes also agree with the independent GL Hessian at.98/.99 Tc; neither test establishes global stability.
+Mode/tangent alignment is unity to roundoff. The0.04095% field spread is sensitivity, not an angular error bound. Selected near-Tc zero-mode changes agree with independent GL controls at.98/.99 Tc.
 
-## Conditioned matching
+## Continuation and scientific result
 
-Near-parallel right eigenvectors make simple overlap labels unreliable. Optional duals use the complete reduced right frame R: Lᴴ=R⁻¹, so LᴴR=I in free coordinates. They are duals of the reduced operator, not assumed equal to right vectors or a thermodynamic metric. `biorthogonal_match` uses √| (l_oldᴴr_new)(l_newᴴr_old) |, invariant to eigenvector scaling/phase. It reports contrast and unresolved eigenvalue clusters instead of assigning a qualified individual label at a degeneracy.
+Near-parallel right modes defeat overlap-only matching. Complete reduced-frame duals satisfy LᴴR=I; symmetric dual/right scores are phase/scaling invariant. Endpoint eigenvalue clusters and match contrast reject unresolved labels. Direct-versus-midpoint label disagreement triggers step halving. These operational checks do not exclude unsampled roots or give energy bounds.
 
-Tests caught a missing case: unchanged vectors can disguise an exact degeneracy. The corrected admission explicitly checks both endpoint eigenvalue clusters. Contrast≥.001 and eigenvalue separation beyond1e-8(1+|λ|) are pilot criteria, not uncertainty bounds. A defective frame remains reported as ill-conditioned; no symmetrization or imaginary-part truncation occurs.
+At μ=24, φ=32,64 cells/64 frequencies, the kxi0=.0625 mode crosses locally at Qs=1.518464530–1.518559686 (λ=+1.4713×10⁻⁵/−6.6873×10⁻⁵). This is **beyond the k=0 field maximum**; a lower applied field on the descending branch does not establish an earlier accessible instability.
 
-## Scientific pilot and limits
+The new control follows the saved kxi0=.03125 anchor toward smaller waves and decreasing Qs. The finite-k matrix includes a normal component absent at k=0, so direct cross-dimensional label matching would be invalid. Projecting gap/tangential components allows a separate endpoint comparison without altering either operator:
 
-At the retained μ=24 maximum (φ=32,64 cells/64 frequencies), the finite-wave anchor is the smallest-absolute eigenvalue at the first wave:
+|Qs|kxi0|Tracked λ|Reference|
+|---|---:|---:|---|
+|1.517227491|.01953125|.000104756|field maximum|
+|1.517227491|.0078125|.000016113|overlap.999999999841 with k=0 tangent|
+|1.5125|.03125|.004381579|continued from maximum|
+|1.5125|.0078125|.004098264|overlap.999999999865 with k=0 mode|
+|1.5125|0|.004079442|positive zero-wave control|
 
-|kxi0|Tracked eigenvalue|Frame condition|Match contrast|
-|---|---:|---:|---:|
-|.03125|.000269914|690|anchor|
-|.0625|.001066975|520|.956|
-|.125|.003887936|749|.701|
+At Qs=1.5125, B=1.375564748 Bc(0) and dB/dQs=.0098510>0. The omitted normal-component fractions are.00393/.00419 in the chosen Euclidean normalization, not energy fractions. All direct/midpoint labels agree (contrast≥.665). The tracked mode changes sorted index0→27: other positive branches lie below it. Thus a lowest-eigenvalue label alone can silently switch branches. The current fix uses existing biorthogonal matching plus component comparison; it avoids imposing unjustified symmetry or equating different-dimensional frames. Sampled connection is supported, not mathematically proved for all parameters.
 
-Biorthogonality errors stay below5.1×10⁻¹⁴. Both matches survive the corrected cluster check. Earlier μ=16 controls at the same waves are also positive. This supports the sampled finite-wave path; **connection to k=0, intermediate crossings, first-instability order and global wave minimization remain unproved**. Other complex modes are retained.
+## Verification, cost and next decision
 
-Adaptive Qs steps now compare the direct label with the label obtained through a midpoint, halving on ambiguity or disagreement. Synthetic tests exercise label disagreement, an even root and unresolved degeneracy. This checks sampled consistency, not absence of missed roots.
+40 focused tests pass in9.359s, covering projection/component ordering, saved-anchor reuse, mismatched persisted profile rejection, stale outputs and prior spectrum controls. [Full CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46592669645) atf6ff8a9 passes1,218 tests in214.670s (10 skipped), native compiler checks and moment replay. Byte compilation and diff checks pass; no separate typecheck target exists.
 
-At kxi0=.0625, four refinements bracket a real zero at **Qs=1.518464530–1.518559686**, with eigenvalues **+1.4713×10⁻⁵/−6.6873×10⁻⁵**. All direct/midpoint labels agree (minimum contrast.9616); new-frame conditions≤272, duality errors≤1.45×10⁻¹⁴ and backward errors≤4.25×10⁻¹⁶. Endpoint fields are1.375586431/1.375586177 Bc(0). These are observed numerical diagnostics, not physical error bounds.
+`branch_connection.json` has verified input/source hashes atf6ff8a9. Seven native spectra took309.68s/183.27MiB peak RSS, zero swaps; profile residuals≤5.19×10⁻¹⁰, duality errors≤1.91×10⁻¹³, frame conditions≤1,525. Earlier local-zero pilot:399.86s/181.42MiB, producer4b17bf7. Later anchor-field/exact-zero driver fixes preserve that historical run.
 
-Crucially, this zero is **beyond the retained k=0 field maximum** at Qs=1.517227491. Applied field decreases along this post-fold branch; its slightly lower field does not establish an earlier physically accessible instability. This resolves a local label/crossing ambiguity, not the first instability.
+Reproduce with `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/branch_connection.py`, first relocating its overwrite-protected output. Parent deadline30minutes, cap8 spectra; output75,239bytes. Generated inputs require no external dataset/setup beyond the existing environment and native compiler.
 
-## Verification and reproduction
-
-38 focused tests pass in11.208s. Driver regressions first reproduced two failures: a saved anchor stores its field outside the nested profile, and a sampled exact zero has no strict sign-change pair. The fixes retain that outer field and record an exact-zero bracket directly. Both avoid changing nonlinear/spectral calculations or historical data; no schema migration or arbitrary zero tolerance is needed. Byte compilation and diff checks pass. [Full CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46591548770) at17f7530 passes1,216 tests in255.896s (10 skipped), native compiler checks and moment replay. No separate typecheck target exists.
-
-The adaptive pilot used399.86s/181.42MiB peak RSS, zero swaps and five native evaluations, reusing the endpoint profile. `adaptive_continuation.json` input hashes and all producer source hashes were verified against commit4b17bf7. The later driver edge-case corrections do not affect this run: its bracket never retained the initial anchor and no sampled eigenvalue was exactly zero. Previous finite-wave pilot:77.07s/178.56MiB.
-
-Reproduce with single-threaded `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/adaptive_continuation.py`, deliberately relocating the existing output first. Use4b17bf7 for exact historical source replay; corrected source handles the regression cases. Parent deadline30minutes, native-evaluation cap10, atomic overwrite-protected outputs.
-
-Next: connect the finite-wave anchor toward the k=0 tangent and test the increasing-field branch before further local post-fold refinement, then establish first zeros and minimize over k. Numerical/model gates remain open; parked pre-SRF files stay untouched.
+Next: classify the additional low branches and search finite waves on the increasing-field branch before further post-fold refinement. First-instability order, global k minimization, angular/depth/frequency convergence and physical/model gates remain open. No scientific worker remains; parked pre-SRF files stay untouched.
