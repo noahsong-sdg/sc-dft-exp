@@ -20,6 +20,33 @@ stability=source('stability');reference=source('usadel_reference');bulk_referenc
 with patch.dict(sys.modules,{'stability':stability}):sweep=source('born_sweep')
 
 
+def homogeneous_born_reference(delta,q,ratio,gamma,cutoff=8192):
+    """Independent angular integrals, Lin/Gurevich arXiv:1202.5513, II.B.
+
+    Positive-current homogeneous s-wave test reference, not spatial transport.
+    Their alpha=2*gamma and uv/Delta00=pi*q. No native solver/quadrature reused.
+    """
+    if delta<=0 or q<=0 or gamma<0:raise ValueError('Positive gap/current and nonnegative rate required.')
+    factor=2*ratio*math.exp(.5772156649015329);omega=factor*(np.arange(cutoff)+.5)
+    bulk=stability.bulk_gap(ratio);p=math.pi*q/2;bare=np.hypot(omega,delta)
+    s=omega*(1+gamma/bare);d=delta*(1+gamma/bare)
+    for _ in range(40):
+        z=s+1j*p;e=np.sqrt(z*z+d*d);a=np.arcsinh(z/d)
+        g=e.imag/p;f=d*a.imag/p;r=s-omega-gamma*g;t=d-delta-gamma*f
+        gs=(z/e).imag/p;gd=(d/e).imag/p;fs=d*(1/e).imag/p;fd=a.imag/p-gs
+        aa=1-gamma*gs;bb=-gamma*gd;cc=-gamma*fs;dd=1-gamma*fd;det=aa*dd-bb*cc
+        if max(np.max(abs(r)),np.max(abs(t)))<2e-11:break
+        s-=(dd*r-bb*t)/det;d-=(aa*t-cc*r)/det
+        if min(np.min(s),np.min(d))<=0:raise RuntimeError('Nonpositive reference self-energy.')
+    else:raise RuntimeError('Homogeneous reference did not converge.')
+    response=fs*(-bb/det)+fd*(aa/det)
+    velocity,weights=np.polynomial.legendre.leggauss(32)
+    z=s[:,None]+1j*p*velocity;g=z/np.sqrt(z*z+d[:,None]**2)
+    return dict(residual=float(factor*np.sum(delta/np.hypot(omega,bulk)-f)),
+        gap_tangent=float(factor*np.sum(1/np.hypot(omega,bulk)-response)),
+        current=float(-math.sqrt(6)*factor*np.einsum('ij,j->',g.imag,weights*velocity/2)))
+
+
 class BornTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -89,6 +116,17 @@ class BornTests(unittest.TestCase):
             np.testing.assert_allclose(actual[0],clean[0],atol=2e-10,rtol=0)
             np.testing.assert_allclose(actual[2][:,:4].sum(axis=1),clean[2][:,:4].sum(axis=1),atol=2e-10,rtol=0)
             self.assertLess(np.max(abs(actual[1])),1e-13)
+
+    def test_finite_rate_current_matches_independent_homogeneous_reference(self):
+        ratio=.2*9.25/18;gamma=3.095321319166544
+        for delta,q in [(.9009251484621407,1.),(.8309854641181227,1.2315373943312005)]:
+            expected=homogeneous_born_reference(delta,q,ratio,gamma)
+            transport=stability.Transport(self.library,8,8,azimuths=16,gamma=gamma,
+                frequency_rule=stability.matsubara_rule(8))
+            rg,current,jg,_,_,_=transport.evaluate(np.full(3,delta),np.full(3,q),1.,ratio,film=True)
+            self.assertLess(float(np.max(abs(rg-expected['residual']))),2e-9)
+            np.testing.assert_allclose(current,expected['current'],rtol=3e-8,atol=1e-10)
+            np.testing.assert_allclose(jg[:,:3].sum(axis=1),expected['gap_tangent'],rtol=3e-8,atol=1e-10)
 
     def test_usadel_current_and_exact_tangent_dirty_convergence(self):
         gap=.8;ratio=.2;nw=32;errors=[]
@@ -258,6 +296,19 @@ class BornTests(unittest.TestCase):
                 source=2*math.sqrt(6)/math.pi*gap*np.einsum('ij,j->i',phase,direction)
                 errors.append(float(np.linalg.norm((divergence-source)[2:-2])/np.linalg.norm(divergence[2:-2])))
             self.assertLess(errors[-1],.002);self.assertLess(errors[-1],errors[0]/3)
+
+    def test_smooth_mixed_gap_current_reciprocity_refines(self):
+        errors=[]
+        for cells in [8,16]:
+            x=np.linspace(0,4,cells+1);u=x/4;n=len(x)
+            gap=.8+.05*np.cos(math.pi*u);q=.2+.1*np.cos(math.pi*u)
+            _,_,jg,_,jy,_=self.transport(3.,16,6,12).evaluate(gap,q,4,.2,film=True,coordinates=x)
+            weights=np.r_[.5,np.ones(cells-1),.5]*(4/cells)
+            basis=np.array([np.sin(math.pi*u)**2*np.cos(j*math.pi*u) for j in range(3)])
+            left=np.einsum('ai,ij,bj->ab',basis*weights,jy[:,:n],basis)
+            right=-2*math.sqrt(6)/math.pi*np.einsum('ai,ij,bj->ab',basis*weights,jg[:,2*n:],basis).T
+            errors.append(float(np.linalg.norm(left-right)/max(np.linalg.norm(left),np.linalg.norm(right))))
+        self.assertLess(errors[-1],.01);self.assertLess(errors[-1],errors[0]/2)
 
     def test_discrete_matsubara_moments_and_static_stiffness(self):
         nodes,weights=stability.matsubara_rule(8,1000,4)
