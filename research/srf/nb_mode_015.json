@@ -1,0 +1,24 @@
+{
+  "seed": "nb_upper_014.json",
+  "seed_sha256": "6328d69822dba63933df4e3c745266845db0d78febcba1b9eb09e03333bb8745",
+  "qs": 1.5187499999999998,
+  "field_bc0": 1.375961573774333,
+  "field_bct": 1.4380867674407265,
+  "sources": {
+    "nb_mode_015.py": "46c66ee67456bf1233aa61a45f78bab44035b0d20f789643551010cc54e9bbcd",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "wall_seconds": 40.136321417,
+  "wave": 0.125,
+  "modes": {
+    "loaded": {
+      "sign": 1,
+      "logabs": 160.4960661827703
+    }
+  },
+  "failure": {
+    "type": "TimeoutError",
+    "message": "40-second finite-wave pair limit reached."
+  }
+}

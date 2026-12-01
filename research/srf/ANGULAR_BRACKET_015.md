@@ -23,10 +23,16 @@ nb_angular_015.py reads the hashed checkpoint014 angular state, rescales its int
 
 Reproduce from repo root with `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /usr/bin/time -l .venv/bin/python research/srf/nb_angular_015.py`. Deliberately relocate the tracked receipt before replay; default refuses overwrite. Existing Python/NumPy, gfortran/BLAS setup; temporary compilation included, no installation. Inputs are project-generated retained states. Native/output source and seed hashes verified against current bytes; no new rights/privacy exposure.
 
-Science75.441722208s (external75.55s), peak RSS191,922,176bytes (~183.03MiB), zero swaps. With20s development/check allowance and upward rounding, charge96/140s, **44s remain**. Older5s/7s/5s remainders remain separate. Cumulative native charge46403.9638246228s. One scientific job at a time; no scientific job running; Brave, Docker and unrelated workloads untouched. Raw state receipt is modest; no large download.
+Science75.441722208s (external75.55s), peak RSS191,922,176bytes (~183.03MiB), zero swaps. With20s development/check allowance and upward rounding, charge136/140s, **4s remain**. Older5s/7s/5s remainders remain separate. Cumulative native charge46443.9638246228s. One scientific job at a time; no scientific job running; Brave, Docker and unrelated workloads untouched. Raw state receipt is modest; no large download.
 
 Local check: `python -m unittest research.test_srf_matched_grid -v` under single-thread BLAS; results retained in checks_015.txt. Python byte compilation, seed/source hashes and git diff --check passed. Required full public source gate is recorded below after completion. No separate typecheck target.
 
 ## Next decisive test
 
 At the saved24×24-angle positive endpoint Qs1.51875, check small finite waves against their zero-field baselines before narrowing the root further. Then compare a joint finer spatial/angular crossing or an additional angular level to assess actual threshold sensitivity. Current measured nonlinear solve+signature cost is~73s; a single angular signature~17s. A full matched wave pair is therefore plausibly~35–40s on the current laptop, but costs depend on load and are not a complete validated-goal estimate. Prioritize modes over another root digit; the response field barely changes near this turning point.
+
+## Additional finite-wave attempt within the same140s allocation
+
+The remaining budget was used for kxi0=.125 at the saved positive angular endpoint Qs1.51875. The loaded sign is+1 (logabs160.4960661827703). The zero-field baseline calculation was interrupted by the40s alarm before its signature was retained, so no relative sign is available. This is an incomplete paired control, not a passing finite-wave reference. Receipt nb_mode_015.json and runner nb_mode_015.py preserve the attempt, including its timeout. The path reads the exact checkpoint014 angular profile and calls the existing finite-wave stability operator; no nonlinear solve or kernel change. Existing output is rejected before input work.
+
+Mode-stage science40.136321417s, external40.25s, peak RSS194,002,944bytes (~185.02MiB), zero swaps. Combined science115.578043625s;20s development/check allowance and rounding give136/140s charged,4s remain. Cumulative native charge46443.9638246228s. The final focused stale-receipt check includes both new runners. Earlier bracket-only cost and checks are superseded by this combined accounting; all raw receipts remain unchanged. No scientific job remains running.

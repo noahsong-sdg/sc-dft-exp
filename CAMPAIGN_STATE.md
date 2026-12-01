@@ -1,4 +1,4 @@
-> **Checkpoint015:**24×24-angle k=0 sign is negative at Qs1.525, restoring a shifted sampled bracket **1.51875–1.525** (~1.4381Bc(T)). Angular convergence and finite waves near that shifted crossing remain open. [Evidence and next test](research/srf/ANGULAR_BRACKET_015.md). Science75.44s/~183MiB, zero swaps; phase96/140s,44s remain, older5s/7s/5s separate; no scientific job running.
+> **Checkpoint015:**24×24-angle k=0 sign is negative at Qs1.525, restoring a shifted sampled bracket **1.51875–1.525** (~1.4381Bc(T)). Angular convergence and finite waves near that shifted crossing remain open. [Evidence and next test](research/srf/ANGULAR_BRACKET_015.md). Total science115.58s/~185MiB; loaded kxi0=.125 positive but matched baseline timed out, zero swaps; phase136/140s,4s remain, older5s/7s/5s separate; no scientific job running.
 
 > **Checkpoint014 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46548917054) passed at0d4e3f1: 1194 tests in 298.506s, required native compiler checks and moment replay. Angular threshold bracket requires revision.
 
