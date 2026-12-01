@@ -1,3 +1,5 @@
+> **Checkpoint014 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46548917054) passed at0d4e3f1: 1194 tests in 298.506s, required native compiler checks and moment replay. Angular threshold bracket requires revision.
+
 > **Checkpoint014:** spatial refinement retains the inherited zero-wave sign bracket;24×24angular refinement has positive signs at both endpoints, so the old bracket is not angularly converged. [Evidence and revised next test](research/srf/UPPER_ENDPOINTS_014.md). Science200.40s total/~185MiB, zero swaps; charge215s across180s+40s allocations,5s extension remainder, older7s/5s separate; no scientific job running.
 
 > **Checkpoint013 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46545741192) passed at af1a993: 1194 tests in 305.946s, required native compiler checks and moment replay. Refined crossing remains open.
