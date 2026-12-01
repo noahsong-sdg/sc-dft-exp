@@ -22,7 +22,7 @@ def bulk_gap(ratio):
     return (low+high)/2
 
 
-def constrained_eigenmodes(matrix, mass, boundary_rows=()):
+def constrained_eigenmodes(matrix, mass, boundary_rows=(), duals=False):
     """Finite eigenpairs of J v = lambda M v with homogeneous constraints.
 
     Boundary rows of M must vanish. Eliminate the variables with the same
@@ -48,16 +48,44 @@ def constrained_eigenmodes(matrix, mass, boundary_rows=()):
     metric=np.einsum('ij,jk->ik',mass[interior],lift)
     values,reduced=np.linalg.eig(np.linalg.solve(metric,operator))
     order=np.lexsort((values.imag,values.real));values=values[order]
-    vectors=np.einsum('ij,jk->ik',lift,reduced[:,order])
-    vectors/=np.linalg.norm(vectors,axis=0)
+    reduced=reduced[:,order]
+    vectors=np.einsum('ij,jk->ik',lift,reduced)
+    normalization=np.linalg.norm(vectors,axis=0)
+    vectors/=normalization
+    reduced=reduced/normalization
     action=np.einsum('ij,jk->ik',matrix,vectors)
     measured=np.einsum('ij,jk->ik',mass,vectors)*values
     denominator=np.linalg.norm(matrix)+np.abs(values)*np.linalg.norm(mass)
     errors=np.linalg.norm(action-measured,axis=0)/np.maximum(denominator,np.finfo(float).tiny)
-    return dict(values=values,vectors=vectors,backward_errors=errors,
+    result=dict(values=values,vectors=vectors,backward_errors=errors,
                 smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),
                 constraint_error=float(np.max(np.abs(action[boundary]))) if len(boundary) else 0.,
                 mass_condition=float(np.linalg.cond(metric)))
+    if duals:
+        # Duals act on free coordinates: L^H R = I. They are not assumed
+        # equal to the right vectors of this non-Hermitian pencil.
+        left=np.linalg.solve(reduced,np.eye(len(reduced))).conj().T
+        dual_vectors=np.zeros_like(vectors,dtype=complex);dual_vectors[interior]=left
+        weights=np.einsum('ji,jk->ik',dual_vectors.conj(),vectors)
+        result.update(dual_vectors=dual_vectors,
+            basis_condition=float(np.linalg.cond(reduced)),
+            biorthogonality_error=float(np.max(np.abs(weights-np.eye(len(values))))))
+    return result
+
+
+def biorthogonal_match(previous,current,index):
+    """Symmetric dual/right weights, invariant to eigenvector scaling/phase.
+
+    Scores are not probabilities or energy overlaps. Near ties indicate that
+    individual modes are unresolved; callers must refine or track a cluster.
+    """
+    forward=np.einsum('i,ij->j',previous['dual_vectors'][:,index].conj(),current['vectors'])
+    backward=np.einsum('ij,i->j',current['dual_vectors'].conj(),previous['vectors'][:,index])
+    scores=np.sqrt(np.abs(forward*backward))
+    order=np.argsort(scores)[::-1];best=int(order[0])
+    contrast=float((scores[best]-scores[order[1]])/max(scores[best],np.finfo(float).tiny)) if len(order)>1 else 1.
+    return dict(index=best,scores=scores,contrast=contrast,
+                ambiguous=bool(contrast<1e-3))
 
 
 class Transport:
@@ -176,7 +204,7 @@ class HalfSpace:
         return dict(gap=dg,q=dq,field_slope=slope,surface_derivative=surface,
                     interior_residual=float(np.max(np.abs(np.einsum('ij,j->i',jacobian,tangent)+forcing))))
 
-    def eigenmodes(self,profile,wave):
+    def eigenmodes(self,profile,wave,duals=False):
         """Constrained zero-mode continuation pencil, not a variational bound.
 
         Positive gap convention; Maxwell sign follows -d²/dx² at k=0.
@@ -193,7 +221,7 @@ class HalfSpace:
         else:
             mass=np.diag(np.r_[np.ones(n),np.ones(2*n)/scale]);boundary=[n,2*n]
         mass[boundary]=0
-        return constrained_eigenmodes(matrix,mass,boundary)
+        return constrained_eigenmodes(matrix,mass,boundary,duals=duals)
 
     def stability(self,profile,wave):
         n=self.cells;s=self.size
@@ -216,7 +244,7 @@ class Film(HalfSpace):
     def branch_tangent(self,profile):
         raise NotImplementedError('The film needs a separately qualified two-surface branch tangent.')
 
-    def eigenmodes(self,profile,wave):
+    def eigenmodes(self,profile,wave,duals=False):
         raise NotImplementedError('The film needs a separately qualified two-surface pencil.')
 
     def stability(self,profile,wave):

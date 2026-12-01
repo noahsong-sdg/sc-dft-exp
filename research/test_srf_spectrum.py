@@ -16,7 +16,8 @@ class SpectrumTests(unittest.TestCase):
     def test_stale_stability_receipts_are_preserved(self):
         cases=[('spectral_validation',[],'spectral_validation'),
                ('turning_validation',[],'turning_validation'),
-               ('spectral_validation',['--folds'],'fold_wave_validation')]
+               ('spectral_validation',['--folds'],'fold_wave_validation'),
+               ('mode_continuation',[],'mode_continuation')]
         for stem,arguments,receipt in cases:
             with self.subTest(runner=stem,arguments=arguments),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory);root=Path(__file__).parent/'srf'
@@ -28,6 +29,47 @@ class SpectrumTests(unittest.TestCase):
                 self.assertNotEqual(result.returncode,0)
                 self.assertIn('Existing receipt retained',result.stderr)
                 self.assertEqual(output.read_bytes(),stale)
+
+    def test_duals_separate_nearly_parallel_right_modes(self):
+        basis=np.array([[1.,1.],[0.,1e-6]])
+        operator=np.einsum('ij,jk,kl->il',basis,np.diag([1.,2.]),np.linalg.inv(basis))
+        previous=solve(operator,np.eye(2),duals=True)
+        self.assertGreater(abs(np.vdot(previous['vectors'][:,0],previous['vectors'][:,1])),1-1e-10)
+        self.assertLess(previous['biorthogonality_error'],1e-9)
+        left=previous['dual_vectors'].conj().T
+        defect=np.einsum('ij,jk->ik',left,operator)-previous['values'][:,None]*left
+        self.assertLess(np.linalg.norm(defect)/(np.linalg.norm(operator)*np.linalg.norm(left)),1e-14)
+        current={key:value[:,::-1].copy() for key,value in previous.items() if key in ['vectors','dual_vectors']}
+        match=module.biorthogonal_match(previous,current,0)
+        self.assertEqual(match['index'],1)
+        self.assertFalse(match['ambiguous'])
+        np.testing.assert_allclose(match['scores'],[0,1],atol=1e-9)
+        scales=np.array([2j,.1])
+        current['vectors']=current['vectors']*scales
+        current['dual_vectors']=current['dual_vectors']/scales.conj()
+        np.testing.assert_allclose(module.biorthogonal_match(previous,current,0)['scores'],match['scores'],atol=1e-9)
+
+    def test_defective_frame_is_reported_as_ill_conditioned(self):
+        result=solve(np.array([[1.,1.],[0.,1.]]),np.eye(2),duals=True)
+        self.assertGreater(result['basis_condition'],1e12)
+
+    def test_rotated_degenerate_subspace_flags_individual_ambiguity(self):
+        previous=solve(np.eye(2),np.eye(2),duals=True)
+        rotation=np.array([[1.,-1.],[1.,1.]])/np.sqrt(2)
+        current=dict(vectors=rotation,dual_vectors=rotation)
+        match=module.biorthogonal_match(previous,current,0)
+        self.assertTrue(match['ambiguous'])
+        self.assertLess(match['contrast'],1e-14)
+
+    def test_constraint_duals_and_residual_units(self):
+        operator=np.array([[2.,1.,0.],[1.,2.,0.],[1.,-1.,1.]])
+        mass=np.diag([1.,1.,0.]);rows=np.array([-7.,.03,200.])
+        previous=solve(operator,mass,[2],duals=True)
+        current=solve(rows[:,None]*operator,rows[:,None]*mass,[2],duals=True)
+        self.assertLess(previous['biorthogonality_error'],1e-14)
+        match=module.biorthogonal_match(previous,current,0)
+        self.assertEqual(match['index'],0)
+        self.assertFalse(match['ambiguous'])
 
     def test_generalized_symmetric_problem(self):
         mass=np.diag([2.,3.]);operator=np.array([[4.,1.],[1.,6.]])
