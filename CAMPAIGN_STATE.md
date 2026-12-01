@@ -1,3 +1,5 @@
+> **Checkpoint024 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46577239661) passed at5c38f32: 1195 tests in 303.388s, required native compiler checks and moment replay. Zero-/long-wave order remains unresolved in the narrower sampled interval.
+
 > **Checkpoint024:** at retained coarseQs1.5171875,k=0andkxi0=.0625signatures both negative. Their sampled intervals narrow to**1.515625–1.5171875**, but ordering remains unresolved. [Evidence and next decision](research/srf/ORDER_024.md). Science29.27s/~185MiB,zero swaps;phase50/60s,10s remain;older remainders separate;no scientific job running.
 
 > **Checkpoint023 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46576326986) passed at4825bbe: 1195 tests in 245.473s, required native compiler checks and moment replay. Zero-/long-wave crossing order remains unresolved.
