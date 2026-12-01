@@ -1,0 +1,19 @@
+{
+  "authorization": "User do it authorizes requested isolated spatial/angular controls; separately announced300-second bounded pilot",
+  "phase_cap_seconds": 300,
+  "measured_science_seconds": 283.44481125000004,
+  "soft_alarm_seconds": 280,
+  "native_call_alarm_overrun_seconds": 3.4448112500000434,
+  "development_and_test_allowance_seconds": 16,
+  "charge_increment_seconds": 300,
+  "remaining_seconds": 0,
+  "previous_phase_remaining_seconds": 7,
+  "older_phase_remaining_seconds": 5,
+  "remainders_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 45792.9638246228,
+  "cumulative_native_charge_seconds": 46092.9638246228,
+  "receipt_sha256": "cf217429ed49e522d669fba07a08bb17678975800b4a121afffebb9b4222ed56",
+  "max_rss_bytes": 193052672,
+  "swaps": 0,
+  "timer": "      283.60 real       258.83 user         0.87 sys\n           193052672  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               24272  page reclaims\n                4288  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                 743  voluntary context switches\n               75853  involuntary context switches\n       1999358190427  instructions retired\n        782513671042  cycles elapsed\n            23232800  peak memory footprint\n"
+}

@@ -1,3 +1,5 @@
+> **Checkpoint013:** isolated96-cell spatial and24×24-angle bare-Nb controls preserve positive sampled signs at kxi0=0,.125,.5 below the old crossing. Fixed-Q fields shift−0.03763%/−0.000345%; refined upper solve timed out, so crossing convergence remains open. [Evidence and next test](research/srf/REFINEMENT_013.md). Science283.44s/~184MiB, zero swaps; new300s pilot charged fully, older7s/5s separate; no scientific job running.
+
 > **Checkpoint012 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46543872242) passed at68fb1b8: 1194 tests in 306.938s, required native compiler checks and moment replay. Scientific convergence remains open.
 
 > **Checkpoint012:** all six saved-state bare-Nb finite waves (.0625,.125,.25,.5,1,2)/xi0 retain positive signs against matched zero-field baselines. No sampled earlier instability found; reference convergence and stack enhancement remain unqualified. [Result and next gate](research/srf/FINITE_WAVES_012.md). Science99.52s/~189MiB, zero swaps; new120s pilot fully charged, older7s/5s separate. No scientific job running.
