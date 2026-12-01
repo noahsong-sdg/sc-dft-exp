@@ -1,3 +1,5 @@
+> **Checkpoint016:** at shifted angular positive endpoint Qs1.51875, kxi0=.0625 and.125 both retain positive loaded/zero-field relative signs. The missing.125 baseline is complete; global wave search and angular convergence remain open. [Evidence and next gate](research/srf/SMALL_WAVES_016.md). Science46.89s; phase67/100s,33s remain; older4s/5s/7s/5s separate; no scientific job running.
+
 > **Checkpoint015 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46550368062) passed at5dd129c: 1194 tests in 247.316s, required native compiler checks and moment replay. Shifted angular bracket restored; matched finite-wave control incomplete.
 
 > **Checkpoint015:**24×24-angle k=0 sign is negative at Qs1.525, restoring a shifted sampled bracket **1.51875–1.525** (~1.4381Bc(T)). Angular convergence and finite waves near that shifted crossing remain open. [Evidence and next test](research/srf/ANGULAR_BRACKET_015.md). Total science115.58s/~185MiB; loaded kxi0=.125 positive but matched baseline timed out, zero swaps; phase136/140s,4s remain, older5s/7s/5s separate; no scientific job running.

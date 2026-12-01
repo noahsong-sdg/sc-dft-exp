@@ -1,0 +1,44 @@
+{
+  "seed": "nb_upper_014.json",
+  "seed_sha256": "6328d69822dba63933df4e3c745266845db0d78febcba1b9eb09e03333bb8745",
+  "qs": 1.5187499999999998,
+  "field_bc0": 1.375961573774333,
+  "field_bct": 1.4380867674407265,
+  "sources": {
+    "nb_modes_016.py": "bae877d0443adef506a8586a6d947e23097facb31a3f95b7c94c35fa1a167e04",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "wall_seconds": 46.888396084,
+  "retained_mode_sha256": "4cafea2838c79e2642497fe6f61d4072f9532c8c0e0be6f217c38cabdff40705",
+  "modes": [
+    {
+      "wave": 0.125,
+      "loaded": {
+        "sign": 1,
+        "logabs": 160.4960661827703
+      },
+      "loaded_reused": true,
+      "zero_field": {
+        "sign": 1,
+        "logabs": 170.86556543213035,
+        "wall_seconds": 15.081287708
+      },
+      "relative_sign": 1
+    },
+    {
+      "wave": 0.0625,
+      "loaded": {
+        "sign": 1,
+        "logabs": 128.61222148375262,
+        "wall_seconds": 15.219737082999998
+      },
+      "zero_field": {
+        "sign": 1,
+        "logabs": 141.16888026388477,
+        "wall_seconds": 14.363709041999996
+      },
+      "relative_sign": 1
+    }
+  ]
+}
