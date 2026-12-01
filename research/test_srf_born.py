@@ -236,3 +236,17 @@ class BornTests(unittest.TestCase):
             source=2*math.sqrt(6)/math.pi*gap*np.einsum('ij,j->i',phase,direction)
             interior=slice(2,-2)
             self.assertLess(np.linalg.norm((divergence-source)[interior])/np.linalg.norm(divergence[interior]),1e-9)
+
+    def test_nonuniform_born_current_conservation_refines(self):
+        for gamma in [3.,80.]:
+            errors=[]
+            for cells in [8,16]:
+                x=np.linspace(0,4,cells+1);gap=.8+.1*np.cos(math.pi*x/4)**2
+                q=.2+.1*np.cos(math.pi*x/4)**2;wave=.4
+                direction=np.r_[.1*np.cos(math.pi*x/4),np.sin(math.pi*x/4),.2*np.cos(math.pi*x/4)]
+                _,_,_,jx,jy,phase=self.transport(gamma,16,6,12).evaluate(gap,q,4,.2,wave,True,x)
+                normal=np.einsum('ij,j->i',jx,direction);parallel=np.einsum('ij,j->i',jy,direction)
+                divergence=np.einsum('ij,j->i',stability.difference(x)[0],normal)-wave*parallel
+                source=2*math.sqrt(6)/math.pi*gap*np.einsum('ij,j->i',phase,direction)
+                errors.append(float(np.linalg.norm((divergence-source)[2:-2])/np.linalg.norm(divergence[2:-2])))
+            self.assertLess(errors[-1],.002);self.assertLess(errors[-1],errors[0]/3)

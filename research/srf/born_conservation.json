@@ -1,0 +1,205 @@
+{
+  "identity": "D_x delta j_x - k delta j_y = (2 sqrt(6)/pi) Delta delta R_phase",
+  "settings": {
+    "length": 4.0,
+    "ratio": 0.2,
+    "wave": 0.4,
+    "frequencies": 16,
+    "angles": 6,
+    "azimuths": 12,
+    "uniform_gap": 0.8,
+    "uniform_q": 0.2,
+    "direction": "[.1 cos(pi x/4), sin(pi x/4), .2 cos(pi x/4)]",
+    "norm": "relative Euclidean norm on nodes 2:-2"
+  },
+  "original": {
+    "commit": "ef7236e",
+    "results": {
+      "sources": {
+        "response.f90": "a0c557f2963066fa6d92d4e81c7b222fc7a078910720e13f39f877ec50e3be3b",
+        "stability.py": "4255f8d48cab744f876189d5c014258611f69b0fc564012dd690d53ec47eccda"
+      },
+      "expected_coefficient": 1.559393602467352,
+      "cases": [
+        {
+          "gamma": 0.0,
+          "cells": 8,
+          "coefficient_fit": 1.3734869113666497,
+          "relative_identity_error": 0.13535381339434904,
+          "scale": 0.5015666544184705
+        },
+        {
+          "gamma": 0.0,
+          "cells": 16,
+          "coefficient_fit": 1.506513680451842,
+          "relative_identity_error": 0.03510085749745738,
+          "scale": 1.0392271934796087
+        },
+        {
+          "gamma": 0.0,
+          "cells": 32,
+          "coefficient_fit": 1.5454228180206537,
+          "relative_identity_error": 0.00904010493684284,
+          "scale": 1.682717601271306
+        },
+        {
+          "gamma": 3.0,
+          "cells": 8,
+          "coefficient_fit": 1.1915416289778833,
+          "relative_identity_error": 0.3087197080094546,
+          "scale": 0.21760866312237892
+        },
+        {
+          "gamma": 3.0,
+          "cells": 16,
+          "coefficient_fit": 1.445002833342824,
+          "relative_identity_error": 0.07916301655568463,
+          "scale": 0.4561296667526875
+        },
+        {
+          "gamma": 3.0,
+          "cells": 32,
+          "coefficient_fit": 1.528309599950351,
+          "relative_identity_error": 0.02033881265891002,
+          "scale": 0.7405069244035579
+        },
+        {
+          "gamma": 80.0,
+          "cells": 8,
+          "coefficient_fit": 0.2622503151554049,
+          "relative_identity_error": 4.946164224061626,
+          "scale": 0.01358603343402527
+        },
+        {
+          "gamma": 80.0,
+          "cells": 16,
+          "coefficient_fit": 0.6902630654262658,
+          "relative_identity_error": 1.2591289929853464,
+          "scale": 0.028683969414383413
+        },
+        {
+          "gamma": 80.0,
+          "cells": 32,
+          "coefficient_fit": 1.1787715796378468,
+          "relative_identity_error": 0.3228972356851361,
+          "scale": 0.0466528209536704
+        }
+      ]
+    }
+  },
+  "isolation": {
+    "parent_commit": "ef7236e",
+    "compiled_source_sha256": "711c254ff4cf9101ef3bf1f71761821edd44fe2bdf10cd36182b7bfe3d3c8f26",
+    "patch": "--- a/research/srf/response.f90\n+++ b/research/srf/response.f90\n@@ -310,7 +310,7 @@\n  v(:,dir)=v0(:,dir)+local;f0(:,dir)=gap*(1-v0(:,dir)**2)-2*w0*v0(:,dir)\n enddo\n do iteration=1,20\n- res=matmul(stream,reshape(v-v0,[m]))-reshape(spread(d,2,2)*(1-v*v)-2*spread(w,2,2)*v-f0,[m])\n+ res=matmul(stream,reshape(v,[m]))-reshape(spread(d,2,2)*(1-v*v)-2*spread(w,2,2)*v,[m])\n  res(1)=v(0,1)-v(0,2);res(m)=v(n,2)-v0(n,2)\n  if(film/=0)res(m)=v(n,2)-v(n,1)\n  norm=maxval(abs(res))\n@@ -329,8 +329,8 @@\n  oldnorm=norm\n  do backtrack=0,12\n   trial=v+reshape(step(:,1),[nn,2])/2**backtrack\n-  res=matmul(stream,reshape(trial-v0,[m])) &\n-   -reshape(spread(d,2,2)*(1-trial*trial)-2*spread(w,2,2)*trial-f0,[m])\n+  res=matmul(stream,reshape(trial,[m])) &\n+   -reshape(spread(d,2,2)*(1-trial*trial)-2*spread(w,2,2)*trial,[m])\n   res(1)=trial(0,1)-trial(0,2);res(m)=trial(n,2)-v0(n,2)\n   if(film/=0)res(m)=trial(n,2)-trial(n,1)\n   if(maxval(abs(res))<oldnorm)exit\n@@ -394,7 +394,7 @@\n    enddo\n   enddo\n  enddo\n- clean(:,:6*nn)=0;rhs=rhs-rhs0+matmul(op0,clean)\n+ clean(:,:6*nn)=0\n  call born_boundary(n,film,op)\n  do h=0,1\n   rhs(h*m+1,:)=0;rhs((h+1)*m,:)=0\n",
+    "results": {
+      "expected_coefficient": 1.559393602467352,
+      "cases": [
+        {
+          "gamma": 3.0,
+          "cells": 8,
+          "coefficient_fit": 1.559393602467368,
+          "relative_identity_error": 1.0495396965371507e-14,
+          "scale": 0.2295913069225616
+        },
+        {
+          "gamma": 3.0,
+          "cells": 16,
+          "coefficient_fit": 1.5593936024673682,
+          "relative_identity_error": 1.047780638680806e-14,
+          "scale": 0.46193335287900406
+        },
+        {
+          "gamma": 3.0,
+          "cells": 32,
+          "coefficient_fit": 1.5593936024673718,
+          "relative_identity_error": 1.2925214333743268e-14,
+          "scale": 0.7427761269922888
+        },
+        {
+          "gamma": 80.0,
+          "cells": 8,
+          "coefficient_fit": 1.5593936024676163,
+          "relative_identity_error": 1.7007231462092527e-13,
+          "scale": 0.014357984568574202
+        },
+        {
+          "gamma": 80.0,
+          "cells": 16,
+          "coefficient_fit": 1.559393602467627,
+          "relative_identity_error": 1.7909316882456496e-13,
+          "scale": 0.029069982960863338
+        },
+        {
+          "gamma": 80.0,
+          "cells": 32,
+          "coefficient_fit": 1.5593936024676849,
+          "relative_identity_error": 2.1817890914003288e-13,
+          "scale": 0.046805919891633525
+        }
+      ],
+      "parent_sources": {
+        "response.f90": "a0c557f2963066fa6d92d4e81c7b222fc7a078910720e13f39f877ec50e3be3b",
+        "stability.py": "4255f8d48cab744f876189d5c014258611f69b0fc564012dd690d53ec47eccda"
+      }
+    }
+  },
+  "conserving_nonuniform": {
+    "commit": "2b261a7",
+    "background": "gap=.8+.1 cos(pi x/4)^2; q=.2+.1 cos(pi x/4)^2",
+    "results": {
+      "sources": {
+        "response.f90": "3d8c56c0d5e2510e56d3d1470ae3c38d0d90ca144d8083f316e93d9f3ed74fbe",
+        "stability.py": "4255f8d48cab744f876189d5c014258611f69b0fc564012dd690d53ec47eccda"
+      },
+      "expected_coefficient": 1.559393602467352,
+      "cases": [
+        {
+          "gamma": 3.0,
+          "cells": 8,
+          "coefficient_fit": 1.5674564823658252,
+          "relative_identity_error": 0.0057890792541580695,
+          "scale": 0.22358862566608492
+        },
+        {
+          "gamma": 3.0,
+          "cells": 16,
+          "coefficient_fit": 1.5599465780672148,
+          "relative_identity_error": 0.001106972830989875,
+          "scale": 0.4659731459188494
+        },
+        {
+          "gamma": 3.0,
+          "cells": 32,
+          "coefficient_fit": 1.5593974376534248,
+          "relative_identity_error": 0.00027796140139314704,
+          "scale": 0.7602816977667044
+        },
+        {
+          "gamma": 80.0,
+          "cells": 8,
+          "coefficient_fit": 1.5672250914950756,
+          "relative_identity_error": 0.005802401350908146,
+          "scale": 0.013242700484987007
+        },
+        {
+          "gamma": 80.0,
+          "cells": 16,
+          "coefficient_fit": 1.5597103592884185,
+          "relative_identity_error": 0.001145738268965479,
+          "scale": 0.028412957997389805
+        },
+        {
+          "gamma": 80.0,
+          "cells": 32,
+          "coefficient_fit": 1.559321610068235,
+          "relative_identity_error": 0.000298952455591828,
+          "scale": 0.04695495291209612
+        }
+      ]
+    }
+  },
+  "cost_seconds": {
+    "original": 50.55,
+    "conserving_nonuniform": 39.53
+  }
+}
