@@ -1,4 +1,4 @@
-#32×32 angular endpoint control017 — bracket fails again
+# 32×32 angular endpoint control017 — bracket fails again
 
 ## Decision: revise reference convergence strategy
 
@@ -32,3 +32,5 @@ Local focused stale-receipt regression results are retained in checks_017.txt. S
 ## Cheapest next decisive work
 
 At32×32angles, first solve/check Qs1.5125 using the nearest saved32×32profile. If positive, this restores a candidate sign bracket1.5125–1.51875; otherwise move outward before narrowing. Then compare actual crossing locations/field maxima across angular levels, with mode checks on a common demonstrably positive state. Do not keep using small fixed-Q field shifts as threshold-convergence evidence. If the crossing continues to oscillate, inspect quadrature sensitivity and near-root conditioning before investing in higher resolutions or coating optimization. The current measured nonlinear solve plus k=0signature is~111–114s; one new point requires roughly a two-minute scientific pilot under comparable load. A broader validated-goal cost is still not tightly bounded. The remaining allocation is insufficient for that next nonlinear point, so no additional scientific job was started.
+
+Final source gate: [CI46552778539](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46552778539) passed at6d42a39: 1194 tests in 205.387s. Required native compiler checks and committed moment replay passed. Local focused stale-receipt regression1test/25runner subcases passed in2.029s. Current source/two-seed hash checks, Python byte compilation and git diff --check passed. No separate typecheck target. Code checks do not resolve angular threshold sensitivity.

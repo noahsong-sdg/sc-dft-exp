@@ -1,3 +1,5 @@
+> **Checkpoint017 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46552778539) passed at6d42a39: 1194 tests in 205.387s, required native compiler checks and moment replay. Angular convergence remains unresolved.
+
 > **Checkpoint017:**32×32-angle signs are negative at both Qs1.51875/1.525; the24×24bracket fails further angular refinement. Field shift at lower point~−0.0214%, so small field changes do not establish threshold convergence. [Evidence and revised route](research/srf/ANGLES_017.md). Science226.60s/~184MiB, zero swaps; phase247/300s,53s remain; older33s/4s/5s/7s/5s separate; no scientific job running.
 
 > **Checkpoint016 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46551386463) passed at5839d13: 1194 tests in 215.845s, required native compiler checks and moment replay. Small-wave baseline gap closed; angular convergence remains open.
