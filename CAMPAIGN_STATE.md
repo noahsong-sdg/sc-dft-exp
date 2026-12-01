@@ -1,3 +1,5 @@
+> **Checkpoint016 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46551386463) passed at5839d13: 1194 tests in 215.845s, required native compiler checks and moment replay. Small-wave baseline gap closed; angular convergence remains open.
+
 > **Checkpoint016:** at shifted angular positive endpoint Qs1.51875, kxi0=.0625 and.125 both retain positive loaded/zero-field relative signs. The missing.125 baseline is complete; global wave search and angular convergence remain open. [Evidence and next gate](research/srf/SMALL_WAVES_016.md). Science46.89s; phase67/100s,33s remain; older4s/5s/7s/5s separate; no scientific job running.
 
 > **Checkpoint015 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46550368062) passed at5dd129c: 1194 tests in 247.316s, required native compiler checks and moment replay. Shifted angular bracket restored; matched finite-wave control incomplete.
