@@ -448,30 +448,47 @@ real(dp),intent(in)::gap(0:n),q(0:n),x(0:n)
 real(dp),intent(out)::rg(0:n),jy(0:n),jg(0:n,3*(n+1)),jx(0:n,3*(n+1)), &
  jyy(0:n,3*(n+1)),phase(0:n,3*(n+1))
 integer(c_int),intent(out)::status
-real(dp)::sigma(2,0:n),trial(2,0:n),res(2*(n+1)),rhs(2*(n+1)),a(2*(n+1),2*(n+1)), &
- cur(0:n),factor,om,norm,oldnorm,seed_scale
-complex(dp)::av(3,0:n),jac(6*(n+1),9*(n+1)),jn(0:n,9*(n+1)),jc(0:n,9*(n+1)), &
- z(6*(n+1),6*(n+1)),ds(6*(n+1),3*(n+1)),total(6*(n+1),3*(n+1))
-integer::nn,iw,iteration,backtrack,i,j,info,piv(6*(n+1))
-if(gamma<0)then
+real(dp)::omega(0:nw-1),weights(0:nw-1),factor
+integer::iw
+if(gamma<0._dp)then
  status=2;return
 endif
 if(gamma<=0._dp)then
  call response(n,nmu,nphi,nw,tr,length,film,wave,bulk,gap,q,x,rg,jy,jg,jx,jyy,phase,status)
  return
 endif
+factor=2*tr*exp(.5772156649015329_dp);weights=factor
+omega=[(factor*(iw+.5_dp),iw=0,nw-1)]
+call response_born_quadrature(n,nmu,nphi,nw,tr,length,film,wave,bulk,gamma,gap,q,x, &
+ rg,jy,jg,jx,jyy,phase,omega,weights,status)
+end subroutine
+subroutine response_born_quadrature(n,nmu,nphi,nw,tr,length,film,wave,bulk,gamma,gap,q,x,rg,jy,jg,jx,jyy,phase,omega,weights,status) bind(C)
+integer(c_int),value::n,nmu,nphi,nw,film
+real(dp),value::tr,length,wave,bulk,gamma
+real(dp),intent(in)::gap(0:n),q(0:n),x(0:n),omega(0:nw-1),weights(0:nw-1)
+real(dp),intent(out)::rg(0:n),jy(0:n),jg(0:n,3*(n+1)),jx(0:n,3*(n+1)), &
+ jyy(0:n,3*(n+1)),phase(0:n,3*(n+1))
+integer(c_int),intent(out)::status
+real(dp)::sigma(2,0:n),trial(2,0:n),res(2*(n+1)),rhs(2*(n+1)),a(2*(n+1),2*(n+1)), &
+ cur(0:n),om,norm,oldnorm,seed_scale
+complex(dp)::av(3,0:n),jac(6*(n+1),9*(n+1)),jn(0:n,9*(n+1)),jc(0:n,9*(n+1)), &
+ z(6*(n+1),6*(n+1)),ds(6*(n+1),3*(n+1)),total(6*(n+1),3*(n+1))
+integer::nn,iw,iteration,backtrack,i,j,info,piv(6*(n+1))
+if(gamma<0.or.tr<=0.or.length<=0)then
+ status=2;return
+endif
 status=0
-nn=n+1;factor=2*tr*exp(.5772156649015329_dp)
+nn=n+1
 rg=0;jy=0;jg=0;jx=0;jyy=0;phase=0
 ! Seed low frequencies from the neighboring converged high-frequency state.
 do iw=nw-1,0,-1
- om=(iw+.5_dp)*factor
+ om=omega(iw)
  if(iw==nw-1)then
   sigma(1,:)=gamma*om/sqrt(om*om+bulk*bulk)
   sigma(2,:)=gamma*gap/sqrt(om*om+bulk*bulk)
  else
-  seed_scale=sqrt(((om+factor)**2+bulk*bulk)/(om*om+bulk*bulk))
-  sigma(1,:)=sigma(1,:)*seed_scale*om/(om+factor)
+  seed_scale=sqrt((omega(iw+1)**2+bulk*bulk)/(om*om+bulk*bulk))
+  sigma(1,:)=sigma(1,:)*seed_scale*om/omega(iw+1)
   sigma(2,:)=sigma(2,:)*seed_scale
  endif
  do iteration=1,30
@@ -525,13 +542,13 @@ do iw=nw-1,0,-1
   status=6;return
  endif
  total=jac(:,6*nn+1:)+matmul(jac(:,:6*nn),ds)
- rg=rg+factor*(gap/sqrt(om*om+bulk*bulk)-real(av(2,:),dp));jy=jy+factor*cur
- jg=jg-factor*real(total(nn+1:2*nn,:),dp)
- phase=phase-factor*aimag(total(4*nn+1:5*nn,:))
- jx=jx+factor*aimag(jn(:,6*nn+1:)+matmul(jn(:,:6*nn),ds))
- jyy=jyy+factor*aimag(jc(:,6*nn+1:)+matmul(jc(:,:6*nn),ds))
+ rg=rg+weights(iw)*(gap/sqrt(om*om+bulk*bulk)-real(av(2,:),dp));jy=jy+weights(iw)*cur
+ jg=jg-weights(iw)*real(total(nn+1:2*nn,:),dp)
+ phase=phase-weights(iw)*aimag(total(4*nn+1:5*nn,:))
+ jx=jx+weights(iw)*aimag(jn(:,6*nn+1:)+matmul(jn(:,:6*nn),ds))
+ jyy=jyy+weights(iw)*aimag(jc(:,6*nn+1:)+matmul(jc(:,:6*nn),ds))
  do i=1,nn
-  jg(i-1,i)=jg(i-1,i)+factor/sqrt(om*om+bulk*bulk)
+  jg(i-1,i)=jg(i-1,i)+weights(iw)/sqrt(om*om+bulk*bulk)
  enddo
 enddo
 end subroutine

@@ -250,3 +250,34 @@ class BornTests(unittest.TestCase):
                 source=2*math.sqrt(6)/math.pi*gap*np.einsum('ij,j->i',phase,direction)
                 errors.append(float(np.linalg.norm((divergence-source)[2:-2])/np.linalg.norm(divergence[2:-2])))
             self.assertLess(errors[-1],.002);self.assertLess(errors[-1],errors[0]/3)
+
+    def test_discrete_matsubara_moments_and_static_stiffness(self):
+        nodes,weights=stability.matsubara_rule(8,1000,4)
+        self.assertTrue(np.all(np.diff(nodes)>0));self.assertTrue(np.all(weights>0))
+        for degree in range(8):
+            expected=np.sum((np.arange(1000)/1000)**degree)
+            self.assertAlmostEqual(float(np.sum(weights*(nodes/1000)**degree)),float(expected),places=10)
+        factor=2*(.2*9.25/18)*math.exp(.5772156649015329)
+        omega=factor*(np.arange(8192)+.5);energy=np.hypot(omega,.8)
+        for gamma in [.1,3.,80.]:
+            exact=factor*np.sum(.8**2/(energy**2*(energy+gamma)));errors=[]
+            for order in [3,4,6]:
+                nodes,weights=stability.matsubara_rule(8,8192,order);e=np.hypot(factor*(nodes+.5),.8)
+                errors.append(abs(float(factor*np.sum(weights*.8**2/(e**2*(e+gamma))))-exact))
+            self.assertLess(errors[-1],1e-8);self.assertTrue(all(b<a/10 for a,b in zip(errors,errors[1:])))
+        for arguments in [(0,64,4),(8,4,4),(8,64,0)]:
+            with self.assertRaises(ValueError):stability.matsubara_rule(*arguments)
+
+    def test_quadrature_transport_matches_direct_sum_and_tangents(self):
+        rule=stability.matsubara_rule(8,256,6)
+        for gamma in [3.,80.]:
+            gap=np.full(3,.8);q=np.full(3,math.sqrt(12*gamma*.1)/math.pi)
+            direct=self.transport(gamma,256).evaluate(gap,q,1.,wave=.3,film=True)
+            model=stability.Transport(self.library,4,azimuths=8,gamma=gamma,frequency_rule=rule)
+            compressed=model.evaluate(gap,q,1.,wave=.3,film=True)
+            for a,b in zip(compressed,direct):np.testing.assert_allclose(a,b,atol=2e-8,rtol=2e-7)
+
+    def test_quadrature_rejects_invalid_native_inputs(self):
+        for gamma,rule in [(0.,([0.,1.],[1.,1.])),(1.,([0.,1.],[1.])),
+            (1.,([1.,0.],[1.,1.])),(1.,([0.,1.],[1.,-1.])),(1.,([0.,1.],[1.,float('nan')]))]:
+            with self.assertRaises(ValueError):stability.Transport('unused',gamma=gamma,frequency_rule=rule)
