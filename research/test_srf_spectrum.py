@@ -1,5 +1,12 @@
 """Constrained generalized spectra: multiplicity, complex modes and covariance."""
 import importlib.util
+import hashlib
+import json
+import runpy
+import types
+import contextlib
+import io
+from unittest.mock import patch
 import subprocess
 import sys
 import tempfile
@@ -18,7 +25,8 @@ class SpectrumTests(unittest.TestCase):
                ('turning_validation',[],'turning_validation'),
                ('spectral_validation',['--folds'],'fold_wave_validation'),
                ('mode_continuation',[],'mode_continuation'),
-               ('mode_continuation',['--audit'],'mode_continuation_admission')]
+               ('mode_continuation',['--audit'],'mode_continuation_admission'),
+               ('adaptive_continuation',[],'adaptive_continuation')]
         for stem,arguments,receipt in cases:
             with self.subTest(runner=stem,arguments=arguments),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory);root=Path(__file__).parent/'srf'
@@ -112,6 +120,42 @@ class SpectrumTests(unittest.TestCase):
             return dict(parameter=q,**solve(np.diag([q,-q]),np.eye(2),duals=True))
         with self.assertRaisesRegex(RuntimeError,'Unresolved mode/cluster'):
             module.adaptive_mode_step(evaluate(-1),0,1,evaluate,max_depth=1)
+
+    def test_adaptive_driver_retains_saved_anchor_and_exact_sampled_zero(self):
+        for threshold in [1.2,1.5]:
+            with self.subTest(root=threshold),tempfile.TemporaryDirectory() as directory:
+                target=Path(directory);root=Path(__file__).parent/'srf'
+                for name in ['adaptive_continuation.py','stability.py','response.f90']:
+                    (target/name).write_bytes((root/name).read_bytes())
+                def profile(q):
+                    return dict(gap=np.ones(2),q=np.full(2,q),state=np.array([q]),history=[0.],field=2-(q-1)**2)
+                def packed(q):
+                    return {k:np.asarray(v).tolist() for k,v in profile(q).items()}
+                class FakeHalfSpace:
+                    def __init__(self,*args,**kwargs):pass
+                    def solve(self,q,seed):return profile(q)
+                    def eigenmodes(self,p,wave,duals=False):
+                        return solve(np.diag([threshold-p['q'][0],3.]),np.eye(2),duals=duals)
+                pins={'response.f90':hashlib.sha256((target/'response.f90').read_bytes()).hexdigest()}
+                raw=dict(sources=pins,trace=[dict(wave=.0625,index=0,values_real=[threshold-1,3.],
+                    values_imag=[0.,0.],vector_real=[1.,0.],vector_imag=[0.,0.],dual_real=[1.,0.],dual_imag=[0.,0.])])
+                (target/'mode_continuation.json').write_text(json.dumps(raw))
+                admission=dict(pilot_admitted=True,input_sha256=hashlib.sha256((target/'mode_continuation.json').read_bytes()).hexdigest())
+                (target/'mode_continuation_admission.json').write_text(json.dumps(admission))
+                old=packed(1);old.pop('field') # Existing persisted schema stores field at the outer level.
+                turning=dict(sources=pins,cases=[dict(nmu=24,turning_point=dict(qs=1.,field=2.,profile=old))])
+                (target/'turning_validation.json').write_text(json.dumps(turning))
+                quadrature=dict(sources=pins,bare_nb=[dict(nmu=24,qs=2.,profile=packed(2))])
+                (target/'quadrature_validation.json').write_text(json.dumps(quadrature))
+                fake=types.SimpleNamespace(HalfSpace=FakeHalfSpace,Transport=lambda *a,**k:None,
+                    KAPPA=.7,adaptive_mode_step=module.adaptive_mode_step)
+                with patch.dict(sys.modules,{'stability':fake}),patch.object(sys,'argv',['runner','--worker']),patch('subprocess.run'),contextlib.redirect_stdout(io.StringIO()):
+                    runpy.run_path(str(target/'adaptive_continuation.py'),run_name='__main__')
+                result=json.loads((target/'adaptive_continuation.json').read_text())
+                self.assertNotIn('failure',result)
+                low,high=result['local_zero_qs']
+                self.assertLessEqual(low,threshold);self.assertGreaterEqual(high,threshold)
+                if threshold==1.5:self.assertEqual([low,high],[1.5,1.5])
 
     def test_generalized_symmetric_problem(self):
         mass=np.diag([2.,3.]);operator=np.array([[4.,1.],[1.,6.]])

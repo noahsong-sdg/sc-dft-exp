@@ -37,7 +37,9 @@ def main():
         sources={name:hashlib.sha256((root/name).read_bytes()).hexdigest()
                  for name in ['adaptive_continuation.py','stability.py','response.f90']},
         k0_qs=point['qs'],k0_field=point['field'],evaluations=[],segments=[])
-    profiles={point['qs']:{k:np.array(v) for k,v in point['profile'].items()}}
+    anchor_profile={k:np.array(v) for k,v in point['profile'].items()}
+    anchor_profile['field']=point['field']
+    profiles={point['qs']:anchor_profile}
     cache={point['qs']:start}
     def save():
         result['wall_seconds']=time.monotonic()-started
@@ -72,6 +74,13 @@ def main():
                     dict(qs=n['frame']['parameter'],index=n['index'],value_real=float(n['frame']['values'][n['index']].real),
                          value_imag=float(n['frame']['values'][n['index']].imag),contrast=n['match']['contrast']) for n in step['nodes']]))
                 nodes=[lower,*step['nodes']];brackets=[]
+                zeros=[node for node in nodes if node['frame']['values'][node['index']]==0]
+                if zeros:
+                    qs=zeros[0]['frame']['parameter']
+                    result['local_zero_qs']=[qs,qs]
+                    result['local_zero_fields']=[float(profiles[qs]['field'])]*2
+                    result['exact_sampled_zero']=True
+                    save();break
                 for a,b in zip(nodes,nodes[1:]):
                     va=a['frame']['values'][a['index']];vb=b['frame']['values'][b['index']]
                     if max(abs(va.imag),abs(vb.imag))>1e-8:raise RuntimeError('Tracked branch is not real at pilot resolution.')
