@@ -1,6 +1,6 @@
 # Milestone 2 — constrained spectra and conditioned continuation
 
-**Status: sampled finite-wave matching supported; full stability acceptance open.** This builds on the Gauss–Legendre PR. No dirty-coating prediction, energy-eigenvalue interpretation or archival is claimed.
+**Status: local finite-wave zero bracketed; full stability acceptance open.** This builds on the Gauss–Legendre PR. No dirty-coating prediction, energy-eigenvalue interpretation or archival is claimed.
 
 ## Root cause and focused implementation
 
@@ -33,10 +33,18 @@ At the retained μ=24 maximum (φ=32,64 cells/64 frequencies), the finite-wave a
 
 Biorthogonality errors stay below5.1×10⁻¹⁴. Both matches survive the corrected cluster check. Earlier μ=16 controls at the same waves are also positive. This supports the sampled finite-wave path; **connection to k=0, intermediate crossings, first-instability order and global wave minimization remain unproved**. Other complex modes are retained.
 
+Adaptive Qs steps now compare the direct label with the label obtained through a midpoint, halving on ambiguity or disagreement. Synthetic tests exercise label disagreement, an even root and unresolved degeneracy. This checks sampled consistency, not absence of missed roots.
+
+At kxi0=.0625, four refinements bracket a real zero at **Qs=1.518464530–1.518559686**, with eigenvalues **+1.4713×10⁻⁵/−6.6873×10⁻⁵**. All direct/midpoint labels agree (minimum contrast.9616); new-frame conditions≤272, duality errors≤1.45×10⁻¹⁴ and backward errors≤4.25×10⁻¹⁶. Endpoint fields are1.375586431/1.375586177 Bc(0). These are observed numerical diagnostics, not physical error bounds.
+
+Crucially, this zero is **beyond the retained k=0 field maximum** at Qs=1.517227491. Applied field decreases along this post-fold branch; its slightly lower field does not establish an earlier physically accessible instability. This resolves a local label/crossing ambiguity, not the first instability.
+
 ## Verification and reproduction
 
-34 focused tests pass in8.951s: generalized/constraint spectra, even roots, nonnormal duals, phase/rescaling invariance, defective frames, rotated and unchanged degeneracies, native derivatives and stale receipts. [Full CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46589233489) at `3f67cdb` passes1,212 tests in216.981s (10 skipped), native compiler checks and moment replay; byte compilation/diff checks pass. No separate typecheck target exists.
+38 focused tests pass in11.208s. Driver regressions first reproduced two failures: a saved anchor stores its field outside the nested profile, and a sampled exact zero has no strict sign-change pair. The fixes retain that outer field and record an exact-zero bracket directly. Both avoid changing nonlinear/spectral calculations or historical data; no schema migration or arbitrary zero tolerance is needed. Byte compilation and diff checks pass. Full CI for final source is pending; no separate typecheck target exists.
 
-The native pilot cost77.07s/178.56MiB peak RSS,zero swaps. `mode_continuation.json` was produced at67f18be with source pins verified before the admission correction. `mode_continuation_admission.json` rechecks its saved scores and full eigenvalues with corrected source pins; no native recomputation is needed. Reproduce with single-threaded `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/mode_continuation.py`, then `--audit`, deliberately relocating existing outputs first. Use the producing commit for exact historical source replay. Parent deadline30minutes; outputs are atomic and overwrite-protected.
+The adaptive pilot used399.86s/181.42MiB peak RSS, zero swaps and five native evaluations, reusing the endpoint profile. `adaptive_continuation.json` input hashes and all producer source hashes were verified against commit4b17bf7. The later driver edge-case corrections do not affect this run: its bracket never retained the initial anchor and no sampled eigenvalue was exactly zero. Previous finite-wave pilot:77.07s/178.56MiB.
 
-Next: adaptive parameter steps with step-halving/cluster checks, connect the finite-wave anchor to the k=0 tangent, then locate first zeros versus Qs and minimize over k. Numerical/model gates remain open; parked pre-SRF files stay untouched.
+Reproduce with single-threaded `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/adaptive_continuation.py`, deliberately relocating the existing output first. Use4b17bf7 for exact historical source replay; corrected source handles the regression cases. Parent deadline30minutes, native-evaluation cap10, atomic overwrite-protected outputs.
+
+Next: connect the finite-wave anchor toward the k=0 tangent and test the increasing-field branch before further local post-fold refinement, then establish first zeros and minimize over k. Numerical/model gates remain open; parked pre-SRF files stay untouched.
