@@ -25,10 +25,22 @@ Both eigenvectors align with the nonlinear branch tangent to roundoff. Original 
 
 Earlier finite-k microscopic/independent GL selected zero-mode changes agree across matched momentum pairs at .98/.99 Tc. Neither those sampled points nor these local maxima establish the first instability or global minimum over k.
 
+## Small finite-wave control at the retained maxima
+
+No profile solve is repeated. At fixed φ=32, the lowest eigenvalues of the chosen pencil are real and positive:
+
+|kxi0|μ=16|μ=24|
+|---|---:|---:|
+|.03125|.000219832|.000269914|
+|.0625|.000827462|.001066975|
+|.125|.003045094|.003887936|
+
+All six original spectra/vectors are in `fold_wave_validation.json`; source pins match, maximum backward/constraint errors are6.62×10⁻¹⁶/1.07×10⁻¹⁴. Other complex modes are retained. This is consistent with local k=0 control at sampled waves, not proof of first crossing or a global minimum. Several low right vectors are almost parallel; right-overlap matching alone is not qualified. Next continuation must use left/right conditioning or invariant subspaces through close crossings.
+
 ## Verification, reproduction and limits
 
 28 focused tests pass in10.496s; the expanded negative/zero/positive-field tangent test passes in1.938s. Tests cover generalized symmetric spectra, even roots, covariance, complex modes, boundary elimination, independent field differences, bulk/interface derivatives and stale receipts. [Full CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46586103381) at `2284cfd` passes 1,206 tests in301.285s (10 skipped), native compilation and moment replay. Byte compilation/diff checks pass; no separate typecheck target exists.
 
-`turning_validation.json` retains profiles, slopes, corrections and source pins; all executed hashes match. Run cost505.46s wall,190,316,544B peak RSS (181.50MiB),zero swaps. Earlier ten-spectrum control cost398.58s/183.53MiB. Reproduce single-threaded with `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/turning_validation.py` (or `spectral_validation.py`) after deliberately relocating its existing output. Each worker has a parent-enforced30-minute deadline and atomic partial output.
+`turning_validation.json` retains profiles, slopes, corrections and source pins; all executed hashes match. Turning control cost505.46s/181.50MiB; six-wave control115.82s/179.45MiB, both zero swaps. Reproduce single-threaded with `VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python research/srf/turning_validation.py` (or `spectral_validation.py --folds` for the retained maxima) after deliberately relocating its existing output. Each worker has a parent-enforced30-minute deadline and atomic partial output.
 
 Next: qualify finite-k branch/subspace continuation at these retained maxima, resolve crossing order, then minimize over k with separate angular/depth controls. A physical energy interpretation still needs a justified quadratic form/metric. Milestones1–2 remain open; coating scattering and archival wait for their required gates.
