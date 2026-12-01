@@ -1,3 +1,5 @@
+> **Checkpoint018:**32×32k=0sign is positive at Qs1.5125, restoring sampled bracket **1.5125–1.51875**. Angular16/24/32brackets remain nonmonotonic; field scale~1.438Bc(T), not certified convergence. [Evidence and common-state next test](research/srf/LOWER_018.md). Science109.04s/~186MiB, zero swaps; phase130/160s,30s remain; older53s/33s/4s/5s/7s/5s separate; no scientific job running.
+
 > **Checkpoint017 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46552778539) passed at6d42a39: 1194 tests in 205.387s, required native compiler checks and moment replay. Angular convergence remains unresolved.
 
 > **Checkpoint017:**32×32-angle signs are negative at both Qs1.51875/1.525; the24×24bracket fails further angular refinement. Field shift at lower point~−0.0214%, so small field changes do not establish threshold convergence. [Evidence and revised route](research/srf/ANGLES_017.md). Science226.60s/~184MiB, zero swaps; phase247/300s,53s remain; older33s/4s/5s/7s/5s separate; no scientific job running.
