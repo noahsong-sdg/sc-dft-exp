@@ -42,6 +42,20 @@ class StabilityTests(unittest.TestCase):
             self.assertIn('Existing receipt retained',result.stderr)
             self.assertEqual(receipt.read_bytes(),stale)
 
+    def test_constrained_native_zero_field_spectra(self):
+        model=stability.HalfSpace(self.transport,12,grading=2)
+        profile=model.solve(0)
+        for wave in [0,.5]:
+            result=model.eigenmodes(profile,wave)
+            self.assertLess(result['backward_errors'].max(),1e-13)
+            self.assertLess(result['constraint_error'],1e-10)
+            self.assertGreater(result['values'].real.min(),0)
+            # Collocation is non-Hermitian: complex modes must remain explicit,
+            # not be discarded to manufacture a physical Hessian criterion.
+            self.assertTrue(np.isfinite(result['values']).all())
+        with self.assertRaisesRegex(NotImplementedError,'two-surface'):
+            stability.Film(self.transport,12).eigenmodes(profile,.5)
+
     def test_mu_gauss_legendre_moments(self):
         pointer=ctypes.POINTER(ctypes.c_double)
         quadrature=self.transport.library.mu_quadrature

@@ -22,6 +22,44 @@ def bulk_gap(ratio):
     return (low+high)/2
 
 
+def constrained_eigenmodes(matrix, mass, boundary_rows=()):
+    """Finite eigenpairs of J v = lambda M v with homogeneous constraints.
+
+    Boundary rows of M must vanish. Eliminate the variables with the same
+    indices as those rows, retaining the constraints exactly. No symmetrization
+    or real-part truncation is performed. Eigenvalues describe this pencil,
+    not a free-energy Hessian unless the caller independently establishes that.
+    """
+    matrix=np.asarray(matrix,dtype=float);mass=np.asarray(mass,dtype=float)
+    if matrix.ndim!=2 or matrix.shape[0]!=matrix.shape[1] or mass.shape!=matrix.shape:
+        raise ValueError('Matching square operator and mass matrices required.')
+    if not np.isfinite(matrix).all() or not np.isfinite(mass).all():
+        raise ValueError('Finite operator and mass required.')
+    boundary=np.array(boundary_rows,dtype=int)
+    if len(set(boundary))!=len(boundary) or np.any(boundary<0) or np.any(boundary>=len(matrix)):
+        raise ValueError('Distinct boundary row indices required.')
+    interior=np.array([i for i in range(len(matrix)) if i not in boundary],dtype=int)
+    if not len(interior):raise ValueError('At least one unconstrained variable required.')
+    if np.any(mass[boundary]):raise ValueError('Boundary constraints must have zero mass rows.')
+    lift=np.zeros((len(matrix),len(interior)));lift[interior]=np.eye(len(interior))
+    if len(boundary):
+        lift[boundary]=-np.linalg.solve(matrix[np.ix_(boundary,boundary)],matrix[np.ix_(boundary,interior)])
+    operator=np.einsum('ij,jk->ik',matrix[interior],lift)
+    metric=np.einsum('ij,jk->ik',mass[interior],lift)
+    values,reduced=np.linalg.eig(np.linalg.solve(metric,operator))
+    order=np.lexsort((values.imag,values.real));values=values[order]
+    vectors=np.einsum('ij,jk->ik',lift,reduced[:,order])
+    vectors/=np.linalg.norm(vectors,axis=0)
+    action=np.einsum('ij,jk->ik',matrix,vectors)
+    measured=np.einsum('ij,jk->ik',mass,vectors)*values
+    denominator=np.linalg.norm(matrix)+np.abs(values)*np.linalg.norm(mass)
+    errors=np.linalg.norm(action-measured,axis=0)/np.maximum(denominator,np.finfo(float).tiny)
+    return dict(values=values,vectors=vectors,backward_errors=errors,
+                smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),
+                constraint_error=float(np.max(np.abs(action[boundary]))) if len(boundary) else 0.,
+                mass_condition=float(np.linalg.cond(metric)))
+
+
 class Transport:
     def __init__(self, library, angles=8, frequencies=32, azimuths=None):
         self.library=ctypes.CDLL(str(library))
@@ -119,6 +157,25 @@ class HalfSpace:
     def matrices(self,profile,wave):
         return [self.stability(profile,wave)]
 
+    def eigenmodes(self,profile,wave):
+        """Constrained zero-mode continuation pencil, not a variational bound.
+
+        Positive gap convention; Maxwell sign follows -d²/dx² at k=0.
+        The positive scale pi²*kappa²/12 fixes a continuation convention.
+        Only zero locations/multiplicity are invariant to that scale. Complex
+        modes are returned explicitly and must be assessed before acceptance.
+        """
+        if wave<0:raise ValueError('Nonnegative in-plane wave number required.')
+        n=self.cells
+        matrix=self.stability(profile,wave)
+        scale=PI**2*self.kappa**2/12
+        if wave==0:
+            mass=np.diag(np.r_[np.ones(n),-np.ones(n)/scale]);boundary=[n]
+        else:
+            mass=np.diag(np.r_[np.ones(n),np.ones(2*n)/scale]);boundary=[n,2*n]
+        mass[boundary]=0
+        return constrained_eigenmodes(matrix,mass,boundary)
+
     def stability(self,profile,wave):
         n=self.cells;s=self.size
         rg,current,jg,jx,jy,phase=self.transport.evaluate(profile['gap'],profile['q'],self.length,self.ratio,wave,coordinates=self.x)
@@ -137,6 +194,9 @@ class HalfSpace:
 
 
 class Film(HalfSpace):
+    def eigenmodes(self,profile,wave):
+        raise NotImplementedError('The film needs a separately qualified two-surface pencil.')
+
     def stability(self,profile,wave):
         s=self.size
         _,_,jg,jx,jy,phase=self.transport.evaluate(profile['gap'],profile['q'],self.length,self.ratio,wave,True,coordinates=self.x)

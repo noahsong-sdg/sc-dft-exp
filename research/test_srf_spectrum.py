@@ -1,0 +1,68 @@
+"""Constrained generalized spectra: multiplicity, complex modes and covariance."""
+import importlib.util
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+import unittest
+import numpy as np
+
+spec=importlib.util.spec_from_file_location('srf_spectrum',Path(__file__).parent/'srf/stability.py')
+module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+solve=module.constrained_eigenmodes
+
+
+class SpectrumTests(unittest.TestCase):
+    def test_stale_spectral_receipt_is_preserved(self):
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory);root=Path(__file__).parent/'srf'
+            for name in ['spectral_validation.py','stability.py','gl_reference.py','bcs_reference.py']:
+                (target/name).write_bytes((root/name).read_bytes())
+            output=target/'spectral_validation.json';stale=b'{"old_schema":true}\n'
+            output.write_bytes(stale)
+            result=subprocess.run([sys.executable,str(target/'spectral_validation.py')],capture_output=True,text=True)
+            self.assertNotEqual(result.returncode,0)
+            self.assertIn('Existing receipt retained',result.stderr)
+            self.assertEqual(output.read_bytes(),stale)
+
+    def test_generalized_symmetric_problem(self):
+        mass=np.diag([2.,3.]);operator=np.array([[4.,1.],[1.,6.]])
+        result=solve(operator,mass)
+        root=np.sqrt(np.diag(mass))
+        expected=np.linalg.eigvalsh(operator/root[:,None]/root[None,:])
+        np.testing.assert_allclose(result['values'],expected,atol=1e-14)
+        self.assertLess(result['backward_errors'].max(),1e-14)
+
+    def test_boundary_elimination_and_row_unit_covariance(self):
+        operator=np.array([[2.,1.,0.],[1.,2.,0.],[1.,-1.,1.]])
+        mass=np.diag([1.,1.,0.])
+        result=solve(operator,mass,[2])
+        np.testing.assert_allclose(result['values'],[1.,3.],atol=1e-14)
+        self.assertLess(result['constraint_error'],1e-14)
+        # Residual equation units change both J and M, not just J.
+        rows=np.array([-7.,.03,200.])
+        scaled=solve(rows[:,None]*operator,rows[:,None]*mass,[2])
+        np.testing.assert_allclose(scaled['values'],result['values'],atol=1e-13)
+        self.assertLess(scaled['backward_errors'].max(),1e-14)
+
+    def test_even_crossing_and_zero_multiplicity_are_retained(self):
+        for q in [-.1,0.,.1]:
+            result=solve(np.diag([q*q,q,q,2.]),np.eye(4))
+            values=result['values']
+            self.assertEqual(np.count_nonzero(np.abs(values)<1e-12),3 if q==0 else 0)
+            self.assertEqual(np.count_nonzero(values<0),2 if q<0 else 0)
+            self.assertAlmostEqual(float(np.min(np.abs(values))),q*q)
+
+    def test_complex_pair_is_not_discarded(self):
+        result=solve(np.array([[0.,-1.],[1.,0.]]),np.eye(2))
+        np.testing.assert_allclose(np.sort(result['values'].imag),[-1.,1.])
+        self.assertLess(result['backward_errors'].max(),1e-14)
+
+    def test_old_boundary_rows_cannot_be_given_dynamic_mass(self):
+        with self.assertRaisesRegex(ValueError,'zero mass'):
+            solve(np.eye(3),np.eye(3),[2])
+        with self.assertRaises(np.linalg.LinAlgError):
+            solve(np.array([[1.,0.],[1.,0.]]),np.diag([1.,0.]),[1])
+
+
+if __name__=='__main__':unittest.main()
