@@ -42,6 +42,7 @@ class MatchedGridReceiptTests(unittest.TestCase):
             ('nb_search_023.py',[],'nb_search_023.json'),
             ('nb_order_023.py',[],'nb_order_023.json'),
             ('nb_order_024.py',[],'nb_order_024.json'),
+            ('stack_modes_025.py',[],'stack_modes_025.json'),
         ]:
             with self.subTest(script=script,args=args),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory)
@@ -93,6 +94,17 @@ class MatchedGridReceiptTests(unittest.TestCase):
             for row in [receipt['states'][0],receipt['states'][2]]:
                 self.assertTrue(row['modes'][0]['reused'])
                 self.assertEqual(row['modes'][0]['wave'],0)
+
+    def test_native_worker_deadline_terminates_owned_process(self):
+        import runpy
+        import types
+        from unittest.mock import patch
+
+        module=types.SimpleNamespace(Stack=None,Transport=None)
+        with patch.dict(sys.modules,{'stability':module}):
+            namespace=runpy.run_path(str(Path(__file__).parent/'srf'/'stack_modes_025.py'))
+        status=namespace['run_with_deadline']([sys.executable,'-c','import time; time.sleep(10)'],.1)
+        self.assertEqual(status,124)
 
 
 if __name__=='__main__':unittest.main()

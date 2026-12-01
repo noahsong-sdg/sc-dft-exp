@@ -1,0 +1,20 @@
+{
+  "inputs": {
+    "nb_search_023.json": "b70ecdb10f80f6e88114d7d66b402b17189b060dd96beb7c7eeb490596eff592",
+    "nb_order_024.json": "519e6ea61d6c3caa012829731774f64bcad0b069a75299bc03278e5fa34a7daa",
+    "cutoff_control_010.json": "2bde48a3aff1f1ef3baec1897d08dd8b3c3866427cb295dd5c8ff978d08e2c31"
+  },
+  "metrics": {
+    "nb_sample_scale_bcnb0": 1.3759253402251344,
+    "unresolved_nb_endpoint_field_spread_percent": 0.00010879729681066251,
+    "bulk_coating_field_bcnb0": 2.53119442746993,
+    "stack_field_bcnb0": 2.824920723575234,
+    "coating_over_nb_sample_scale_percent": 83.96306496221415,
+    "stack_over_nb_sample_scale_percent": 105.31061104761754,
+    "stack_over_coating_selected_percent": 11.604256588021178
+  },
+  "units": "All comparison fields Bc,Nb(0); bulk-coating native field multiplied by2.7",
+  "scope": "Observed selected-state scales and endpoint spread, not threshold/error bounds",
+  "inference": "Bare-Nb ordering precision is not currently the controlling bulk comparator; retain reference validation requirement for shared physics errors",
+  "interpolation": "None; no fit or smooth-branch extrapolation used"
+}

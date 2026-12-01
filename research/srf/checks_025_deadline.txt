@@ -1,0 +1,6 @@
+test_native_worker_deadline_terminates_owned_process (research.test_srf_matched_grid.MatchedGridReceiptTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.183s
+
+OK

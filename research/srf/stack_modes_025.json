@@ -1,0 +1,31 @@
+{
+  "seed": "cutoff_control_010.json",
+  "seed_sha256": "2bde48a3aff1f1ef3baec1897d08dd8b3c3866427cb295dd5c8ff978d08e2c31",
+  "sources": {
+    "stack_modes_025.py": "98589a5080ee7485a760d9b4e0052f3769310ac4e5161756a650ae903c800db9",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "qs": 7.5375,
+  "field": 2.824920723575234,
+  "angles": 24,
+  "frequencies": 128,
+  "cells": [
+    36,
+    72
+  ],
+  "trace": [
+    {
+      "block": "coupled",
+      "wave": 0,
+      "sign": 1,
+      "logabs": 696.5659356755843,
+      "wall_seconds": 133.023894083
+    }
+  ],
+  "wall_seconds": 210.15242170800002,
+  "failure": {
+    "type": "TimeoutError",
+    "message": "150-second retained-stack mode limit reached."
+  }
+}
