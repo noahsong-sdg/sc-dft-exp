@@ -41,7 +41,7 @@ Crucially, this zero is **beyond the retained k=0 field maximum** at Qs=1.517227
 
 ## Verification and reproduction
 
-38 focused tests pass in11.208s. Driver regressions first reproduced two failures: a saved anchor stores its field outside the nested profile, and a sampled exact zero has no strict sign-change pair. The fixes retain that outer field and record an exact-zero bracket directly. Both avoid changing nonlinear/spectral calculations or historical data; no schema migration or arbitrary zero tolerance is needed. Byte compilation and diff checks pass. Full CI for final source is pending; no separate typecheck target exists.
+38 focused tests pass in11.208s. Driver regressions first reproduced two failures: a saved anchor stores its field outside the nested profile, and a sampled exact zero has no strict sign-change pair. The fixes retain that outer field and record an exact-zero bracket directly. Both avoid changing nonlinear/spectral calculations or historical data; no schema migration or arbitrary zero tolerance is needed. Byte compilation and diff checks pass. [Full CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46591548770) at17f7530 passes1,216 tests in255.896s (10 skipped), native compiler checks and moment replay. No separate typecheck target exists.
 
 The adaptive pilot used399.86s/181.42MiB peak RSS, zero swaps and five native evaluations, reusing the endpoint profile. `adaptive_continuation.json` input hashes and all producer source hashes were verified against commit4b17bf7. The later driver edge-case corrections do not affect this run: its bracket never retained the initial anchor and no sampled eigenvalue was exactly zero. Previous finite-wave pilot:77.07s/178.56MiB.
 
