@@ -9,6 +9,7 @@ if __name__=='__main__':
     parser.add_argument('--refined',action='store_true')
     parser.add_argument('--cells',type=int);parser.add_argument('--grading',type=float)
     parser.add_argument('--qs',type=float,nargs='+');parser.add_argument('--output',type=Path)
+    parser.add_argument('--waves',type=float,nargs='+',default=[.8,1.6])
     parser.add_argument('--seed',type=Path);args=parser.parse_args()
     root=Path(__file__).parent;output=args.output or root/('born_bulk_spatial_refined.json' if args.refined else 'born_bulk_spatial.json')
     if output.exists():raise SystemExit('Existing receipt retained.')
@@ -34,7 +35,7 @@ if __name__=='__main__':
                 p=model.solve(qs,seed);seed=p['state'];row.update(field=p['field'],gap_surface=float(p['gap'][0]),history=p['history'])
                 row['profile']={key:np.asarray(p[key]).tolist() for key in ['state','gap','q']};save()
                 row['modes']={}
-                for k in [.8,1.6]:
+                for k in args.waves:
                     modes=model.eigenmodes(p,k);values=modes['values'];real=values.real[abs(values.imag)<1e-8]
                     row['modes'][str(k)]=dict(value=float(min(real)),closest=float(min(abs(values))),complex_count=int(sum(abs(values.imag)>=1e-8)),backward_error=float(max(modes['backward_errors'])))
             except (RuntimeError,np.linalg.LinAlgError) as error:row['failure']=str(error)
