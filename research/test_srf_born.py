@@ -158,3 +158,25 @@ class BornTests(unittest.TestCase):
     def test_independent_local_dirty_bulk_field_scale(self):
         value=bulk_reference.local_dirty_bulk(256,171)['field_over_bc']
         self.assertLess(abs(value-.795),.015)
+
+    def test_dirty_gap_response_normal_to_surface_matches_usadel(self):
+        gamma=320.;wave=math.sqrt(12*gamma*.1)/math.pi;length=math.pi/wave
+        expected=reference.uniform(.8,0.,.2,gamma,8,stability.bulk_gap(.2),wave)['gap_tangent']
+        errors=[]
+        for cells in [16,32]:
+            x=np.linspace(0,length,cells+1);direction=np.cos(wave*x)
+            result=self.transport(gamma,8,8,16).evaluate(np.full(cells+1,.8),np.zeros(cells+1),length,
+                film=True,coordinates=x)
+            actual=result[2][:,:cells+1]@direction
+            errors.append(float(np.max(abs(actual-expected*direction))))
+        self.assertLess(errors[0],.02)
+        self.assertLess(errors[1],errors[0]/2)
+        self.assertLess(errors[1],.005)
+
+    def test_strong_scattering_depth_tangent_reconverges(self):
+        gamma=80.;k=math.sqrt(12*gamma*.1)/math.pi;x=np.linspace(0,math.pi/k,9)
+        direction=np.cos(k*x);gap=np.full(9,.8);q=np.zeros(9);h=1e-4
+        model=self.transport(gamma,8,4,8)
+        def evaluate(g):return model.evaluate(g,q,x[-1],film=True,coordinates=x)
+        base=evaluate(gap);numeric=(evaluate(gap+h*direction)[0]-evaluate(gap-h*direction)[0])/(2*h)
+        np.testing.assert_allclose(base[2][:,:9]@direction,numeric,atol=2e-7,rtol=2e-6)

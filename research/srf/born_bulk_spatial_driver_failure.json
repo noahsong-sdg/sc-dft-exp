@@ -1,0 +1,48 @@
+{
+  "sources": {
+    "response.f90": "a0c557f2963066fa6d92d4e81c7b222fc7a078910720e13f39f877ec50e3be3b",
+    "stability.py": "4255f8d48cab744f876189d5c014258611f69b0fc564012dd690d53ec47eccda",
+    "born_sweep.py": "8fa250f9ce47a3dcf540f1af64a72b5d008d5fbac3982ece14939ec08d7f8218",
+    "dirty_bulk_reference.py": "057dbe9a8a7863595a3c020487a186288ff2678d1fbd4a31111f3bd6a6234b1d",
+    "born_bulk_spatial.py": "b32d5696eb2364ed4d58002d3b3aa59b9909e7e403dd87f8a652cdd025271ff5"
+  },
+  "cases": [
+    {
+      "qs": 3.8
+    }
+  ],
+  "settings": {
+    "gamma": 52.35987755982989,
+    "kappa": 27.758663149312646,
+    "ratio": 0.10277777777777779,
+    "cells": 16,
+    "frequencies": 16,
+    "angles": 6,
+    "azimuths": 12
+  },
+  "usadel_matched_cutoff": {
+    "temperature_over_tc": 0.10277777777777779,
+    "bulk_gap": 1.0,
+    "frequencies": 16,
+    "alpha_points": 341,
+    "critical_alpha": 0.265,
+    "gap": 0.8042391361901093,
+    "field_over_bc": 0.7976600235865082
+  },
+  "rotation_check": {
+    "gamma": 320.0,
+    "cells": 8,
+    "frequencies": 32,
+    "normal": 0.9300942361569099,
+    "parallel": 0.8601047883943393,
+    "usadel": 0.8610041182849634
+  },
+  "wall_seconds": 12.586271541,
+  "driver_failure": {
+    "type": "KeyError",
+    "message": "bulk:1.6 was outside born_sweep.metrics fixed targets",
+    "wall_seconds": 43.14,
+    "peak_rss_bytes": 331628544,
+    "swaps": 0
+  }
+}
