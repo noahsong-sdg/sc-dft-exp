@@ -1,3 +1,5 @@
+> **Checkpoint019 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46554924829) passed at5070603: 1194 tests in 212.246s, required native compiler checks and moment replay. Joint spatial/angular reference control remains open.
+
 > **Checkpoint019:** common positive32×32state Qs1.5125 retains positive matched loaded/zero-field signs at kxi0=.125/.5, consistent with lower-angular loaded checks. Next gate is joint spatial/angular refinement; no certified threshold or stack enhancement. [Evidence and cost/value decision](research/srf/COMMON_MODES_019.md). Science109.57s/~187MiB, zero swaps; phase130/160s,30s remain; older30s/53s/33s/4s/5s/7s/5s separate; no scientific job running.
 
 > **Checkpoint018 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46553930286) passed at35380b6: 1194 tests in 189.824s, required native compiler checks and moment replay. Angular convergence and32×32finite-wave controls remain open.
