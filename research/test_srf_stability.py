@@ -162,6 +162,25 @@ class StabilityTests(unittest.TestCase):
         self.assertAlmostEqual(abs(residual[model.cells])*math.pi*model.kappa/math.sqrt(6),
                                abs(derivative),places=6)
 
+    def test_branch_tangent_matches_independent_field_differences(self):
+        model=stability.HalfSpace(self.transport,16,grading=2)
+        for qs in [-.8,0.,.8,1.5]:
+            profile=model.solve(qs);tangent=model.branch_tangent(profile);eps=1e-5
+            plus=model.solve(qs+eps,profile['state'])
+            if qs:
+                minus=model.solve(qs-eps,profile['state'])
+                observed=(plus['field']-minus['field'])/(2*eps)
+                np.testing.assert_allclose(tangent['q'],(plus['q']-minus['q'])/(2*eps),atol=1e-7)
+            else:observed=plus['field']/eps
+            self.assertAlmostEqual(tangent['field_slope'],observed,delta=1e-7)
+            self.assertLess(tangent['interior_residual'],1e-12)
+            vector=np.r_[tangent['gap'][:-1],tangent['q'][:-1]]
+            action=np.einsum('ij,j->i',model.stability(profile,0),vector)
+            self.assertLess(np.max(np.abs(np.delete(action,model.cells))),1e-10)
+            self.assertAlmostEqual(action[model.cells],tangent['surface_derivative'],places=11)
+        with self.assertRaisesRegex(NotImplementedError,'two-surface'):
+            stability.Film(self.transport,16).branch_tangent(profile)
+
     def test_uniform_stack_gauss_legendre_background(self):
         transport=stability.Transport(self.library,8,32)
         model=stability.Stack(transport,3,12,24)

@@ -157,6 +157,25 @@ class HalfSpace:
     def matrices(self,profile,wave):
         return [self.stability(profile,wave)]
 
+    def branch_tangent(self,profile):
+        """Differentiate the fixed-Qs branch; no spectral sign is assumed."""
+        n=self.cells;s=self.size
+        _,_,jg,_,jy,_=self.transport.evaluate(profile['gap'],profile['q'],self.length,
+                                             self.ratio,coordinates=self.x)
+        maxwell=np.c_[np.zeros((s,2*s)),self.second]+self.coefficient*jy
+        columns=np.r_[np.arange(n),2*s+np.arange(1,n)]
+        jacobian=np.vstack([jg[:n,columns],maxwell[1:n,columns]])
+        forcing=np.r_[jg[:n,2*s],maxwell[1:n,2*s]]
+        tangent=np.linalg.solve(jacobian,-forcing)
+        dg=np.r_[tangent[:n],0.];dq=np.r_[1.,tangent[n:],0.]
+        surface=float(np.einsum('i,i->',self.first[0],dq))
+        signed_field=float(np.einsum('i,i->',self.first[0],profile['q']))
+        # At zero field report the positive-Qs one-sided field derivative.
+        orientation=math.copysign(1.,signed_field) if signed_field else -1.
+        slope=orientation*PI*self.kappa/math.sqrt(6)*surface
+        return dict(gap=dg,q=dq,field_slope=slope,surface_derivative=surface,
+                    interior_residual=float(np.max(np.abs(np.einsum('ij,j->i',jacobian,tangent)+forcing))))
+
     def eigenmodes(self,profile,wave):
         """Constrained zero-mode continuation pencil, not a variational bound.
 
@@ -194,6 +213,9 @@ class HalfSpace:
 
 
 class Film(HalfSpace):
+    def branch_tangent(self,profile):
+        raise NotImplementedError('The film needs a separately qualified two-surface branch tangent.')
+
     def eigenmodes(self,profile,wave):
         raise NotImplementedError('The film needs a separately qualified two-surface pencil.')
 

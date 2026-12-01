@@ -13,17 +13,18 @@ solve=module.constrained_eigenmodes
 
 
 class SpectrumTests(unittest.TestCase):
-    def test_stale_spectral_receipt_is_preserved(self):
-        with tempfile.TemporaryDirectory() as directory:
-            target=Path(directory);root=Path(__file__).parent/'srf'
-            for name in ['spectral_validation.py','stability.py','gl_reference.py','bcs_reference.py']:
-                (target/name).write_bytes((root/name).read_bytes())
-            output=target/'spectral_validation.json';stale=b'{"old_schema":true}\n'
-            output.write_bytes(stale)
-            result=subprocess.run([sys.executable,str(target/'spectral_validation.py')],capture_output=True,text=True)
-            self.assertNotEqual(result.returncode,0)
-            self.assertIn('Existing receipt retained',result.stderr)
-            self.assertEqual(output.read_bytes(),stale)
+    def test_stale_stability_receipts_are_preserved(self):
+        for stem in ['spectral_validation','turning_validation']:
+            with self.subTest(runner=stem),tempfile.TemporaryDirectory() as directory:
+                target=Path(directory);root=Path(__file__).parent/'srf'
+                for name in [stem+'.py','stability.py','gl_reference.py','bcs_reference.py']:
+                    (target/name).write_bytes((root/name).read_bytes())
+                output=target/(stem+'.json');stale=b'{"old_schema":true}\n'
+                output.write_bytes(stale)
+                result=subprocess.run([sys.executable,str(target/(stem+'.py'))],capture_output=True,text=True)
+                self.assertNotEqual(result.returncode,0)
+                self.assertIn('Existing receipt retained',result.stderr)
+                self.assertEqual(output.read_bytes(),stale)
 
     def test_generalized_symmetric_problem(self):
         mass=np.diag([2.,3.]);operator=np.array([[4.,1.],[1.,6.]])
