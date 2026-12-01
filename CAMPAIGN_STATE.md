@@ -1,3 +1,5 @@
+> **Checkpoint025 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46578971246) passed at6606a3a: 1196 tests in 239.184s, required native compiler checks and moment replay. Owned-worker deadline tested;128-frequency substrate check remains incomplete.
+
 > **Checkpoint025:** bare-Nb endpoint field spread0.000109%is an observation,not a bound;coating comparator lies~84%above Nb sample scale. Prioritize consequential stack controls over more coarse Nb bisection.128-frequency **coupled k=0sign positive**;substrate mode timed out. [Assessment,deadline fix and full costs](research/srf/FIELD_PRIORITY_025.md). Science210.15s/~185MiB;charge231sagainst200s,**31soverrun** fully recorded. Parent worker deadline added/regression tested;no scientific job running.
 
 > **Checkpoint024 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46577239661) passed at5c38f32: 1195 tests in 303.388s, required native compiler checks and moment replay. Zero-/long-wave order remains unresolved in the narrower sampled interval.
