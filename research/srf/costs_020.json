@@ -1,0 +1,25 @@
+{
+  "authorization": "User continue: announced360-second joint96-cell32x32 pilot",
+  "phase_cap_seconds": 360,
+  "measured_science_seconds": 227.65115862500002,
+  "development_and_check_allowance_seconds": 20,
+  "charge_increment_seconds": 248,
+  "remaining_seconds": 112,
+  "previous_remainders_seconds": [
+    30,
+    30,
+    53,
+    33,
+    4,
+    5,
+    7,
+    5
+  ],
+  "remainders_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 47017.9638246228,
+  "cumulative_native_charge_seconds": 47265.9638246228,
+  "receipt_sha256": "caf30b998cdfd77eb44770477a6c61d37b3d8c654fbddfb26dd8ec154c0662a9",
+  "max_rss_bytes": 195919872,
+  "swaps": 0,
+  "timer": "      227.76 real       226.35 user         0.44 sys\n           195919872  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25897  page reclaims\n                2455  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 308  voluntary context switches\n               65690  involuntary context switches\n       2052755839176  instructions retired\n        744262751092  cycles elapsed\n            21119264  peak memory footprint\n"
+}

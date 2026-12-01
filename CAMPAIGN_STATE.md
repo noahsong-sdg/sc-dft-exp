@@ -1,3 +1,5 @@
+> **Checkpoint020:** joint96-cell/32×32state at Qs1.5125 retains positive k=0sign; field1.43720115Bc(T),-0.03757% vs64cells/32×32. No joint upper endpoint or finite-wave pair yet; no certified threshold/stack enhancement. [Evidence and next gate](research/srf/JOINT_020.md). Science227.65s/~187MiB, zero swaps; phase248/360s,112s remain; older remainders separate; no scientific job running.
+
 > **Checkpoint019 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46554924829) passed at5070603: 1194 tests in 212.246s, required native compiler checks and moment replay. Joint spatial/angular reference control remains open.
 
 > **Checkpoint019:** common positive32×32state Qs1.5125 retains positive matched loaded/zero-field signs at kxi0=.125/.5, consistent with lower-angular loaded checks. Next gate is joint spatial/angular refinement; no certified threshold or stack enhancement. [Evidence and cost/value decision](research/srf/COMMON_MODES_019.md). Science109.57s/~187MiB, zero swaps; phase130/160s,30s remain; older30s/53s/33s/4s/5s/7s/5s separate; no scientific job running.
