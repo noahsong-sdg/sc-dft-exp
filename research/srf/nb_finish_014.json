@@ -1,0 +1,18 @@
+{
+  "seed": "nb_upper_014.json",
+  "seed_sha256": "6328d69822dba63933df4e3c745266845db0d78febcba1b9eb09e03333bb8745",
+  "qs": 1.5187499999999998,
+  "field_bc0": 1.375961573774333,
+  "field_bct": 1.4380867674407265,
+  "sources": {
+    "nb_finish_014.py": "65f018f6a35484d20d2617086d279ddaed1d08aab92ec7fdf2d9ba6ba1ce14b4",
+    "stability.py": "b2dbef128401f107508beef1a9749ec6b5c467616335c7b1f55687f9db74f96f",
+    "response.f90": "2ff6636a71943b91342a9cb80f8daccef3f2527bb6ae69429cac4b53cf7b9b9a"
+  },
+  "wall_seconds": 24.598113083,
+  "mode": {
+    "wave": 0,
+    "sign": 1,
+    "logabs": 358.45696988651827
+  }
+}

@@ -1,3 +1,5 @@
+> **Checkpoint014:** spatial refinement retains the inherited zero-wave sign bracket;24×24angular refinement has positive signs at both endpoints, so the old bracket is not angularly converged. [Evidence and revised next test](research/srf/UPPER_ENDPOINTS_014.md). Science200.40s total/~185MiB, zero swaps; charge215s across180s+40s allocations,5s extension remainder, older7s/5s separate; no scientific job running.
+
 > **Checkpoint013 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46545741192) passed at af1a993: 1194 tests in 305.946s, required native compiler checks and moment replay. Refined crossing remains open.
 
 > **Checkpoint013:** isolated96-cell spatial and24×24-angle bare-Nb controls preserve positive sampled signs at kxi0=0,.125,.5 below the old crossing. Fixed-Q fields shift−0.03763%/−0.000345%; refined upper solve timed out, so crossing convergence remains open. [Evidence and next test](research/srf/REFINEMENT_013.md). Science283.44s/~184MiB, zero swaps; new300s pilot charged fully, older7s/5s separate; no scientific job running.

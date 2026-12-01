@@ -1,0 +1,39 @@
+{
+  "authorization": "User continue: bounded180s upper-endpoint pilot, followed by announced40s signature-only extension after retained angular solve",
+  "stages": [
+    {
+      "receipt": "nb_upper_014.json",
+      "sha256": "6328d69822dba63933df4e3c745266845db0d78febcba1b9eb09e03333bb8745",
+      "science_seconds": 175.805042291,
+      "max_rss_bytes": 193658880,
+      "swaps": 0,
+      "development_and_check_allowance_seconds": 4,
+      "announced_cap_seconds": 180,
+      "charge_seconds": 180,
+      "timer": "      176.07 real       144.04 user         1.11 sys\n           193658880  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               24248  page reclaims\n                4442  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   3  signals received\n                1129  voluntary context switches\n              141028  involuntary context switches\n       1073785760483  instructions retired\n        438186444777  cycles elapsed\n            23707936  peak memory footprint\n"
+    },
+    {
+      "receipt": "nb_finish_014.json",
+      "sha256": "3e4a2ed1d76b6daa8f96b0d39b12a20e6352ddad49fda2d1e74df85af97c0250",
+      "science_seconds": 24.598113083,
+      "max_rss_bytes": 192413696,
+      "swaps": 0,
+      "development_and_check_allowance_seconds": 10,
+      "announced_cap_seconds": 40,
+      "charge_seconds": 35,
+      "timer": "       24.74 real        20.21 user         0.22 sys\n           192413696  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               25252  page reclaims\n                2496  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   2  signals received\n                 390  voluntary context switches\n               12573  involuntary context switches\n        140543554437  instructions retired\n         56000912210  cycles elapsed\n            18006304  peak memory footprint\n"
+    }
+  ],
+  "measured_science_seconds": 200.403155374,
+  "charge_increment_seconds": 215,
+  "announced_caps_seconds": 220,
+  "remaining_current_extension_seconds": 5,
+  "previous_remainders_seconds": [
+    7,
+    5
+  ],
+  "remainders_not_added_to_phase_cap": true,
+  "previous_cumulative_native_charge_seconds": 46092.9638246228,
+  "cumulative_native_charge_seconds": 46307.9638246228,
+  "soft_alarm_overrun_seconds": 15.805042291000007
+}
