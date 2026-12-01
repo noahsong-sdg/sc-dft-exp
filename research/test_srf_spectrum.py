@@ -27,7 +27,8 @@ class SpectrumTests(unittest.TestCase):
                ('mode_continuation',[],'mode_continuation'),
                ('mode_continuation',['--audit'],'mode_continuation_admission'),
                ('adaptive_continuation',[],'adaptive_continuation'),
-               ('branch_connection',[],'branch_connection')]
+               ('branch_connection',[],'branch_connection'),
+               ('branch_connection',['--classify'],'mode_classification')]
         for stem,arguments,receipt in cases:
             with self.subTest(runner=stem,arguments=arguments),tempfile.TemporaryDirectory() as directory:
                 target=Path(directory);root=Path(__file__).parent/'srf'
@@ -177,7 +178,7 @@ class SpectrumTests(unittest.TestCase):
                 return dict(gap=[1.,1.],q=[q,0.],state=[q],history=[0.],field=2-(q-fold)**2)
             calls=[]
             class FakeHalfSpace:
-                def __init__(self,*a,**k):pass
+                def __init__(self,*a,**k):self.cells=1
                 def solve(self,q,seed):return profile(q)
                 def branch_tangent(self,p):
                     return dict(gap=np.array([1.,0.]),q=np.array([0.,0.]),
@@ -208,6 +209,16 @@ class SpectrumTests(unittest.TestCase):
             self.assertEqual(result['profiles'][0]['small_wave_comparison']['overlap'],1.)
             self.assertEqual([p['name'] for p in result['paths']],
                 ['fold_small_wave','decreasing_qs','increasing_field_small_wave'])
+            calls.clear()
+            with patch.dict(sys.modules,{'stability':fake}),patch.object(sys,'argv',['runner','--worker','--classify']),patch('subprocess.run'),patch.object(FakeHalfSpace,'solve',side_effect=AssertionError('Saved profiles must be reused')),contextlib.redirect_stdout(io.StringIO()):
+                runpy.run_path(str(target/'branch_connection.py'),run_name='__main__')
+            classified=json.loads((target/'mode_classification.json').read_text())
+            self.assertNotIn('failure',classified);self.assertEqual(len(calls),4)
+            for row in classified['evaluations']:
+                np.testing.assert_allclose(np.sum(np.array(row['component_fractions'])**2,axis=0),1.)
+                np.testing.assert_allclose(row['component_roughness'],0.)
+                np.testing.assert_allclose(row['vectors_real'],np.eye(3))
+                np.testing.assert_allclose(row['duals_real'],np.eye(3))
             (target/'branch_connection.json').unlink();raw['qs']-=.01
             (target/'mode_continuation.json').write_text(json.dumps(raw))
             (target/'mode_continuation_admission.json').write_text(json.dumps(dict(pilot_admitted=True,
