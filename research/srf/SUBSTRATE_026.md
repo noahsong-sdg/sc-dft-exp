@@ -23,3 +23,7 @@ Local3-test focused regressions (including retained-mode assembly, actual owned-
 ## Next decision
 
 Do not repeat the95-second window or the completed coupled mode. A future isolated retry needs a longer **parent-enforced** allowance—for example150sworker time within a175–180spilot—while acknowledging that completion is not guaranteed. That estimate is a bounded experiment, not an observed runtime. If the longer attempt still cannot return, investigate the specific native substrate path/cost before another blind retry. Preserve the exact saved profile and kernel so resource failure is not confused with changed physics. Until a signature actually returns, the128-frequency substrate check remains explicitly open; do not infer its sign or promote the provisional comparison to a validated result.
+
+## Final verification
+
+Source commit `fe5cf19135846659f2dfc2d78f9fb4c4063c17ac` passed [public CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46580463375): 1,196 offline tests in 211.899s, required native compiler checks and committed moment refinement replay. Local `python -m unittest research.test_srf_matched_grid -v` passed three tests in 10.248s, including 35 stale-receipt runner subcases. Python byte compilation, source/input hash checks and `git diff --check` passed; the repository has no separate typecheck target. These checks qualify the runner and records, not the missing physical substrate signature.

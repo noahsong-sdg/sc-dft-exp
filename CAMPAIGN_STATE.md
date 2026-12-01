@@ -1,3 +1,5 @@
+> Checkpoint026 final gate: source `fe5cf191` passed [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46580463375), 1,196 tests in211.899s plus native compiler checks and moment replay. The substrate signature remains missing after the95-second guarded timeout; no scientific job is running.
+
 > **Checkpoint026:** isolated128-frequency substrate kxi_Nb=.25returned no signature before the95sparent deadline; owned worker stopped with status124. No new physical sign inferred; prior coupled result retained. [Failure, costs and next decision](research/srf/SUBSTRATE_026.md). Science95.05s/~185MiB,zero swaps;phase116/120s,4s remain;prior31soverrun remains charged;no scientific job running.
 
 > **Checkpoint025 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46578971246) passed at6606a3a: 1196 tests in 239.184s, required native compiler checks and moment replay. Owned-worker deadline tested;128-frequency substrate check remains incomplete.
