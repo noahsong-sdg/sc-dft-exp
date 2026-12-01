@@ -1,3 +1,5 @@
+> **Checkpoint021 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46558008995) passed at7d7fde7: 1194 tests in 238.943s, required native compiler checks and moment replay. Full reference acceptance remains open.
+
 > **Checkpoint021:** joint96-cell/32×32sampled k=0bracket **1.5125–1.51875** retained; positive lower kxi0=.125loaded/zero-field pair complete. Reference convergence/global wave search and stack validation remain open. [Evidence and next gate](research/srf/JOINT_BRACKET_021.md). Science338.45s/~182MiB, zero swaps; phase359/420s,61s remain; older remainders separate; no scientific job running.
 
 > **Checkpoint020 code verification:** [CI](https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46556338412) passed at05f8c33: 1194 tests in 241.244s, required native compiler checks and moment replay. Joint upper endpoint and finite-wave control remain open.
