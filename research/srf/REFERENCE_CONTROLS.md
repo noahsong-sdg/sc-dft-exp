@@ -1,3 +1,5 @@
+> **Subsequent coating-wave and bulk-resolution evidence:** see [the consolidated study](COATING_WAVES.md). Earlier observations below retain their original scope.
+
 # Reference units and the actual multilayer instability
 
 **Correction and decision.** The previously reported4.54% bare-Nb discrepancy was an analysis error, not an established solver defect. Continue the matched multilayer/bulk stability comparison; do not tune the solver to288–290 mT. Milestone 2 remains frozen and scientific acceptance remains open.

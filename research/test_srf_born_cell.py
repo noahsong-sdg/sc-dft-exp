@@ -2,6 +2,7 @@
 import importlib.util
 from pathlib import Path
 import unittest
+from unittest.mock import patch
 import numpy as np
 
 
@@ -13,6 +14,29 @@ cell=load('born_cell');fourier=load('fourier_born_reference');film=load('cell_fi
 
 
 class CellBornTests(unittest.TestCase):
+    def test_reflected_azimuth_fold_matches_full_rule_and_odd_unpaired_point(self):
+        def full_angles(polar,azimuths):
+            mu,w=np.polynomial.legendre.leggauss(polar)
+            mu=np.repeat((mu+1)/2,azimuths)
+            indices=np.arange(azimuths)
+            phi=np.tile(2*np.pi*(indices+.5)/azimuths,polar)
+            vy=np.sqrt(1-mu*mu)*np.cos(phi)
+            vy[np.tile(((4*indices+2)%(2*azimuths))==azimuths,polar)]=0
+            return mu,vy,np.repeat(w/(4*azimuths),azimuths)
+        for azimuths in [5,6,8,9]:
+            mu,vy,w=cell.angles(4,azimuths)
+            self.assertEqual(len(mu),4*((azimuths+1)//2))
+            self.assertAlmostEqual(sum(w),.5,places=14)
+            self.assertTrue(np.all(w>0))
+            for gamma in [0.,3.]:
+                for wave in [0.,.17]:
+                    args=([.81,.89,.97],[1.2,.65,.14],[.08,.31,.91],.23,gamma,wave,4,azimuths)
+                    measured=cell.frequency(*args)
+                    with patch.object(cell,'angles',side_effect=full_angles):
+                        expected=cell.frequency(*args)
+                    for name in ['mean','sigma','response','phase','jx','jy','current']:
+                        np.testing.assert_allclose(measured[name],expected[name],atol=3e-11,rtol=3e-10)
+
     def test_finite_current_fourier_reference_clean_and_dirty(self):
         for gamma in [0.,3.095321319166544]:
             q=.4 if gamma==0 else 1.23

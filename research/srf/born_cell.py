@@ -10,11 +10,17 @@ import numpy as np
 
 def angles(polar, azimuths):
     mu, w = np.polynomial.legendre.leggauss(polar)
-    mu = np.repeat((mu+1)/2, azimuths)
-    phi = np.tile(2*np.pi*(np.arange(azimuths)+.5)/azimuths, polar)
-    vy = np.sqrt(1-mu*mu)*np.cos(phi)
-    vy[np.tile(((4*np.arange(azimuths)+2) % (2*azimuths)) == azimuths, polar)] = 0
-    return mu, vy, np.repeat(w/(4*azimuths), azimuths)
+    # Reflection phi -> 2*pi-phi leaves vy (the only azimuthal input) equal.
+    # Odd rules have one unpaired point at pi; preserve its original weight.
+    count=(azimuths+1)//2;indices=np.arange(count)
+    multiplicity=np.full(count,2.)
+    if azimuths%2:multiplicity[-1]=1.
+    mu=np.repeat((mu+1)/2,count)
+    phi=np.tile(2*np.pi*(indices+.5)/azimuths,polar)
+    vy=np.sqrt(1-mu*mu)*np.cos(phi)
+    vy[np.tile(((4*indices+2)%(2*azimuths))==azimuths,polar)]=0
+    weight=np.repeat(w/(4*azimuths),count)*np.tile(multiplicity,polar)
+    return mu,vy,weight
 
 
 def _map(v, d, z, energy, width, mu):
