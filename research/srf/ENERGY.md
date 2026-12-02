@@ -1,37 +1,38 @@
-# Gibbs curvature and local critical-wave refinement
+# Energy controls and multilayer first loss
 
-**Decision: continue to global first-loss minimization and joint convergence.** Independent thermodynamic controls now support the response normalization; the bulk coating has an earlier interior-wave instability. No global Bsh or material enhancement is accepted. Milestone2 remains frozen; no archival or thickness/disorder sweep.
+**Decision: continue this candidate, without a thickness/disorder sweep.** The positive multilayer state survives selected joint depth/angular controls. Its limiting tested sector is a long-wave Nb perturbation, rather than the coating or coupled zero wave. Global first loss and numerical convergence remain open; no validated material enhancement. Milestone2 stays frozen; no archival.
 
-**Scientific result.** The initial local wave fit proposes kxi=.648813143. Actual independently reconverged bulk states give:
+**Model and observed results.** Same1.85 K,186.710991 nm ideal coating, conserving Born Gamma=3.095321319 and ell/xi=.5075. This is finite scattering, not a strict dirty-limit Nb3Sn prediction.
 
-|q_surface|B, mT|Lowest eigenvalue|
-|---:|---:|---:|
-|1.430083553|499.467453|+.000348674|
-|1.430583553|499.590581|−.000034484|
+|Calculation|B, mT|Observed mode|
+|---|---:|---|
+|Bulk coating,24 cells/8x16 angles|499.467453|kxi_coat=.648813143, positive|
+|Same bulk wave|499.590581|negative|
+|Multilayer,20/40 cells/12x24 angles|548.409085|kxi_Nb=.00390625, +7.87904e-5|
+|Same multilayer wave|548.484268|−2.03446e-5|
+|Multilayer,24/48 cells/16x32 angles|547.692401|selected substrate/coating modes positive|
+|Same refined substrate wave|548.272736|−.000388302|
 
-The earlier sampled kxi=.625 remains positive at499.617100 mT; kxi=.707107 and.8 are also positive there. Per-wave crossing proposals, not eigenvalue magnitudes across waves, generate the interior fit; actual responses test it. Observed fields increase with q throughout these probes. This is a local refinement, not a global minimum or physical error interval. The547.600246 mT multilayer's seven positive sampled coating modes and the separately refined42.797 mT separation remain prior evidence; no new joint-grid enhancement is claimed.
+The lower20/40-cell state at547.600246 mT has positive coupled zero wave, seven coating waves kxi_coat=.03125–2, and now seven substrate waves kxi_Nb=.00390625–2. At549.117791 mT the four long substrate waves through.25 are negative; .5,1,2 are positive. Per-wave secants, never eigenvalue ranking across waves, propose Qs=10.622177098. Actual reconvergence gives the548.409085 mT positive state above; an actual Qs=10.625 point supplies the negative endpoint. The0.075183 mT interval is a fixed-grid local observation, not physical accuracy or a global minimum. An optimum at k→0+ rather than the smallest sampled wave remains possible.
 
-**Problem and method.** Symmetry alone could hide a wrong energy sign, Born double-counting term or applied-field boundary ensemble. We therefore evaluate a scalar action independently of the response tangent or any integral of its residual. No physical coefficient or transport kernel is changed. This is cheaper and more diagnostic than adding a second full two-dimensional solver.
+At fixed Qs=10.593065873, joint refinement changes the field by+0.092154 mT. The nonlinear residual is8.64e-12. Nb waves.00390625/.125 have eigenvalues+.000296370/+.000531707; coating waves1/2 have+.020365050/+.017843270. Coupled zero wave stays positive. Raw eigenvalue magnitudes depend on grid coordinates: their differences are not physical margin percentages. A selected-mode joint control does not replace the complete refined wave search. At Qs=10.615 the refined long-wave mode is negative at548.272736 mT, while coupled zero wave is positive. The observed refined crossing interval547.692401–548.272736 mT does not overlap the old interval: further convergence is necessary. Previous negative bulk-coating controls below505 mT retain their scope; tested-state separation is not a global enhancement bound.
 
-In units F/(2 N(0) Delta0^2), define beta=pi/(2 sqrt(6)), s=omega+Sigma0, d=Delta+Sigma1 and E=sqrt((s+i pi q vy/2)^2+d^2). The homogeneous stationary energy is
+**Independent physical controls.** Reciprocity alone could hide wrong energy sign, Born double counting or field ensemble. An independent reflected-Andreev-transfer action supplies the nonuniform Gibbs energy. Its small two-material zero-wave Hessian matches the conserving response within1.91e-8/4.14e-8; deliberately freezing the Born self-energy fails by.124698. Homogeneous Richardson-extrapolated differences at Gamma=0,3.0953,30 are1.15e-9,3.25e-9,2.57e-8. Finite-wave homogeneous electronic curvature approaches an independent Fourier reference approximately quadratically with8/16/32 cells. Magnetic energy is checked separately.
 
-`sum_w w*[Delta^2/(2 hypot(omega,Delta_bulk)) - Re<E> + omega + Gamma/2 + (Sigma0^2+Sigma1^2)/(2 Gamma)]`.
+In F/(2N(0)Delta0²), the homogeneous action is `sum_w w*[Delta²/(2 hypot(omega,bulk)) - Re<E> + omega + Gamma/2 + (Sigma0²+Sigma1²)/(2Gamma)]`, with clean Born terms omitted, E=sqrt((omega+Sigma0+i*pi*q*vy/2)²+(Delta+Sigma1)²). Its derivatives are R_gap and−pi*j/(2sqrt(6)). This follows [Lin–Gurevich Eq.30](https://arxiv.org/html/1202.5513) and the conserving [Born functional Eq.22](https://arxiv.org/html/1909.00992). Normal, Anderson, current-reversal and auxiliary-stationarity controls pass. Fixed-field work is linear in the surface potential, without an outer Dirichlet penalty. The calibrated work-density ratio equals(Bc_coat/Bc_Nb)²=7.29: unit consistency, not experimental validation. Current-free insulator Ampere requires ik*delta Bz=0 in this static2D finite-k sector; background/zero-wave matching remains coupled.
 
-The clean limit omits the Born terms. This reduces [Lin–Gurevich Eq.30](https://arxiv.org/html/1202.5513) with the conserving [Born functional, Virtanen et al. Eq.22](https://arxiv.org/html/1909.00992). Its derivatives are R_gap and −beta*j. Computing E−z=d^2/(E+z) avoids ultraviolet cancellation. Normal, current-reversal and Anderson controls pass.
+**Limits and next decisive test.** Direct nonuniform action verification is zero wave on a small system; finite-wave action controls are homogeneous. The actual nonlinear2D candidate energy, unsampled wave/spatial sectors and joint frequency/domain convergence remain open. Strong coupling, anisotropy, realistic interfaces, defects and RF dynamics are outside the model. Next isolate angular versus depth sensitivity near the limiting substrate mode, complete matched-grid first-loss searches and both bulk controls, then decide whether a d/ell map is justified. Current evidence does not bound publication time.
 
-For nonuniform slabs, the electronic action comes from `sum_positive_vx weight*pi*mu*log|lambda_max|` of the reflected Andreev transfer product, retaining all logarithmic rescaling factors. This uses full angular quadrature and matrix-exponential transfer, not Riccati Green averages or their tangent. Shared candidate self-energies are independently checked for action stationarity.
+**Reproduction.** Source-pinned raw energy, coating-minimum, substrate-band/search/root and joint-candidate JSON files retain full modes, diagnostics and settings. Python3.13/NumPy2.2.6; one worker and both BLAS thread limits1. Energy/coating controls use the existing `cell_stack_pilot.py --energy-reference` / `--coating-minimum`. Search, root and joint batches embed their exact `protocol_python`, avoiding another continuation subsystem. In a copied checkout extract that field to `/tmp/srf-replay.py`; run search with `--replay-lower`, root with `--coarse-upper`, joint candidate without arguments, and joint upper with `--joint-upper`. This overwrites generated outputs, not inputs. The public PR records the final code gate; receipts record actual costs and limitations. Brave and unrelated workloads were untouched.
 
-**Fixed-field and interface checks.** Two local actions have weights C_i/C_Nb. Magnetic energy is beta/(2 C_Nb) times integral (dQ/dx)^2, with linear outer work +beta/C_Nb*H_ext*Q_surface and the far half-cell term. There is no outer Dirichlet penalty. Common-coordinate gap-work density C_i/(C_Nb*s_i) equals7.29=(Bc0_coat/Bc0_Nb)^2 for the calibrated inputs: unit consistency, not experimental calibration. In the static two-dimensional sector delta Bz~exp(iky), current-free insulator Ampere requires ik*delta Bz=0. Nonzero-k interfacial field perturbations therefore vanish; background/zero-wave electromagnetic coupling remains. Other spatial sectors and RF dynamics are untested.
+```sh
+python - <<'PY'
+import json
+from pathlib import Path
+data = json.loads(Path('research/srf/cell_substrate_search.json').read_text())
+Path('/tmp/srf-replay.py').write_text(data['protocol_python'])
+PY
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python /tmp/srf-replay.py --replay-lower
+```
 
-**Independent numerical evidence.** The small nonuniform two-material Gibbs Hessian matches the weighted zero-wave matrix within1.91e-8/4.14e-8 at steps5e-4/2.5e-4. Freezing the Born self-energy instead gives a0.124698 discrepancy. Homogeneous Richardson-extrapolated curvature errors at Gamma=0,3.0953,30 are1.15e-9,3.25e-9,2.57e-8. An initial overly tight test failed from central-difference truncation; observed factor-four step convergence motivated extrapolation, rather than relaxed tolerance.
-
-Finite-wave homogeneous action controls at px=.8, ky=.5, omega=.31 approach the independent Fourier reference:
-
-|Electronic-curvature maximum difference|8 cells|16 cells|32 cells|
-|---|---:|---:|---:|
-|Clean|.015933|.004030|.001012|
-|Gamma=3.0953|.042314|.012034|.003198|
-
-Magnetic curvature is checked separately, preventing it from masking electronic error. These are component convergence observations. A direct nonlinear two-dimensional action at the actual inhomogeneous candidate has not been evaluated; full first-loss and continuum convergence remain open.
-
-**Replay and cost.** In a copied checkout run `python research/srf/cell_stack_pilot.py --energy-reference` and `--coating-minimum`, with both BLAS thread limits1, Python3.13/NumPy2.2.6. Timed study revisions total432.06 s, peak190.7 MiB, zero swaps; preliminary interactive checks/tests are excluded. Both outputs preserve source pins and all numerical values; `cell_energy_receipt.json` records failures and lossless compaction. Six energy and28 cell regressions, compilation, diff checks and required moment replay pass; the public PR records the Linux full gate. Next compute global first loss across both layers and bulk controls, then joint resolution. Neither publication time nor final physical accuracy is yet bounded.
+**Cost and checks.** Five timed batches total2356.22 s (39.27 minutes), peak693.84 MiB, zero recorded process swaps; no numerical failures. All input hashes, six equilibria and24 finite-wave spectra pass their diagnostic checks; embedded protocols parse. No production code changed. The public PR records the full Linux gate. Prior energy-study costs remain separately recorded in `cell_energy_receipt.json`; no historical budget is reset.
