@@ -14,7 +14,7 @@ from cell_stack import Stack,finite_wave_matrix,spectrum
 from stability import KAPPA,bulk_gap,matsubara_rule
 
 
-def main():
+def main(refined=False):
     root=Path(__file__).parent;started=time.monotonic()
     saved=json.loads((root/'born_coating_depth64_corrected.json').read_text())
     material=saved['settings']['parent_settings']['material'];old=saved['background']['profile']
@@ -35,10 +35,13 @@ def main():
             matsubara_nodes=rule[0].tolist(),matsubara_weights=rule[1].tolist(),workers=1,blas_threads=1),
         source_sha256={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in
             ['born_cell.py','cell_stack.py','cell_stack_pilot.py','born_coating_depth64_corrected.json']},cases=[])
+    upper=json.loads((root/'cell_stack_comparison.json').read_text())['cases'][-1] if refined else None
+    if refined:
+        result['source_sha256']['cell_stack_comparison.json']=hashlib.sha256((root/'cell_stack_comparison.json').read_bytes()).hexdigest()
     def save():
         result['wall_seconds']=time.monotonic()-started
         result['peak_rss_platform_units']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
-        (root/'cell_stack_pilot.json').write_text(json.dumps(result,indent=2)+'\n')
+        (root/('cell_stack_refined.json' if refined else 'cell_stack_pilot.json')).write_text(json.dumps(result,indent=2)+'\n')
     def eigen_record(matrix,weights,phase=None):
         s=spectrum(matrix,weights);ev=s['eigenvalues'];v=s['vectors'][:,0]
         record=dict(lowest_real=float(ev[0].real),lowest_imag=float(ev[0].imag),
@@ -47,9 +50,10 @@ def main():
             eigen_residual=float(max(abs(weights*np.einsum('ij,j->i',matrix,v)-ev[0]*v))))
         if phase is not None:record['phase_on_mode']=np.einsum('ij,j->i',phase,v).real.tolist()
         return record
-    surface_q=old['film']['q'][0]/xi
-    selected=None
-    for nc,ns,polar,azimuths in [(12,24,8,16),(20,40,12,24)]:
+    surface_q=upper['surface_q'] if refined else old['film']['q'][0]/xi
+    selected=(1,.015625) if refined else None
+    grids=[(20,40,12,24)] if refined else [(12,24,8,16),(20,40,12,24)]
+    for nc,ns,polar,azimuths in grids:
         xc=edges(nc,length,4,True);xs=edges(ns,8.,2)
         widths=(np.diff(xc)/xi,np.diff(xs));centers=((xc[:-1]+xc[1:])/2,(xs[:-1]+xs[1:])/2)
         case=dict(coating_cells=nc,nb_cells=ns,polar=polar,azimuths=azimuths,surface_q=surface_q,
@@ -67,6 +71,16 @@ def main():
             np.interp(centers[1],edges(64,8.,2),old['substrate']['gap']),
             np.interp(centers[0],edges(64,length,4,True),np.asarray(old['film']['q'])/xi),
             np.interp(centers[1],edges(64,8.,2),old['substrate']['q'])]
+        if refined:
+            source_edges=[np.r_[0,np.cumsum(v)] for v in upper['widths']]
+            source_centers=[(v[:-1]+v[1:])/2 for v in source_edges]
+            count=len(upper['widths'][0]);cuts=[slice(0,count),slice(count,None)]
+            parts=[]
+            for key in ['gap','potential']:
+                for i in range(2):
+                    local_centers=centers[i]/(xi if i==0 else 1.)
+                    parts.append(np.interp(local_centers,source_centers[i],np.asarray(upper[key])[cuts[i]]))
+            seed=np.concatenate(parts)
         try:
             profile=model.solve(surface_q,seed)
             tangent,slope=model.branch_tangent(profile)
@@ -207,13 +221,92 @@ def comparison(stack_q=10.65,critical=False,reference=False,coating_q=None):
     save()
 
 
+def nb_reference_units(field_tesla,bc0_tesla=.2,ratio=.2):
+    """Keep the figure's Bc(T) denominator distinct from the headline's Bc(0).
+
+    This is a unit conversion, never a reference-accuracy or stability verdict.
+    Two independently formulated equilibrium thermodynamic calculations agree.
+    """
+    from bcs_reference import free_energy_field_ratio,matsubara_field_ratio
+    bulk=bulk_gap(ratio)
+    thermal=free_energy_field_ratio(ratio,bulk)
+    frequency=matsubara_field_ratio(ratio,bulk)
+    return dict(temperature_ratio=ratio,bc0_tesla=bc0_tesla,
+        bc_temperature_over_bc0=thermal,independent_matsubara_ratio=frequency,
+        field_over_bc0=field_tesla/bc0_tesla,
+        field_over_bc_temperature=field_tesla/(bc0_tesla*thermal),
+        figure_reference='https://arxiv.org/html/2606.10420v3/fig2a.png',
+        reference_scope='Figure scale only (~1.44 Bc(T)); no digitized value or error bound.')
+
+
+def nb_controls():
+    """Separate angle, spacing, remote boundary and frequency effects at fixed Qs.
+
+    No parameter fitting to the external field; every seed is reconverged.
+    A fixed-load field and its slope do not establish a maximum or global Bsh.
+    """
+    from cell_stack import Background
+    root=Path(__file__).parent;started=time.monotonic()
+    baseline=json.loads((root/'cell_nb_reference.json').read_text())['cases'][-1]
+    qs=baseline['surface_q'];bulk=bulk_gap(.2);c=np.sqrt(6)/(np.pi*KAPPA**2)
+    edges=8*np.expm1(2*np.linspace(0,1,25))/np.expm1(2)
+    centers=(edges[:-1]+edges[1:])/2
+    cases=[('angles',edges,16,32,8),
+           ('spacing',8*np.expm1(2*np.linspace(0,1,49))/np.expm1(2),8,16,8),
+           ('remote',np.r_[edges,8+edges[1:]],8,16,8),
+           ('frequency',edges,8,16,32)]
+    output=dict(question='Which numerical control explains the clean-Nb reference discrepancy?',
+        scope='Independent fixed-Qs controls, not global Bsh or certified error bounds.',
+        source_sha256={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in
+            ['born_cell.py','cell_stack.py','cell_stack_pilot.py','cell_nb_reference.json']},
+        baseline_normalization=nb_reference_units(baseline['field_tesla']),
+        settings=dict(ratio=.2,kappa=KAPPA,bc0_tesla=.2,workers=1,blas_threads=1,
+            estimated_wall_seconds=600,surface_q=qs),cases=[])
+    def save():
+        output['wall_seconds']=time.monotonic()-started
+        output['peak_rss_platform_units']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        (root/'cell_nb_controls.json').write_text(json.dumps(output,indent=2)+'\n')
+    for name,x,polar,azimuths,first in cases:
+        h=np.diff(x);xc=(x[:-1]+x[1:])/2;rule=matsubara_rule(first)
+        case=dict(control=name,edges=x.tolist(),polar=polar,azimuths=azimuths,
+            matsubara_nodes=rule[0].tolist(),matsubara_weights=rule[1].tolist(),evaluations=[])
+        output['cases'].append(case)
+        def call(gap,q,wave):
+            tick=time.monotonic();r=evaluate(gap,q,h,.2,0.,rule,bulk,wave,polar,azimuths)
+            case['evaluations'].append(time.monotonic()-tick);save();return r
+        model=Background([(call,h,1.,c)])
+        seed=np.r_[np.interp(xc,centers,baseline['gap'],right=bulk),
+            np.interp(xc,centers,baseline['potential'],right=0.)]
+        tick=time.monotonic()
+        try:
+            profile=model.solve(qs,seed);_,slope=model.branch_tangent(profile)
+            eig=spectrum(model.zero_wave(profile),model.work_weights())
+            scale=np.pi*KAPPA/np.sqrt(6)*.2
+            case.update(field_tesla=abs(profile['magnetic'][0])*scale,
+                normalization=nb_reference_units(abs(profile['magnetic'][0])*scale),
+                field_slope_tesla=-slope*scale,history=profile['history'],
+                gap=profile['gap'].tolist(),potential=profile['potential'].tolist(),
+                lowest_real=float(eig['eigenvalues'][0].real),asymmetry=eig['asymmetry'],
+                max_imag=float(max(abs(eig['eigenvalues'].imag))))
+        except (RuntimeError,np.linalg.LinAlgError) as exc:case['failure']=str(exc)
+        case['wall_seconds']=time.monotonic()-tick;save()
+        print(name,{k:v for k,v in case.items() if k in
+            ['field_tesla','field_slope_tesla','lowest_real','wall_seconds','failure']},flush=True)
+
+
 if __name__=='__main__':
     import argparse
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--stack-refined',action='store_true',help='Refine the actual coupled negative endpoint rather than the old positive load.')
+    parser.add_argument('--nb-controls',action='store_true',help='Separate clean-Nb angle, spacing, remote-domain and frequency controls.')
     parser.add_argument('--comparison',action='store_true',help='Run coupled and both bulk momentum probes.')
     parser.add_argument('--coating-q',type=float,help='Probe bulk coating at one stated surface momentum.')
     parser.add_argument('--nb-reference',action='store_true',help='Locate the clean-Nb zero-wave field maximum against the published reference.')
     parser.add_argument('--critical',action='store_true',help='Narrow the sampled coupled crossing and test bulk coating at q=1.35.')
     parser.add_argument('--stack-q',type=float,default=10.65,help='Coupled upper-load probe in Nb momentum units.')
     args=parser.parse_args()
-    comparison(args.stack_q,args.critical,args.nb_reference,args.coating_q) if args.comparison or args.critical or args.nb_reference or args.coating_q is not None else main()
+    if args.stack_refined:main(True)
+    elif args.nb_controls:nb_controls()
+    elif args.comparison or args.critical or args.nb_reference or args.coating_q is not None:
+        comparison(args.stack_q,args.critical,args.nb_reference,args.coating_q)
+    else:main()
