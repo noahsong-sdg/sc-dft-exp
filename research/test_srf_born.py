@@ -17,6 +17,7 @@ def source(name):
     spec=importlib.util.spec_from_file_location(name,ROOT/(name+'.py'))
     result=importlib.util.module_from_spec(spec);spec.loader.exec_module(result);return result
 stability=source('stability');reference=source('usadel_reference');bulk_reference=source('dirty_bulk_reference')
+fourier=source('fourier_born_reference')
 with patch.dict(sys.modules,{'stability':stability}):sweep=source('born_sweep')
 
 
@@ -293,6 +294,58 @@ class BornTests(unittest.TestCase):
             result=json.loads(output.read_text())
             self.assertEqual(result['cases'][0]['field'],.123)
             self.assertEqual(result['settings']['frequencies'],32)
+
+    def test_independent_fourier_ward_identity_and_reciprocity(self):
+        ratio=.2*9.25/18;factor=2*ratio*math.exp(.5772156649015329)
+        omega=factor*(np.arange(16)+.5);weights=np.full(16,factor)
+        args=(.83,1.23,3.095321319166544,omega,weights,stability.bulk_gap(ratio),math.pi/8,.5)
+        result=fourier.response(*args)
+        np.testing.assert_allclose(result,fourier.response(*args,polar=96,azimuths=64),atol=2e-10,rtol=0)
+        np.testing.assert_allclose(-(math.pi/8*result[2]+.5*result[3]),
+            2*math.sqrt(6)/math.pi*.83*result[1],atol=2e-12,rtol=0)
+        np.testing.assert_allclose(result[2:,0],-2*math.sqrt(6)/math.pi*result[0,1:],atol=2e-12)
+        self.assertAlmostEqual(result[2,2],result[3,1],places=12)
+
+    def test_fourier_clean_zero_current_closed_form(self):
+        omega=np.array([.2,.7,1.4]);weights=np.array([.3,.4,.5]);gap=.8;px=.3;wave=.5
+        actual=fourier.response(gap,0.,0.,omega,weights,1.,px,wave)
+        # Independent Cartesian spherical integration of the clean BCS kernel.
+        vx,wm=np.polynomial.legendre.leggauss(96)
+        phi=2*math.pi*np.arange(128)/128
+        vy=np.sqrt(1-vx[:,None]**2)*np.cos(phi)
+        vx=np.broadcast_to(vx[:,None],vy.shape)
+        momentum=math.pi*(px*vx+wave*vy)/2
+        expected=np.zeros((2,2))
+        for om,weight in zip(omega,weights):
+            energy=math.hypot(om,gap)
+            kernel=gap**2/(energy*(energy**2+momentum**2))
+            for i,a in enumerate([vx,vy]):
+                for j,b in enumerate([vx,vy]):
+                    expected[i,j]-=math.sqrt(6)*math.pi/2*weight*np.sum(
+                        wm[:,None]*a*b*kernel)/(2*len(phi))
+        np.testing.assert_allclose(actual[2:,1:],expected,atol=2e-12,rtol=0)
+
+    def test_finite_current_fourier_response_depth_convergence(self):
+        ratio=.2*9.25/18;factor=2*ratio*math.exp(.5772156649015329)
+        gamma=3.095321319166544;length=8.;px=math.pi/length;wave=.5
+        expected=fourier.response(.83,1.23,gamma,factor*(np.arange(16)+.5),
+            np.full(16,factor),stability.bulk_gap(ratio),px,wave)
+        expected[:,1]*=-1 # Reflected real basis uses minus-Qx for the sine source.
+        errors=[]
+        for cells in [16,32]:
+            x=np.linspace(0,length,cells+1);n=len(x)
+            _,_,jg,jx,jy,phase=self.transport(gamma,16,8,16).evaluate(
+                np.full(n,.83),np.full(n,1.23),length,ratio,wave,True,x)
+            errors.append(0.)
+            for column in range(3):
+                direction=np.zeros(3*n)
+                direction[column*n:(column+1)*n]=np.sin(px*x) if column==1 else np.cos(px*x)
+                actual=np.array([np.einsum('ij,j->i',matrix,direction) for matrix in [jg,phase,jx,jy]])
+                target=expected[:,column,None]*np.array([
+                    np.cos(px*x),np.cos(px*x),-np.sin(px*x),np.cos(px*x)])
+                errors[-1]=max(errors[-1],float(np.max(abs(actual-target))))
+        self.assertLess(errors[-1],1.3e-4)
+        self.assertLess(errors[-1],errors[0]/3.5)
 
     def test_born_linear_current_conservation(self):
         cells=8;x=np.linspace(0,4,cells+1);gap=np.full(cells+1,.8);q=np.full(cells+1,.2);wave=.4
