@@ -1,0 +1,8 @@
+{
+  "scope": "Matched actual20-cell coating, lowest Matsubara frequency, kxi=.5,12x24 nominal angles. Two calls each, concurrent unrelated workloads; timings are observations, not a machine-independent speed bound.",
+  "wall_seconds": {"unfolded":[4.031387250404805,3.154724874999374],"folded":[1.851526000071317,1.8348643751814961]},
+  "max_absolute_differences": {"mean":1.8873793733121927e-15,"sigma":7.105427357601002e-15,"response":3.3862103363768745e-15,"phase":1.4432899320127035e-15,"jx":1.4432899320127035e-15,"jy":8.881784197001252e-16,"current":4.996003610813204e-16},
+  "source_sha256": {"unfolded_born_cell":"b491354fb41c415e5e52498b180f9dde211311c65f367e0a1ccc30d28c612752","folded_born_cell":"d088312d7bf4e2d23e1ea4d9278094b12127212a7a299e012d5df49fb694990c","input":"4f267597a8361a827dacccc8b2e89cda70314e6191937e44d99824e720bc2f43"},
+  "unfolded_reference_commit": "b88de837b05f508aac5dd6f62ca6df216cc9b5cd",
+  "angular_rays": {"unfolded":288,"folded":144}
+}

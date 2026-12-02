@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-02",
+  "base_commit": "b88de837b05f508aac5dd6f62ca6df216cc9b5cd",
+  "decision": "Continue qualification of this candidate; no sweep or global Bsh acceptance.",
+  "controls": [
+    {
+      "cells": 48,
+      "polar": 8,
+      "azimuths": 16,
+      "field_millitesla": 504.8028471553787,
+      "lowest_real": -0.019435604311070682
+    },
+    {
+      "cells": 24,
+      "polar": 12,
+      "azimuths": 24,
+      "field_millitesla": 504.28938310891516,
+      "lowest_real": -0.01446791068860626
+    }
+  ],
+  "tested_separation_millitesla": 42.79739920227837,
+  "runs": [
+    {
+      "name": "initial",
+      "wall_seconds": 597.33,
+      "user_seconds": 564.34,
+      "system_seconds": 5.82,
+      "peak_rss_bytes": 593379328,
+      "swaps": 0,
+      "exit_code": 130,
+      "notes": "Interrupted after three completed film modes to adopt independently verified exact folding; entire external time charged."
+    },
+    {
+      "name": "folded_band",
+      "wall_seconds": 820.31,
+      "user_seconds": 750.26,
+      "system_seconds": 9.23,
+      "peak_rss_bytes": 298336256,
+      "swaps": 0,
+      "exit_code": 0,
+      "notes": "Fresh background verified before inheriting three modes. Extra q=1.2 positive local band retained; no bracket was accepted."
+    },
+    {
+      "name": "bulk_crossings",
+      "wall_seconds": 665.3,
+      "user_seconds": 619.52,
+      "system_seconds": 8.45,
+      "peak_rss_bytes": 76726272,
+      "swaps": 0,
+      "exit_code": 0,
+      "notes": "Matched per-wave brackets and two actual secant probes."
+    },
+    {
+      "name": "resolution_controls",
+      "wall_seconds": 6844.98,
+      "user_seconds": 551.76,
+      "system_seconds": 7.81,
+      "peak_rss_bytes": 184680448,
+      "swaps": 0,
+      "exit_code": 0,
+      "notes": "Separate depth and angular controls at known negative bulk endpoint. External elapsed6844.98 s versus551.76 s user and7.81 s system. The cause of the large non-CPU interval was not established; it is not charged as solver CPU or hidden from wall cost."
+    }
+  ],
+  "total_main_worker_wall_seconds": 8927.919999999998,
+  "maximum_main_worker_rss_bytes": 593379328,
+  "compaction": {
+    "cell_coating_search_initial.json": {
+      "original_pretty_sha256": "a3c43c0999525cc5be3c01063caaeb6a6e9d186bf83ef759dce6207686422a5d",
+      "compact_sha256": "53095383c09ab766cf30f60a0961e0ba0f401b775f9a0ec7d91ffb7af444bc17",
+      "original_bytes": 18403,
+      "compact_bytes": 12330
+    },
+    "cell_coating_band.json": {
+      "original_pretty_sha256": "55ba33451483c1c8af4ac76db3cb4b3ebcba514f33ef384af8b2e8f4131edf3c",
+      "compact_sha256": "77e38b6bb938463c84ebc6f955a96d6f2be6120f66d2226a26b81831a2685c25",
+      "original_bytes": 62595,
+      "compact_bytes": 39998
+    },
+    "cell_coating_search.json": {
+      "original_pretty_sha256": "4834c668d8bf24915924217b24d457b63b507019fa495ce78a6a0824394a3b25",
+      "compact_sha256": "41ef153d1d983de132efe97480f1ca558a1593e7a463d48660eb4ea78b1e775d",
+      "original_bytes": 52303,
+      "compact_bytes": 33476
+    },
+    "cell_coating_controls.json": {
+      "original_pretty_sha256": "072bf200e798b523b25396abcc5b963c4de774001ebb38957e26ebb9eacca1ff",
+      "compact_sha256": "d86a30bd7df6623c906baedf18cc5c6b440d0ce0434c0bb98cc2339b394159be",
+      "original_bytes": 20978,
+      "compact_bytes": 13968
+    },
+    "cell_coating_local_reference.json": {
+      "original_pretty_sha256": "62397a53eb152d9df4c10a4dc6d2be0ed593eb6fa2cd84d60a33bf9f9c75108e",
+      "compact_sha256": "72d57a19dca752d60078b6f87873f9da7706f54d19bb49976515ff1c6c274f31",
+      "original_bytes": 13812,
+      "compact_bytes": 8889
+    },
+    "cell_fold_benchmark.json": {
+      "original_pretty_sha256": "6969f9a4b5f3ef4e21430b87471d5d7c6c1219b7d1ec8974bb44990a1c7a2634",
+      "compact_sha256": "3049575b164cfdc6bd637830b4e09f116486e33c0872a60bf5d29a4364eee5b1",
+      "original_bytes": 1110,
+      "compact_bytes": 976
+    }
+  },
+  "interpretation": "Positive sampled multilayer coating band at547.600246 mT versus negative bulk coating modes on separately refined grids. Not a Bsh enhancement or global error bound.",
+  "extra_cost": {
+    "angular_benchmark_worker_seconds": 10.872502500656992,
+    "angular_benchmark_overlap": "Overlapped main campaign; do not add as sequential elapsed wall.",
+    "local_reference_seconds": 0.9887684169
+  },
+  "provenance": "Original pretty hashes in compaction reproduce exactly with json.dumps(value,indent=2)+newline. Scientific source/background chain from initial to folded band checked. Intermediate driver revisions evolved during execution and are represented by hashes, not archived source snapshots; final driver reproduces the scientific protocol, not the original interrupted scheduling.",
+  "checks": {
+    "focused": "python -m unittest discover -s research -p test_srf_*cell*.py -v:27 passed,6.105 s",
+    "moment_replay": "python research/moment_refinement.py:passed",
+    "compilation": "python -m py_compile research/srf/born_cell.py research/srf/cell_stack_pilot.py research/test_srf_born_cell.py research/test_srf_cell_stack.py:passed",
+    "diff_check": "git diff --check:passed",
+    "source_chain": "Five scientific inputs match initial, folded and current hashes; fresh profiles agree within2e-10.",
+    "initial_test_failure": "An initial stale-input test harness lacked cell_stack in sys.modules at call time and raised ModuleNotFoundError; patched import lifetime and reran successfully. No failed scientific solve was accepted.",
+    "full_gate": "Required Linux full regression/native-fixture and moment replay pending on public commit. Preceding b88de83 passed run46841746768. Local preceding1274-test suite had one macOS CODESIGNING/Taskgated Invalid Signature SIGKILL in unchanged native fixture; no security settings changed."
+  },
+  "total_main_worker_user_seconds": 2485.88,
+  "total_main_worker_system_seconds": 31.31
+}

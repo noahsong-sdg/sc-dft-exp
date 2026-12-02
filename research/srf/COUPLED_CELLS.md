@@ -1,3 +1,5 @@
+> **Subsequent coating-wave and bulk-resolution evidence:** see [the consolidated study](COATING_WAVES.md). Earlier observations below retain their original scope.
+
 # Coupled cell stability: a consequential comparison
 
 **Decision (corrected after reference audit): continue the coupled stability comparison.** The apparent 4.54% bare-Nb mismatch below was a mistaken comparison against the headline approximation. The figure uses Bc(T), and our normalized result is consistent with its plotted scale. This correction does not qualify the global instability. [Separated controls and corrected critical path](REFERENCE_CONTROLS.md). Milestone 2 remains frozen; no archival.

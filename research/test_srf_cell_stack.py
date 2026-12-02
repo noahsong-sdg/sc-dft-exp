@@ -1,5 +1,6 @@
 """Coupled interface, physical row weights and first-loss solver controls."""
 import contextlib
+import hashlib
 import io
 import json
 import shutil
@@ -115,7 +116,7 @@ class CellStackTests(unittest.TestCase):
     def test_study_cli_help_has_no_conflicting_options(self):
         result=subprocess.run([sys.executable,str(ROOT/'cell_stack_pilot.py'),'--help'],capture_output=True,text=True)
         self.assertEqual(result.returncode,0,result.stderr)
-        for option in ['--comparison','--critical','--nb-reference','--coating-q','--nb-controls','--stack-refined']:
+        for option in ['--comparison','--critical','--nb-reference','--coating-q','--nb-controls','--stack-refined','--coating-search','--coating-controls','--coating-resume','--coating-bulk']:
             self.assertIn(option,result.stdout)
 
     def test_refined_upper_seed_preserves_pilot_and_reconverges(self):
@@ -140,6 +141,83 @@ class CellStackTests(unittest.TestCase):
             self.assertEqual(len(saved['cases']),1)
             self.assertEqual(saved['cases'][0]['failure'],'test stop')
             self.assertNotIn('field_tesla',saved['cases'][0])
+
+    def test_coating_search_withholds_stale_background_on_failure(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            study=load('cell_stack_pilot')
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory)
+            for name in ['born_coating_depth64_corrected.json','cell_stack_pilot.json',
+                         'cell_stack_comparison.json','cell_stack_critical.json',
+                         'born_cell.py','cell_stack.py','cell_stack_pilot.py']:
+                shutil.copyfile(ROOT/name,target/name)
+            stale=json.loads((target/'cell_stack_pilot.json').read_text())
+            stale['cases'][-1]['gap'][0]+=.1
+            (target/'cell_stack_pilot.json').write_text(json.dumps(stale))
+            prior=(target/'cell_stack_pilot.json').read_bytes()
+            study.__file__=str(target/'cell_stack_pilot.py')
+            with patch.object(coupled.Background,'solve',side_effect=RuntimeError('stale background')):
+                with patch.dict(sys.modules,{'cell_stack':coupled}),contextlib.redirect_stdout(io.StringIO()):
+                    study.coating_search()
+            saved=json.loads((target/'cell_coating_search.json').read_text())
+            self.assertEqual(len(saved['cases']),1)
+            self.assertEqual(saved['cases'][0]['failure'],'stale background')
+            self.assertNotIn('field_tesla',saved['cases'][0])
+            self.assertEqual(saved['cases'][0]['modes'],[])
+            self.assertNotIn('sampled_crossing',saved)
+            self.assertEqual((target/'cell_stack_pilot.json').read_bytes(),prior)
+
+    def test_interrupted_coating_modes_cannot_cross_backgrounds(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            study=load('cell_stack_pilot')
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory)
+            for name in ['born_coating_depth64_corrected.json','cell_stack_pilot.json',
+                         'cell_stack_comparison.json','cell_stack_critical.json',
+                         'born_cell.py','cell_stack.py','cell_stack_pilot.py']:
+                shutil.copyfile(ROOT/name,target/name)
+            saved=json.loads((target/'cell_stack_pilot.json').read_text())['cases'][-1]
+            prior=dict(saved,widths=[(np.diff(saved['common_edges_coating'])/                .12745242909525129).tolist(),np.diff(saved['nb_edges']).tolist()])
+            prior['gap']=saved['gap'][:];prior['gap'][0]+=.1
+            prior['modes']=[dict(wave=.125,lowest_real=-1.)]
+            pins={name:hashlib.sha256((target/name).read_bytes()).hexdigest() for name in
+                ['born_coating_depth64_corrected.json','cell_stack_pilot.json',
+                 'cell_stack_comparison.json','cell_stack_critical.json','cell_stack.py']}
+            (target/'cell_coating_search_initial.json').write_text(json.dumps(dict(cases=[prior],source_sha256=pins)))
+            profile=dict(gap=np.array(saved['gap']),potential=np.array(saved['potential']),
+                         magnetic=np.zeros(61),history=[0.])
+            study.__file__=str(target/'cell_stack_pilot.py')
+            with patch.object(coupled.Background,'solve',return_value=profile):
+                with patch.dict(sys.modules,{'cell_stack':coupled}),contextlib.redirect_stdout(io.StringIO()):
+                    with self.assertRaisesRegex(ValueError,'different background'):study.coating_search(resume=True)
+            result=json.loads((target/'cell_coating_search.json').read_text())
+            self.assertEqual(result['cases'][0]['modes'],[])
+            self.assertNotIn('sampled_crossing',result)
+            pins['born_coating_depth64_corrected.json']='0'*64
+            (target/'cell_coating_search_initial.json').write_text(json.dumps(dict(cases=[prior],source_sha256=pins)))
+            with patch.dict(sys.modules,{'cell_stack':coupled}):
+                with self.assertRaisesRegex(ValueError,'different scientific inputs'):study.coating_search(resume=True)
+
+    def test_wave_crossings_ignore_positive_small_eigenvalues_and_coordinate_scaling(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            study=load('cell_stack_pilot')
+        def case(q,values):
+            return dict(surface_q=q,field_tesla=.3+q/10,widths=[[.1,.3]],polar=8,azimuths=16,
+                modes=[dict(wave=k,lowest_real=v) for k,v in values])
+        cases=[case(1.3,[(.5,1.),(.7,10.),(2.,1e-15)]),
+               case(1.5,[(.5,-1.),(.7,-30.),(2.,5e-16)])]
+        found=study.wave_crossings(cases)
+        self.assertEqual([v['wave'] for v in found],[.7,.5])
+        self.assertAlmostEqual(found[0]['next_probe_q'],1.35)
+        self.assertAlmostEqual(found[1]['next_probe_q'],1.4)
+        for c in cases:
+            for m in c['modes']:m['lowest_real']*=100 if m['wave']==.5 else .001
+        self.assertEqual(study.wave_crossings(cases),found)
+        cases[1]['widths']=[[.1,.2,.1]]
+        with self.assertRaisesRegex(ValueError,'matched discretization'):study.wave_crossings(cases)
 
     def test_figure_denominator_is_temperature_dependent_not_headline_bc0(self):
         stability=load('stability');bcs=load('bcs_reference')

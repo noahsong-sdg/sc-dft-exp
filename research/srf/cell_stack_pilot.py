@@ -294,9 +294,181 @@ def nb_controls():
             ['field_tesla','field_slope_tesla','lowest_real','wall_seconds','failure']},flush=True)
 
 
+def wave_crossings(cases):
+    """First observed + to - crossing per wave on one fixed discretization.
+
+    Interpolate only within a wave: eigenvalue magnitudes across different
+    wave coordinates do not rank their critical fields. No global bound.
+    """
+    def resolution(case):return case['widths'],case['polar'],case['azimuths']
+    if cases and any(resolution(case)!=resolution(cases[0]) for case in cases[1:]):
+        raise ValueError('Wave crossings require matched discretization.')
+    waves=sorted({m['wave'] for case in cases for m in case['modes']})
+    found=[]
+    for wave in waves:
+        samples=sorted((case['surface_q'],case['field_tesla'],m['lowest_real'])
+            for case in cases for m in case['modes'] if m['wave']==wave)
+        for low,high in zip(samples,samples[1:]):
+            if low[2]>0>=high[2]:
+                q=low[0]-low[2]*(high[0]-low[0])/(high[2]-low[2])
+                found.append(dict(wave=wave,lower_q=low[0],upper_q=high[0],
+                    lower_field_tesla=low[1],upper_field_tesla=high[1],next_probe_q=q))
+                break
+    return sorted(found,key=lambda item:item['next_probe_q'])
+
+
+def coating_search(controls=False,resume=False,bulk_only=False):
+    """Search coating waves in the actual stack and bulk before threshold tuning.
+
+    A finite sampled wave band is never certified as a global minimum.
+    Every cached background is freshly reconverged before response evaluation.
+    """
+    from cell_stack import Background
+    root=Path(__file__).parent;started=time.monotonic()
+    names=['born_coating_depth64_corrected.json','cell_stack_pilot.json',
+           'cell_stack_comparison.json','cell_stack_critical.json']
+    inputs={name:json.loads((root/name).read_text()) for name in names}
+    m=inputs[names[0]]['settings']['parent_settings']['material']
+    xi=m['xi0_model_nm']/m['xi_nb_nm'];cn=np.sqrt(6)/(np.pi*KAPPA**2)
+    cc=cn*(m['bc_tesla']/m['bc_nb_tesla'])/(m['lambda_clean_nm']/m['lambda_nb_nm'])
+    local_c=cc*xi**3;ratios=[1.85/18,.2];bulks=[bulk_gap(t) for t in ratios]
+    rule=matsubara_rule(8);wave_band=[.03125,.0625,.125,.25,.5,1.,2.]
+    output=dict(question='Does an earlier coating wave invalidate the substrate-limited candidate, and where is the bulk coating minimum?',
+        scope='Finite sampled wave range and exploratory crossings; not global Bsh or enhancement.',
+        settings=dict(material=m,wave_band=wave_band,matsubara_nodes=rule[0].tolist(),
+            matsubara_weights=rule[1].tolist(),workers=1,blas_threads=1,estimated_wall_seconds=1500),
+        source_sha256={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in
+            names+['born_cell.py','cell_stack.py','cell_stack_pilot.py']},cases=[])
+    prior=None
+    if bulk_only:
+        for name in ['cell_coating_band.json','cell_coating_upper.json']:
+            inputs[name]=json.loads((root/name).read_text())
+            output['source_sha256'][name]=hashlib.sha256((root/name).read_bytes()).hexdigest()
+    if resume:
+        path=root/'cell_coating_search_initial.json'
+        previous=json.loads(path.read_text())
+        for name in names+['cell_stack.py']:
+            if previous['source_sha256'][name]!=output['source_sha256'][name]:
+                raise ValueError('Interrupted coating modes have different scientific inputs.')
+        prior=previous['cases'][0]
+        output['source_sha256'][path.name]=hashlib.sha256(path.read_bytes()).hexdigest()
+    if controls:
+        output['source_sha256']['cell_coating_search.json']=hashlib.sha256((root/'cell_coating_search.json').read_bytes()).hexdigest()
+    def save():
+        output['wall_seconds']=time.monotonic()-started
+        output['peak_rss_platform_units']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        (root/('cell_coating_controls.json' if controls else 'cell_coating_search.json')).write_text(json.dumps(output,indent=2)+'\n')
+    def run(system,cached,qs,waves,cells=None,polar=8,azimuths=16):
+        if system=='stack':
+            h=[np.diff(cached['common_edges_coating'])/xi,np.diff(cached['nb_edges'])]
+            indices=[0,1];scales=[xi,1.];coefficients=[cc,cn]
+            seed=np.r_[cached['gap'],cached['potential']]
+            field_scale=np.pi*KAPPA/np.sqrt(6)*m['bc_nb_tesla']
+        else:
+            old_h=np.asarray(cached['widths'][0]);old_edges=np.r_[0,np.cumsum(old_h)]
+            edges=old_edges if cells is None else old_edges[-1]*np.expm1(4*np.linspace(0,1,cells+1))/np.expm1(4)
+            h=[np.diff(edges)];centers=(edges[:-1]+edges[1:])/2
+            old_centers=(old_edges[:-1]+old_edges[1:])/2
+            seed=np.r_[np.interp(centers,old_centers,cached['gap']),
+                np.interp(centers,old_centers,cached['potential'])*qs/cached['surface_q']]
+            indices=[0];scales=[1.];coefficients=[local_c]
+            field_scale=np.pi*(KAPPA*(m['lambda_clean_nm']/m['lambda_nb_nm'])/xi)/np.sqrt(6)*m['bc_tesla']
+        case=dict(system=system,surface_q=qs,polar=polar,azimuths=azimuths,
+            widths=[v.tolist() for v in h],evaluations=[],modes=[])
+        output['cases'].append(case);save()
+        def callback(layer):
+            index=indices[layer]
+            def call(gap,q,wave):
+                tick=time.monotonic();r=evaluate(gap,q,h[layer],ratios[index],m['gamma'] if index==0 else 0.,
+                    rule,bulks[index],wave,polar,azimuths)
+                case['evaluations'].append(dict(layer=layer,wave=wave,wall_seconds=time.monotonic()-tick))
+                save();print(system,qs,case['evaluations'][-1],flush=True);return r
+            return call
+        callbacks=[callback(i) for i in range(len(h))]
+        model=Background([(f,w,s,c) for f,w,s,c in zip(callbacks,h,scales,coefficients)])
+        try:
+            profile=model.solve(qs,seed)
+            case.update(history=profile['history'],gap=profile['gap'].tolist(),potential=profile['potential'].tolist(),
+                field_tesla=abs(profile['magnetic'][0])*field_scale)
+            save();print('BACKGROUND',system,qs,case['field_tesla'],flush=True)
+            n=len(h[0]);factor=np.pi/(2*np.sqrt(6)*local_c)
+            weights=np.r_[h[0],np.full(n-1,factor),h[0]*factor]
+            completed={}
+            reusable=prior if system=='stack' else cached
+            requested_reuse=(system=='stack' and prior is not None)
+            can_reuse=(reusable is not None and reusable.get('surface_q')==qs
+                and reusable.get('polar')==polar and reusable.get('azimuths')==azimuths
+                and reusable.get('widths')==case['widths'])
+            if can_reuse:
+                can_reuse=np.allclose(reusable['gap'],case['gap'],atol=2e-10,rtol=0)
+                can_reuse=can_reuse and np.allclose(reusable['potential'],case['potential'],atol=2e-10,rtol=0)
+            if requested_reuse and not can_reuse:
+                raise ValueError('Interrupted coating modes belong to a different background.')
+            if can_reuse:
+                completed={mode['wave']:mode for mode in reusable['modes']}
+                case['inherited_mode_waves']=[w for w in waves if w in completed]
+            for wave in waves:
+                if wave in completed:
+                    case['modes'].append(completed[wave]);save();continue
+                r=callbacks[0](profile['gap'][:n],scales[0]*profile['potential'][:n],wave)
+                matrix=finite_wave_matrix(r,h[0],wave,local_c)
+                eig=spectrum(matrix,weights);ev=eig['eigenvalues'];v=eig['vectors'][:,0]
+                ward=np.diff(r['jx'],axis=0)/h[0][:,None]-wave*r['jy']-2*np.sqrt(6)/np.pi*profile['gap'][:n,None]*r['phase']
+                case['modes'].append(dict(wave=wave,lowest_real=float(ev[0].real),
+                    negative_count=int(sum(ev.real<0)),max_imag=float(max(abs(ev.imag))),asymmetry=eig['asymmetry'],
+                    ward_defect=float(np.max(abs(ward))),mode=v.real.tolist(),
+                    eigen_residual=float(max(abs(weights*np.einsum('ij,j->i',matrix,v)-ev[0]*v)))))
+                save();print('MODE',system,qs,wave,case['modes'][-1]['lowest_real'],flush=True)
+        except (RuntimeError,np.linalg.LinAlgError) as exc:
+            case['failure']=str(exc);save();print('FAILED',system,qs,str(exc),flush=True)
+        return case
+    if bulk_only:
+        stable=next(case for case in inputs['cell_coating_band.json']['cases']
+            if case['system']=='bulk' and case['surface_q']==1.35)
+        upper=dict(inputs['cell_coating_upper.json']['cases'][0],polar=8,azimuths=16)
+        center=next(mode['wave'] for mode in upper['modes'] if mode['lowest_real']<0)
+        waves=[center/np.sqrt(2),center,center*np.sqrt(2)]
+        hi=run('bulk',upper,upper['surface_q'],waves)
+        lo=run('bulk',stable,stable['surface_q'],waves)
+        if 'failure' in hi or 'failure' in lo:return
+        for _ in range(2):
+            crossings=wave_crossings(output['cases'])
+            if not crossings:break
+            q=crossings[0]['next_probe_q']
+            nearest=min(output['cases'],key=lambda case:abs(case['surface_q']-q))
+            trial=run('bulk',nearest,q,waves)
+            if 'failure' in trial:return
+        output['sampled_wave_crossings']=wave_crossings(output['cases'])
+        save();return
+    if controls:
+        parent=json.loads((root/'cell_coating_search.json').read_text())
+        crossing=parent['sampled_wave_crossings'][0]
+        # A verified negative bulk endpoint below the positive stack state is
+        # more decisive for the proposed advantage than tuning a near-zero mode.
+        candidate=max(parent['cases'],key=lambda case:case['surface_q'])
+        waves=[crossing['wave']]
+        output['question']='Does the bulk coating remain unstable below the tested multilayer field after separate depth and angle refinement?'
+        output['settings']['control_scope']='One already-negative critical-wave endpoint; not a relocated fine-grid minimum.'
+        run('bulk',candidate,candidate['surface_q'],waves,cells=48)
+        run('bulk',candidate,candidate['surface_q'],waves,polar=12,azimuths=24)
+        return
+    stack=inputs['cell_stack_pilot.json']['cases'][-1]
+    film=run('stack',stack,stack['surface_q'],wave_band,polar=12,azimuths=24)
+    if 'failure' in film:return
+    upper=next(c for c in inputs['cell_stack_critical.json']['cases'] if c['system']=='coating')
+    hi=run('bulk',upper,upper['surface_q'],wave_band)
+    if 'failure' in hi:return
+    output['crossing_status']='Broad coating band complete; use --coating-bulk for matched per-wave critical-field brackets.'
+    save()
+
+
 if __name__=='__main__':
     import argparse
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--coating-bulk',action='store_true',help='Bracket critical fields per coating wave using the completed broad band and known negative upper state.')
+    parser.add_argument('--coating-resume',action='store_true',help='Reuse the interrupted film modes after fresh background verification; continue the same coating search.')
+    parser.add_argument('--coating-controls',action='store_true',help='Refine depth and angles separately at the already-negative critical-wave endpoint below the stack test field.')
+    parser.add_argument('--coating-search',action='store_true',help='Search coating waves in the refined stack and bulk without ranking positive eigenvalues across waves.')
     parser.add_argument('--stack-refined',action='store_true',help='Refine the actual coupled negative endpoint rather than the old positive load.')
     parser.add_argument('--nb-controls',action='store_true',help='Separate clean-Nb angle, spacing, remote-domain and frequency controls.')
     parser.add_argument('--comparison',action='store_true',help='Run coupled and both bulk momentum probes.')
@@ -305,7 +477,11 @@ if __name__=='__main__':
     parser.add_argument('--critical',action='store_true',help='Narrow the sampled coupled crossing and test bulk coating at q=1.35.')
     parser.add_argument('--stack-q',type=float,default=10.65,help='Coupled upper-load probe in Nb momentum units.')
     args=parser.parse_args()
-    if args.stack_refined:main(True)
+    if args.coating_bulk:coating_search(bulk_only=True)
+    elif args.coating_resume:coating_search(resume=True)
+    elif args.coating_controls:coating_search(True)
+    elif args.coating_search:coating_search()
+    elif args.stack_refined:main(True)
     elif args.nb_controls:nb_controls()
     elif args.comparison or args.critical or args.nb_reference or args.coating_q is not None:
         comparison(args.stack_q,args.critical,args.nb_reference,args.coating_q)
