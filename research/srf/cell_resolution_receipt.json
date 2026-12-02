@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-02",
+  "source_commit": "0c58acd48038e3559fcb98d23cd7d12f018e3ff3",
+  "question": "Separate angular/depth sensitivity and compare a surface-resolved bulk endpoint; check a cheaper long-wave endpoint.",
+  "decision": "Continue with a conservative full-wave comparison and stronger-scattering pilot after resolving competing modes; avoid precision root tuning before global coverage.",
+  "production_physics_changed": false,
+  "setup": "Existing Python 3.13.12 / NumPy 2.2.6 environment; no installation, VM or paid compute.",
+  "workers": 1,
+  "blas_threads": 1,
+  "timed_batches": {
+    "cell_resolution_split": {
+      "elapsed_seconds": 1026.42,
+      "user_seconds": 996.98,
+      "system_seconds": 9.29,
+      "peak_rss_bytes": 847560704,
+      "swaps": 0
+    },
+    "cell_bulk_surface_control": {
+      "elapsed_seconds": 404.92,
+      "user_seconds": 389.77,
+      "system_seconds": 5.31,
+      "peak_rss_bytes": 294092800,
+      "swaps": 0
+    },
+    "cell_angles24": {
+      "elapsed_seconds": 615.23,
+      "user_seconds": 607.29,
+      "system_seconds": 5.1,
+      "peak_rss_bytes": 1015414784,
+      "swaps": 0
+    }
+  },
+  "total_elapsed_seconds": 2046.5700000000002,
+  "total_cpu_seconds": 2013.74,
+  "peak_rss_bytes": 1015414784,
+  "numerical_failures": [],
+  "seed_audit_note": "Initial blanket historical-byte check failed for the bulk seed study-driver hash and compacted parent JSON. Response-kernel pins match; the parent JSON reconstructs to its pinned pretty bytes. All new equilibria/responses were recomputed; no old modes reused in new scientific points.",
+  "checks": {
+    "fresh_equilibria": 5,
+    "new_finite_wave_evaluations": 5,
+    "fixed_prior_profile_zero_response_controls": 1,
+    "source_pins": "All new artifact input pins match current bytes.",
+    "syntax": "All three embedded protocols parse; actual timed jobs exited zero.",
+    "geometry": "Positive cells, unchanged bulk domain and matched surface width verified.",
+    "diagnostics": {
+      "max_imag": 0.0,
+      "asymmetry": 3.169583336736981e-16,
+      "ward_defect": 4.669598041573408e-13,
+      "eigen_residual": 2.7213288046612494e-12
+    },
+    "angular16_24_mode_overlap": 0.9999990139971704,
+    "long_wave_limit_maximum_observed_difference": 3.5992778838161814e-07
+  },
+  "limitations": [
+    "Negative signs at one fixed Qs do not establish angular or spatial convergence.",
+    "The surface-matched 32-cell bulk control has a coarser remote mesh; it is not full mesh matching or an error bound.",
+    "The positive-profile endpoint control uses a prior qualified 12x24 profile, not a new 24x48 positive-state calculation.",
+    "The k->0+ interface sector is distinct from physical coupled k=0 and does not prove a global wave minimum.",
+    "The 547.692 mT positive multilayer state retains selected-mode 16x32 scope, not a global or 24x48 stability claim."
+  ],
+  "previous_cost_receipt": "cell_substrate_receipt.json",
+  "historical_budgets_reset": false,
+  "brave_and_unrelated_workloads": "No actions taken.",
+  "publication": "https://github.com/noahsong-sdg/sc-dft-exp/pull/10",
+  "artifacts_sha256": {
+    "cell_resolution_split.json": "fca6481a336b9dbe11953ef3899aeba1faafa9212425f00fc4bc20a12b6d89eb",
+    "cell_bulk_surface_control.json": "0726a8b07560dd7605cb7616cd87635cd364b38cbc899c43f39834bbbd17f381",
+    "cell_angles24.json": "9ec22e22f9ed0bdf41c9b87165419cf063737bb9192c1e32e8ef30e926e850bf"
+  },
+  "new_raw_artifacts_bytes": 97213
+}
