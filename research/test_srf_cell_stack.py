@@ -1,0 +1,128 @@
+"""Coupled interface, physical row weights and first-loss solver controls."""
+import contextlib
+import io
+import json
+import shutil
+import tempfile
+import subprocess
+import importlib.util
+from pathlib import Path
+import sys
+import unittest
+from unittest.mock import patch
+import numpy as np
+
+ROOT=Path(__file__).parent/'srf'
+def load(name):
+    spec=importlib.util.spec_from_file_location(name,ROOT/(name+'.py'))
+    module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
+born=load('born_cell');film=load('cell_film')
+with patch.dict(sys.modules,{'cell_film':film}):coupled=load('cell_stack')
+
+
+class CellStackTests(unittest.TestCase):
+    def model(self):
+        hc=np.array([.13,.27,.6]);hs=np.array([.1,.3,.8]);rule=(np.arange(8),np.ones(8))
+        def coat(gap,q,k):return born.evaluate(gap,q,hc,.2,3.,rule,1.,k,4,8)
+        def nb(gap,q,k):return born.evaluate(gap,q,hs,.2,0.,rule,1.,k,4,8)
+        return coupled.Stack(coat,nb,hc,hs,.5,.2,.1)
+
+    def test_interface_and_full_implicit_jacobian(self):
+        model=self.model();state=np.r_[[.8,.85,.9,.9,.95,.99],[.4,.35,.3,.25,.12,.03]]
+        _,jac,profile=model.assemble(state,.45);eps=1e-5
+        for column in range(len(state)):
+            direction=np.zeros(len(state));direction[column]=eps
+            plus=model.assemble(state+direction,.45)[0];minus=model.assemble(state-direction,.45)[0]
+            np.testing.assert_allclose((plus-minus)/(2*eps),jac[:,column],atol=2e-8,rtol=2e-7)
+        # One interface field is shared by both adjacent volumes.
+        n=model.nc
+        expected=(state[model.n+n]-state[model.n+n-1])/((model.h[n-1]+model.h[n])/2)
+        self.assertAlmostEqual(profile['magnetic'][n],expected,places=14)
+
+    def test_coupled_zero_field_and_work_reciprocity(self):
+        model=self.model();profile=model.solve(0.,np.r_[np.ones(6),np.zeros(6)])
+        np.testing.assert_allclose(profile['gap'],1.,atol=3e-12)
+        np.testing.assert_allclose(profile['magnetic'],0.,atol=1e-14)
+        result=coupled.spectrum(model.zero_wave(profile),model.work_weights())
+        self.assertLess(result['asymmetry'],2e-12)
+        self.assertGreater(min(result['eigenvalues'].real),0.)
+        self.assertLess(max(abs(result['eigenvalues'].imag)),1e-12)
+
+    def test_branch_tangent_and_fixed_field_boundary(self):
+        model=self.model();seed=np.r_[np.ones(6),np.linspace(.19,.01,6)]
+        profile=model.solve(.2,seed);tangent,slope=model.branch_tangent(profile);eps=1e-4
+        plus=model.solve(.2+eps,profile['state']);minus=model.solve(.2-eps,profile['state'])
+        np.testing.assert_allclose((plus['state']-minus['state'])/(2*eps),tangent,atol=3e-8,rtol=2e-6)
+        self.assertAlmostEqual((plus['magnetic'][0]-minus['magnetic'][0])/(2*eps),slope,places=7)
+        matrix=model.zero_wave(profile)
+        expected=np.zeros(12);expected[6]=-slope/model.h[0]
+        np.testing.assert_allclose(matrix@tangent,expected,atol=2e-12)
+        result=coupled.spectrum(matrix,model.work_weights())
+        self.assertLess(result['asymmetry'],2e-12)
+
+    def test_nonuniform_finite_wave_work_conjugacy(self):
+        h=np.array([.1,.4,.8]);gap=np.array([.8,.9,.95]);coefficient=.1;wave=.5
+        r=born.evaluate(gap,[1.1,.7,.2],h,.2,3.,(np.arange(8),np.ones(8)),1.,wave,4,8)
+        matrix=coupled.finite_wave_matrix(r,h,wave,coefficient)
+        factor=np.pi/(2*np.sqrt(6)*coefficient)
+        weights=np.r_[h,np.full(2,factor),h*factor]
+        result=coupled.spectrum(matrix,weights)
+        self.assertLess(result['asymmetry'],2e-12)
+        self.assertGreater(min(result['eigenvalues'].real),0.)
+        for column in range(matrix.shape[1]):
+            vector=result['vectors'][:,column]
+            np.testing.assert_allclose(weights*(matrix@vector),result['eigenvalues'][column]*vector,atol=2e-12)
+
+    def test_single_material_bulk_path(self):
+        widths=np.array([.1,.3,.8]);rule=(np.arange(8),np.ones(8))
+        def transport(gap,q,k):return born.evaluate(gap,q,widths,.2,0.,rule,1.,k,4,8)
+        model=coupled.Background([(transport,widths,1.,.1)])
+        profile=model.solve(.1,np.r_[np.ones(3),[.09,.06,.01]])
+        self.assertLess(profile['history'][-1],2e-8)
+        self.assertEqual(len(profile['responses']),1)
+        eig=coupled.spectrum(model.zero_wave(profile),model.work_weights())
+        self.assertLess(eig['asymmetry'],2e-12)
+        self.assertGreater(eig['eigenvalues'][0].real,0.)
+
+    def test_layer_domain_boundaries(self):
+        for layers in [[],[(None,[.1],1.,.1)],[(None,[.1,.2],0.,.1)],[(None,[.1,.2],1.,-.1)]]:
+            with self.assertRaises(ValueError):coupled.Background(layers)
+
+    def test_failed_reconvergence_never_promotes_stale_seed_or_blocks_other_materials(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            study=load('cell_stack_pilot')
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory)
+            for name in ['born_coating_depth64_corrected.json','cell_stack_pilot.json',
+                         'born_cell.py','cell_stack.py','cell_stack_pilot.py']:
+                shutil.copyfile(ROOT/name,target/name)
+            stale=json.loads((target/'cell_stack_pilot.json').read_text())
+            stale['cases'][0]['gap'][0]+=.1
+            (target/'cell_stack_pilot.json').write_text(json.dumps(stale))
+            study.__file__=str(target/'cell_stack_pilot.py')
+            with patch.object(study,'evaluate',side_effect=RuntimeError('reconvergence failed')) as call:
+                with patch.dict(sys.modules,{'cell_stack':coupled}),contextlib.redirect_stdout(io.StringIO()):
+                    study.comparison()
+            result=json.loads((target/'cell_stack_comparison.json').read_text())
+            self.assertEqual([c['system'] for c in result['cases']],['nb','coating','stack'])
+            self.assertEqual(call.call_count,3)
+            for case in result['cases']:
+                self.assertEqual(case['failure'],'reconvergence failed')
+                self.assertNotIn('field_tesla',case)
+                self.assertNotIn('zero_wave',case)
+
+    def test_study_cli_help_has_no_conflicting_options(self):
+        result=subprocess.run([sys.executable,str(ROOT/'cell_stack_pilot.py'),'--help'],capture_output=True,text=True)
+        self.assertEqual(result.returncode,0,result.stderr)
+        for option in ['--comparison','--critical','--nb-reference','--coating-q']:
+            self.assertIn(option,result.stdout)
+
+    def test_spectrum_preserves_double_negative_modes_and_asymmetry(self):
+        matrix=np.diag([-2.,-1.,3.]);result=coupled.spectrum(matrix,np.ones(3))
+        np.testing.assert_allclose(result['eigenvalues'],[-2.,-1.,3.])
+        matrix[0,1]=.5
+        self.assertGreater(coupled.spectrum(matrix,np.ones(3))['asymmetry'],.1)
+
+
+if __name__=='__main__':unittest.main()
