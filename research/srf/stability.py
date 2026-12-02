@@ -131,12 +131,40 @@ def adaptive_mode_step(start,index,target,evaluate,max_depth=4):
     return dict(nodes=nodes,attempts=attempts)
 
 
+def matsubara_rule(first,cutoff=8192,order=6):
+    """Positive Gaussian rules for dyadic blocks of the discrete Matsubara sum."""
+    if first<1 or cutoff<first or order<1:raise ValueError('Positive prefix/order and cutoff >= prefix required.')
+    indices=list(np.arange(first,dtype=float));weights=[1.]*first;start=first
+    while start<cutoff:
+        stop=min(2*start,cutoff);count=stop-start;x=np.linspace(-1,1,count)
+        previous=np.zeros(count);vector=np.ones(count)/math.sqrt(count);beta=0.;diagonal=[];off=[]
+        for j in range(min(order,count)):
+            residual=x*vector-beta*previous;alpha=float(np.einsum('i,i->',vector,residual))
+            residual-=alpha*vector;diagonal.append(alpha)
+            if j<min(order,count)-1:
+                beta=float(np.linalg.norm(residual));off.append(beta);previous,vector=vector,residual/beta
+        nodes,vectors=np.linalg.eigh(np.diag(diagonal)+np.diag(off,1)+np.diag(off,-1))
+        indices.extend((start+stop-1)/2+(count-1)/2*nodes);weights.extend(count*vectors[0]**2)
+        start=stop
+    return np.array(indices),np.array(weights)
+
+
 class Transport:
-    def __init__(self, library, angles=8, frequencies=32, azimuths=None):
+    def __init__(self, library, angles=8, frequencies=32, azimuths=None, gamma=0.,frequency_rule=None):
+        if not np.isfinite(gamma) or gamma<0:raise ValueError('Finite nonnegative Born rate required.')
+        self.rule=None
+        if frequency_rule is not None:
+            nodes,weights=[np.ascontiguousarray(a,dtype=float) for a in frequency_rule]
+            if gamma<=0 or nodes.ndim!=1 or weights.shape!=nodes.shape or not len(nodes) or not np.all(np.diff(nodes)>0) or np.min(nodes)<0 or np.min(weights)<=0 or not all(np.isfinite(a).all() for a in [nodes,weights]):
+                raise ValueError('Born quadrature requires increasing nonnegative indices and positive finite weights.')
+            self.rule=nodes,weights;frequencies=len(nodes)
         self.library=ctypes.CDLL(str(library))
-        self.call=self.library.response
+        self.gamma=gamma
+        self.call=self.library.response_born_quadrature if self.rule is not None else (self.library.response_born if gamma else self.library.response)
         integer,real,pointer=ctypes.c_int,ctypes.c_double,ctypes.POINTER(ctypes.c_double)
         self.call.argtypes=[integer]*4+[real,real,integer,real,real]+[pointer]*9+[ctypes.POINTER(integer)]
+        if gamma:self.call.argtypes=self.call.argtypes[:9]+[real]+self.call.argtypes[9:]
+        if self.rule is not None:self.call.argtypes=self.call.argtypes[:-1]+[pointer,pointer]+self.call.argtypes[-1:]
         self.call.restype=None
         self.angles=angles;self.frequencies=frequencies
         self.azimuths=angles if azimuths is None else azimuths
@@ -158,11 +186,14 @@ class Transport:
         x=np.linspace(0,length,size) if coordinates is None else np.ascontiguousarray(coordinates,dtype=float)
         if len(x)!=size or not np.all(np.diff(x)>0):raise ValueError('Increasing depth nodes required.')
         arrays=[gap,q,x,residual,current,*matrices]
+        if self.rule is not None:
+            factor=2*ratio*math.exp(GAMMA);arrays.extend([factor*(self.rule[0]+.5),factor*self.rule[1]])
         status=ctypes.c_int()
         pointers=[a.ctypes.data_as(ctypes.POINTER(ctypes.c_double)) for a in arrays]
-        self.call(size-1,self.angles,self.azimuths,self.frequencies,ratio,length,int(film),wave,
-                  bulk_gap(ratio),*pointers,ctypes.byref(status))
-        if status.value:raise RuntimeError('Reflected film trajectory failed to contract.')
+        parameters=[size-1,self.angles,self.azimuths,self.frequencies,ratio,length,int(film),wave,bulk_gap(ratio)]
+        if self.gamma:parameters.append(self.gamma)
+        self.call(*parameters,*pointers,ctypes.byref(status))
+        if status.value:raise RuntimeError(f'Transport failed with status {status.value} (Born rate {self.gamma}).')
         if not all(np.isfinite(a).all() for a in arrays):raise RuntimeError('Non-finite response.')
         return residual,current,*matrices
 
@@ -311,11 +342,11 @@ class Stack:
     """
     def __init__(self,transport,thickness,film_cells=12,substrate_cells=24,
                  lambda_ratio=120/32,critical_field_ratio=.54/.2,tc_ratio=18/9.25,
-                 film_grading=0,substrate_grading=0):
+                 film_grading=0,substrate_grading=0,film_transport=None):
         self.transport=transport;self.nc=film_cells;self.ns=substrate_cells
         self.lambda_ratio=lambda_ratio;self.bc_ratio=critical_field_ratio
         self.xi_ratio=1/(lambda_ratio*critical_field_ratio)
-        self.film=Film(transport,film_cells,thickness/self.xi_ratio,
+        self.film=Film(transport if film_transport is None else film_transport,film_cells,thickness/self.xi_ratio,
                        .2/tc_ratio,KAPPA*lambda_ratio/self.xi_ratio)
         if film_grading:
             # Resolve both specular film surfaces, rather than just its outer face.
@@ -333,7 +364,7 @@ class Stack:
         potential=np.r_[state[ng:],0.] if fixed_field else np.r_[qs,state[ng:],0.]
         pc=potential[:sc];ps=potential[nc:]
         gc=gaps[:sc];gs=np.r_[gaps[sc:],self.substrate.bulk]
-        rc,jc,jgc,_,jyc,_=self.transport.evaluate(gc,self.xi_ratio*pc,self.film.length,self.film.ratio,film=True,coordinates=self.film.x)
+        rc,jc,jgc,_,jyc,_=self.film.transport.evaluate(gc,self.xi_ratio*pc,self.film.length,self.film.ratio,film=True,coordinates=self.film.x)
         rs,js,jgs,_,jys,_=self.transport.evaluate(gs,ps,self.substrate.length,coordinates=self.substrate.x)
         count=len(state);mc=np.zeros((3*sc,count));ms=np.zeros((3*ss,count))
         mc[:sc,:sc]=np.eye(sc);ms[:ns,sc:ng]=np.eye(ns)

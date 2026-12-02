@@ -1,0 +1,287 @@
+{
+  "scope": "Saved increasing-current physical-boundary samples and one properly seeded q9.5 state; no exhaustive stability or global Bsh certificate.",
+  "inputs": {
+    "born_calibrated_anchored.json": "0d085a2a5c421033a3d08ccff76d7ff17f84b72c721bf096e48e7e782b02955b",
+    "born_critical_seeded.json": "91f11a740f72e322b36c6710a599d77114aee718c8cb8c34ea0d67c53c421d5e",
+    "born_critical_extra_modes.json": "7b27001f5cc94150f3dc9b27289ba52ac9c41a98aef9740d25307f95978ba308",
+    "born_coating_longwave_controls.json": "1f679a5847f07706cdc2180353daa7c179fd7c655d95c09712fa79bad27e9123",
+    "born_coating_boundary.json": "bcbec92df385ae7fcd7aedc8e73a4fbae0690d7dd8796c39a1fa5042c4678653"
+  },
+  "sources": {
+    "response.f90": "c903b0335bad6aae230e8481d8d120b13fa0ff472f0f441bebb096a1fb9c264a",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "settings": {
+    "material": {
+      "lambda_clean_nm": 89.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 5.339219281818352,
+      "gamma": 3.095321319166544,
+      "ell_over_xi": 0.5074743992064301,
+      "ell_nm": 2.709517097272155,
+      "model_lambda_nm": 160.00000000000063,
+      "lambda_nb_nm": 30.626818711588886,
+      "bc_nb_tesla": 0.2,
+      "xi_nb_nm": 41.89185972931201
+    },
+    "thickness_xi_nb": 4.0,
+    "film_cells": 32,
+    "substrate_cells": 64,
+    "angles": 8,
+    "azimuths": 16,
+    "substrate_angles": 16,
+    "substrate_frequencies": 64,
+    "exact_prefix": 8,
+    "tail_order": 6,
+    "tail_cutoff": 8192
+  },
+  "cases": [
+    {
+      "qs": 4.0,
+      "field_tesla": 0.22970028880064708,
+      "source": "born_calibrated_anchored.json",
+      "coupled_zero_slope": 0.2834051834349887,
+      "background_residual": 8.028300246820663e-12,
+      "substrate_zero_slope": 1.1722604983880662,
+      "substrate_surface_q": 0.5264933756730823,
+      "substrate_wave": {
+        "wave": 0.0625,
+        "h": -1.778001304920067,
+        "other_residual": 1.2917168314154374e-12,
+        "condition": 739595.0031336598,
+        "original_smallest_singular": 0.003909186920252055
+      },
+      "film_maps": {
+        "0.05": {
+          "boundary": [
+            [
+              -0.013361174483574654,
+              0.004122939302956913
+            ],
+            [
+              -0.00417593760916138,
+              0.013960416129858544
+            ]
+          ],
+          "singular_values": [
+            0.017821062844679287,
+            0.009500579171650949
+          ],
+          "other_residual": 7.105427357601002e-14,
+          "condition": 501653.3999465727
+        },
+        "0.4": {
+          "boundary": [
+            [
+              -0.000606650255070411,
+              -2.839004228907771e-06
+            ],
+            [
+              2.5743302805759593e-06,
+              0.0006703456394490104
+            ]
+          ],
+          "singular_values": [
+            0.0006704604631509485,
+            0.0006065354587970254
+          ],
+          "other_residual": 5.684341886080802e-14,
+          "condition": 173775.34113564368
+        }
+      }
+    },
+    {
+      "qs": 6.0,
+      "field_tesla": 0.3414582300492216,
+      "source": "born_calibrated_anchored.json",
+      "coupled_zero_slope": 0.2741195759150615,
+      "background_residual": 9.900956721153875e-09,
+      "substrate_zero_slope": 1.0702704223028294,
+      "substrate_surface_q": 0.8003791855152301,
+      "substrate_wave": {
+        "wave": 0.0625,
+        "h": -1.6278889351466401,
+        "other_residual": 4.5303808127482396e-13,
+        "condition": 743378.7407669276,
+        "original_smallest_singular": 0.00390739804866927
+      },
+      "film_maps": {
+        "0.05": {
+          "boundary": [
+            [
+              -0.012417976343708585,
+              0.004069435752051389
+            ],
+            [
+              -0.004197981120644196,
+              0.013835062964041356
+            ]
+          ],
+          "singular_values": [
+            0.01732067021692153,
+            0.008932683793681576
+          ],
+          "other_residual": 8.935240419700186e-14,
+          "condition": 516863.73762464843
+        },
+        "0.4": {
+          "boundary": [
+            [
+              -0.0005156823972187794,
+              -2.7175838304018405e-06
+            ],
+            [
+              2.06940509224798e-06,
+              0.0006677687273217714
+            ]
+          ],
+          "singular_values": [
+            0.0006678064749322365,
+            0.0005156448271127488
+          ],
+          "other_residual": 8.190222418801764e-14,
+          "condition": 177974.99038525386
+        }
+      }
+    },
+    {
+      "qs": 8.0,
+      "field_tesla": 0.4473042219061495,
+      "source": "born_calibrated_anchored.json",
+      "coupled_zero_slope": 0.25119658673791484,
+      "background_residual": 5.707733174986629e-10,
+      "substrate_zero_slope": 0.7003302536002339,
+      "substrate_surface_q": 1.1293605106232376,
+      "substrate_wave": {
+        "wave": 0.0625,
+        "h": -1.0782126598268815,
+        "other_residual": 3.749927359172633e-13,
+        "condition": 763512.2346283674,
+        "original_smallest_singular": 0.003871615418246992
+      },
+      "film_maps": {
+        "0.05": {
+          "boundary": [
+            [
+              -0.010908302146670476,
+              0.003980568524284604
+            ],
+            [
+              -0.004238206058150622,
+              0.013632360062242554
+            ]
+          ],
+          "singular_values": [
+            0.016600232014151933,
+            0.007941782547632288
+          ],
+          "other_residual": 5.684341886080802e-14,
+          "condition": 543696.3601135237
+        },
+        "0.4": {
+          "boundary": [
+            [
+              -0.00036606990800043966,
+              -2.525220702081999e-06
+            ],
+            [
+              1.2355186400834162e-06,
+              0.0006634748154681347
+            ]
+          ],
+          "singular_values": [
+            0.0006634871077013664,
+            0.0003660584235663827
+          ],
+          "other_residual": 1.1258511471701721e-13,
+          "condition": 185119.69978442864
+        }
+      }
+    },
+    {
+      "qs": 9.0,
+      "field_tesla": 0.49464161972276205,
+      "source": "born_critical_seeded.json",
+      "coupled_zero_slope": 0.21197387241225593,
+      "substrate_zero_slope": 0.2732555648158685,
+      "reused_zero_slopes": true,
+      "substrate_surface_q": 1.3795250575060372,
+      "substrate_wave": {
+        "wave": 0.0625,
+        "h": -0.43070137356551086,
+        "other_residual": 8.830676850099398e-13,
+        "condition": 802605.0705496405,
+        "original_smallest_singular": 0.0037050756807557035
+      },
+      "reused_film_maps": [
+        "born_coating_boundary.json",
+        "born_coating_longwave_controls.json"
+      ]
+    },
+    {
+      "qs": 9.5,
+      "initialization": "Rescale only q9 saved potentials by9.5/9; keep gaps; fully reconverge original equations.",
+      "evaluations": [
+        {
+          "residual": 0.06699464225711438,
+          "minimum_gap": 0.8051417127117295,
+          "wall_seconds": 28.308996958999955
+        },
+        {
+          "residual": 0.030948684898666423,
+          "minimum_gap": 0.6919835695320773,
+          "wall_seconds": 27.68977770800001
+        },
+        {
+          "residual": 0.023247545459700203,
+          "minimum_gap": 0.6088153164506512,
+          "wall_seconds": 29.536520957999983
+        },
+        {
+          "residual": 0.893731372320701,
+          "minimum_gap": 0.8480922610185709,
+          "wall_seconds": 30.411985042000026
+        },
+        {
+          "residual": 0.23721690084468006,
+          "minimum_gap": 0.847873811539647,
+          "wall_seconds": 28.640582875000007
+        },
+        {
+          "residual": 0.07121356090743702,
+          "minimum_gap": 0.7317296783624074,
+          "wall_seconds": 28.774712540999985
+        },
+        {
+          "residual": 0.032964720318467644,
+          "minimum_gap": 0.6702724974065293,
+          "wall_seconds": 29.93638550000003
+        },
+        {
+          "residual": 0.024763218419656563,
+          "minimum_gap": 0.6395439069285903,
+          "wall_seconds": 33.115485707999994
+        }
+      ],
+      "termination": "Operator interrupted during Newton backtracking: accepted residual remained ~0.023 after initial decrease. Not a nonexistence proof. Smaller q9.25 trial chosen instead."
+    }
+  ],
+  "substrate_zero_field": {
+    "wave": 0.0625,
+    "h": -1.7965088626013415,
+    "other_residual": 2.0081192502190585e-13,
+    "condition": 738581.0295415052,
+    "original_smallest_singular": 0.003909563690494455
+  },
+  "wall_seconds": 500.34977537500004,
+  "terminal_cost": {
+    "wall_seconds": 526.42,
+    "user_seconds": 511.38,
+    "system_seconds": 3.29,
+    "peak_rss_bytes": 254492672,
+    "swaps": 0,
+    "exit_code": 130
+  },
+  "terminal_status": "Operator interrupted owned worker during native Born evaluation; no terminal q9.5 state was accepted."
+}

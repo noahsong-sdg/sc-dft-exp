@@ -1,0 +1,46 @@
+{
+  "input_sha256": "0d085a2a5c421033a3d08ccff76d7ff17f84b72c721bf096e48e7e782b02955b",
+  "sources": {
+    "response.f90": "92d0b449a9effc7dcde30d9b506b9b34707d16a6c25d7b9977caf61afd7e0210",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "born_sweep.py": "4fc199d29466294203fae707eaaf39f84a0b302cb95edacc0400962295f3d053"
+  },
+  "qs": 9.5,
+  "settings": {
+    "material": {
+      "lambda_clean_nm": 89.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 5.339219281818352,
+      "gamma": 3.095321319166544,
+      "ell_over_xi": 0.5074743992064301,
+      "ell_nm": 2.709517097272155,
+      "model_lambda_nm": 160.00000000000063,
+      "lambda_nb_nm": 30.626818711588886,
+      "bc_nb_tesla": 0.2,
+      "xi_nb_nm": 41.89185972931201
+    },
+    "thickness_xi_nb": 4.0,
+    "film_cells": 32,
+    "substrate_cells": 64,
+    "angles": 8,
+    "azimuths": 16,
+    "substrate_angles": 16,
+    "substrate_frequencies": 64,
+    "exact_prefix": 8,
+    "tail_order": 6,
+    "tail_cutoff": 8192
+  },
+  "scope": "One fixed-current candidate selected from independent uniform Born depairing reference; no global or thermodynamic threshold claim.",
+  "wall_seconds": 0.0005265840000000105,
+  "termination": {
+    "exit_status": 124,
+    "reason": "Whole-job 1800-second deadline expired without a converged Qs=9.5 background; no inference of nonexistence or instability.",
+    "wall_seconds": 1800.18,
+    "user_seconds": 1647.21,
+    "system_seconds": 11.41,
+    "peak_rss_bytes": 256688128,
+    "swaps": 0
+  },
+  "sampling": "One-second OS stack sample found active Born collocation/LAPACK solves; raw OS sample is not redistributed. This does not establish the Newton convergence failure mechanism."
+}

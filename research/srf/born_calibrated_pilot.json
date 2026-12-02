@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "material": {
+      "lambda_clean_nm": 89.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 5.828730005271327,
+      "gamma": 3.095321319166544,
+      "ell_over_xi": 0.5074743992064301,
+      "ell_nm": 2.9579312575615586,
+      "model_lambda_nm": 160.00000000000063
+    },
+    "thickness_xi_nb": 3.0,
+    "film_cells": 32,
+    "substrate_cells": 64,
+    "angles": 8,
+    "azimuths": 16,
+    "substrate_angles": 16,
+    "substrate_frequencies": 64,
+    "exact_prefix": 8,
+    "tail_order": 6,
+    "tail_cutoff": 8192
+  },
+  "cases": [
+    {
+      "qs": 8.0,
+      "failure": "Operator stopped before convergence; no scientific response value obtained."
+    }
+  ],
+  "sources": {
+    "born_sweep.py": "4bd58c9e94cf9b7c9027eda436f6058407a8570cc20b4886c97f3e7f03f55170",
+    "response.f90": "92d0b449a9effc7dcde30d9b506b9b34707d16a6c25d7b9977caf61afd7e0210",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "born_material_calibration.json": "6baef01912a7f6d7853b20d038575215238741feae3a9cbb43a174af5a6a1013"
+  },
+  "scope": "Fixed-state calibrated weak-coupling model pilot; sampled modes are not a global Bsh bound.",
+  "wall_seconds": 838.07,
+  "termination": {
+    "reason": "Stopped by operator after an unseeded high-current background produced no converged profile. Retry uses lower-current anchors and samples modes only at the final state. This is not a nonexistence or stability result.",
+    "wall_seconds": 838.07,
+    "peak_rss_bytes": 254148608,
+    "swaps": 0,
+    "exit_code": 143
+  }
+}

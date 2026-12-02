@@ -1,0 +1,130 @@
+{
+  "question": "Is the coating magnetic boundary map nonsingular at the same physical wavelength as each sampled Nb null?",
+  "scope": "Four fixed-state maps, including one zero-field control. No background solve, global wave minimum or energy sign.",
+  "estimated_wall_seconds": 90,
+  "deadline_seconds": 600,
+  "cheaper_alternative": "Reuse all reconverged stack profiles; evaluate only the missing coating wave.",
+  "inputs": {
+    "born_stack_interface_controls.json": "4eae1e746a4a43d98544c87e6cfa4e64bd5f450ac31c3ae11ce7a8156d8230ec"
+  },
+  "sources": {
+    "response.f90": "c903b0335bad6aae230e8481d8d120b13fa0ff472f0f441bebb096a1fb9c264a",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "settings": {
+    "material": {
+      "lambda_clean_nm": 89.0,
+      "lambda_target_nm": 160.0,
+      "bc_tesla": 0.54,
+      "xi0_model_nm": 5.339219281818352,
+      "gamma": 3.095321319166544,
+      "ell_over_xi": 0.5074743992064301,
+      "ell_nm": 2.709517097272155,
+      "model_lambda_nm": 160.00000000000063,
+      "lambda_nb_nm": 30.626818711588886,
+      "bc_nb_tesla": 0.2,
+      "xi_nb_nm": 41.89185972931201
+    },
+    "thickness_xi_nb": 4.0,
+    "film_cells": 32,
+    "substrate_cells": 64,
+    "angles": 8,
+    "azimuths": 16,
+    "substrate_angles": 16,
+    "substrate_frequencies": 64,
+    "exact_prefix": 8,
+    "tail_order": 6,
+    "tail_cutoff": 8192
+  },
+  "cases": [
+    {
+      "label": "zero_field",
+      "field_tesla": 0.0,
+      "wave_xi_nb": 0.015625,
+      "wave_xi_coat": 0.0019914442046133013,
+      "boundary": [
+        [
+          -0.042738979687526,
+          0.026671525551501412
+        ],
+        [
+          -0.026671525551499205,
+          0.04273897968753104
+        ]
+      ],
+      "singular_values": [
+        0.06941050523902882,
+        0.016067454136028215
+      ],
+      "other_residual": 4.263256414560601e-14,
+      "condition": 3272286.768843063
+    },
+    {
+      "label": "azimuth",
+      "field_tesla": 0.5060783620776803,
+      "wave_xi_nb": 0.015625,
+      "wave_xi_coat": 0.0019914442046133013,
+      "boundary": [
+        [
+          -0.03797269618538318,
+          0.027664449345471027
+        ],
+        [
+          -0.027647904590955355,
+          0.041949446349679675
+        ]
+      ],
+      "singular_values": [
+        0.06768863530491337,
+        0.012233508942621714
+      ],
+      "other_residual": 7.105427357601002e-14,
+      "condition": 4401855.366178241
+    },
+    {
+      "label": "polar",
+      "field_tesla": 0.506124457844526,
+      "wave_xi_nb": 0.015625,
+      "wave_xi_coat": 0.0019914442046133013,
+      "boundary": [
+        [
+          -0.037974677093132916,
+          0.027663859044026753
+        ],
+        [
+          -0.02764731960814081,
+          0.04195029900769853
+        ]
+      ],
+      "singular_values": [
+        0.0676894255088567,
+        0.012235552303285463
+      ],
+      "other_residual": 1.0645944439587399e-13,
+      "condition": 4401453.44335714
+    },
+    {
+      "label": "depth",
+      "field_tesla": 0.5059157043695361,
+      "wave_xi_nb": 0.015625,
+      "wave_xi_coat": 0.0019914442046133013,
+      "boundary": [
+        [
+          -0.037977348421242146,
+          0.027663591748093644
+        ],
+        [
+          -0.027647066478393184,
+          0.041950035003388564
+        ]
+      ],
+      "singular_values": [
+        0.06769026444314359,
+        0.012237120689816128
+      ],
+      "other_residual": 2.7547223935520066e-14,
+      "condition": 4400582.910119775
+    }
+  ],
+  "wall_seconds": 87.285244667
+}

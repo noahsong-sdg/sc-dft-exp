@@ -1,0 +1,143 @@
+{
+  "old_source_commit": "f8a04b5",
+  "old_source_sha256": "8979c6e31fd210633e880d12fb7e69507baa94a9ff2d572f202110f92f763376",
+  "new_source_commit": "6145a5a",
+  "new_source_sha256": "a0c557f2963066fa6d92d4e81c7b222fc7a078910720e13f39f877ec50e3be3b",
+  "old_rotation": [
+    {
+      "gamma": 20.0,
+      "k": 1.559393602467352,
+      "normal_projection": 1.3953567073541484,
+      "parallel": 0.8497558865384398,
+      "usadel": 0.8610041182849634,
+      "normal_shape_error": 0.5343525890691861
+    },
+    {
+      "gamma": 80.0,
+      "k": 3.118787204934704,
+      "normal_projection": 2.0739702287084327,
+      "parallel": 0.8576177920966264,
+      "usadel": 0.8610041182849634,
+      "normal_shape_error": 1.2129661104235407
+    },
+    {
+      "gamma": 320.0,
+      "k": 6.237574409869408,
+      "normal_projection": 2.895854185701092,
+      "parallel": 0.8601047883956917,
+      "usadel": 0.8610041182849634,
+      "normal_shape_error": 2.034850067416133
+    }
+  ],
+  "corrected_rotation_16_cells": [
+    {
+      "gamma": 320.0,
+      "k": 6.237574409869408,
+      "normal_projection": 0.8774902346590926,
+      "parallel": 0.8601047883941769,
+      "usadel": 0.8610041182849634,
+      "normal_shape_error": 0.01657350381855649
+    }
+  ],
+  "old_bulk_checks": [
+    {
+      "surface_gap": 0.7568644635180596,
+      "surface_q": 5.94700773502646,
+      "native_profile_residual": 1.681643531887155e-09,
+      "native_profile_current": -0.12286360251369112,
+      "native_uniform_residual": 0.15088923002205637,
+      "native_uniform_current": -0.10220514841798563,
+      "usadel": {
+        "residual": 0.16586202805878367,
+        "current": -0.10451649325416636,
+        "gap_tangent": 0.5940937163618866,
+        "current_tangent": 0.0017177844475426438,
+        "q_gap_tangent": 0.1307241711143792
+      },
+      "cell_widths": [
+        6.8953120377252395,
+        8.853755912432149,
+        11.368447624712243
+      ]
+    },
+    {
+      "cells": 16,
+      "qs": 3.8,
+      "field": 0.7490861168666525,
+      "surface_gap": 0.9090855448596882,
+      "history": [
+        0.052716069678889164,
+        0.029825899440319915,
+        0.0002863308264398542,
+        3.799733695676977e-08,
+        4.964694567735569e-15
+      ],
+      "wall": 7.435069541999999
+    },
+    {
+      "cells": 32,
+      "qs": 3.8,
+      "field": 0.7410280574412813,
+      "surface_gap": 0.8805097505485968,
+      "history": [
+        0.07773091739678341,
+        0.03898093100053624,
+        0.0005744409742742787,
+        1.5924506207317754e-07,
+        1.6048851600261312e-14
+      ],
+      "wall": 27.280579750000005
+    }
+  ],
+  "corrected_bulk_checks": [
+    {
+      "surface_gap": 0.7568644635180596,
+      "surface_q": 5.94700773502646,
+      "native_profile_residual": 0.12628102675562655,
+      "native_profile_current": -0.10532381662575939,
+      "native_uniform_residual": 0.15088923002193794,
+      "native_uniform_current": -0.10220514841800953,
+      "usadel": {
+        "residual": 0.16586202805878367,
+        "current": -0.10451649325416636,
+        "gap_tangent": 0.5940937163618866,
+        "current_tangent": 0.0017177844475426438,
+        "q_gap_tangent": 0.1307241711143792
+      },
+      "cell_widths": [
+        6.8953120377252395,
+        8.853755912432149,
+        11.368447624712243
+      ]
+    },
+    {
+      "cells": 16,
+      "qs": 3.8,
+      "field": 0.742487940503371,
+      "surface_gap": 0.8671522865746917,
+      "history": [
+        0.07951353905198552,
+        0.07859546401394067,
+        0.0016302024526752583,
+        1.0076374634923571e-06,
+        4.117410494926557e-13
+      ],
+      "wall": 20.635868208
+    },
+    {
+      "cells": 32,
+      "qs": 3.8,
+      "field": 0.7390712182980137,
+      "surface_gap": 0.8549946320989488,
+      "history": [
+        0.10613095464748548,
+        0.050783774381680864,
+        0.001510840234872682,
+        1.382232512062433e-06,
+        1.0886798187757541e-12
+      ],
+      "wall": 103.369837666
+    }
+  ],
+  "interpretation": "Old Born sweep withdrawn: collision self-energies were averaged in cells but closed at vertices. Fixed-Q field changes and rotation errors are observations, not Bsh error bounds."
+}

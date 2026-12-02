@@ -1,0 +1,30 @@
+{
+  "input_sha256": "0d085a2a5c421033a3d08ccff76d7ff17f84b72c721bf096e48e7e782b02955b",
+  "qs": 8.0,
+  "field": 2.2365211095307473,
+  "channel": "film:0.2",
+  "metrics": {
+    "film:0.2": {
+      "value": 0.14366410348016015,
+      "closest": 0.14366410348016015,
+      "smallest_singular": 6.388329313759269e-05,
+      "backward_error": 3.766509151450045e-15,
+      "complex_count": 14
+    }
+  },
+  "wall_seconds": 126.1677275,
+  "sources": {
+    "response.f90": "92d0b449a9effc7dcde30d9b506b9b34707d16a6c25d7b9977caf61afd7e0210",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "born_sweep.py": "4fc199d29466294203fae707eaaf39f84a0b302cb95edacc0400962295f3d053"
+  },
+  "scope": "Single sampled zero-mode pencil, not a global or thermodynamic Bsh bound.",
+  "cost": {
+    "wall_seconds": 126.54,
+    "user_seconds": 110.46,
+    "system_seconds": 2.05,
+    "peak_rss_bytes": 254771200,
+    "swaps": 0
+  },
+  "reproduction": "Use the pinned fixed_pilot model and saved final state; reconstruct film/substrate gap and q exactly as Stack.assemble, then call born_sweep.metrics(model, profile, (\"film\", 0.2)). No background re-solve or altered tolerances."
+}

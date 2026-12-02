@@ -20,7 +20,7 @@ class StabilityTests(unittest.TestCase):
         cls.tmp=tempfile.TemporaryDirectory(prefix='srf-tangent-tests-')
         cls.library=Path(cls.tmp.name)/'response.so'
         libraries=['-framework','Accelerate'] if sys.platform=='darwin' else ['-llapack','-lblas']
-        subprocess.run(['gfortran','-O2','-Wall','-Wextra','-Werror','-fcheck=all','-shared','-fPIC',
+        subprocess.run(['gfortran','-O2','-Wall','-Wextra','-Werror','-ffree-line-length-132','-fcheck=all','-shared','-fPIC',
             '-J',cls.tmp.name,str(Path(__file__).parent/'srf/response.f90'),'-o',str(cls.library),*libraries],
             check=True,capture_output=True,text=True)
         cls.transport=stability.Transport(cls.library,4,16)
@@ -55,6 +55,38 @@ class StabilityTests(unittest.TestCase):
             self.assertTrue(np.isfinite(result['values']).all())
         with self.assertRaisesRegex(NotImplementedError,'two-surface'):
             stability.Film(self.transport,12).eigenmodes(profile,.5)
+
+    def test_finite_wave_current_matches_homogeneous_angular_kernel(self):
+        # Linearized homogeneous Eilenberger equations at fixed real gap:
+        # delta g = i*pi/2 * Delta^2*(v.Q)/(E*(E^2+(pi*v.p/2)^2)).
+        # Reflection extends Qy as cos(px*x), Qx as sin(px*x).
+        length=8.;px=math.pi/length;wave=.4;ratio=.2
+        delta=stability.bulk_gap(ratio);factor=2*ratio*math.exp(stability.GAMMA)
+        mu,wm=np.polynomial.legendre.leggauss(32)
+        phi=2*math.pi*(np.arange(64)+.5)/64
+        vx=np.broadcast_to(mu[:,None],(32,64))
+        vy=np.sqrt(1-mu[:,None]**2)*np.cos(phi)
+        weight=np.broadcast_to(wm[:,None]/128,(32,64))
+        kernel=np.zeros((2,2))
+        for iw in range(64):
+            energy=math.hypot(factor*(iw+.5),delta)
+            response=math.sqrt(6)*math.pi/2*factor*delta**2/(energy*(energy**2+(math.pi/2*(px*vx+wave*vy))**2))
+            for i,a in enumerate([vx,vy]):
+                for j,b in enumerate([vx,vy]):
+                    kernel[i,j]+=np.sum(weight*response*a*b)
+        errors=[]
+        for cells in [16,32,64]:
+            x=np.linspace(0,length,cells+1);size=cells+1
+            transport=stability.Transport(self.library,8,64,azimuths=16)
+            _,_,_,jx,jy,_=transport.evaluate(np.full(size,delta),np.zeros(size),length,ratio,wave,True,x)
+            direction=np.r_[np.zeros(2*size),np.cos(px*x)]
+            expected_x=kernel[0,1]*np.sin(px*x)
+            expected_y=-kernel[1,1]*np.cos(px*x)
+            errors.append(max(np.max(abs(np.einsum('ij,j->i',jx,direction)-expected_x)),
+                              np.max(abs(np.einsum('ij,j->i',jy,direction)-expected_y))))
+        self.assertLess(errors[1],errors[0]/3)
+        self.assertLess(errors[2],errors[1]/3)
+        self.assertLess(errors[2],5e-4)
 
     def test_mu_gauss_legendre_moments(self):
         pointer=ctypes.POINTER(ctypes.c_double)

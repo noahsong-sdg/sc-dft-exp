@@ -1,0 +1,51 @@
+{
+  "source_sha256": "057dbe9a8a7863595a3c020487a186288ff2678d1fbd4a31111f3bd6a6234b1d",
+  "results": [
+    {
+      "temperature_over_tc": 0.10277777777777779,
+      "bulk_gap": 1.0,
+      "frequencies": 16,
+      "alpha_points": 341,
+      "critical_alpha": 0.265,
+      "gap": 0.8042391361901093,
+      "field_over_bc": 0.7976600235865082
+    },
+    {
+      "temperature_over_tc": 0.10277777777777779,
+      "bulk_gap": 1.0,
+      "frequencies": 32,
+      "alpha_points": 341,
+      "critical_alpha": 0.25,
+      "gap": 0.7977469378196564,
+      "field_over_bc": 0.7960790935766695
+    },
+    {
+      "temperature_over_tc": 0.10277777777777779,
+      "bulk_gap": 1.0,
+      "frequencies": 64,
+      "alpha_points": 341,
+      "critical_alpha": 0.243,
+      "gap": 0.7942454792369555,
+      "field_over_bc": 0.7952180827877843
+    },
+    {
+      "temperature_over_tc": 0.10277777777777779,
+      "bulk_gap": 1.0,
+      "frequencies": 128,
+      "alpha_points": 341,
+      "critical_alpha": 0.24,
+      "gap": 0.7920539676706004,
+      "field_over_bc": 0.795274424386498
+    },
+    {
+      "temperature_over_tc": 0.10277777777777779,
+      "bulk_gap": 1.0,
+      "frequencies": 512,
+      "alpha_points": 341,
+      "critical_alpha": 0.23700000000000002,
+      "gap": 0.7912032124005515,
+      "field_over_bc": 0.7942229428458745
+    }
+  ],
+  "wall_seconds": 15.637826333000001
+}

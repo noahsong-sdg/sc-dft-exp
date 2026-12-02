@@ -1,0 +1,37 @@
+{
+  "input_sha256": "91f11a740f72e322b36c6710a599d77114aee718c8cb8c34ea0d67c53c421d5e",
+  "qs": 9.0,
+  "field": 2.47320809861381,
+  "channel": "film:0.4,0.8; substrate zero slope",
+  "metrics": {
+    "substrate_zero_slope": 0.2732555648158685,
+    "film:0.4": {
+      "value": 0.08111694184301657,
+      "closest": 0.08111694184301657,
+      "smallest_singular": 3.6541380643452564e-05,
+      "backward_error": 1.7786609897789263e-15,
+      "complex_count": 6
+    },
+    "film:0.8": {
+      "value": 0.08658346689335536,
+      "closest": 0.08658346689335536,
+      "smallest_singular": 4.2963455934114426e-05,
+      "backward_error": 2.2152618397281137e-15,
+      "complex_count": 8
+    }
+  },
+  "wall_seconds": 100.33713154099999,
+  "sources": {
+    "response.f90": "c903b0335bad6aae230e8481d8d120b13fa0ff472f0f441bebb096a1fb9c264a",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "born_sweep.py": "4fc199d29466294203fae707eaaf39f84a0b302cb95edacc0400962295f3d053"
+  },
+  "scope": "Two fixed coating wave samples plus isolated substrate zero-wave branch slope; not a global or thermodynamic Bsh bound.",
+  "cost": {
+    "wall_seconds": 100.56,
+    "user_seconds": 93.1,
+    "system_seconds": 0.58,
+    "peak_rss_bytes": 255590400,
+    "swaps": 0
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "parent_sha256": "0d085a2a5c421033a3d08ccff76d7ff17f84b72c721bf096e48e7e782b02955b",
+  "reciprocity_parent_sha256": "f650651ca667a63c41ace966cc86d0ac9f6d759293aabb0dfe4239b5ebc34242",
+  "source_sha256": "c903b0335bad6aae230e8481d8d120b13fa0ff472f0f441bebb096a1fb9c264a",
+  "full_control_source_sha256": "92d0b449a9effc7dcde30d9b506b9b34707d16a6c25d7b9977caf61afd7e0210",
+  "scope": "Matched full/folded periodic azimuth rule at fixed Qs=8 profile; timings are one transport evaluation, not whole-job speedup.",
+  "cases": [
+    {
+      "rule": "full",
+      "tail_order": 6,
+      "frequency_nodes": 68,
+      "wall_seconds": 90.876840209,
+      "max_absolute_difference_from_full": {
+        "gap_residual": 0.0,
+        "current": 0.0,
+        "gap_tangent": 0.0,
+        "normal_tangent": 0.0,
+        "parallel_tangent": 0.0,
+        "phase_tangent": 0.0
+      },
+      "mixed_relative_defect": 0.0004490779046516034,
+      "mixed_current": [
+        [
+          -1.64969315415741,
+          -0.17191266365137556,
+          1.0719254012686905
+        ],
+        [
+          -0.17258148296452133,
+          -0.28791642022541103,
+          0.03766449736533545
+        ],
+        [
+          1.07116866193249,
+          0.03681912220167803,
+          -0.9348023993575879
+        ]
+      ],
+      "mixed_gap": [
+        [
+          -1.6496901581930623,
+          -0.17194222703205833,
+          1.071191812032727
+        ],
+        [
+          -0.17237970546115206,
+          -0.28791437696066585,
+          0.037440447957914
+        ],
+        [
+          1.0719071158906417,
+          0.03702448480973482,
+          -0.9348038670621941
+        ]
+      ],
+      "max_projection_difference_from_prior": 1.3322676295501878e-15
+    },
+    {
+      "rule": "folded",
+      "tail_order": 6,
+      "frequency_nodes": 68,
+      "wall_seconds": 48.25890175000001,
+      "max_absolute_difference_from_full": {
+        "gap_residual": 2.275882622238652e-15,
+        "current": 6.106226635438361e-16,
+        "gap_tangent": 1.9984014443252818e-15,
+        "normal_tangent": 3.608224830031759e-16,
+        "parallel_tangent": 5.551115123125783e-16,
+        "phase_tangent": 3.0531133177191805e-16
+      },
+      "mixed_relative_defect": 0.00044907790465164817,
+      "mixed_current": [
+        [
+          -1.6496931541574091,
+          -0.17191266365137517,
+          1.07192540126869
+        ],
+        [
+          -0.17258148296452094,
+          -0.28791642022541075,
+          0.03766449736533537
+        ],
+        [
+          1.0711686619324896,
+          0.036819122201677955,
+          -0.9348023993575875
+        ]
+      ],
+      "mixed_gap": [
+        [
+          -1.6496901581930603,
+          -0.17194222703205805,
+          1.0711918120327257
+        ],
+        [
+          -0.1723797054611519,
+          -0.2879143769606654,
+          0.037440447957914014
+        ],
+        [
+          1.0719071158906406,
+          0.03702448480973484,
+          -0.9348038670621932
+        ]
+      ],
+      "max_projection_difference_from_prior": 1.9984014443252818e-15
+    },
+    {
+      "rule": "folded",
+      "tail_order": 4,
+      "frequency_nodes": 48,
+      "wall_seconds": 34.72174345799999,
+      "max_absolute_difference_from_full": {
+        "gap_residual": 6.905449636514582e-08,
+        "current": 2.9715710814226526e-07,
+        "gap_tangent": 3.781670518954172e-06,
+        "normal_tangent": 3.8272666330607663e-07,
+        "parallel_tangent": 3.8875179325659204e-07,
+        "phase_tangent": 2.5449574719837997e-07
+      },
+      "mixed_relative_defect": 0.00044907785353815,
+      "mixed_current": [
+        [
+          -1.6496904803776937,
+          -0.17191239066517164,
+          1.0719236585940697
+        ],
+        [
+          -0.1725812089562837,
+          -0.2879159564121635,
+          0.03766443635637614
+        ],
+        [
+          1.0711669205110284,
+          0.03681906246662692,
+          -0.9348008810323505
+        ]
+      ],
+      "mixed_gap": [
+        [
+          -1.6496874844032792,
+          -0.17194195401373033,
+          1.0711900706527346
+        ],
+        [
+          -0.17237943175698403,
+          -0.2879139131430779,
+          0.03744038727447586
+        ],
+        [
+          1.0719053731572865,
+          0.037024424780596324,
+          -0.9348023487226671
+        ]
+      ],
+      "max_projection_difference_from_prior": 2.673789783136371e-06
+    }
+  ],
+  "wall_seconds": 184.338341667,
+  "cost": {
+    "wall_seconds": 184.61,
+    "user_seconds": 161.61,
+    "system_seconds": 1.83,
+    "peak_rss_bytes": 259883008,
+    "swaps": 0
+  },
+  "decision": "Retain order-6/68-node rule for accepted states. Order-4 changes gap residual by 6.91e-8 and gap tangent by 3.78e-6 at this profile; it is only a possible initial-guess accelerator, not an accepted substitute."
+}

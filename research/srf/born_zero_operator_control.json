@@ -1,0 +1,54 @@
+{
+  "question": "Does zero-field negativity originate in the transport response or in electromagnetic collocation/constraints?",
+  "parent_sha256": "3dea467466f11794c237871e334a0b3b80d09c14795486781569b9bb9548cbed",
+  "scope": "Fixed zero-field operator decomposition, not branch classification or a stability threshold.",
+  "cases": [
+    {
+      "gamma": 0.0,
+      "minimum": -7.438463480086003,
+      "fractions": [
+        0.0,
+        0.8623020849928605,
+        0.1376979150071394
+      ],
+      "roughness": [
+        0.0,
+        0.058008005806114656,
+        0.0020591269175660285
+      ],
+      "local_london_minimum": 0.8224673294531425,
+      "local_london_complex_count": 0,
+      "smooth_normal_work": -134.76757174158502,
+      "normal_response_diagonal_range": [
+        -0.6108003582921553,
+        0.0
+      ]
+    },
+    {
+      "gamma": 3.095321319166544,
+      "minimum": -3.574261936885066,
+      "fractions": [
+        0.0,
+        0.49930624149237657,
+        0.5006937585076234
+      ],
+      "roughness": [
+        0.0,
+        0.03390212937922873,
+        0.002058771284779554
+      ],
+      "local_london_minimum": 0.8224673294531425,
+      "local_london_complex_count": 0,
+      "smooth_normal_work": -45.84261636090091,
+      "normal_response_diagonal_range": [
+        -0.3953550952450712,
+        2.8545388276041874e-18
+      ]
+    }
+  ],
+  "wall_seconds": 42.1538685,
+  "sources": {
+    "response.f90": "c903b0335bad6aae230e8481d8d120b13fa0ff472f0f441bebb096a1fb9c264a",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  }
+}

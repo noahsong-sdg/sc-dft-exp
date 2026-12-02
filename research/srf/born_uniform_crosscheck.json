@@ -1,0 +1,104 @@
+{
+  "reference_sha256": "8381c510936ddd3ece80eaaee4eac19fa4c609361426b76e71598679aa1d8a9b",
+  "sources": {
+    "response.f90": "92d0b449a9effc7dcde30d9b506b9b34707d16a6c25d7b9977caf61afd7e0210",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "cases": [
+    {
+      "angles": 8,
+      "azimuths": 16,
+      "point": "check_at_q1",
+      "measured": {
+        "residual": -6.483009087624841e-11,
+        "current": -0.33474321517088684,
+        "gap_tangent": 0.8318048837616155
+      },
+      "relative_error": {
+        "current": 7.083575408593387e-10,
+        "gap_tangent": 6.33968994599309e-10
+      },
+      "max_gap_residual": 6.483035323813327e-11
+    },
+    {
+      "angles": 8,
+      "azimuths": 16,
+      "point": "critical",
+      "measured": {
+        "residual": -6.274317265787502e-11,
+        "current": -0.35936339637480247,
+        "gap_tangent": 0.7000945372095065
+      },
+      "relative_error": {
+        "current": 8.199714756374148e-10,
+        "gap_tangent": 6.7311407718831e-10
+      },
+      "max_gap_residual": 6.274345815922477e-11
+    },
+    {
+      "angles": 16,
+      "azimuths": 32,
+      "point": "check_at_q1",
+      "measured": {
+        "residual": -6.502247109599056e-11,
+        "current": -0.33474321516962013,
+        "gap_tangent": 0.831804883767802
+      },
+      "relative_error": {
+        "current": 7.121416622444492e-10,
+        "gap_tangent": 6.265315583964582e-10
+      },
+      "max_gap_residual": 6.502268256283492e-11
+    },
+    {
+      "angles": 16,
+      "azimuths": 32,
+      "point": "critical",
+      "measured": {
+        "residual": -9.332953377466874e-11,
+        "current": -0.3593633964326128,
+        "gap_tangent": 0.7000945372337908
+      },
+      "relative_error": {
+        "current": 6.591028044574006e-10,
+        "gap_tangent": 6.384269885488507e-10
+      },
+      "max_gap_residual": 9.332974626784987e-11
+    }
+  ],
+  "wall_seconds": 11.039550333000001,
+  "cost": {
+    "wall_seconds": 11.28,
+    "user_seconds": 9.17,
+    "system_seconds": 0.53,
+    "peak_rss_bytes": 250331136,
+    "swaps": 0
+  },
+  "independent_reference_cost": {
+    "wall_seconds": 3.04,
+    "user_seconds": 2.68,
+    "system_seconds": 0.07,
+    "peak_rss_bytes": 53166080,
+    "swaps": 0
+  },
+  "verification_reference": "research/test_srf_born.py:homogeneous_born_reference",
+  "verification_source_sha256": "3eb8b79879f60daf46428bc1271c7eb4e2f91cc6d7ecc890cc900c40a712f1e3",
+  "reference_search": {
+    "q_interval": [
+      0.9,
+      1.5
+    ],
+    "method": "24 golden-section iterations minimizing negative current on this interval after solving the homogeneous nonzero gap. This is not a proof of global uniqueness.",
+    "gap_residual_tolerance": 2e-11,
+    "self_energy_residual_tolerance": 2e-11,
+    "field_integration_orders": [
+      16,
+      32
+    ],
+    "velocity_projection_order": 32,
+    "cutoffs": [
+      4096,
+      8192
+    ]
+  }
+}

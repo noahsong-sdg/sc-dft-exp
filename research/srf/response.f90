@@ -221,6 +221,340 @@ do iw=0,nw-1
  enddo
 enddo
 end subroutine
+! Born rate gamma = hbar/(2 tau_imp Delta0) = pi xi0/(2 ell).
+! Three Nambu self-energies, each with cosine/sine harmonics. Their
+! frequency-local implicit derivative is solved, never frozen in the tangent.
+! Pointwise Born collisions and streaming; no external clean-flow forcing.
+subroutine born_boundary(n,film,a)
+integer,intent(in)::n,film
+complex(dp),intent(inout)::a(:,:)
+integer::h,nn,m,row
+nn=n+1;m=2*nn
+do h=0,size(a,1)/m-1
+ row=h*m+1;a(row,:)=0;a(row,row)=1;a(row,row+nn)=-1
+ row=(h+1)*m;a(row,:)=0;a(row,row)=1
+ if(film/=0)a(row,h*m+nn)=-1
+enddo
+end subroutine
+subroutine born_collocation(n,film,omega,gap,q,x,sigma,mu,vy,wave,full,v0,v,da,db,status)
+integer,intent(in)::n,film
+logical,intent(in)::full
+real(dp),intent(in)::omega,gap(0:n),q(0:n),x(0:n),sigma(2,0:n),mu,vy,wave
+complex(dp),intent(in)::v0(0:n,2)
+complex(dp),intent(out)::v(0:n,2),da(2,9*(n+1),0:n,2),db(2,9*(n+1),0:n,2)
+integer,intent(out)::status
+complex(dp)::stream(2*(n+1),2*(n+1)),a(2*(n+1),2*(n+1)),step(2*(n+1),1), &
+ res(2*(n+1)),w(0:n),w0(0:n),local(0:n),trial(0:n,2), &
+ op(4*(n+1),4*(n+1)),rhs(4*(n+1),9*(n+1)),vv
+real(dp)::d(0:n),norm,oldnorm,derivative,sgn,rot
+integer::nn,m,i,j,l,b,c,dir,h,row,col,iteration,backtrack,info,species,piv(4*(n+1))
+nn=n+1;m=2*nn;status=0;stream=0;backtrack=0
+! The same second-order nodal derivative used by the Maxwell assembly.
+do i=0,n
+ l=max(0,min(i-1,n-2))
+ do j=l,l+2
+  b=l+mod(j-l+1,3);c=l+mod(j-l+2,3)
+  derivative=(2*x(i)-x(b)-x(c))/((x(j)-x(b))*(x(j)-x(c)))
+  stream(i+1,j+1)=pi*mu*derivative;stream(nn+i+1,nn+j+1)=-pi*mu*derivative
+ enddo
+enddo
+d=gap+sigma(2,:);w0=cmplx(omega,pi*vy*q/2,dp);w=w0+sigma(1,:)
+local=d/(w+sqrt(w*w+d*d))-gap/(w0+sqrt(w0*w0+gap*gap))
+do dir=1,2
+ v(:,dir)=v0(:,dir)+local
+enddo
+do iteration=1,20
+ res=matmul(stream,reshape(v,[m]))-reshape(spread(d,2,2)*(1-v*v)-2*spread(w,2,2)*v,[m])
+ res(1)=v(0,1)-v(0,2);res(m)=v(n,2)-v0(n,2)
+ if(film/=0)res(m)=v(n,2)-v(n,1)
+ norm=maxval(abs(res))
+ if(norm<2.e-13_dp*(1+maxval(abs(w))+maxval(abs(d))))exit
+ a=stream
+ do dir=1,2
+  do i=0,n
+   row=(dir-1)*nn+i+1;a(row,row)=a(row,row)+2*w(i)+2*d(i)*v(i,dir)
+  enddo
+ enddo
+ call born_boundary(n,film,a);step(:,1)=-res
+ call zgesv(m,1,a,m,piv,step,m,info)
+ if(info/=0)then
+  status=7;return
+ endif
+ oldnorm=norm
+ do backtrack=0,12
+  trial=v+reshape(step(:,1),[nn,2])/2**backtrack
+  res=matmul(stream,reshape(trial,[m])) &
+   -reshape(spread(d,2,2)*(1-trial*trial)-2*spread(w,2,2)*trial,[m])
+  res(1)=trial(0,1)-trial(0,2);res(m)=trial(n,2)-v0(n,2)
+  if(film/=0)res(m)=trial(n,2)-trial(n,1)
+  if(maxval(abs(res))<oldnorm)exit
+ enddo
+ if(backtrack>12)exit
+ v=trial
+enddo
+if(iteration>20.or.backtrack>12)then
+ status=7;return
+endif
+! Background Newton needs only the real normal/anomalous collision channels.
+if(.not.full)then
+ op=0;rhs=0;da=0;db=0;op(:m,:m)=stream
+ do dir=1,2
+  do i=0,n
+   row=(dir-1)*nn+i+1;vv=v(i,dir)
+   op(row,row)=op(row,row)+2*w(i)+2*d(i)*vv
+   rhs(row,i+1)=-2*vv;rhs(row,nn+i+1)=1-vv*vv
+  enddo
+ enddo
+ call born_boundary(n,film,op);rhs(1,:)=0;rhs(m,:)=0
+ call zgesv(m,2*nn,op,2*m,piv,rhs,2*m,info)
+ if(info/=0)then
+  status=7;return
+ endif
+ do dir=1,2
+  do i=0,n
+   row=(dir-1)*nn+i+1;da(1,:2*nn,i,dir)=rhs(row,:2*nn)
+  enddo
+ enddo
+ db=da;return
+endif
+do species=1,2
+ rot=real(3-2*species,dp);op=0;rhs=0
+ do h=0,1
+  op(h*m+1:(h+1)*m,h*m+1:(h+1)*m)=stream
+  do dir=1,2
+   sgn=rot*real(3-2*dir,dp)
+   do i=0,n
+    row=h*m+(dir-1)*nn+i+1;col=mod(h+1,2)*m+(dir-1)*nn+i+1;vv=v(i,dir)
+    op(row,row)=op(row,row)+2*w(i)+2*d(i)*vv
+    op(row,col)=real(1-2*h,dp)*pi*rot*wave*vy
+    rhs(row,h*3*nn+i+1)=-2*vv
+    if(species==1)then
+     rhs(row,(h*3+1)*nn+i+1)=1;rhs(row,(h*3+2)*nn+i+1)=-vv*vv
+    else
+     rhs(row,(h*3+2)*nn+i+1)=1;rhs(row,(h*3+1)*nn+i+1)=-vv*vv
+    endif
+    if(h==0)then
+     rhs(row,6*nn+i+1)=1-vv*vv
+     rhs(row,8*nn+i+1)=cmplx(0,-pi*vy,dp)*vv
+    else
+     rhs(row,7*nn+i+1)=cmplx(0,-pi*sgn*mu,dp)*vv
+    endif
+   enddo
+  enddo
+ enddo
+ call born_boundary(n,film,op)
+ do h=0,1
+  rhs(h*m+1,:)=0;rhs((h+1)*m,:)=0
+ enddo
+ call zgesv(2*m,9*nn,op,2*m,piv,rhs,2*m,info)
+ if(info/=0)then
+  status=7;return
+ endif
+ do h=0,1
+  do dir=1,2
+   do i=0,n
+    row=h*m+(dir-1)*nn+i+1
+    if(species==1)da(h+1,:,i,dir)=rhs(row,:)
+    if(species==2)db(h+1,:,i,dir)=rhs(row,:)
+   enddo
+  enddo
+ enddo
+enddo
+end subroutine
+subroutine born_frequency(n,nmu,nphi,film,wave,omega,bulk,gap,q,x,sigma,av,current,jac,jnormal,jcurrent,status,full)
+integer,intent(in)::n,nmu,nphi,film
+logical,intent(in)::full
+real(dp),intent(in)::wave,omega,bulk,gap(0:n),q(0:n),x(0:n),sigma(2,0:n)
+complex(dp),intent(out)::av(3,0:n),jac(6*(n+1),9*(n+1)), &
+ jnormal(0:n,9*(n+1)),jcurrent(0:n,9*(n+1))
+real(dp),intent(out)::current(0:n)
+integer,intent(out)::status
+complex(dp)::v0(0:n,2),vnew(0:n,2), &
+ da(2,9*(n+1),0:n,2),dborn(2,9*(n+1),0:n,2)
+complex(dp)::incoming(0:n),outgoing(0:n),ia(2,9*(n+1),0:n),ib(2,9*(n+1),0:n)
+complex(dp)::oa(2,9*(n+1)),ob(2,9*(n+1))
+complex(dp)::v,old,ab,g,den,df(2,9*(n+1)),db(2,9*(n+1)),dg(2,9*(n+1)),dx(9*(n+1))
+real(dp)::nodes(nmu),weights(nmu),mu,vy,phi,weight,h,d,om
+integer::im,ip,ix,j,repeat,nn,harm
+status=0;nn=n+1;av=0;current=0;jac=0;jnormal=0;jcurrent=0
+call mu_quadrature(nmu,nodes,weights)
+do im=1,nmu
+ mu=nodes(im)
+ ! Pair identical vy at phi and 2*pi-phi; retain the unpaired pi node when odd.
+ do ip=1,(nphi+1)/2
+  phi=2*pi*(ip-.5_dp)/nphi;vy=sqrt(1-mu*mu)*cos(phi);weight=2*weights(im)/nphi
+  if(2*ip==nphi+1)weight=weights(im)/nphi
+  v=cmplx(bulk/(omega+sqrt(omega*omega+bulk*bulk)),0,dp)
+  if(film/=0)then
+   do repeat=1,128
+    old=v
+    do j=0,2*n-1
+     ix=j
+     if(j>=n)ix=2*n-1-j
+     h=x(ix+1)-x(ix);d=(gap(ix)+gap(ix+1))/2
+     om=omega
+     v=base(v,d,(q(ix)+q(ix+1))/2,om,mu,vy,h)
+    enddo
+    if(abs(v-old)<1.e-13_dp)exit
+   enddo
+   if(repeat>128)then
+    status=1;return
+   endif
+   outgoing(0)=v
+   do ix=0,n-1
+    d=(gap(ix)+gap(ix+1))/2;om=omega
+    outgoing(ix+1)=base(outgoing(ix),d,(q(ix)+q(ix+1))/2,om,mu,vy,x(ix+1)-x(ix))
+   enddo
+   v=outgoing(n)
+  endif
+  incoming(n)=v
+  do ix=n-1,0,-1
+   d=(gap(ix)+gap(ix+1))/2;om=omega
+   incoming(ix)=base(incoming(ix+1),d,(q(ix)+q(ix+1))/2,om,mu,vy,x(ix+1)-x(ix))
+  enddo
+  outgoing(0)=incoming(0)
+  do ix=0,n-1
+   d=(gap(ix)+gap(ix+1))/2;om=omega
+   outgoing(ix+1)=base(outgoing(ix),d,(q(ix)+q(ix+1))/2,om,mu,vy,x(ix+1)-x(ix))
+  enddo
+  v0(:,1)=outgoing;v0(:,2)=incoming
+  call born_collocation(n,film,omega,gap,q,x,sigma,mu,vy,wave,full,v0,vnew,da,dborn,status)
+  if(status/=0)return
+  outgoing=vnew(:,1);incoming=vnew(:,2);ia=da(:,:,:,2);ib=dborn(:,:,:,2)
+  do ix=0,n
+   oa=da(:,:,ix,1);ob=dborn(:,:,ix,1)
+   ab=outgoing(ix)*incoming(ix);den=(1+ab)**2;g=(1-ab)/(1+ab)
+   av(1,ix)=av(1,ix)+weight*g
+   av(2:3,ix)=av(2:3,ix)+weight*(outgoing(ix)+incoming(ix))/(1+ab)
+   current(ix)=current(ix)-sqrt(6._dp)*weight*vy*aimag(g)
+   df=(oa+ia(:,:,ix)-outgoing(ix)**2*ib(:,:,ix)-incoming(ix)**2*ob)/den
+   db=(ob+ib(:,:,ix)-incoming(ix)**2*oa-outgoing(ix)**2*ia(:,:,ix))/den
+   dg=-(incoming(ix)*oa+outgoing(ix)*ib(:,:,ix)+outgoing(ix)*ia(:,:,ix)+incoming(ix)*ob)/den
+   do harm=1,2
+    jac((harm-1)*3*nn+ix+1,:)=jac((harm-1)*3*nn+ix+1,:)+weight*dg(harm,:)
+    jac(((harm-1)*3+1)*nn+ix+1,:)=jac(((harm-1)*3+1)*nn+ix+1,:)+weight*df(harm,:)
+    jac(((harm-1)*3+2)*nn+ix+1,:)=jac(((harm-1)*3+2)*nn+ix+1,:)+weight*db(harm,:)
+   enddo
+   dx=-mu*(incoming(ix)*oa(2,:)+outgoing(ix)*ib(2,:,ix) &
+    -outgoing(ix)*ia(2,:,ix)-incoming(ix)*ob(2,:))/den
+   jnormal(ix,:)=jnormal(ix,:)-sqrt(6._dp)*weight*dx
+   jcurrent(ix,:)=jcurrent(ix,:)-sqrt(6._dp)*weight*vy*dg(1,:)
+  enddo
+ enddo
+enddo
+end subroutine
+subroutine response_born(n,nmu,nphi,nw,tr,length,film,wave,bulk,gamma,gap,q,x,rg,jy,jg,jx,jyy,phase,status) bind(C)
+integer(c_int),value::n,nmu,nphi,nw,film
+real(dp),value::tr,length,wave,bulk,gamma
+real(dp),intent(in)::gap(0:n),q(0:n),x(0:n)
+real(dp),intent(out)::rg(0:n),jy(0:n),jg(0:n,3*(n+1)),jx(0:n,3*(n+1)), &
+ jyy(0:n,3*(n+1)),phase(0:n,3*(n+1))
+integer(c_int),intent(out)::status
+real(dp)::omega(0:nw-1),weights(0:nw-1),factor
+integer::iw
+if(gamma<0._dp)then
+ status=2;return
+endif
+if(gamma<=0._dp)then
+ call response(n,nmu,nphi,nw,tr,length,film,wave,bulk,gap,q,x,rg,jy,jg,jx,jyy,phase,status)
+ return
+endif
+factor=2*tr*exp(.5772156649015329_dp);weights=factor
+omega=[(factor*(iw+.5_dp),iw=0,nw-1)]
+call response_born_quadrature(n,nmu,nphi,nw,tr,length,film,wave,bulk,gamma,gap,q,x, &
+ rg,jy,jg,jx,jyy,phase,omega,weights,status)
+end subroutine
+subroutine response_born_quadrature(n,nmu,nphi,nw,tr,length,film,wave,bulk,gamma,gap,q,x, &
+ rg,jy,jg,jx,jyy,phase,omega,weights,status) bind(C)
+integer(c_int),value::n,nmu,nphi,nw,film
+real(dp),value::tr,length,wave,bulk,gamma
+real(dp),intent(in)::gap(0:n),q(0:n),x(0:n),omega(0:nw-1),weights(0:nw-1)
+real(dp),intent(out)::rg(0:n),jy(0:n),jg(0:n,3*(n+1)),jx(0:n,3*(n+1)), &
+ jyy(0:n,3*(n+1)),phase(0:n,3*(n+1))
+integer(c_int),intent(out)::status
+real(dp)::sigma(2,0:n),trial(2,0:n),res(2*(n+1)),rhs(2*(n+1)),a(2*(n+1),2*(n+1)), &
+ cur(0:n),om,norm,oldnorm,seed_scale
+complex(dp)::av(3,0:n),jac(6*(n+1),9*(n+1)),jn(0:n,9*(n+1)),jc(0:n,9*(n+1)), &
+ z(6*(n+1),6*(n+1)),ds(6*(n+1),3*(n+1)),total(6*(n+1),3*(n+1))
+integer::nn,iw,iteration,backtrack,i,j,info,piv(6*(n+1))
+if(gamma<0.or.tr<=0.or.length<=0)then
+ status=2;return
+endif
+status=0
+nn=n+1
+rg=0;jy=0;jg=0;jx=0;jyy=0;phase=0
+! Seed low frequencies from the neighboring converged high-frequency state.
+do iw=nw-1,0,-1
+ om=omega(iw)
+ if(iw==nw-1)then
+  sigma(1,:)=gamma*om/sqrt(om*om+bulk*bulk)
+  sigma(2,:)=gamma*gap/sqrt(om*om+bulk*bulk)
+ else
+  seed_scale=sqrt((omega(iw+1)**2+bulk*bulk)/(om*om+bulk*bulk))
+  sigma(1,:)=sigma(1,:)*seed_scale*om/omega(iw+1)
+  sigma(2,:)=sigma(2,:)*seed_scale
+ endif
+ do iteration=1,30
+  call born_frequency(n,nmu,nphi,film,0._dp,om,bulk,gap,q,x,sigma,av,cur,jac,jn,jc,status,.false.)
+  if(status/=0)return
+  res=[sigma(1,:)-gamma*real(av(1,:),dp),sigma(2,:)-gamma*real(av(2,:),dp)]
+  norm=maxval(abs(res))
+  if(norm<2.e-12_dp*(1+gamma))exit
+  do i=1,nn
+   do j=1,nn
+    a(i,j)=-gamma*real(jac(i,j),dp)
+    a(i,nn+j)=-gamma*real(jac(i,nn+j)+jac(i,2*nn+j),dp)
+    a(nn+i,j)=-gamma*real(jac(nn+i,j),dp)
+    a(nn+i,nn+j)=-gamma*real(jac(nn+i,nn+j)+jac(nn+i,2*nn+j),dp)
+   enddo
+  enddo
+  do i=1,2*nn
+   a(i,i)=a(i,i)+1
+  enddo
+  rhs=-res;call dgesv(2*nn,1,a,2*nn,piv,rhs,2*nn,info)
+  if(info/=0)then
+   status=3;return
+  endif
+  oldnorm=norm
+  do backtrack=0,12
+   trial(1,:)=sigma(1,:)+rhs(:nn)/2**backtrack
+   trial(2,:)=sigma(2,:)+rhs(nn+1:)/2**backtrack
+   if(minval(om+trial(1,:))<=0)cycle
+   call born_frequency(n,nmu,nphi,film,0._dp,om,bulk,gap,q,x,trial,av,cur,jac,jn,jc,status,.false.)
+   if(status/=0)return
+   res=[trial(1,:)-gamma*real(av(1,:),dp),trial(2,:)-gamma*real(av(2,:),dp)]
+   if(maxval(abs(res))<oldnorm)exit
+  enddo
+  if(backtrack>12)then
+   status=4;return
+  endif
+  sigma=trial
+ enddo
+ if(iteration>30)then
+  status=5;return
+ endif
+ call born_frequency(n,nmu,nphi,film,wave,om,bulk,gap,q,x,sigma,av,cur,jac,jn,jc,status,.true.)
+ if(status/=0)return
+ z=-gamma*jac(:,:6*nn)
+ do i=1,6*nn
+  z(i,i)=z(i,i)+1
+ enddo
+ ds=gamma*jac(:,6*nn+1:)
+ call zgesv(6*nn,3*nn,z,6*nn,piv,ds,6*nn,info)
+ if(info/=0)then
+  status=6;return
+ endif
+ total=jac(:,6*nn+1:)+matmul(jac(:,:6*nn),ds)
+ rg=rg+weights(iw)*(gap/sqrt(om*om+bulk*bulk)-real(av(2,:),dp));jy=jy+weights(iw)*cur
+ jg=jg-weights(iw)*real(total(nn+1:2*nn,:),dp)
+ phase=phase-weights(iw)*aimag(total(4*nn+1:5*nn,:))
+ jx=jx+weights(iw)*aimag(jn(:,6*nn+1:)+matmul(jn(:,:6*nn),ds))
+ jyy=jyy+weights(iw)*aimag(jc(:,6*nn+1:)+matmul(jc(:,:6*nn),ds))
+ do i=1,nn
+  jg(i-1,i)=jg(i-1,i)+weights(iw)/sqrt(om*om+bulk*bulk)
+ enddo
+enddo
+end subroutine
 subroutine solve_two(a,b,x)
 complex(dp),intent(in)::a(2,2),b(:,:)
 complex(dp),intent(out)::x(:,:)

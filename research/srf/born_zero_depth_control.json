@@ -1,0 +1,62 @@
+{
+  "question": "Does zero-field negativity originate in the transport response or in electromagnetic collocation/constraints?",
+  "parent_sha256": "3dea467466f11794c237871e334a0b3b80d09c14795486781569b9bb9548cbed",
+  "scope": "Fixed zero-field operator decomposition, not branch classification or a stability threshold.",
+  "cases": [
+    {
+      "length": 32.0,
+      "gamma": 3.095321319166544,
+      "minimum": -15.053563153851966,
+      "fractions": [
+        0.0,
+        0.9851812788782106,
+        0.014818721121789497
+      ],
+      "roughness": [
+        0.0,
+        0.08710482981061105,
+        0.0010077882113743281
+      ],
+      "mode_mean_depth": 0.006765422019028175,
+      "minimum_spacing": 0.0030499803599682287,
+      "maximum_spacing": 7.080750268807737,
+      "local_london_minimum": 0.8224817535762527,
+      "local_london_complex_count": 0,
+      "smooth_normal_work": -6.374463159119884,
+      "normal_response_diagonal_range": [
+        -0.39464494861380905,
+        -1.1915385026117345e-17
+      ]
+    },
+    {
+      "length": 8.0,
+      "gamma": 3.095321319166544,
+      "minimum": -19.214136604593264,
+      "fractions": [
+        0.0,
+        0.9986022644518063,
+        0.0013977355481934455
+      ],
+      "roughness": [
+        0.0,
+        0.0994449683160433,
+        0.0007680751632737244
+      ],
+      "mode_mean_depth": 0.0006014362003715531,
+      "minimum_spacing": 0.0007624950899920572,
+      "maximum_spacing": 1.7701875672019343,
+      "local_london_minimum": 0.8226190496573693,
+      "local_london_complex_count": 0,
+      "smooth_normal_work": -1.5638015745650065,
+      "normal_response_diagonal_range": [
+        -0.3856103019546125,
+        -4.5227497252474536e-18
+      ]
+    }
+  ],
+  "wall_seconds": 65.00051929199999,
+  "sources": {
+    "response.f90": "c903b0335bad6aae230e8481d8d120b13fa0ff472f0f441bebb096a1fb9c264a",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  }
+}
