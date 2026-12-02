@@ -1,3 +1,5 @@
+> **Coupled cell study: genuine sampled instability and both bulk controls now computed.** The 186.711 nm stack changes Nb finite-wave sign between 548.264 and 548.777 mT; bulk coating changes its sampled kξ=.5 sign between 478.563 and 504.289 mT. These are exploratory endpoint observations, not global Bsh or certified enhancement. Bare Nb reaches 274.929 mT versus the published ~288 mT reference: resolve this discrepancy before a wider sweep. Milestone 2 remains frozen. [Results, limitations and next decisive test](COUPLED_CELLS.md).
+
 # Cell-integrated Born response — 1 December 2026
 
 **Decision: use the cell/link formulation for the next coupled calculation.** It removes the demonstrated omitted-phase failure in the coating pilot. It does **not** restore the withdrawn 186.711 nm candidate as a physical instability, qualify the substrate, or finish Milestone 3. Milestone 2 remains frozen at `78d90bd` with acceptance open.

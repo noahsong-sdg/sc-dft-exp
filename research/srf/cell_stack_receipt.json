@@ -1,0 +1,42 @@
+{
+  "scope": "Exploratory coupled cell study; not accepted global Bsh or certified enhancement.",
+  "timing_seconds": {
+    "coupled_resolution": 380.57,
+    "failed_large_load": 354.55,
+    "comparison": 571.06,
+    "critical": 203.94,
+    "nb_reference": 90.58,
+    "coating_upper": 183.58
+  },
+  "peak_rss_bytes": 546455552,
+  "swaps": 0,
+  "provenance": "Embedded source hashes identify executed driver revisions. Driver gained flags and generic Background during the study; initial pilot predates that equivalent refactor. Data compacted losslessly after execution; original pretty-JSON hashes retained here. No claim that every run used the final driver hash.",
+  "original_data_sha256": {
+    "cell_coating_upper.json": "72f20d33f83edb6a8c3873534afb04551e551c71b9c12fff1573ed334187fd3c",
+    "cell_nb_reference.json": "4b2e6a8437e98b2fd6c43214aa50cba78531be0d8376ac9f1b51c8339ea2fd15",
+    "cell_stack_comparison.json": "7e0000a0cfd4418cfee60851b60438a1af6546fbe924edb6c301cd798ebd442c",
+    "cell_stack_critical.json": "4cb86f7cd66b0dad5eadd3c09db76ae4b1cb3f19d4b49847b2a1bc0607a800f4",
+    "cell_stack_pilot.json": "9c4d291687bb1b777aac0d50d2c01eb974b6bcbd5e8e769d1e75b3365c9e230d",
+    "cell_stack_upper_failure.json": "aed3e42e76442d38b26053f327e10ad92aed15c3105917a72caa038d83a4c8e2"
+  },
+  "failures": [
+    "Stack Qs=10.9 interrupted after 354.55 s without convergence; not an instability or proof of nonexistence.",
+    "Duplicate CLI option failed before scientific work; fixed and regression tested.",
+    "Independent scalar homogeneous-gap exploratory Newton at q=1.5 entered invalid self energy; not used as a bulk threshold."
+  ],
+  "verification": {
+    "narrow": "python -m unittest discover -s research -p test_srf_cell*.py -v: 9 passed in 2.620 s",
+    "required_suite": "python -m unittest discover -s research -p test_*.py -v: 1272 passed in 270.428 s, including native compiler fixtures",
+    "moment_replay": "python research/moment_refinement.py: exit 0",
+    "compile": "python -m py_compile research/srf/cell_stack.py research/srf/cell_stack_pilot.py research/test_srf_cell_stack.py: exit 0",
+    "whitespace": "git diff --cached --check: passed",
+    "environment": "Python3.13, NumPy2.2.6; OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1",
+    "data_integrity": "All six compacted records reconstruct exactly to original pretty-JSON SHA256 hashes.",
+    "review": "Upstream base unchanged at d3cbdcf6bdd0892b9a9c82378db25887e4bdc81a; interface, local/common scaling, analytic tangent, fixed-field boundaries and failure paths reviewed. No accepted physical Bsh.",
+    "typecheck": "No separate repository typecheck target."
+  },
+  "final_source_sha256": {
+    "cell_stack.py": "73c830646a7f0afe61272a366c8bef800d24ec741530f802d4ee04a0da613ed8",
+    "cell_stack_pilot.py": "76c7620e892d98f14dd96b30026de366655bcbd60f1d0c573e88c106931a1f65"
+  }
+}
