@@ -1,0 +1,134 @@
+{
+  "question": "Can an original-equation magnetic null be computed without interpreting non-variational eigenvalue signs as energy?",
+  "scope": "Milestone 3 fixed-state feasibility controls. No accepted first instability, global Bsh or enhancement.",
+  "source_commit": "5ad683014f218dbb142a4e971a5f9811d6d59fba",
+  "experiments": [
+    {
+      "receipt": "born_zero_operator_control.json",
+      "sha256": "80827909b21d92f02f839ab08cab5aa63c82566ba276254dbaea3c59d8e3110a",
+      "cost": {
+        "wall_seconds": 42.35,
+        "user_seconds": 37.27,
+        "system_seconds": 0.55,
+        "peak_rss_bytes": 258244608,
+        "swaps": 0
+      },
+      "producer_sha256": "f975935ca075aa2a4db858ac1d4d99f44d7c153576eeac47ddbde2c14dcbefc4",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nroot=Path('research/srf');parent=root/'born_calibrated_bulk_zero.json';p=json.loads(parent.read_text());s=p['settings'];n=s['cells'];k=.4\nout={'question':'Does zero-field negativity originate in the transport response or in electromagnetic collocation/constraints?','parent_sha256':hashlib.sha256(parent.read_bytes()).hexdigest(),'scope':'Fixed zero-field operator decomposition, not branch classification or a stability threshold.','cases':[]};tick=time.monotonic()\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(root/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n for gamma in [0.,s['gamma']]:\n  t=Transport(lib,s['angles'],64 if not gamma else 8,azimuths=s['azimuths'],gamma=gamma,frequency_rule=matsubara_rule(8,8192,6) if gamma else None)\n  model=HalfSpace(t,n,8*s['kappa']*math.sqrt(1+2*s['gamma']/math.pi),s['ratio'],s['kappa'],s['grading']);prof={'gap':np.full(n+1,model.bulk),'q':np.zeros(n+1)}\n  rg,j,jg,jx,jy,phase=t.evaluate(prof['gap'],prof['q'],model.length,model.ratio,k,coordinates=model.x)\n  m=model.eigenmodes # build once from captured native response\n  t.evaluate=lambda *a,**kw:(rg,j,jg,jx,jy,phase)\n  modes=model.eigenmodes(prof,k);idx=int(np.argmin(modes['values'].real));v=modes['vectors'][:,idx].real;blocks=v.reshape(3,n)\n  rows={'gamma':gamma,'minimum':float(modes['values'][idx].real),'fractions':(np.sum(blocks**2,axis=1)/np.sum(v*v)).tolist(),'roughness':[float(np.sum(np.diff(a)**2)/(4*np.sum(a*a))) if np.any(a) else 0. for a in blocks]}\n  # Local positive London response is an independent zero-field assembly control.\n  stiff=math.sqrt(6)*math.pi/6\n  z=np.zeros_like(jg);lx=z.copy();ly=z.copy();lx[:,n+1:2*(n+1)]=-stiff*np.eye(n+1);ly[:,2*(n+1):]=-stiff*np.eye(n+1)\n  # No normal current at a specular surface: impose qx(0)=0 instead of a native phase row.\n  ph=z.copy();ph[:,n+1:2*(n+1)]=np.eye(n+1)\n  t.evaluate=lambda *a,**kw:(rg,j,jg,lx,ly,ph)\n  local=model.eigenmodes(prof,k);rows['local_london_minimum']=float(min(local['values'].real));rows['local_london_complex_count']=int(sum(abs(local['values'].imag)>1e-8))\n  x=model.x;h=np.sin(math.pi*x/model.length);direction=np.r_[np.zeros(n+1),h,np.zeros(n+1)];response=np.einsum('ij,j->i',jx,direction)\n  rows['smooth_normal_work']=float(np.trapz(h*response,x));rows['normal_response_diagonal_range']=[float(min(np.diag(jx[:,n+1:2*(n+1)]))),float(max(np.diag(jx[:,n+1:2*(n+1)])))]\n  out['cases'].append(rows);print(json.dumps(rows),flush=True)\nout['wall_seconds']=time.monotonic()-tick;out['sources']={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ['response.f90','stability.py']};(root/'born_zero_operator_control.json').write_text(json.dumps(out,indent=2)+'\\n')\n"
+    },
+    {
+      "receipt": "born_zero_depth_control.json",
+      "sha256": "79d4b86b93194be621fba2e8a07e5ba05c9c87cc5fea37a9c34e9b78280b4429",
+      "cost": {
+        "wall_seconds": 65.1,
+        "user_seconds": 63.57,
+        "system_seconds": 0.51,
+        "peak_rss_bytes": 254541824,
+        "swaps": 0
+      },
+      "producer_sha256": "510f5ffa02a7771bc43c41be28f1ca1b4db0cdcbcec64257ebc1059ae3b61e9e",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nroot=Path('research/srf');parent=root/'born_calibrated_bulk_zero.json';p=json.loads(parent.read_text());s=p['settings'];n=s['cells'];k=.4\nout={'question':'Does zero-field negativity originate in the transport response or in electromagnetic collocation/constraints?','parent_sha256':hashlib.sha256(parent.read_bytes()).hexdigest(),'scope':'Fixed zero-field operator decomposition, not branch classification or a stability threshold.','cases':[]};tick=time.monotonic()\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(root/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n for length in [32.,8.]:\n  gamma=s['gamma']\n  t=Transport(lib,s['angles'],64 if not gamma else 8,azimuths=s['azimuths'],gamma=gamma,frequency_rule=matsubara_rule(8,8192,6) if gamma else None)\n  model=HalfSpace(t,n,length,s['ratio'],s['kappa'],s['grading']);prof={'gap':np.full(n+1,model.bulk),'q':np.zeros(n+1)}\n  rg,j,jg,jx,jy,phase=t.evaluate(prof['gap'],prof['q'],model.length,model.ratio,k,coordinates=model.x)\n  m=model.eigenmodes # build once from captured native response\n  t.evaluate=lambda *a,**kw:(rg,j,jg,jx,jy,phase)\n  modes=model.eigenmodes(prof,k);idx=int(np.argmin(modes['values'].real));v=modes['vectors'][:,idx].real;blocks=v.reshape(3,n)\n  rows={'length':length,'gamma':gamma,'minimum':float(modes['values'][idx].real),'fractions':(np.sum(blocks**2,axis=1)/np.sum(v*v)).tolist(),'roughness':[float(np.sum(np.diff(a)**2)/(4*np.sum(a*a))) if np.any(a) else 0. for a in blocks]}\n  rows['mode_mean_depth']=float(np.einsum('ij,j->',blocks**2,model.x[:-1])/np.sum(v*v))\n  rows['minimum_spacing']=float(min(np.diff(model.x)));rows['maximum_spacing']=float(max(np.diff(model.x)))\n  # Local positive London response is an independent zero-field assembly control.\n  stiff=math.sqrt(6)*math.pi/6\n  z=np.zeros_like(jg);lx=z.copy();ly=z.copy();lx[:,n+1:2*(n+1)]=-stiff*np.eye(n+1);ly[:,2*(n+1):]=-stiff*np.eye(n+1)\n  # No normal current at a specular surface: impose qx(0)=0 instead of a native phase row.\n  ph=z.copy();ph[:,n+1:2*(n+1)]=np.eye(n+1)\n  t.evaluate=lambda *a,**kw:(rg,j,jg,lx,ly,ph)\n  local=model.eigenmodes(prof,k);rows['local_london_minimum']=float(min(local['values'].real));rows['local_london_complex_count']=int(sum(abs(local['values'].imag)>1e-8))\n  x=model.x;h=np.sin(math.pi*x/model.length);direction=np.r_[np.zeros(n+1),h,np.zeros(n+1)];response=np.einsum('ij,j->i',jx,direction)\n  rows['smooth_normal_work']=float(np.trapz(h*response,x));rows['normal_response_diagonal_range']=[float(min(np.diag(jx[:,n+1:2*(n+1)]))),float(max(np.diag(jx[:,n+1:2*(n+1)])))]\n  out['cases'].append(rows);print(json.dumps(rows),flush=True)\nout['wall_seconds']=time.monotonic()-tick;out['sources']={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ['response.f90','stability.py']};(root/'born_zero_depth_control.json').write_text(json.dumps(out,indent=2)+'\\n')\n"
+    },
+    {
+      "receipt": "born_boundary_response.json",
+      "sha256": "5a2c965ec957bae616fd52a93520baaf7233dce0a1eaa4cc4d4ea64e86ec82c8",
+      "cost": {
+        "wall_seconds": 79.5,
+        "user_seconds": 77.56,
+        "system_seconds": 0.56,
+        "peak_rss_bytes": 256688128,
+        "swaps": 0
+      },
+      "producer_sha256": "3ee32e3f36f3207e6b53bc63b70e9c5edb66752bd6122b99ea956678ba1690fd",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nroot=Path('research/srf');p=json.loads((root/'born_calibrated_bulk.json').read_text());s=p['settings'];n=s['cells'];out={'scope':'Physical fixed-surface-momentum normalization of finite-k response. The returned surface magnetic amplitude is zero at a null mode if the normalized interior solve is nonsingular. Not a global stability bound.','cases':[],'sources':{name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ['response.f90','stability.py']}};tick=time.monotonic()\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(root/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n t=Transport(lib,s['angles'],8,azimuths=s['azimuths'],gamma=s['gamma'],frequency_rule=matsubara_rule(8,8192,6));model=HalfSpace(t,n,8*s['kappa']*math.sqrt(1+2*s['gamma']/math.pi),s['ratio'],s['kappa'],s['grading'])\n for file in ['born_calibrated_bulk_zero.json','born_calibrated_bulk.json']:\n  d=json.loads((root/file).read_text());row=d['cases'][0];prof={key:np.array(row['profile'][key]) for key in ['gap','q']};k=.4;matrix=model.stability(prof,k);normalized=matrix.copy();normalized[2*n]=0;normalized[2*n,2*n]=1;rhs=np.zeros(3*n);rhs[2*n]=1\n  v=np.linalg.solve(normalized,rhs);h=float(np.einsum('i,i->',matrix[2*n],v));res=np.einsum('ij,j->i',matrix,v);res[2*n]=0\n  out['cases'].append(dict(input=file,input_sha256=hashlib.sha256((root/file).read_bytes()).hexdigest(),qs=row['qs'],wave=k,field=row['field'],surface_magnetic_amplitude=h,interior_residual=float(max(abs(res))),normalized_condition=float(np.linalg.cond(normalized)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profile=v.tolist()))\n  print(json.dumps({k:v for k,v in out['cases'][-1].items() if k!='profile'}),flush=True)\n out['wall_seconds']=time.monotonic()-tick;(root/'born_boundary_response.json').write_text(json.dumps(out,indent=2)+'\\n')\n"
+    },
+    {
+      "receipt": "born_boundary_lower.json",
+      "sha256": "ebd49655c73c49d4d21808d3b1e7573efb1bf18c2a050cef78d66a48382c1091",
+      "cost": {
+        "wall_seconds": 301.99,
+        "user_seconds": 281.12,
+        "system_seconds": 1.56,
+        "peak_rss_bytes": 255655936,
+        "swaps": 0
+      },
+      "producer_sha256": "581aca69ec59e51ef30dcf2fe6ca05729e238ad7e077673a85c948bca4fdfacf",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math,signal\nsignal.alarm(1800)\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nroot=Path('research/srf');p=json.loads((root/'born_calibrated_bulk.json').read_text());s=p['settings'];n=s['cells'];out={'scope':'Physical fixed-surface-momentum normalization of finite-k response. The returned surface magnetic amplitude is zero at a null mode if the normalized interior solve is nonsingular. Not a global stability bound.','cases':[],'sources':{name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ['response.f90','stability.py']}};tick=time.monotonic()\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(root/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n t=Transport(lib,s['angles'],8,azimuths=s['azimuths'],gamma=s['gamma'],frequency_rule=matsubara_rule(8,8192,6));model=HalfSpace(t,n,8*s['kappa']*math.sqrt(1+2*s['gamma']/math.pi),s['ratio'],s['kappa'],s['grading'])\n for file in ['born_calibrated_bulk.json']:\n  d=json.loads((root/file).read_text());row=d['cases'][0];seed=np.array(row['profile']['state']);seed[n:]*=1.25/row['qs'];prof=model.solve(1.25,seed);row=dict(qs=1.25,field=prof['field']);out['background']={key:(value.tolist() if isinstance(value,np.ndarray) else value) for key,value in prof.items()};k=.4;matrix=model.stability(prof,k);normalized=matrix.copy();normalized[2*n]=0;normalized[2*n,2*n]=1;rhs=np.zeros(3*n);rhs[2*n]=1\n  v=np.linalg.solve(normalized,rhs);h=float(np.einsum('i,i->',matrix[2*n],v));res=np.einsum('ij,j->i',matrix,v);res[2*n]=0\n  out['cases'].append(dict(input=file,input_sha256=hashlib.sha256((root/file).read_bytes()).hexdigest(),qs=row['qs'],wave=k,field=row['field'],surface_magnetic_amplitude=h,interior_residual=float(max(abs(res))),normalized_condition=float(np.linalg.cond(normalized)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profile=v.tolist()))\n  print(json.dumps({k:v for k,v in out['cases'][-1].items() if k!='profile'}),flush=True)\n out['wall_seconds']=time.monotonic()-tick;(root/'born_boundary_lower.json').write_text(json.dumps(out,indent=2)+'\\n')\n"
+    },
+    {
+      "receipt": "born_boundary_interior.json",
+      "sha256": "de3ee3fd10a17484bb00dd262be91475c45729e04d4ed281c9820fdff6b01efd",
+      "cost": {
+        "wall_seconds": 302.62,
+        "user_seconds": 270.07,
+        "system_seconds": 1.46,
+        "peak_rss_bytes": 255623168,
+        "swaps": 0
+      },
+      "producer_sha256": "dc63a5c0d1bb8d18534b4179bfbfeebdc6ad40746dde6cfcc3253261ab6a7541",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math,signal\nsignal.alarm(1800)\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nroot=Path('research/srf');p=json.loads((root/'born_calibrated_bulk.json').read_text());s=p['settings'];n=s['cells'];out={'scope':'Physical fixed-surface-momentum normalization of finite-k response. The returned surface magnetic amplitude is zero at a null mode if the normalized interior solve is nonsingular. Not a global stability bound.','cases':[],'sources':{name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ['response.f90','stability.py']}};tick=time.monotonic()\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(root/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n t=Transport(lib,s['angles'],8,azimuths=s['azimuths'],gamma=s['gamma'],frequency_rule=matsubara_rule(8,8192,6));model=HalfSpace(t,n,8*s['kappa']*math.sqrt(1+2*s['gamma']/math.pi),s['ratio'],s['kappa'],s['grading'])\n for file in ['born_calibrated_bulk.json']:\n  d=json.loads((root/file).read_text());row=d['cases'][0];low=json.loads((root/'born_boundary_lower.json').read_text())['background'];target=1.3182;fraction=(target-low['qs'])/(row['qs']-low['qs']);seed=(1-fraction)*np.array(low['state'])+fraction*np.array(row['profile']['state']);prof=model.solve(target,seed);row=dict(qs=target,field=prof['field']);out['background']={key:(value.tolist() if isinstance(value,np.ndarray) else value) for key,value in prof.items()};k=.4;matrix=model.stability(prof,k);normalized=matrix.copy();normalized[2*n]=0;normalized[2*n,2*n]=1;rhs=np.zeros(3*n);rhs[2*n]=1\n  v=np.linalg.solve(normalized,rhs);h=float(np.einsum('i,i->',matrix[2*n],v));res=np.einsum('ij,j->i',matrix,v);res[2*n]=0\n  out['cases'].append(dict(input=file,input_sha256=hashlib.sha256((root/file).read_bytes()).hexdigest(),qs=row['qs'],wave=k,field=row['field'],surface_magnetic_amplitude=h,interior_residual=float(max(abs(res))),normalized_condition=float(np.linalg.cond(normalized)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profile=v.tolist()))\n  print(json.dumps({k:v for k,v in out['cases'][-1].items() if k!='profile'}),flush=True)\n out['wall_seconds']=time.monotonic()-tick;(root/'born_boundary_interior.json').write_text(json.dumps(out,indent=2)+'\\n')\n"
+    },
+    {
+      "receipt": "born_boundary_refined.json",
+      "sha256": "4394e891c88632a05717dce5a1673e1c10948b6e9c54997cd5f15f5511cf2514",
+      "cost": {
+        "wall_seconds": 496.07,
+        "user_seconds": 453.55,
+        "system_seconds": 2.71,
+        "peak_rss_bytes": 254230528,
+        "swaps": 0
+      },
+      "producer_sha256": "8a0353b7e238504813f882d3be23d041ad5ca933d60b65e424450eaaef7a8d6e",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math,signal\nsignal.alarm(1800)\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nroot=Path('research/srf');p=json.loads((root/'born_calibrated_bulk.json').read_text());s=p['settings'];original_cells=s['cells'];n=40;out={'scope':'Physical fixed-surface-momentum normalization of finite-k response. The returned surface magnetic amplitude is zero at a null mode if the normalized interior solve is nonsingular. Not a global stability bound.','cases':[],'sources':{name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ['response.f90','stability.py']}};tick=time.monotonic()\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(root/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n t=Transport(lib,s['angles'],8,azimuths=s['azimuths'],gamma=s['gamma'],frequency_rule=matsubara_rule(8,8192,6));model=HalfSpace(t,n,8*s['kappa']*math.sqrt(1+2*s['gamma']/math.pi),s['ratio'],s['kappa'],s['grading'])\n for file in ['born_calibrated_bulk.json']:\n  d=json.loads((root/file).read_text());row=d['cases'][0];previous=json.loads((root/'born_boundary_interior.json').read_text())['background'];target=previous['qs'];old_x=model.length*np.expm1(s['grading']*np.linspace(0,1,original_cells+1))/math.expm1(s['grading']);seed=np.r_[np.interp(model.x[:-1],old_x,previous['gap']),np.interp(model.x[1:-1],old_x,previous['q'])];out['settings']=dict(s,cells=n);out['seed_sha256']=hashlib.sha256((root/'born_boundary_interior.json').read_bytes()).hexdigest();prof=model.solve(target,seed);row=dict(qs=target,field=prof['field']);out['background']={key:(value.tolist() if isinstance(value,np.ndarray) else value) for key,value in prof.items()};k=.4;matrix=model.stability(prof,k);normalized=matrix.copy();normalized[2*n]=0;normalized[2*n,2*n]=1;rhs=np.zeros(3*n);rhs[2*n]=1\n  v=np.linalg.solve(normalized,rhs);h=float(np.einsum('i,i->',matrix[2*n],v));res=np.einsum('ij,j->i',matrix,v);res[2*n]=0\n  out['cases'].append(dict(input=file,input_sha256=hashlib.sha256((root/file).read_bytes()).hexdigest(),qs=row['qs'],wave=k,field=row['field'],surface_magnetic_amplitude=h,interior_residual=float(max(abs(res))),normalized_condition=float(np.linalg.cond(normalized)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profile=v.tolist()))\n  print(json.dumps({k:v for k,v in out['cases'][-1].items() if k!='profile'}),flush=True)\n out['wall_seconds']=time.monotonic()-tick;(root/'born_boundary_refined.json').write_text(json.dumps(out,indent=2)+'\\n')\n"
+    },
+    {
+      "receipt": "born_boundary_root32.json",
+      "sha256": "f8baf2174d272273b40930b08bc4b82d2845d5f8efe00aad6cca3e181b8aefc0",
+      "cost": {
+        "wall_seconds": 212.67,
+        "user_seconds": 197.39,
+        "system_seconds": 1.52,
+        "peak_rss_bytes": 258899968,
+        "swaps": 0
+      },
+      "producer_sha256": "c7bcfbed827567121ddeb3f1ceec9e9f7242f34e53d84543d6d401404c3a8b14",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math,signal\nsignal.alarm(1800)\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nroot=Path('research/srf');p=json.loads((root/'born_calibrated_bulk.json').read_text());s=p['settings'];n=s['cells'];out={'scope':'Physical fixed-surface-momentum normalization of finite-k response. The returned surface magnetic amplitude is zero at a null mode if the normalized interior solve is nonsingular. Not a global stability bound.','cases':[],'sources':{name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ['response.f90','stability.py']}};tick=time.monotonic()\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(root/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n t=Transport(lib,s['angles'],8,azimuths=s['azimuths'],gamma=s['gamma'],frequency_rule=matsubara_rule(8,8192,6));model=HalfSpace(t,n,8*s['kappa']*math.sqrt(1+2*s['gamma']/math.pi),s['ratio'],s['kappa'],s['grading'])\n for file in ['born_calibrated_bulk.json']:\n  d=json.loads((root/file).read_text());row=d['cases'][0];low=json.loads((root/'born_boundary_interior.json').read_text())['background'];target=1.3219675950543506;fraction=(target-low['qs'])/(row['qs']-low['qs']);seed=(1-fraction)*np.array(low['state'])+fraction*np.array(row['profile']['state']);prof=model.solve(target,seed);row=dict(qs=target,field=prof['field']);out['background']={key:(value.tolist() if isinstance(value,np.ndarray) else value) for key,value in prof.items()};k=.4;matrix=model.stability(prof,k);normalized=matrix.copy();normalized[2*n]=0;normalized[2*n,2*n]=1;rhs=np.zeros(3*n);rhs[2*n]=1\n  v=np.linalg.solve(normalized,rhs);h=float(np.einsum('i,i->',matrix[2*n],v));res=np.einsum('ij,j->i',matrix,v);res[2*n]=0\n  out['cases'].append(dict(input=file,input_sha256=hashlib.sha256((root/file).read_bytes()).hexdigest(),qs=row['qs'],wave=k,field=row['field'],surface_magnetic_amplitude=h,interior_residual=float(max(abs(res))),normalized_condition=float(np.linalg.cond(normalized)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profile=v.tolist()))\n  print(json.dumps({k:v for k,v in out['cases'][-1].items() if k!='profile'}),flush=True)\n out['wall_seconds']=time.monotonic()-tick;(root/'born_boundary_root32.json').write_text(json.dumps(out,indent=2)+'\\n')\n"
+    }
+  ],
+  "verification": {
+    "focused_command": "VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python -m unittest research.test_srf_stability.StabilityTests.test_finite_wave_current_matches_homogeneous_angular_kernel",
+    "focused_result": "1 pass,23.847 seconds",
+    "initial_accuracy_failure": "At32 cells absolute kernel error0.0018689224653334335 exceeded the proposed3e-4 test target. Final16/32/64-cell test verifies >3x convergence each doubling and finest absolute error<5e-4; no production equations changed.",
+    "ci_url": "https://github.com/noahsong-sdg/sc-dft-exp/actions/runs/46779475466",
+    "ci_result": "1248 tests in309.751 seconds,10 skipped; native builds and required moment replay pass.",
+    "test_source_sha256": "05577eefa15e3a40a11ee77eb1824f1f29fc538292f5201c301e1f6e7863699f"
+  },
+  "resources": {
+    "scientific_workers": 1,
+    "blas_threads": 1,
+    "new_setup_dependencies": 0,
+    "scope": "Wall time and reported maximum RSS measured by /usr/bin/time -l, including native compilation. No process-group aggregate-memory claim. Preserve Brave and unrelated workloads."
+  },
+  "method": {
+    "normalization": "Replace row2*n of HalfSpace.stability(profile,k) by V(0)=1. Solve the real system; return the original omitted row applied to that vector.",
+    "null_condition": "h(0)=0 with all other original equations retained. Requires nonsingular normalized solve and nonzero surface tangential component; not exhaustive over modes.",
+    "prediction": "Quadratic fit through q1.25,1.3182,1.35 auxiliary boundary residuals predicts fixed target1.3219675950543506; nonlinear background and response then recomputed.",
+    "limitations": [
+      "Off-root field amplitude is an auxiliary residual, not a physical driven susceptibility.",
+      "No no-missed-roots, pole exclusion, global wave minimum or depth error bound.",
+      "Local London control also substitutes a local surface normal-current closure, so it does not isolate the current block alone.",
+      "Clean finite-wave analytic control does not certify all finite-rate spatial responses.",
+      "np.trapz deprecation warnings occurred in the optional smooth-work projections; retained producer uses the same operation."
+    ]
+  },
+  "total_experiment_wall_seconds": 1500.3,
+  "reproduction": "Use a temporary copy of the repository and execute each producer_text in the listed order with the repository virtualenv, VECLIB_MAXIMUM_THREADS=1 and OPENBLAS_NUM_THREADS=1. Producers are frozen verification protocols with fixed filenames; keep original published receipts intact. The root32 protocol uses the published fixed prediction. All other inputs are in the repository.",
+  "seed_inputs": {
+    "born_calibrated_bulk": "98542243230a848e7bc012db75c4e2d5e144b3e6d153ab1c88f739acf31b0bdb",
+    "born_calibrated_bulk_zero": "3dea467466f11794c237871e334a0b3b80d09c14795486781569b9bb9548cbed",
+    "born_boundary_lower": "ebd49655c73c49d4d21808d3b1e7573efb1bf18c2a050cef78d66a48382c1091",
+    "born_boundary_interior": "de3ee3fd10a17484bb00dd262be91475c45729e04d4ed281c9820fdff6b01efd"
+  },
+  "goal_achieved": false,
+  "decision": "Continue targeted original-equation null verification before a full sweep."
+}
