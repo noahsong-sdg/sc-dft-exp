@@ -1,0 +1,106 @@
+{
+  "input_sha256": "0d085a2a5c421033a3d08ccff76d7ff17f84b72c721bf096e48e7e782b02955b",
+  "sources": {
+    "response.f90": "92d0b449a9effc7dcde30d9b506b9b34707d16a6c25d7b9977caf61afd7e0210",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "identity": "Integral hq delta_j[hgap] = -(2sqrt(6)/pi) Integral hgap delta_Rgap[hq]",
+  "scope": "Smooth bilinear reciprocity on interpolated fixed profiles, not reconverged states or a spectrum bound.",
+  "cases": [
+    {
+      "cells": 16,
+      "mixed_current": [
+        [
+          -1.588002920104822,
+          -0.16603587580979184,
+          1.0349797112638532
+        ],
+        [
+          -0.1665561576008703,
+          -0.27636413193799647,
+          0.021296172178292067
+        ],
+        [
+          1.0335279265708421,
+          0.020636864448142212,
+          -0.9572460002790872
+        ]
+      ],
+      "mixed_gap": [
+        [
+          -1.588000566118951,
+          -0.1661002625718827,
+          1.0335355037838947
+        ],
+        [
+          -0.16612828547865832,
+          -0.27636183950832605,
+          0.020843669354765552
+        ],
+        [
+          1.0349878208766854,
+          0.021051483145461073,
+          -0.9572494872062492
+        ]
+      ],
+      "mixed_relative_defect": 0.0009150364804907696,
+      "gap_relative_asymmetry": 0.0008428393100578055,
+      "current_relative_asymmetry": 0.00013030199858555624,
+      "wall_seconds": 20.723209667
+    },
+    {
+      "cells": 32,
+      "mixed_current": [
+        [
+          -1.649693154157411,
+          -0.17191266365137486,
+          1.0719254012686912
+        ],
+        [
+          -0.17258148296452117,
+          -0.2879164202254115,
+          0.03766449736533542
+        ],
+        [
+          1.0711686619324903,
+          0.036819122201678045,
+          -0.9348023993575871
+        ]
+      ],
+      "mixed_gap": [
+        [
+          -1.6496901581930623,
+          -0.17194222703205875,
+          1.0711918120327257
+        ],
+        [
+          -0.17237970546115236,
+          -0.2879143769606659,
+          0.03744044795791396
+        ],
+        [
+          1.0719071158906406,
+          0.03702448480973472,
+          -0.9348038670621948
+        ]
+      ],
+      "mixed_relative_defect": 0.0004490779046517529,
+      "gap_relative_asymmetry": 0.00042222872971836226,
+      "current_relative_asymmetry": 6.70475300837477e-05,
+      "wall_seconds": 100.611388167
+    }
+  ],
+  "wall_seconds": 127.422304958,
+  "cost": {
+    "wall_seconds": 127.81,
+    "user_seconds": 113.8,
+    "system_seconds": 1.64,
+    "peak_rss_bytes": 256229376,
+    "swaps": 0
+  },
+  "method": "At fixed saved Qs=8, linearly interpolate the original 32-cell film gap/q onto two-sided graded 16/32-cell coordinates. Use the same Gamma, Matsubara rule and angles as the pilot. Integrate three probes sin(pi*u)^2*cos(j*pi*u), j=0,1,2, with nodal trapezoid weights; compare mixed 3x3 matrices by relative Frobenius norm. No nonlinear reconvergence.",
+  "warnings": [
+    "NumPy BLAS matmul reported divide/overflow/invalid status warnings; native outputs passed the finite-output guard and all saved projected matrices/ratios are finite.",
+    "A similar bounded-input matmul warning is independently reproduced in the frozen Milestone 2 regression; this experiment did not cache raw tangents for independent re-contraction. Treat it as exploratory. New reciprocity regression uses explicit einsum contractions."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "method": "Independent homogeneous Born angular integrals; S=Omega+Gamma<g>, D=Delta+Gamma<f>; exact angular <g>=Im sqrt((S+ip)^2+D^2)/p, <f>=D Im asinh((S+ip)/D)/p, p=pi*q/2. Current independently integrated with 32-point Gauss rule in velocity projection. Solve gap residual; maximize |j|; integrate B^2=-(2pi/sqrt6) integral j dq by Gauss quadrature.",
+  "reference": "https://arxiv.org/abs/1202.5513",
+  "conventions": "Lin-Gurevich alpha=2Gamma, uv/Delta00=pi*q; B normalized to coating Bc(0).",
+  "gamma": 3.095321319166544,
+  "ratio": 0.10277777777777779,
+  "bulk": 1.0000000066414083,
+  "scope": "Homogeneous large-kappa reference, not the finite-kappa multilayer threshold.",
+  "cases": [
+    {
+      "cutoff": 4096,
+      "critical": {
+        "q": 1.2315373943312005,
+        "gap": 0.8309856800059416,
+        "residual": 7.841639951403515e-15,
+        "gap_tangent": 0.7000945426407721,
+        "current": -0.35936330651907267,
+        "self_energy_residual": 1.1368683772161603e-13
+      },
+      "q_interval": [
+        1.2315345008684968,
+        1.231540287793904
+      ],
+      "field_by_integration_order": {
+        "16": 0.8242879133121143,
+        "32": 0.8242879133125066
+      },
+      "check_at_q1": {
+        "q": 1.0,
+        "gap": 0.90092527976681,
+        "residual": -2.471326844176189e-16,
+        "gap_tangent": 0.8318047835906084,
+        "current": -0.3347430824173738,
+        "self_energy_residual": 1.1457501614131615e-13
+      }
+    },
+    {
+      "cutoff": 8192,
+      "critical": {
+        "q": 1.2315373943312005,
+        "gap": 0.8309854641181227,
+        "residual": 8.19007083862129e-15,
+        "gap_tangent": 0.70009453768075,
+        "current": -0.3593633966694702,
+        "self_energy_residual": 2.2737367544323206e-13
+      },
+      "q_interval": [
+        1.2315345008684968,
+        1.231540287793904
+      ],
+      "field_by_integration_order": {
+        "16": 0.8242880921417653,
+        "32": 0.8242880921421576
+      },
+      "check_at_q1": {
+        "q": 1.0,
+        "gap": 0.9009251484621407,
+        "residual": 5.783365261748646e-17,
+        "gap_tangent": 0.831804884288954,
+        "current": -0.3347432154080047,
+        "self_energy_residual": 2.282618538629322e-13
+      }
+    }
+  ],
+  "wall_seconds": 2.801854792
+}
