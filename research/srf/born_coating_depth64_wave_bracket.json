@@ -1,0 +1,118 @@
+{
+  "question": "Does extending the measured wave bracket cover the shifted64-cell coating peak?",
+  "scope": "Fixed reconverged background from the stopped narrow-wave protocol; two original-operator evaluations, no background rerun or global optimization.",
+  "estimated_wall_seconds": 300,
+  "deadline_seconds": 600,
+  "cheaper_alternative": "Reuse all saved profiles and existing neighboring wave rows; evaluate only the missing lower wave and fitted vertex.",
+  "acceptance": "Measured wave bracket must have negative fitted curvature and contain its vertex; retain original residuals, normalization condition and original singular values.",
+  "inputs": {
+    "born_coating_depth64_retuned.json": "fa5200ceb373afb92ef47f1159885492862ecd283aba1087caa957c903fe0afb"
+  },
+  "sources": {
+    "response.f90": "c903b0335bad6aae230e8481d8d120b13fa0ff472f0f441bebb096a1fb9c264a",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "settings": {
+    "parent_settings": {
+      "material": {
+        "lambda_clean_nm": 89.0,
+        "lambda_target_nm": 160.0,
+        "bc_tesla": 0.54,
+        "xi0_model_nm": 5.339219281818352,
+        "gamma": 3.095321319166544,
+        "ell_over_xi": 0.5074743992064301,
+        "ell_nm": 2.709517097272155,
+        "model_lambda_nm": 160.00000000000063,
+        "lambda_nb_nm": 30.626818711588886,
+        "bc_nb_tesla": 0.2,
+        "xi_nb_nm": 41.89185972931201
+      },
+      "thickness_xi_nb": 4.0,
+      "film_cells": 32,
+      "substrate_cells": 64,
+      "angles": 8,
+      "azimuths": 16,
+      "substrate_angles": 16,
+      "substrate_frequencies": 64,
+      "exact_prefix": 8,
+      "tail_order": 6,
+      "tail_cutoff": 8192
+    },
+    "coating_angles": 8,
+    "coating_azimuths": 16,
+    "coating_cells": 64,
+    "thickness_xi_nb": 4.425762917159,
+    "nb_reference_q": 1.5197707309947577
+  },
+  "reused_wave_rows": [
+    {
+      "thickness_xi_nb": 4.458114499158696,
+      "wave_xi_coat": 0.5301727551089136,
+      "h": 7.326317401634697e-07,
+      "other_residual": 6.821210263296962e-13,
+      "condition": 15902701.631042333,
+      "original_smallest_singular": 8.309459556978718e-08
+    },
+    {
+      "thickness_xi_nb": 4.458114499158696,
+      "wave_xi_coat": 0.5551727551089136,
+      "h": 4.4017177458499646e-08,
+      "other_residual": 3.410605131648481e-13,
+      "condition": 15964017.26240893,
+      "original_smallest_singular": 5.163696013790664e-09
+    },
+    {
+      "thickness_xi_nb": 4.458114499158696,
+      "wave_xi_coat": 0.5801727551089136,
+      "h": -1.2324776008654226e-06,
+      "other_residual": 3.410605131648481e-13,
+      "condition": 16014834.02563952,
+      "original_smallest_singular": 1.491905895843311e-07
+    }
+  ],
+  "responses": [
+    {
+      "wave_xi_coat": 0.5051727551089136,
+      "h": 6.868495603384872e-07,
+      "other_residual": 2.2737367544323206e-13,
+      "condition": 15826909.510386078,
+      "original_smallest_singular": 7.512530643387822e-08
+    },
+    {
+      "wave_xi_coat": 0.5192312512586672,
+      "h": 8.131155126989142e-07,
+      "other_residual": 3.410605131648481e-13,
+      "condition": 15871573.657462856,
+      "original_smallest_singular": 9.079935366310295e-08
+    }
+  ],
+  "wall_seconds": 220.421566083,
+  "wave_prediction": {
+    "wave": 0.5192312512586672,
+    "fitted_maximum_h": 8.029672700869141e-07,
+    "curvature_coefficient": -0.0005875173940239607,
+    "triplet": [
+      [
+        0.5051727551089136,
+        6.868495603384872e-07
+      ],
+      [
+        0.5301727551089136,
+        7.326317401634697e-07
+      ],
+      [
+        0.5551727551089136,
+        4.4017177458499646e-08
+      ]
+    ]
+  },
+  "candidate": {
+    "thickness_xi_nb": 4.458114499158696,
+    "thickness_nm": 186.75870725596815,
+    "field_tesla": 0.5477787137895311,
+    "wave_xi_coat": 0.5192312512586672,
+    "coating_h": 8.131155126989142e-07,
+    "nb_reference_q": 1.5197707309947577,
+    "scope": "Reevaluated locally bracketed coating peak at the predicted thickness, not an accepted exact null/global Bsh."
+  }
+}

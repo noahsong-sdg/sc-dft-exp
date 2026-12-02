@@ -388,6 +388,68 @@
       "producer_arguments": [
         "depth"
       ]
+    },
+    {
+      "receipt": "born_coating_resolution_depth64.json",
+      "sha256": "7179979efa8c52eeed9dc3e2f6d60c918c8f21ee0cc33e94aed6dd15b28fed30",
+      "cost": {
+        "wall_seconds": 987.48,
+        "user_seconds": 928.55,
+        "system_seconds": 7.86,
+        "peak_rss_bytes": 258998272,
+        "swaps": 0
+      },
+      "producer_sha256": "0684fe5f6b189a38a4162cdab70f118a778157a87aa944ab365865429b1c5278",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,signal,math\nfrom pathlib import Path\nimport numpy as np\nsignal.alarm(1800);sys.path.insert(0,'research/srf')\nfrom stability import Transport,Stack,matsubara_rule,newton,PI,KAPPA\ncase=sys.argv[1];angles,azimuths,cells={'polar':(12,16,32),'azimuth':(8,32,32),'depth':(8,16,48),'depth64':(8,16,64)}[case]\nr=Path('research/srf');output=r/('born_coating_resolution_'+case+'.json')\nif output.exists():raise SystemExit('Existing receipt retained')\nstarted=time.monotonic();parent=json.loads((r/'born_coincident_coating_null_corrected.json').read_text());c=parent['candidate'];previous=json.loads((r/'born_coating_resolution_depth.json').read_text());base=previous['background'];s=parent['settings'];m=s['material'];d=c['thickness_xi_nb'];fixed_q=c['nb_reference_q'];wave0=c['wave_xi_coat'];out=dict(question='Does the two-sector candidate survive an isolated coating '+case+' refinement?',scope='Same thickness, interface momentum, material, frequency rule and Nb grid; reconverged background and local wave triplet. Not a global stability or error certificate.',estimated_wall_seconds={'polar':220,'azimuth':270,'depth':380,'depth64':900}[case],deadline_seconds=1800,cheaper_alternative='Reuse the converged candidate and unchanged Nb reference; interpolate only for initialization and refine one coating discretization at a time.',acceptance='Original background residual<1e-8, Nb-profile difference<1e-7, retained perturbation rows<1e-8; wave fit must be concave and bracketed. Record signed h and field change without calling them bounds.',inputs={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['born_coincident_coating_null_corrected.json','born_coating_resolution_depth.json']},sources={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['response.f90','stability.py']},settings=dict(parent_settings=s,coating_angles=angles,coating_azimuths=azimuths,coating_cells=cells,thickness_xi_nb=d,nb_reference_q=fixed_q),evaluations=[],responses=[])\ndef save():\n out['wall_seconds']=time.monotonic()-started;output.write_text(json.dumps(out,indent=2)+'\\n')\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-Wall','-Wextra','-Werror','-shared','-fPIC','-J',tmp,str(r/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n clean=Transport(lib,16,64,azimuths=32);dirty=Transport(lib,angles,8,azimuths=azimuths,gamma=m['gamma'],frequency_rule=matsubara_rule(8));model=Stack(clean,d,cells,64,lambda_ratio=m['lambda_clean_nm']/m['lambda_nb_nm'],film_grading=4,substrate_grading=2,film_transport=dirty);oldmodel=Stack(clean,d,48,64,lambda_ratio=m['lambda_clean_nm']/m['lambda_nb_nm'],film_grading=4,substrate_grading=2,film_transport=dirty)\n old=base['profile'];gap=np.interp(model.film.x,oldmodel.film.x,old['film']['gap']);q=np.interp(model.film.x,oldmodel.film.x,old['film']['q']);seed=np.r_[gap,old['substrate']['gap'][:-1],q/model.xi_ratio,old['substrate']['q'][1:-1]];column=model.ng+model.nc;retained={}\n def evaluate(state):\n  tick=time.monotonic();res,jac,p=model.assemble(state,0.,True);retained['residual']=res[:-1].copy();retained['jac']=jac.copy();res[-1]=state[column]-fixed_q;jac[-1]=0.;jac[-1,column]=1.;out['evaluations'].append(dict(residual=float(max(abs(res))),wall_seconds=time.monotonic()-tick));save();print(case,'background',out['evaluations'][-1],flush=True);return res,jac,p\n state,p,history=newton(evaluate,seed);jac=retained['jac'];free=np.delete(np.arange(len(jac)),column);tangent=np.linalg.solve(jac[:-1,free],-jac[:-1,column]);slope=-PI*KAPPA/math.sqrt(6)*(jac[-1,column]+np.einsum('i,i->',jac[-1,free],tangent));out['background']=dict(field_tesla=p['field']*.2,field_shift_tesla=p['field']*.2-c['field_tesla'],field_shift_from_48_tesla=p['field']*.2-previous['background']['field_tesla'],history=history,original_background_residual=float(max(abs(retained['residual']))),nb_profile_difference=max(float(np.max(abs(p['substrate'][key]-old['substrate'][key]))) for key in ['gap','q']),interface_constraint_residual=float(abs(state[column]-fixed_q)),field_slope_bc_nb0_per_interface_q=float(slope),tangent_linear_residual=float(max(abs(np.einsum('ij,j->i',jac[:-1,free],tangent)+jac[:-1,column]))),profile=dict(fixed_state=state.tolist(),film={k:v.tolist() for k,v in p['film'].items()},substrate={k:v.tolist() for k,v in p['substrate'].items()}));assert out['background']['original_background_residual']<1e-8 and out['background']['nb_profile_difference']<1e-7 and min(p['film']['gap'])>0;save();print(case,'background complete',out['background']['field_tesla'],flush=True)\n def response(wave):\n  part=model.film;n=part.size;matrix=part.stability(p['film'],wave);norm=matrix.copy();norm[2*n]=0.;norm[2*n,2*n]=1.;rhs=np.zeros(3*n);rhs[2*n]=1.;v=np.linalg.solve(norm,rhs);res=np.einsum('ij,j->i',matrix,v);other=float(max(abs(np.delete(res,2*n))));assert np.isfinite(res).all() and other<1e-8;row=dict(wave_xi_coat=float(wave),h=float(res[2*n]),other_residual=other,condition=float(np.linalg.cond(norm)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]));out['responses'].append(row);save();print(case,'response',row,flush=True);return row['h']\n waves=[wave0,wave0+.08,wave0+.16];hs=[response(w) for w in waves];coef=np.polynomial.polynomial.polyfit(np.array(waves)-wave0,hs,2);wave=wave0-coef[1]/(2*coef[2]);out['wave_prediction']=dict(wave=float(wave),curvature_coefficient=float(coef[2]),fitted_maximum_h=float(np.polynomial.polynomial.polyval(wave-wave0,coef)));save()\n if not coef[2]<0 or not waves[0]<wave<waves[-1]:raise RuntimeError('Local wave triplet did not bracket a concave peak; do not accept fitted wave')\n actual=response(wave);out['candidate_control']=dict(field_tesla=p['field']*.2,wave_xi_coat=float(wave),actual_h=actual,baseline_h=c['coating_h'],scope='Original-equation residual at a reconverged fixed-thickness/Nb-reference state. No threshold re-root or field-error bound.');save();print(case,'COMPLETE',out['candidate_control'],flush=True)\n",
+      "producer_arguments": [
+        "depth64"
+      ],
+      "completion_status": "completed"
+    },
+    {
+      "receipt": "born_coating_depth64_retuned.json",
+      "sha256": "fa5200ceb373afb92ef47f1159885492862ecd283aba1087caa957c903fe0afb",
+      "cost": {
+        "wall_seconds": 1265.72,
+        "user_seconds": 1222.41,
+        "system_seconds": 7.32,
+        "peak_rss_bytes": 255279104,
+        "swaps": 0
+      },
+      "producer_sha256": "eb5a64ba4615627f24da5e1cbf5f6ccf9bd4543576faf2fe95c6c5ef69f04656",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,signal\nfrom pathlib import Path\nimport numpy as np\nsignal.alarm(2400);sys.path.insert(0,'research/srf')\nfrom stability import Transport,Stack,matsubara_rule,newton\nr=Path('research/srf');output=r/'born_coating_depth64_retuned.json'\nif output.exists():raise SystemExit('Existing receipt retained')\nstarted=time.monotonic();parent=json.loads((r/'born_coating_resolution_depth64.json').read_text());old=json.loads((r/'born_coincident_coating_null.json').read_text());s=parent['settings']['parent_settings'];m=s['material'];d0=parent['settings']['thickness_xi_nb'];qref=parent['settings']['nb_reference_q'];wave0=parent['candidate_control']['wave_xi_coat'];h0=parent['candidate_control']['actual_h'];pred=old['predictions'][-2:];slope=(pred[1]['fitted_maximum_h']-pred[0]['fitted_maximum_h'])/(pred[1]['thickness_xi_nb']-pred[0]['thickness_xi_nb']);out=dict(question='Where does the coating original-equation null meet the saved Nb reference on the64-cell coating grid?',scope='Two fixed thickness predictions and original-equation reevaluations, with a final local wave triplet. Not a global Bsh or optimum certificate.',estimated_wall_seconds=1500,deadline_seconds=2400,cheaper_alternative='Reuse the64-cell background and unchanged Nb reference; use old coarse slope only as a predictor, then update from actual64-cell residuals.',acceptance='Original background<1e-8, independent Nb profile<1e-7 and retained perturbation rows<1e-8; thickness predictions must remain inside4\u20134.5xiNb. Record final h/SVD without an invented error bound.',inputs={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['born_coating_resolution_depth64.json','born_coincident_coating_null.json']},sources={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['response.f90','stability.py']},settings=parent['settings'],backgrounds=[],responses=[],predictions=[])\ndef save():\n out['wall_seconds']=time.monotonic()-started;output.write_text(json.dumps(out,indent=2)+'\\n')\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-Wall','-Wextra','-Werror','-shared','-fPIC','-J',tmp,str(r/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n clean=Transport(lib,16,64,azimuths=32);dirty=Transport(lib,8,8,azimuths=16,gamma=m['gamma'],frequency_rule=matsubara_rule(8));cache={d0:parent['background']}\n def make(d):return Stack(clean,d,64,64,lambda_ratio=m['lambda_clean_nm']/m['lambda_nb_nm'],film_grading=4,substrate_grading=2,film_transport=dirty)\n def background(d):\n  assert 4.<d<4.5\n  oldd=min(cache,key=lambda x:abs(x-d));previous=cache[oldd];seed=np.array(previous['profile']['fixed_state']);model=make(d);column=model.ng+model.nc;row=dict(thickness_xi_nb=float(d),thickness_nm=float(d*m['xi_nb_nm']),evaluations=[]);out['backgrounds'].append(row);retained={}\n  def evaluate(state):\n   tick=time.monotonic();res,jac,p=model.assemble(state,0.,True);retained['residual']=res[:-1].copy();res[-1]=state[column]-qref;jac[-1]=0.;jac[-1,column]=1.;row['evaluations'].append(dict(residual=float(max(abs(res))),wall_seconds=time.monotonic()-tick));save();print('Retune background',d,row['evaluations'][-1],flush=True);return res,jac,p\n  state,p,history=newton(evaluate,seed);row.update(field_tesla=p['field']*.2,history=history,original_background_residual=float(max(abs(retained['residual']))),nb_profile_difference=max(float(np.max(abs(p['substrate'][key]-parent['background']['profile']['substrate'][key]))) for key in ['gap','q']),interface_constraint_residual=float(abs(state[column]-qref)),profile=dict(fixed_state=state.tolist(),film={k:v.tolist() for k,v in p['film'].items()},substrate={k:v.tolist() for k,v in p['substrate'].items()}));assert row['original_background_residual']<1e-8 and row['nb_profile_difference']<1e-7 and min(p['film']['gap'])>0;cache[d]=row;save();return model,p\n def response(model,p,d,wave):\n  part=model.film;n=part.size;matrix=part.stability(p['film'],wave);norm=matrix.copy();norm[2*n]=0.;norm[2*n,2*n]=1.;rhs=np.zeros(3*n);rhs[2*n]=1.;v=np.linalg.solve(norm,rhs);res=np.einsum('ij,j->i',matrix,v);row=dict(thickness_xi_nb=float(d),wave_xi_coat=float(wave),h=float(res[2*n]),other_residual=float(max(abs(np.delete(res,2*n)))),condition=float(np.linalg.cond(norm)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]));assert np.isfinite(res).all() and row['other_residual']<1e-8;out['responses'].append(row);save();print('Retune response',row,flush=True);return row['h']\n d1=d0-h0/slope;out['predictions'].append(dict(thickness_xi_nb=d1,method='Coarse slope predicts only; actual64-cell response follows',slope=slope));model,p=background(d1);h1=response(model,p,d1,wave0);d2=d1-h1*(d1-d0)/(h1-h0);out['predictions'].append(dict(thickness_xi_nb=d2,method='Secant through two actual64-cell residuals at the same wave'));model,p=background(d2);waves=[wave0-.025,wave0,wave0+.025];hs=[response(model,p,d2,w) for w in waves];coef=np.polynomial.polynomial.polyfit(np.array(waves)-wave0,hs,2);wave=wave0-coef[1]/(2*coef[2]);out['wave_prediction']=dict(wave=float(wave),fitted_maximum_h=float(np.polynomial.polynomial.polyval(wave-wave0,coef)),curvature_coefficient=float(coef[2]));save()\n if not coef[2]<0 or not waves[0]<wave<waves[-1]:raise RuntimeError('Final wave triplet did not bracket a concave peak; no fitted-wave acceptance')\n actual=response(model,p,d2,wave);out['candidate']=dict(thickness_xi_nb=float(d2),thickness_nm=float(d2*m['xi_nb_nm']),field_tesla=p['field']*.2,wave_xi_coat=float(wave),coating_h=actual,nb_reference_q=qref,scope='Actual64-cell original-equation residual at a locally retuned thickness; not global Bsh or optimized thickness.');save();print('Retuned candidate',out['candidate'],flush=True)\n",
+      "producer_arguments": [],
+      "completion_status": "stopped_unbracketed_wave_triplet"
+    },
+    {
+      "receipt": "born_coating_depth64_wave_bracket.json",
+      "sha256": "5261e3b6aaf2a34e0068125b61a402ac9a66f0d61a3acc28f7465c90c742bc6d",
+      "cost": {
+        "wall_seconds": 220.49,
+        "user_seconds": 217.2,
+        "system_seconds": 0.79,
+        "peak_rss_bytes": 252444672,
+        "swaps": 0
+      },
+      "producer_sha256": "7c592dce42cb6d5473865a8e40b0c9838ce1e2909d92af520e61604211860fa6",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,signal\nfrom pathlib import Path\nimport numpy as np\nsignal.alarm(600);sys.path.insert(0,'research/srf')\nfrom stability import Transport,Stack,matsubara_rule\nr=Path('research/srf');output=r/'born_coating_depth64_wave_bracket.json'\nif output.exists():raise SystemExit('Existing receipt retained')\nstarted=time.monotonic();parent=json.loads((r/'born_coating_depth64_retuned.json').read_text());b=parent['backgrounds'][-1];s=parent['settings']['parent_settings'];m=s['material'];d=b['thickness_xi_nb'];rows=[row for row in parent['responses'] if row['thickness_xi_nb']==d];wave0=parent['responses'][0]['wave_xi_coat'];out=dict(question='Does extending the measured wave bracket cover the shifted64-cell coating peak?',scope='Fixed reconverged background from the stopped narrow-wave protocol; two original-operator evaluations, no background rerun or global optimization.',estimated_wall_seconds=300,deadline_seconds=600,cheaper_alternative='Reuse all saved profiles and existing neighboring wave rows; evaluate only the missing lower wave and fitted vertex.',acceptance='Measured wave bracket must have negative fitted curvature and contain its vertex; retain original residuals, normalization condition and original singular values.',inputs={'born_coating_depth64_retuned.json':hashlib.sha256((r/'born_coating_depth64_retuned.json').read_bytes()).hexdigest()},sources={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['response.f90','stability.py']},settings=parent['settings'],reused_wave_rows=rows,responses=[])\ndef save():\n out['wall_seconds']=time.monotonic()-started;output.write_text(json.dumps(out,indent=2)+'\\n')\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-Wall','-Wextra','-Werror','-shared','-fPIC','-J',tmp,str(r/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n model=Stack(Transport(lib,16,64,azimuths=32),d,64,64,lambda_ratio=m['lambda_clean_nm']/m['lambda_nb_nm'],film_grading=4,substrate_grading=2,film_transport=Transport(lib,8,8,azimuths=16,gamma=m['gamma'],frequency_rule=matsubara_rule(8)));profile={key:np.array(v) for key,v in b['profile']['film'].items()}\n def response(wave):\n  part=model.film;n=part.size;matrix=part.stability(profile,wave);norm=matrix.copy();norm[2*n]=0.;norm[2*n,2*n]=1.;rhs=np.zeros(3*n);rhs[2*n]=1.;v=np.linalg.solve(norm,rhs);res=np.einsum('ij,j->i',matrix,v);row=dict(wave_xi_coat=float(wave),h=float(res[2*n]),other_residual=float(max(abs(np.delete(res,2*n)))),condition=float(np.linalg.cond(norm)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]));assert np.isfinite(res).all() and row['other_residual']<1e-8;out['responses'].append(row);save();print('Extended wave response',row,flush=True);return row['h']\n waves=[wave0-.05,wave0-.025,wave0];hs=[response(waves[0])]+[next(row['h'] for row in rows if row['wave_xi_coat']==wave) for wave in waves[1:]];coef=np.polynomial.polynomial.polyfit(np.array(waves)-waves[1],hs,2);wave=waves[1]-coef[1]/(2*coef[2]);out['wave_prediction']=dict(wave=float(wave),fitted_maximum_h=float(np.polynomial.polynomial.polyval(wave-waves[1],coef)),curvature_coefficient=float(coef[2]),triplet=list(zip(waves,hs)));save()\n if not coef[2]<0 or not waves[0]<wave<waves[-1]:raise RuntimeError('Extended triplet does not bracket a concave peak; no candidate accepted')\n actual=response(wave);out['candidate']=dict(thickness_xi_nb=d,thickness_nm=b['thickness_nm'],field_tesla=b['field_tesla'],wave_xi_coat=float(wave),coating_h=actual,nb_reference_q=parent['settings']['nb_reference_q'],scope='Reevaluated locally bracketed coating peak at the predicted thickness, not an accepted exact null/global Bsh.');save();print('Extended-wave candidate',out['candidate'],flush=True)\n",
+      "producer_arguments": [],
+      "completion_status": "completed"
+    },
+    {
+      "receipt": "born_coating_depth64_corrected.json",
+      "sha256": "aa389b1d2699c432448af9a9c22615a7249a85e17676af22737a7aba55ee1e0d",
+      "cost": {
+        "wall_seconds": 333.77,
+        "user_seconds": 331.03,
+        "system_seconds": 1.01,
+        "peak_rss_bytes": 252346368,
+        "swaps": 0
+      },
+      "producer_sha256": "464694339cf31d6bc94681473afe5861d903e87f3d6261d85661d9565fc11e52",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,signal\nfrom pathlib import Path\nimport numpy as np\nsignal.alarm(900);sys.path.insert(0,'research/srf')\nfrom stability import Transport,Stack,matsubara_rule,newton\nr=Path('research/srf');output=r/'born_coating_depth64_corrected.json'\nif output.exists():raise SystemExit('Existing receipt retained')\nstarted=time.monotonic();parent=json.loads((r/'born_coating_depth64_retuned.json').read_text());peak=json.loads((r/'born_coating_depth64_wave_bracket.json').read_text());c=peak['candidate'];s=parent['settings']['parent_settings'];m=s['material'];b1,b2=parent['backgrounds'];same_wave=[row for row in parent['responses'] if row['wave_xi_coat']==parent['responses'][0]['wave_xi_coat']];p1,p2=same_wave;dhdd=(p2['h']-p1['h'])/(p2['thickness_xi_nb']-p1['thickness_xi_nb']);d=c['thickness_xi_nb']-c['coating_h']/dhdd;fraction=(d-b1['thickness_xi_nb'])/(b2['thickness_xi_nb']-b1['thickness_xi_nb']);assert 0<fraction<1\nout=dict(question='Does one measured residual correction close the64-cell sampled-wave coating null at the saved Nb reference?',scope='One thickness correction at the preceding triplet-selected fixed coating wave. No new wave optimization, global Bsh or exact optimum.',estimated_wall_seconds=420,deadline_seconds=900,cheaper_alternative='Linearly interpolate two already-converged64-cell states for initialization, then reconverge original equations and reevaluate one fixed-wave original operator.',acceptance='Original background<1e-8, Nb-profile difference<1e-7, retained perturbation rows<1e-8; measured h/SVD determine near-null quality. No inferred field bound.',inputs={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['born_coating_depth64_retuned.json','born_coating_depth64_wave_bracket.json']},sources={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['response.f90','stability.py']},settings=parent['settings'],prediction=dict(thickness_xi_nb=d,slope_from_actual_same_wave_residuals=dhdd,seed_interpolation_fraction=fraction),evaluations=[])\ndef save():\n out['wall_seconds']=time.monotonic()-started;output.write_text(json.dumps(out,indent=2)+'\\n')\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-Wall','-Wextra','-Werror','-shared','-fPIC','-J',tmp,str(r/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n model=Stack(Transport(lib,16,64,azimuths=32),d,64,64,lambda_ratio=m['lambda_clean_nm']/m['lambda_nb_nm'],film_grading=4,substrate_grading=2,film_transport=Transport(lib,8,8,azimuths=16,gamma=m['gamma'],frequency_rule=matsubara_rule(8)));seed=(1-fraction)*np.array(b1['profile']['fixed_state'])+fraction*np.array(b2['profile']['fixed_state']);column=model.ng+model.nc;retained={}\n def evaluate(state):\n  tick=time.monotonic();res,jac,p=model.assemble(state,0.,True);retained['residual']=res[:-1].copy();res[-1]=state[column]-c['nb_reference_q'];jac[-1]=0.;jac[-1,column]=1.;out['evaluations'].append(dict(residual=float(max(abs(res))),wall_seconds=time.monotonic()-tick));save();print('Correction background',out['evaluations'][-1],flush=True);return res,jac,p\n state,p,history=newton(evaluate,seed);out['background']=dict(thickness_xi_nb=d,thickness_nm=d*m['xi_nb_nm'],field_tesla=p['field']*.2,history=history,original_background_residual=float(max(abs(retained['residual']))),nb_profile_difference=max(float(np.max(abs(p['substrate'][key]-b2['profile']['substrate'][key]))) for key in ['gap','q']),interface_constraint_residual=float(abs(state[column]-c['nb_reference_q'])),profile=dict(fixed_state=state.tolist(),film={k:v.tolist() for k,v in p['film'].items()},substrate={k:v.tolist() for k,v in p['substrate'].items()}));assert out['background']['original_background_residual']<1e-8 and out['background']['nb_profile_difference']<1e-7 and min(p['film']['gap'])>0;save()\n part=model.film;n=part.size;wave=c['wave_xi_coat'];matrix=part.stability(p['film'],wave);norm=matrix.copy();norm[2*n]=0.;norm[2*n,2*n]=1.;rhs=np.zeros(3*n);rhs[2*n]=1.;v=np.linalg.solve(norm,rhs);res=np.einsum('ij,j->i',matrix,v);out['boundary']=dict(wave_xi_coat=wave,h=float(res[2*n]),other_residual=float(max(abs(np.delete(res,2*n)))),condition=float(np.linalg.cond(norm)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]));assert np.isfinite(res).all() and out['boundary']['other_residual']<1e-8;out['candidate']=dict(thickness_xi_nb=d,thickness_nm=d*m['xi_nb_nm'],field_tesla=p['field']*.2,wave_xi_coat=wave,coating_h=float(res[2*n]),nb_reference_q=c['nb_reference_q'],scope=out['scope']);save();print('Corrected candidate',out['candidate'],out['boundary'],flush=True)\n",
+      "producer_arguments": [],
+      "completion_status": "completed"
     }
   ],
   "verification": {
@@ -403,7 +465,7 @@
     "blas_threads": 1,
     "new_setup_dependencies": 0,
     "scope": "Wall time and reported maximum RSS measured by /usr/bin/time -l, including native compilation. No process-group aggregate-memory claim. Preserve Brave and unrelated workloads.",
-    "phase_note": "Three isolated coating refinements at fixed candidate thickness and Nb interface reference: polar 8\u219212, azimuth 16\u219232 and cells32\u219248. One worker, single-thread BLAS, no source/test/dependency or unrelated-workload changes. Reported RSS is not a process-group aggregate bound."
+    "phase_note": "One scientific worker and single-thread BLAS;64-cell coating depth control with existing frequency/material/Nb settings, then fixed local thickness predictions if justified. No production/test/dependency changes or unrelated workload changes. Costs include compilation; no process-group aggregate memory-bound claim."
   },
   "method": {
     "normalization": "Replace row2*n of HalfSpace.stability(profile,k) by V(0)=1. Solve the real system; return the original omitted row applied to that vector.",
@@ -417,7 +479,7 @@
       "np.trapz deprecation warnings occurred in the optional smooth-work projections; retained producer uses the same operation."
     ]
   },
-  "total_experiment_wall_seconds": 8907.47,
+  "total_experiment_wall_seconds": 11714.93,
   "reproduction": "Use a temporary repository copy, preserve published receipts, and execute each frozen producer_text in listed order with the repository virtualenv, VECLIB_MAXIMUM_THREADS=1 and OPENBLAS_NUM_THREADS=1. All inputs are public. Existing-output guards require relocating the target output in the temporary copy. Prior source_commit identifies unchanged production/test code. For producers with producer_arguments, pass those positional arguments; each coating-resolution case uses its named argument and preserves its own output guard.",
   "seed_inputs": {
     "born_calibrated_bulk": "98542243230a848e7bc012db75c4e2d5e144b3e6d153ab1c88f739acf31b0bdb",
@@ -426,8 +488,8 @@
     "born_boundary_interior": "de3ee3fd10a17484bb00dd262be91475c45729e04d4ed281c9820fdff6b01efd"
   },
   "goal_achieved": false,
-  "decision": "The local Nb-limited ~0.545T candidate survives isolated coating angular/depth controls. The 185.4nm coating/Nb coincidence is not depth-converged: cells32\u219248 move the coating away from its near-null. Confirm with a further coating depth refinement before retuning the intersection or expanding thickness/disorder; global mode selection and frequency/domain/material controls remain open.",
-  "previous_evidence_sha256": "653dc3575b55d1c46e9af2c1625af82d0ca7a9a010ab58e6ebbc2c532f42c299",
+  "decision": "The fixed-thickness local Nb-limited field persists through64 coating cells, and a measured local crossing can be retuned near186.711nm/.547677T. The coating wave and optimum remain depth-sensitive. Prioritize an independent simultaneous finite-current/finite-wave response benchmark before broadening the sweep; no accepted global Bsh or enhancement.",
+  "previous_evidence_sha256": "b2c47dde52cfaa1d6e551336d93f06090298fc2544484900f99012c4b0846cd9",
   "matched_null_phase_wall_seconds": 906.79,
   "matched_comparison": {
     "bulk32_tesla": 0.4734006063837631,
@@ -874,5 +936,134 @@
     "strict_build": "Each of three fixed protocols: gfortran -O3 -Wall -Wextra -Werror -shared -fPIC ... -framework Accelerate; all pass.",
     "checks": "All historical/new receipt and producer hashes; three new input/source hashes and finite values; original background, independent Nb-profile, interface/tangent residuals; retained perturbation rows and normalization conditions; measured field shift and depth h signs; costs/swaps/arguments; all pass.",
     "source_test_change": "None from5ad6830; existing full CI evidence retained. No full suite repeated for data/docs; no separate typecheck target."
+  },
+  "depth64_phase_wall_seconds": 2807.46,
+  "depth64_observation": {
+    "background": {
+      "field_tesla": 0.5448942983743702,
+      "field_shift_tesla": 0.00013679533764721086,
+      "field_shift_from_48_tesla": 3.576486944778523e-05,
+      "history": [
+        0.16416673426315992,
+        6.932465429487777e-08,
+        2.6495361460376898e-11
+      ],
+      "original_background_residual": 2.6495361460376898e-11,
+      "nb_profile_difference": 9.325873406851315e-15,
+      "interface_constraint_residual": 0.0,
+      "field_slope_bc_nb0_per_interface_q": 0.2149163854836931,
+      "tangent_linear_residual": 1.9805977170828104e-11
+    },
+    "responses": [
+      {
+        "wave_xi_coat": 0.4476086627143085,
+        "h": -3.0202219178931955e-05,
+        "other_residual": 5.684341886080801e-13,
+        "condition": 15926724.915605634,
+        "original_smallest_singular": 3.0157373042839657e-06
+      },
+      {
+        "wave_xi_coat": 0.5276086627143085,
+        "h": -2.2567163021847136e-05,
+        "other_residual": 6.821210263296962e-13,
+        "condition": 16265432.545195801,
+        "original_smallest_singular": 2.554322844909437e-06
+      },
+      {
+        "wave_xi_coat": 0.6076086627143085,
+        "h": -2.39724783241968e-05,
+        "other_residual": 4.547473508864641e-13,
+        "condition": 16439927.068329042,
+        "original_smallest_singular": 2.9944219133638018e-06
+      },
+      {
+        "wave_xi_coat": 0.5551727551089136,
+        "h": -2.233248228122875e-05,
+        "other_residual": 2.2737367544323206e-13,
+        "condition": 16336839.58219718,
+        "original_smallest_singular": 2.622100410006578e-06
+      }
+    ],
+    "wave_prediction": {
+      "wave": 0.5551727551089136,
+      "curvature_coefficient": -0.0007062790202683218,
+      "fitted_maximum_h": -2.2030546920239712e-05
+    },
+    "candidate_control": {
+      "field_tesla": 0.5448942983743702,
+      "wave_xi_coat": 0.5551727551089136,
+      "actual_h": -2.233248228122875e-05,
+      "baseline_h": 5.55962387238651e-09,
+      "scope": "Original-equation residual at a reconverged fixed-thickness/Nb-reference state. No threshold re-root or field-error bound."
+    },
+    "costs": [
+      {
+        "wall_seconds": 987.48,
+        "user_seconds": 928.55,
+        "system_seconds": 7.86,
+        "peak_rss_bytes": 258998272,
+        "swaps": 0
+      },
+      {
+        "wall_seconds": 1265.72,
+        "user_seconds": 1222.41,
+        "system_seconds": 7.32,
+        "peak_rss_bytes": 255279104,
+        "swaps": 0
+      },
+      {
+        "wall_seconds": 220.49,
+        "user_seconds": 217.2,
+        "system_seconds": 0.79,
+        "peak_rss_bytes": 252444672,
+        "swaps": 0
+      },
+      {
+        "wall_seconds": 333.77,
+        "user_seconds": 331.03,
+        "system_seconds": 1.01,
+        "peak_rss_bytes": 252346368,
+        "swaps": 0
+      }
+    ],
+    "scope": "Fixed185.4nm thickness with unchanged Nb reference. Recorded grid changes are observations, not field bounds or global first-loss certificates."
+  },
+  "depth64_retuned_candidate": {
+    "thickness_xi_nb": 4.456975459295862,
+    "thickness_nm": 186.71099075780822,
+    "field_tesla": 0.5476774650502066,
+    "wave_xi_coat": 0.5192312512586672,
+    "coating_h": -4.711796464107465e-08,
+    "nb_reference_q": 1.5197707309947577,
+    "scope": "One thickness correction at the preceding triplet-selected fixed coating wave. No new wave optimization, global Bsh or exact optimum."
+  },
+  "depth64_phase_estimates": {
+    "initial_estimated_wall_seconds": 2400,
+    "updated_estimated_wall_seconds": 3120,
+    "actual_wall_seconds": 2807.46,
+    "explanation": "Initial900s depth control plus1500s local retune; observed narrow-wave-bracket stop required300s extension estimate and420s residual correction estimate. Depth control exceeded its900s estimate; all four runs finished within their own deadlines. No full-sweep estimate."
+  },
+  "depth64_stopped_trial": {
+    "receipt": "born_coating_depth64_retuned.json",
+    "exit_status": 1,
+    "event": "Final narrow wave triplet did not bracket its fitted peak; no candidate accepted.",
+    "wall_seconds": 1265.72,
+    "scope": "A measured wave-coverage failure, not a failed nonlinear background or physical nonexistence proof.",
+    "resolution": "Reuse the converged background and existing rows; two additional original-operator evaluations bracket and reevaluate the shifted peak, then one thickness residual correction. All costs already charged in experiments; no duplicate charge."
+  },
+  "benchmark_scope_audit": {
+    "files": {
+      "usadel_reference.py": "1aa6924d016fec1664bcff4244af843e11ac395aba30d4a8c3c59b288d30c25c",
+      "test_srf_born.py": "bef69c5d78fec3b052abaaf9ed8ed37d66bc7bde3af0844719ab1f7b660c9b8f",
+      "test_srf_stability.py": "05577eefa15e3a40a11ee77eb1824f1f29fc538292f5201c301e1f6e7863699f"
+    },
+    "observed": "The independent Usadel reference explicitly rejects simultaneous nonzero q and wave. Born tests cover homogeneous finite-current transport and zero-current finite-wave gap response; clean finite-wave current tests do not qualify finite-rate mixed spatial stability.",
+    "boundary_check": "usadel_reference.uniform(.8,.2,.2,320.,8,1.,wave=.7) raises the expected ValueError; confirmed during focused verification.",
+    "limitation": "Existing controls remain valid within their scope. This audit is a qualification gap, not evidence of a kernel bug."
+  },
+  "depth64_verification": {
+    "builds": "Four protocols each compile response.f90 with gfortran -O3 -Wall -Wextra -Werror -shared -fPIC -framework Accelerate; all native builds pass. One protocol then stops at its explicit wave-bracket guard.",
+    "focused_checks": "All receipt/producer hashes; four new source/input hashes and finite values; original background/Nb-profile/constraint/tangent and retained perturbation residuals; sampled signs, interpolation domain and observed residual reduction; stop evidence, deadlines/costs and prior evidence hash chain; independent-reference q/k boundary; all pass.",
+    "source_tests": "Unchanged from5ad6830: git diff --exit-code 5ad683014f218dbb142a4e971a5f9811d6d59fba -- *.py *.f90 passes. Existing full CI evidence retained; no full suite repeated for data/docs. No separate typecheck target."
   }
 }
