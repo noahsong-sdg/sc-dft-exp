@@ -1,3 +1,5 @@
+> **Update:** the [cell-integrated replacement](CELLS.md) now passes all-cell coating closure controls. The old candidate remains withdrawn; coupled/substrate qualification is still open. The replay and rejected methods below remain historical evidence.
+
 # Milestone 3 — full-response qualification
 
 **Decision: revise the response formulation. Withdraw the previous 186.711 nm / 0.547677 T near-null as a qualified physical instability.** The goal remains a defensible low-temperature Nb3Sn–insulator–clean-Nb stability advantage over both bulk controls on this Mac. It is unfinished. Milestone 2 stays frozen at `78d90bd`, acceptance open; no archival.
