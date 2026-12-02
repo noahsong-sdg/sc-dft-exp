@@ -1,10 +1,11 @@
 # Current milestone directive — 1 December 2026
 
 Milestone 2 is frozen at78d90bd with scientific acceptance open. Do not add
-continuation, admission or branch-classification scripts. Execute Milestone 3:
-self-consistent Born impurity scattering with its implicit variational tangent,
-clean and dirty-limit checks, then the Nb3Sn–insulator–Nb thickness/mean-free-path
-sweep. Preserve all prior evidence; no pre-SRF archival is authorized by freezing.
+continuation, admission or branch-classification scripts. Milestone 3 status:
+the Born implementation and independent kernel controls exist, but the original
+coating near-null fails its omitted interior phase equation. Replace/qualify the
+full discrete response before any further thickness retune or sweep; a small
+boundary residual or improved homogeneous stencil is insufficient. Preserve all prior evidence; no pre-SRF archival is authorized by freezing.
 
 # Active mandate
 
