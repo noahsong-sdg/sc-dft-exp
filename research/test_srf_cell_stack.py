@@ -116,7 +116,7 @@ class CellStackTests(unittest.TestCase):
     def test_study_cli_help_has_no_conflicting_options(self):
         result=subprocess.run([sys.executable,str(ROOT/'cell_stack_pilot.py'),'--help'],capture_output=True,text=True)
         self.assertEqual(result.returncode,0,result.stderr)
-        for option in ['--comparison','--critical','--nb-reference','--coating-q','--nb-controls','--stack-refined','--coating-search','--coating-controls','--coating-resume','--coating-bulk']:
+        for option in ['--comparison','--critical','--nb-reference','--coating-q','--nb-controls','--stack-refined','--coating-search','--coating-controls','--coating-resume','--coating-bulk','--energy-reference','--coating-minimum']:
             self.assertIn(option,result.stdout)
 
     def test_refined_upper_seed_preserves_pilot_and_reconverges(self):
@@ -199,6 +199,30 @@ class CellStackTests(unittest.TestCase):
             (target/'cell_coating_search_initial.json').write_text(json.dumps(dict(cases=[prior],source_sha256=pins)))
             with patch.dict(sys.modules,{'cell_stack':coupled}):
                 with self.assertRaisesRegex(ValueError,'different scientific inputs'):study.coating_search(resume=True)
+
+    def test_minimum_failure_preserves_existing_brackets(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            study=load('cell_stack_pilot')
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory)
+            names=['born_coating_depth64_corrected.json','cell_stack_pilot.json',
+                   'cell_stack_comparison.json','cell_stack_critical.json','cell_coating_band.json',
+                   'cell_coating_upper.json','cell_coating_search.json','born_cell.py',
+                   'cell_stack.py','cell_stack_pilot.py']
+            for name in names:shutil.copyfile(ROOT/name,target/name)
+            parents={name:(target/name).read_bytes() for name in names if name.endswith('.json')}
+            study.__file__=str(target/'cell_stack_pilot.py')
+            with patch.object(coupled.Background,'solve',side_effect=RuntimeError('fresh minimum failed')):
+                with patch.dict(sys.modules,{'cell_stack':coupled}),contextlib.redirect_stdout(io.StringIO()):
+                    study.coating_search(bulk_only=True,minimum=True)
+            saved=json.loads((target/'cell_coating_minimum.json').read_text())
+            self.assertNotIn('parabolic_wave_proposal',saved)
+            for case in saved['cases']:
+                self.assertEqual(case['modes'],[])
+                self.assertNotIn('field_tesla',case)
+                self.assertEqual(case['failure'],'fresh minimum failed')
+            for name,content in parents.items():self.assertEqual((target/name).read_bytes(),content)
 
     def test_wave_crossings_ignore_positive_small_eigenvalues_and_coordinate_scaling(self):
         stability=load('stability')

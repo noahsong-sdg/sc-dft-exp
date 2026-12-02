@@ -317,7 +317,7 @@ def wave_crossings(cases):
     return sorted(found,key=lambda item:item['next_probe_q'])
 
 
-def coating_search(controls=False,resume=False,bulk_only=False):
+def coating_search(controls=False,resume=False,bulk_only=False,minimum=False):
     """Search coating waves in the actual stack and bulk before threshold tuning.
 
     A finite sampled wave band is never certified as a global minimum.
@@ -352,12 +352,16 @@ def coating_search(controls=False,resume=False,bulk_only=False):
                 raise ValueError('Interrupted coating modes have different scientific inputs.')
         prior=previous['cases'][0]
         output['source_sha256'][path.name]=hashlib.sha256(path.read_bytes()).hexdigest()
+    if minimum:
+        path=root/'cell_coating_search.json'
+        inputs[path.name]=json.loads(path.read_text())
+        output['source_sha256'][path.name]=hashlib.sha256(path.read_bytes()).hexdigest()
     if controls:
         output['source_sha256']['cell_coating_search.json']=hashlib.sha256((root/'cell_coating_search.json').read_bytes()).hexdigest()
     def save():
         output['wall_seconds']=time.monotonic()-started
         output['peak_rss_platform_units']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
-        (root/('cell_coating_controls.json' if controls else 'cell_coating_search.json')).write_text(json.dumps(output,indent=2)+'\n')
+        (root/('cell_coating_minimum.json' if minimum else 'cell_coating_controls.json' if controls else 'cell_coating_search.json')).write_text(json.dumps(output,indent=2)+'\n')
     def run(system,cached,qs,waves,cells=None,polar=8,azimuths=16):
         if system=='stack':
             h=[np.diff(cached['common_edges_coating'])/xi,np.diff(cached['nb_edges'])]
@@ -428,6 +432,13 @@ def coating_search(controls=False,resume=False,bulk_only=False):
         upper=dict(inputs['cell_coating_upper.json']['cases'][0],polar=8,azimuths=16)
         center=next(mode['wave'] for mode in upper['modes'] if mode['lowest_real']<0)
         waves=[center/np.sqrt(2),center,center*np.sqrt(2)]
+        if minimum:
+            parent=inputs['cell_coating_search.json']
+            stable=min((c for c in parent['cases'] if c['surface_q']>1.4),key=lambda c:c['surface_q'])
+            upper=max(parent['cases'],key=lambda c:c['surface_q'])
+            center=parent['sampled_wave_crossings'][0]['wave'];waves=[.625,center,.8]
+            output['settings']['wave_band']=waves
+            output['scope']='Locally refined critical-wave competition; no global wave or error bound.'
         hi=run('bulk',upper,upper['surface_q'],waves)
         lo=run('bulk',stable,stable['surface_q'],waves)
         if 'failure' in hi or 'failure' in lo:return
@@ -439,6 +450,21 @@ def coating_search(controls=False,resume=False,bulk_only=False):
             trial=run('bulk',nearest,q,waves)
             if 'failure' in trial:return
         output['sampled_wave_crossings']=wave_crossings(output['cases'])
+        if minimum and len(output['sampled_wave_crossings'])==3:
+            crossings=sorted(output['sampled_wave_crossings'],key=lambda c:c['wave'])
+            polynomial=np.polyfit([c['wave'] for c in crossings],[c['next_probe_q'] for c in crossings],2)
+            vertex=-polynomial[1]/(2*polynomial[0])
+            if polynomial[0]>0 and waves[0]<vertex<waves[-1]:
+                q=float(np.polyval(polynomial,vertex))
+                output['parabolic_wave_proposal']=dict(wave=float(vertex),surface_q=q,coefficients=polynomial.tolist(),
+                    scope='Interpolation of per-wave root proposals; requires actual response, not an accepted minimum.')
+                nearest=min(output['cases'],key=lambda case:abs(case['surface_q']-q))
+                trial=run('bulk',nearest,q,[float(vertex)])
+                if 'failure' in trial:return
+                direction=1 if trial['modes'][0]['lowest_real']>0 else -1
+                other=run('bulk',trial,q+direction*.0005,[float(vertex)])
+                if 'failure' in other:return
+                output['sampled_wave_crossings']=wave_crossings(output['cases'])
         save();return
     if controls:
         parent=json.loads((root/'cell_coating_search.json').read_text())
@@ -462,9 +488,147 @@ def coating_search(controls=False,resume=False,bulk_only=False):
     save()
 
 
+def energy_reference():
+    """Thermodynamic normalization and independent continuum-wave controls."""
+    from fourier_born_reference import free_energy,response,specular_free_energy
+    from born_cell import frequency
+    from cell_stack import Background
+    root=Path(__file__).parent;started=time.monotonic()
+    beta=np.pi/(2*np.sqrt(6))
+    material=json.loads((root/'cell_coating_band.json').read_text())['settings']['material']
+    output=dict(scope='Born thermodynamic derivatives, continuum quadratic form and ideal-interface units; not global Bsh.',
+        settings=dict(workers=1,blas_threads=1,estimated_wall_seconds=120),
+        source_sha256={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in
+            ['born_cell.py','cell_stack.py','fourier_born_reference.py','cell_stack_pilot.py','cell_coating_band.json']},
+        thermodynamic=[],local_states=[],spatial=[])
+    def save():
+        output['wall_seconds']=time.monotonic()-started
+        output['peak_rss_platform_units']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        (root/'cell_energy_reference.json').write_text(json.dumps(output,indent=2)+'\n')
+    def derivatives(fun,x,step):
+        x=np.asarray(x,dtype=float);value=fun(x);eye=np.eye(len(x))*step
+        grad=np.zeros(len(x));hessian=np.zeros((len(x),len(x)))
+        for i,ei in enumerate(eye):
+            plus,minus=fun(x+ei),fun(x-ei)
+            grad[i]=(plus-minus)/(2*step);hessian[i,i]=(plus-2*value+minus)/step**2
+            for j,ej in enumerate(eye[:i]):
+                hessian[i,j]=hessian[j,i]=(fun(x+ei+ej)-fun(x+ei-ej)-fun(x-ei+ej)+fun(x-ei-ej))/(4*step**2)
+        return value,grad,hessian
+    omega=np.array([.17,.51,1.4,4.,12.]);weights=np.array([.34,.34,.8,2.,7.])
+    for gamma,q in [(0.,.4),(material['gamma'],1.23),(30.,2.)]:
+        x=np.array([.83,q]);fun=lambda x:free_energy(*x,gamma,omega,weights,1.)
+        r=response(*x,gamma,omega,weights,1.,0.,0.,96,8)
+        target=np.array([[r[0,0],r[0,2]],[-beta*r[3,0],-beta*r[3,2]]])
+        records=[]
+        for step in [1e-3,5e-4]:
+            value,gradient,hessian=derivatives(fun,x,step)
+            records.append(dict(step=step,energy=value,gradient=gradient.tolist(),hessian=hessian.tolist(),
+                max_curvature_difference=float(np.max(abs(hessian-target)))))
+        extrapolated=(4*np.array(records[1]['hessian'])-np.array(records[0]['hessian']))/3
+        output['thermodynamic'].append(dict(extrapolated_curvature=extrapolated.tolist(),
+            max_extrapolated_difference=float(np.max(abs(extrapolated-target))),gamma=gamma,gap=x[0],q=q,omega=omega.tolist(),weights=weights.tolist(),
+            response_curvature=target.tolist(),differences=records));save()
+    # Equilibrium direct energy, not integration of a spatial response/current.
+    nodes,wt=matsubara_rule(8);ratio=1.85/18;factor=2*ratio*np.exp(.5772156649015329)
+    om=factor*(nodes+.5);wt=factor*wt;gamma=material['gamma'];bulk=bulk_gap(ratio)
+    zero=free_energy(bulk,0.,gamma,om,wt,bulk)
+    for q in [1.20,1.28]:
+        gap=.83;fun=lambda x:free_energy(*x,gamma,om,wt,bulk)
+        for _ in range(8):
+            value,gradient,hessian=derivatives(fun,[gap,q],5e-4)
+            if abs(gradient[0])<2e-9:break
+            gap-=gradient[0]/hessian[0,0]
+            if gap<=0:raise RuntimeError('Nonpositive independent equilibrium gap.')
+        else:raise RuntimeError('Independent energy equilibrium did not converge.')
+        relaxed=hessian[1,1]-hessian[0,1]**2/hessian[0,0]
+        output['local_states'].append(dict(q=q,gap=gap,energy=value,gap_gradient=gradient[0],
+            current=-gradient[1]/beta,relaxed_current_curvature=relaxed,
+            field_over_bc0=float(np.sqrt(4*(value-zero))),
+            interpretation='Local high-kappa screening field; not finite-kappa Bsh.'));save()
+    # In common coordinates the material gap-work density equals Bc0_i^2.
+    scale=material['xi0_model_nm']/material['xi_nb_nm']
+    source_ratio=(material['bc_tesla']/material['bc_nb_tesla'])/(material['lambda_clean_nm']/material['lambda_nb_nm'])
+    output['interface_units']=dict(coating_xi_ratio=scale,coating_source_ratio=source_ratio,
+        gap_work_density_ratio=source_ratio/scale,bc0_squared_ratio=(material['bc_tesla']/material['bc_nb_tesla'])**2,
+        relative_difference=float(source_ratio/scale/(material['bc_tesla']/material['bc_nb_tesla'])**2-1))
+    # Nonuniform, two-material Gibbs energy: independent trace, fresh Born
+    # self-energies and explicit field-work boundary, not a residual integral.
+    hs=[np.array([.15,.35]),np.array([.2,.8])];scales=[scale,1.]
+    rates=[gamma,0.];ratios=[ratio,.2];bulks=[bulk,bulk_gap(.2)]
+    coefficients=[source_ratio,1.];cn=np.sqrt(6)/(np.pi*KAPPA**2)
+    test_rule=(np.arange(8),np.ones(8))
+    def transport(index):
+        return lambda g,q,k:evaluate(g,q,hs[index],ratios[index],rates[index],test_rule,bulks[index],k,4,8)
+    model=Background([(transport(i),hs[i],scales[i],cn*coefficients[i]) for i in range(2)])
+    profile=model.solve(.2,np.r_[np.repeat(bulks,2),[.15,.1,.05,.01]])
+    frozen=[]
+    for i in range(2):
+        factor_i=2*ratios[i]*np.exp(.5772156649015329)
+        frozen.append([frequency(profile['gap'][2*i:2*i+2],scales[i]*profile['potential'][2*i:2*i+2],
+            hs[i],factor_i*(node+.5),rates[i],0.,4,8)['sigma'] for node in range(8)])
+    def gibbs(state,freeze=False):
+        energy=0.;gap=state[:4];potential=state[4:]
+        for i in range(2):
+            g=gap[2*i:2*i+2];q=scales[i]*potential[2*i:2*i+2]
+            factor_i=2*ratios[i]*np.exp(.5772156649015329)
+            for node in range(8):
+                om_i=factor_i*(node+.5)
+                sigma=frozen[i][node] if freeze else frequency(g,q,hs[i],om_i,rates[i],0.,4,8)['sigma']
+                energy+=coefficients[i]*factor_i*specular_free_energy(g,q,hs[i],om_i,rates[i],sigma,bulks[i],4,8)
+        distance=(model.h[:-1]+model.h[1:])/2
+        energy+=beta/(2*cn)*(np.sum(np.diff(potential)**2/distance)+2*potential[-1]**2/model.h[-1])
+        energy+=beta/cn*profile['magnetic'][0]*potential[0]
+        return energy
+    target=model.work_weights()[:,None]*model.zero_wave(profile)
+    checks=[]
+    for step in [5e-4,2.5e-4]:
+        value,gradient,hessian=derivatives(gibbs,profile['state'],step)
+        checks.append(dict(step=step,energy=value,max_gradient=float(max(abs(gradient))),
+            hessian=hessian.tolist(),max_curvature_difference=float(np.max(abs(hessian-target)))))
+    _,_,frozen_hessian=derivatives(lambda x:gibbs(x,True),profile['state'],2.5e-4)
+    output['coupled_gibbs']=dict(coating_widths=hs[0].tolist(),nb_widths=hs[1].tolist(),
+        ratios=ratios,rates=rates,matsubara_nodes=8,polar=4,azimuths=8,
+        surface_q=.2,outer_field=profile['magnetic'][0],gap=profile['gap'].tolist(),potential=profile['potential'].tolist(),
+        response_curvature=target.tolist(),differences=checks,
+        frozen_self_energy_curvature_difference=float(np.max(abs(frozen_hessian-target))))
+    save()
+    # Cosine U,V and sine normal phase-link modes in a specular homogeneous slab.
+    px=.8;wave=.5;length=np.pi/px;coefficient=.01
+    for gamma,q in [(0.,.4),(material['gamma'],1.23)]:
+        r=response(.83,q,gamma,[.31],[1.],1.,px,wave,96,64)
+        signs=np.diag([1.,-1.,1.])
+        target=np.einsum('ij,jk,kl->il',signs,np.vstack([r[0],-beta*r[2],-beta*r[3]]),signs)
+        for n in [8,16,32]:
+            h=np.full(n,length/n);distance=h[:-1];x=(np.arange(n)+.5)*length/n
+            basis=np.zeros((3*n-1,3));basis[:n,0]=basis[2*n-1:,2]=np.cos(px*x)
+            basis[n:2*n-1,1]=distance*np.sin(px*np.arange(1,n)*length/n)
+            tick=time.monotonic();raw=frequency(np.full(n,.83),np.full(n,q),h,.31,gamma,wave,12,24)
+            rr=dict(gap_tangent=-raw['response'][0].real,jx=raw['jx'],jy=raw['jy'])
+            rr['gap_tangent'][:,:n]+=np.eye(n)/np.hypot(.31,1.)
+            matrix=finite_wave_matrix(rr,h,wave,coefficient)
+            row=np.r_[h,np.full(n-1,beta/coefficient),h*beta/coefficient]
+            # Independent magnetic energy: (beta/2C) integral |curl Q|^2.
+            face=np.zeros((n-1,3*n-1));face[:,n:2*n-1]=-wave*np.diag(1/distance)
+            for i in range(n-1):face[i,2*n-1+i:2*n+1+i]=[-1/distance[i],1/distance[i]]
+            flux=np.einsum('ij,jk->ik',face,basis)
+            magnetic=beta/coefficient*np.einsum('ia,i,ib->ab',flux,distance,flux)/(length/2)
+            measured=np.einsum('ia,i,ij,jb->ab',basis,row,matrix,basis)/(length/2)-magnetic
+            curl=np.array([0.,wave,px]);continuum_magnetic=beta/coefficient*np.outer(curl,curl)
+            output['spatial'].append(dict(gamma=gamma,q=q,cells=n,polar=12,azimuths=24,
+                omega=.31,normal_wave=px,parallel_wave=wave,length=length,
+                continuum_matter=target.tolist(),cell_matter=measured.tolist(),
+                max_matter_difference=float(np.max(abs(measured-target))),
+                max_magnetic_difference=float(np.max(abs(magnetic-continuum_magnetic))),
+                max_asymmetry=float(np.max(abs(measured-measured.T))),wall_seconds=time.monotonic()-tick))
+            save();print('ENERGY',gamma,n,output['spatial'][-1]['max_matter_difference'],flush=True)
+    save()
+
+
 if __name__=='__main__':
     import argparse
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--coating-minimum',action='store_true',help='Refine the existing bulk critical-wave neighborhood and test an interior continuous-wave proposal.')
+    parser.add_argument('--energy-reference',action='store_true',help='Check Born thermodynamics, homogeneous continuum energy and interface work units.')
     parser.add_argument('--coating-bulk',action='store_true',help='Bracket critical fields per coating wave using the completed broad band and known negative upper state.')
     parser.add_argument('--coating-resume',action='store_true',help='Reuse the interrupted film modes after fresh background verification; continue the same coating search.')
     parser.add_argument('--coating-controls',action='store_true',help='Refine depth and angles separately at the already-negative critical-wave endpoint below the stack test field.')
@@ -477,7 +641,9 @@ if __name__=='__main__':
     parser.add_argument('--critical',action='store_true',help='Narrow the sampled coupled crossing and test bulk coating at q=1.35.')
     parser.add_argument('--stack-q',type=float,default=10.65,help='Coupled upper-load probe in Nb momentum units.')
     args=parser.parse_args()
-    if args.coating_bulk:coating_search(bulk_only=True)
+    if args.coating_minimum:coating_search(bulk_only=True,minimum=True)
+    elif args.energy_reference:energy_reference()
+    elif args.coating_bulk:coating_search(bulk_only=True)
     elif args.coating_resume:coating_search(resume=True)
     elif args.coating_controls:coating_search(True)
     elif args.coating_search:coating_search()
