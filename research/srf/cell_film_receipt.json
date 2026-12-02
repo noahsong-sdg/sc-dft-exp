@@ -1,0 +1,69 @@
+{
+  "decision": "Use the cell/link coating response for the next coupled qualification. Old threshold remains withdrawn; no Bsh or enhancement accepted.",
+  "baseline_commit": "9a8999d58085e2ffe99aa583a422c253bfdb359b",
+  "pilot_artifact_sha256": "4a4188d68fcf4c41e418f894cf6ade000ad8a733ed6f4be77c30a10b535711cf",
+  "successful_pilot": {
+    "command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 research/srf/cell_film_pilot.py",
+    "wall_seconds": 103.35,
+    "user_seconds": 102.56,
+    "system_seconds": 0.57,
+    "peak_rss_bytes": 99926016,
+    "swaps": 0,
+    "source_hashes_in": "cell_film_pilot.json:source_sha256",
+    "post_pilot_source_changes": "Added internal normal-flux continuity diagnostic; skipped identity vertex solve at Gamma=0; equivalent einsum contractions replace selected matmul operations. Focused controls pass on final code; no scientific retune."
+  },
+  "rejected_sbp_pilot": {
+    "adopted": false,
+    "wall_seconds": 377.3059,
+    "cells": [
+      32,
+      48
+    ],
+    "all_interior_phase_residual": [
+      0.00818268,
+      0.00926382
+    ],
+    "mode_max": [
+      20.7056,
+      32.4331
+    ],
+    "failure": "Conservative Maxwell closure did not cure transport surface-layer failure. Initial strict build also failed a subscript warning, then was corrected before running."
+  },
+  "exploratory_failures": [
+    "Initial spatial-quadrature test averaged only one vx sign: reference fixed to include its specular partner.",
+    "Initial clean q=1.23 Fourier comparison was angularly unresolved. Retained high-current refinement: 24x32 / 48x64 / 96x128 errors 0.0018860017029003195 / 2.9223573121406332e-6 / 9.734157924157216e-12 against independent 256x128 reference.",
+    "macOS NumPy matmul emitted floating-status warnings despite finite outputs. Selected products changed to equivalent einsum; final narrow checks pass."
+  ],
+  "cost_scope": "480.6559 s measured successful/rejected scientific pilots, plus unaggregated exploratory probes, compilation and verification overhead. Not a full campaign charge or a reset of historical accounting.",
+  "resources": {
+    "workers": 1,
+    "blas_threads": 1,
+    "unrelated_workloads_modified": false,
+    "pre_pilot_memory_free_percent": 67,
+    "continuous_120_second_pressure_observation_recorded": false
+  },
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.2.6"
+  },
+  "verification": {
+    "focused": "12 tests pass, 0.738 s; includes final added high-current angular refinement regression",
+    "py_compile": "born_cell.py, cell_film.py, cell_film_pilot.py pass",
+    "diff_check": "pass",
+    "full_suite": "1262 tests pass in 265.451 s (265.71 s process wall); final production code, before the additional angular-refinement test was added. Native compiler fixtures included. No skips/failures.",
+    "moment_replay": "python3 research/moment_refinement.py passes, exit 0",
+    "typecheck": "No separate repository typecheck target; py_compile passes for all three new modules",
+    "full_suite_peak_rss_bytes": 199819264
+  },
+  "scientific_limits": [
+    "Fixed saved Nb background; no newly qualified substrate or coupled k=0/long-wave threshold.",
+    "Second-order inner-q boundary extrapolation and only two coarse depth resolutions.",
+    "Forced h is not a physical zero; even h/first-cell-width changes 17.8%.",
+    "No global wave minimization, bulk-envelope comparison, physical energy Hessian or uncertainty bound."
+  ],
+  "final_source_sha256": {
+    "born_cell.py": "b491354fb41c415e5e52498b180f9dde211311c65f367e0a1ccc30d28c612752",
+    "cell_film.py": "8bd5032d8fee865feda4e19d8e121ba635ca169a6f6cf373fb7fbc9ad6441662",
+    "cell_film_pilot.py": "479d8b12839bb1daaffed6c2a9ca754816f097965f5e5a51f80650f35e21778e"
+  }
+}
