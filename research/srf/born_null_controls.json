@@ -93,6 +93,71 @@
       },
       "producer_sha256": "c7bcfbed827567121ddeb3f1ceec9e9f7242f34e53d84543d6d401404c3a8b14",
       "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math,signal\nsignal.alarm(1800)\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nroot=Path('research/srf');p=json.loads((root/'born_calibrated_bulk.json').read_text());s=p['settings'];n=s['cells'];out={'scope':'Physical fixed-surface-momentum normalization of finite-k response. The returned surface magnetic amplitude is zero at a null mode if the normalized interior solve is nonsingular. Not a global stability bound.','cases':[],'sources':{name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in ['response.f90','stability.py']}};tick=time.monotonic()\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(root/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n t=Transport(lib,s['angles'],8,azimuths=s['azimuths'],gamma=s['gamma'],frequency_rule=matsubara_rule(8,8192,6));model=HalfSpace(t,n,8*s['kappa']*math.sqrt(1+2*s['gamma']/math.pi),s['ratio'],s['kappa'],s['grading'])\n for file in ['born_calibrated_bulk.json']:\n  d=json.loads((root/file).read_text());row=d['cases'][0];low=json.loads((root/'born_boundary_interior.json').read_text())['background'];target=1.3219675950543506;fraction=(target-low['qs'])/(row['qs']-low['qs']);seed=(1-fraction)*np.array(low['state'])+fraction*np.array(row['profile']['state']);prof=model.solve(target,seed);row=dict(qs=target,field=prof['field']);out['background']={key:(value.tolist() if isinstance(value,np.ndarray) else value) for key,value in prof.items()};k=.4;matrix=model.stability(prof,k);normalized=matrix.copy();normalized[2*n]=0;normalized[2*n,2*n]=1;rhs=np.zeros(3*n);rhs[2*n]=1\n  v=np.linalg.solve(normalized,rhs);h=float(np.einsum('i,i->',matrix[2*n],v));res=np.einsum('ij,j->i',matrix,v);res[2*n]=0\n  out['cases'].append(dict(input=file,input_sha256=hashlib.sha256((root/file).read_bytes()).hexdigest(),qs=row['qs'],wave=k,field=row['field'],surface_magnetic_amplitude=h,interior_residual=float(max(abs(res))),normalized_condition=float(np.linalg.cond(normalized)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profile=v.tolist()))\n  print(json.dumps({k:v for k,v in out['cases'][-1].items() if k!='profile'}),flush=True)\n out['wall_seconds']=time.monotonic()-tick;(root/'born_boundary_root32.json').write_text(json.dumps(out,indent=2)+'\\n')\n"
+    },
+    {
+      "receipt": "born_boundary_root40.json",
+      "sha256": "5b933aec71f2a50f7df5678c30e8694ae6e520d8d1acc09a16f0e38b234c29a2",
+      "cost": {
+        "wall_seconds": 340.74,
+        "user_seconds": 310.08,
+        "system_seconds": 3.48,
+        "peak_rss_bytes": 253607936,
+        "swaps": 0
+      },
+      "producer_sha256": "3b49343f6a9ed8bc5fef8a366cf23a9eb3e11c7246551cbf82f710332b49d6ae",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math,signal\nfrom pathlib import Path\nimport numpy as np\nsignal.alarm(1800)\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nr=Path('research/srf');output=r/'born_boundary_root40.json'\nif output.exists():raise SystemExit('Existing receipt retained')\nbase=json.loads((r/'born_boundary_refined.json').read_text());s=base['settings'];n=s['cells'];rows=[json.loads((r/file).read_text())['cases'][-1] for file in ['born_boundary_lower.json','born_boundary_interior.json','born_boundary_response.json']];q0=base['cases'][0]['qs'];coef=np.polynomial.polynomial.polyfit([a['qs']-q0 for a in rows],[a['surface_magnetic_amplitude'] for a in rows],2);coef[0]=base['cases'][0]['surface_magnetic_amplitude'];roots=np.polynomial.polynomial.polyroots(coef);target=float(q0+min(a.real for a in roots if abs(a.imag)<1e-10 and 0<a.real<.04));tick=time.monotonic();out=dict(scope='One predicted40-cell physical near-null; not a global threshold or error bound.',settings=s,target=target,prediction='32-cell quadratic response with constant shifted to the measured40-cell residual at q1.3182; fully reconverged afterward.',inputs={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['born_boundary_refined.json','born_boundary_lower.json','born_boundary_interior.json','born_boundary_response.json']},sources={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['response.f90','stability.py']})\ndef save():\n out['wall_seconds']=time.monotonic()-tick;output.write_text(json.dumps(out,indent=2)+'\\n')\nprint('Fixed predicted target:',target,flush=True)\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(r/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n t=Transport(lib,s['angles'],8,azimuths=s['azimuths'],gamma=s['gamma'],frequency_rule=matsubara_rule(8,8192,6));model=HalfSpace(t,n,8*s['kappa']*math.sqrt(1+2*s['gamma']/math.pi),s['ratio'],s['kappa'],s['grading']);seed=np.array(base['background']['state']);seed[n:]*=target/q0\n p=model.solve(target,seed);out['background']={key:(v.tolist() if isinstance(v,np.ndarray) else v) for key,v in p.items()};save();print('Background converged:',p['field'],p['history'],flush=True)\n matrix=model.stability(p,.4);norm=matrix.copy();norm[2*n]=0;norm[2*n,2*n]=1;rhs=np.zeros(3*n);rhs[2*n]=1;v=np.linalg.solve(norm,rhs);res=np.einsum('ij,j->i',matrix,v);out['case']=dict(qs=target,wave=.4,field=p['field'],surface_magnetic_amplitude=float(res[2*n]),other_residual=float(max(abs(np.delete(res,2*n)))),normalized_condition=float(np.linalg.cond(norm)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profile=v.tolist());save();print(json.dumps({k:v for k,v in out['case'].items() if k!='profile'}),flush=True)\n"
+    },
+    {
+      "receipt": "born_boundary_null40.json",
+      "sha256": "34dc2f37e2442c49527a11e5e0591709cb3a8c872a1f044f9e58ec3c6741ba4e",
+      "cost": {
+        "wall_seconds": 191.01,
+        "user_seconds": 181.99,
+        "system_seconds": 0.83,
+        "peak_rss_bytes": 254459904,
+        "swaps": 0
+      },
+      "producer_sha256": "c3990d5623d7695d3f533293261da57b3c28cbdd41c52746fe917935b6668e75",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,math,signal\nfrom pathlib import Path\nimport numpy as np\nsignal.alarm(1800)\nsys.path.insert(0,'research/srf')\nfrom stability import Transport,HalfSpace,matsubara_rule\nr=Path('research/srf');output=r/'born_boundary_null40.json'\nif output.exists():raise SystemExit('Existing receipt retained')\nbase=json.loads((r/'born_boundary_refined.json').read_text());s=base['settings'];n=s['cells'];rows=[json.loads((r/file).read_text())['cases'][-1] for file in ['born_boundary_lower.json','born_boundary_interior.json','born_boundary_response.json']];q0=base['cases'][0]['qs'];coef=np.polynomial.polynomial.polyfit([a['qs']-q0 for a in rows],[a['surface_magnetic_amplitude'] for a in rows],2);coef[0]=base['cases'][0]['surface_magnetic_amplitude'];trial=json.loads((r/'born_boundary_root40.json').read_text());dq=trial['case']['qs']-q0;coef[1]=(trial['case']['surface_magnetic_amplitude']-coef[0]-coef[2]*dq*dq)/dq;roots=np.polynomial.polynomial.polyroots(coef);target=float(q0+min(a.real for a in roots if abs(a.imag)<1e-10 and 0<a.real<.04));tick=time.monotonic();out=dict(scope='One predicted40-cell physical near-null; not a global threshold or error bound.',settings=s,target=target,prediction='Two40-cell residuals and32-cell curvature predict a fixed target; interpolate only the seed, then fully reconverge.',inputs={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['born_boundary_refined.json','born_boundary_lower.json','born_boundary_interior.json','born_boundary_response.json','born_boundary_root40.json']},sources={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['response.f90','stability.py']})\ndef save():\n out['wall_seconds']=time.monotonic()-tick;output.write_text(json.dumps(out,indent=2)+'\\n')\nprint('Fixed predicted target:',target,flush=True)\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(r/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n t=Transport(lib,s['angles'],8,azimuths=s['azimuths'],gamma=s['gamma'],frequency_rule=matsubara_rule(8,8192,6));model=HalfSpace(t,n,8*s['kappa']*math.sqrt(1+2*s['gamma']/math.pi),s['ratio'],s['kappa'],s['grading']);fraction=(target-q0)/(trial['case']['qs']-q0);seed=(1-fraction)*np.array(base['background']['state'])+fraction*np.array(trial['background']['state'])\n p=model.solve(target,seed);out['background']={key:(v.tolist() if isinstance(v,np.ndarray) else v) for key,v in p.items()};save();print('Background converged:',p['field'],p['history'],flush=True)\n matrix=model.stability(p,.4);norm=matrix.copy();norm[2*n]=0;norm[2*n,2*n]=1;rhs=np.zeros(3*n);rhs[2*n]=1;v=np.linalg.solve(norm,rhs);res=np.einsum('ij,j->i',matrix,v);out['case']=dict(qs=target,wave=.4,field=p['field'],surface_magnetic_amplitude=float(res[2*n]),other_residual=float(max(abs(np.delete(res,2*n)))),normalized_condition=float(np.linalg.cond(norm)),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profile=v.tolist());save();print(json.dumps({k:v for k,v in out['case'].items() if k!='profile'}),flush=True)\n"
+    },
+    {
+      "receipt": "born_coating_boundary.json",
+      "sha256": "bcbec92df385ae7fcd7aedc8e73a4fbae0690d7dd8796c39a1fa5042c4678653",
+      "cost": {
+        "wall_seconds": 69.57,
+        "user_seconds": 65.58,
+        "system_seconds": 0.37,
+        "peak_rss_bytes": 257196032,
+        "swaps": 0
+      },
+      "producer_sha256": "98670c7c43cbc7542ba19994033b4b0acd5f2e2b7dbd422374e8b3875a670269",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,signal\nfrom pathlib import Path\nimport numpy as np\nsignal.alarm(1800);sys.path.insert(0,'research/srf')\nfrom stability import Transport,Stack,matsubara_rule\nr=Path('research/srf');parent=r/'born_critical_seeded.json';output=r/'born_coating_boundary.json'\nif output.exists():raise SystemExit('Existing receipt retained')\nd=json.loads(parent.read_text());s=d['settings'];m=s['material'];tick=time.monotonic();out=dict(scope='Two-surface original-equation null reduction at fixed coating states, not a global stability certificate.',input_sha256=hashlib.sha256(parent.read_bytes()).hexdigest(),sources={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['response.f90','stability.py']},settings=s,cases=[],method='Replace the two magnetic boundary rows by independent surface V amplitudes. Solve two RHS. The omitted rows form H; H*c=0 is equivalent to an original null when the normalized matrix is invertible and the mode has nonzero surface V. Modes with both surface V zero can be missed.')\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(r/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n clean=Transport(lib,s['substrate_angles'],s['substrate_frequencies'],azimuths=s['azimuths']);dirty=Transport(lib,s['angles'],s['exact_prefix'],azimuths=s['azimuths'],gamma=m['gamma'],frequency_rule=matsubara_rule(s['exact_prefix'],s['tail_cutoff'],s['tail_order']));model=Stack(clean,s['thickness_xi_nb'],s['film_cells'],s['substrate_cells'],lambda_ratio=m['lambda_clean_nm']/m['lambda_nb_nm'],film_grading=4,substrate_grading=2,film_transport=dirty);film=model.film;nn=film.size;state=np.array(d['profile']['state']);pot=np.r_[d['qs'],state[model.ng:],0.];saved=dict(gap=state[:nn],q=model.xi_ratio*pot[:nn]);native=dirty.evaluate;captured={}\n def evaluate(*args,**kwargs):\n  values=native(*args,**kwargs);captured['values']=values;return values\n dirty.evaluate=evaluate\n for qs,prof,field in [(0.,dict(gap=np.full(nn,film.bulk),q=np.zeros(nn)),0.),(d['qs'],saved,d['field']*m['bc_nb_tesla'])]:\n  matrix=film.stability(prof,.4);rows=np.array([2*nn,3*nn-1]);normalized=matrix.copy();normalized[rows]=0;normalized[rows,rows]=1;rhs=np.zeros((3*nn,2));rhs[rows,np.arange(2)]=1;vectors=np.linalg.solve(normalized,rhs);action=np.einsum('ij,jk->ik',matrix,vectors);h=action[rows];interior=np.delete(action,rows,axis=0);rg,j,*_=captured['values'];maxwell=np.einsum('ij,j->i',film.second,prof['q'])+film.coefficient*j\n  out['cases'].append(dict(qs=qs,field_tesla=field,wave=.4,boundary_matrix=h.tolist(),boundary_singular_values=np.linalg.svd(h,compute_uv=False).tolist(),other_residual=float(np.max(abs(interior))),normalized_condition=float(np.linalg.cond(normalized)),gap_background_residual=float(np.max(abs(rg))),interior_maxwell_residual=float(np.max(abs(maxwell[1:-1]))),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profiles=vectors.tolist()))\n  print(json.dumps({k:v for k,v in out['cases'][-1].items() if k!='profiles'}),flush=True)\n out['wall_seconds']=time.monotonic()-tick;output.write_text(json.dumps(out,indent=2)+'\\n')\n"
+    },
+    {
+      "receipt": "born_coating_wave_controls.json",
+      "sha256": "5f792d2aa7251527f2dc001dff578e76c7e0a1b86c3c9920001ec6513365a39d",
+      "cost": {
+        "wall_seconds": 152.86,
+        "user_seconds": 140.15,
+        "system_seconds": 1.47,
+        "peak_rss_bytes": 258129920,
+        "swaps": 0
+      },
+      "producer_sha256": "59dbb576b8d54117d3c58a13daf7273e9ce8473365cac83f59d0d6fea61ab838",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,signal\nfrom pathlib import Path\nimport numpy as np\nsignal.alarm(1800);sys.path.insert(0,'research/srf')\nfrom stability import Transport,Stack,matsubara_rule\nr=Path('research/srf');parent=r/'born_critical_seeded.json';output=r/'born_coating_wave_controls.json'\nif output.exists():raise SystemExit('Existing receipt retained')\nd=json.loads(parent.read_text());s=d['settings'];m=s['material'];tick=time.monotonic();out=dict(scope='Two-surface original-equation null reduction at fixed coating states, not a global stability certificate.',input_sha256=hashlib.sha256(parent.read_bytes()).hexdigest(),sources={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['response.f90','stability.py']},settings=s,cases=[],method='Replace the two magnetic boundary rows by independent surface V amplitudes. Solve two RHS. The omitted rows form H; H*c=0 is equivalent to an original null when the normalized matrix is invertible and the mode has nonzero surface V. Modes with both surface V zero can be missed.')\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(r/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n clean=Transport(lib,s['substrate_angles'],s['substrate_frequencies'],azimuths=s['azimuths']);dirty=Transport(lib,s['angles'],s['exact_prefix'],azimuths=s['azimuths'],gamma=m['gamma'],frequency_rule=matsubara_rule(s['exact_prefix'],s['tail_cutoff'],s['tail_order']));model=Stack(clean,s['thickness_xi_nb'],s['film_cells'],s['substrate_cells'],lambda_ratio=m['lambda_clean_nm']/m['lambda_nb_nm'],film_grading=4,substrate_grading=2,film_transport=dirty);film=model.film;nn=film.size;state=np.array(d['profile']['state']);pot=np.r_[d['qs'],state[model.ng:],0.];saved=dict(gap=state[:nn],q=model.xi_ratio*pot[:nn]);native=dirty.evaluate;captured={}\n def evaluate(*args,**kwargs):\n  values=native(*args,**kwargs);captured['values']=values;return values\n dirty.evaluate=evaluate\n for wave in [.2,.8]:\n  for qs,prof,field in [(0.,dict(gap=np.full(nn,film.bulk),q=np.zeros(nn)),0.),(d['qs'],saved,d['field']*m['bc_nb_tesla'])]:\n   matrix=film.stability(prof,wave);rows=np.array([2*nn,3*nn-1]);normalized=matrix.copy();normalized[rows]=0;normalized[rows,rows]=1;rhs=np.zeros((3*nn,2));rhs[rows,np.arange(2)]=1;vectors=np.linalg.solve(normalized,rhs);action=np.einsum('ij,jk->ik',matrix,vectors);h=action[rows];interior=np.delete(action,rows,axis=0);rg,j,*_=captured['values'];maxwell=np.einsum('ij,j->i',film.second,prof['q'])+film.coefficient*j\n   out['cases'].append(dict(qs=qs,field_tesla=field,wave=wave,boundary_matrix=h.tolist(),boundary_singular_values=np.linalg.svd(h,compute_uv=False).tolist(),other_residual=float(np.max(abs(interior))),normalized_condition=float(np.linalg.cond(normalized)),gap_background_residual=float(np.max(abs(rg))),interior_maxwell_residual=float(np.max(abs(maxwell[1:-1]))),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profiles=vectors.tolist()))\n   print(json.dumps({k:v for k,v in out['cases'][-1].items() if k!='profiles'}),flush=True)\n out['wall_seconds']=time.monotonic()-tick;output.write_text(json.dumps(out,indent=2)+'\\n')\n"
+    },
+    {
+      "receipt": "born_coating_longwave_controls.json",
+      "sha256": "1f679a5847f07706cdc2180353daa7c179fd7c655d95c09712fa79bad27e9123",
+      "cost": {
+        "wall_seconds": 152.61,
+        "user_seconds": 137.16,
+        "system_seconds": 1.15,
+        "peak_rss_bytes": 257540096,
+        "swaps": 0
+      },
+      "producer_sha256": "a74c526283355c67efcd736ef2e1d156f8fa9e2e15348fd0822e2703e74dd544",
+      "producer_text": "import sys,json,time,subprocess,tempfile,hashlib,signal\nfrom pathlib import Path\nimport numpy as np\nsignal.alarm(1800);sys.path.insert(0,'research/srf')\nfrom stability import Transport,Stack,matsubara_rule\nr=Path('research/srf');parent=r/'born_critical_seeded.json';output=r/'born_coating_longwave_controls.json'\nif output.exists():raise SystemExit('Existing receipt retained')\nd=json.loads(parent.read_text());s=d['settings'];m=s['material'];tick=time.monotonic();out=dict(scope='Two-surface original-equation null reduction at fixed coating states, not a global stability certificate.',input_sha256=hashlib.sha256(parent.read_bytes()).hexdigest(),sources={f:hashlib.sha256((r/f).read_bytes()).hexdigest() for f in ['response.f90','stability.py']},settings=s,cases=[],method='Replace the two magnetic boundary rows by independent surface V amplitudes. Solve two RHS. The omitted rows form H; H*c=0 is equivalent to an original null when the normalized matrix is invertible and the mode has nonzero surface V. Modes with both surface V zero can be missed.')\nwith tempfile.TemporaryDirectory() as tmp:\n lib=Path(tmp)/'r.so';subprocess.run(['gfortran','-O3','-shared','-fPIC','-J',tmp,str(r/'response.f90'),'-o',str(lib),'-framework','Accelerate'],check=True)\n clean=Transport(lib,s['substrate_angles'],s['substrate_frequencies'],azimuths=s['azimuths']);dirty=Transport(lib,s['angles'],s['exact_prefix'],azimuths=s['azimuths'],gamma=m['gamma'],frequency_rule=matsubara_rule(s['exact_prefix'],s['tail_cutoff'],s['tail_order']));model=Stack(clean,s['thickness_xi_nb'],s['film_cells'],s['substrate_cells'],lambda_ratio=m['lambda_clean_nm']/m['lambda_nb_nm'],film_grading=4,substrate_grading=2,film_transport=dirty);film=model.film;nn=film.size;state=np.array(d['profile']['state']);pot=np.r_[d['qs'],state[model.ng:],0.];saved=dict(gap=state[:nn],q=model.xi_ratio*pot[:nn]);native=dirty.evaluate;captured={}\n def evaluate(*args,**kwargs):\n  values=native(*args,**kwargs);captured['values']=values;return values\n dirty.evaluate=evaluate\n for wave in [.05,.1]:\n  for qs,prof,field in [(0.,dict(gap=np.full(nn,film.bulk),q=np.zeros(nn)),0.),(d['qs'],saved,d['field']*m['bc_nb_tesla'])]:\n   matrix=film.stability(prof,wave);rows=np.array([2*nn,3*nn-1]);normalized=matrix.copy();normalized[rows]=0;normalized[rows,rows]=1;rhs=np.zeros((3*nn,2));rhs[rows,np.arange(2)]=1;vectors=np.linalg.solve(normalized,rhs);action=np.einsum('ij,jk->ik',matrix,vectors);h=action[rows];interior=np.delete(action,rows,axis=0);rg,j,*_=captured['values'];maxwell=np.einsum('ij,j->i',film.second,prof['q'])+film.coefficient*j\n   out['cases'].append(dict(qs=qs,field_tesla=field,wave=wave,boundary_matrix=h.tolist(),boundary_singular_values=np.linalg.svd(h,compute_uv=False).tolist(),other_residual=float(np.max(abs(interior))),normalized_condition=float(np.linalg.cond(normalized)),gap_background_residual=float(np.max(abs(rg))),interior_maxwell_residual=float(np.max(abs(maxwell[1:-1]))),original_smallest_singular=float(np.linalg.svd(matrix,compute_uv=False)[-1]),profiles=vectors.tolist()))\n   print(json.dumps({k:v for k,v in out['cases'][-1].items() if k!='profiles'}),flush=True)\n out['wall_seconds']=time.monotonic()-tick;output.write_text(json.dumps(out,indent=2)+'\\n')\n"
     }
   ],
   "verification": {
@@ -107,7 +172,8 @@
     "scientific_workers": 1,
     "blas_threads": 1,
     "new_setup_dependencies": 0,
-    "scope": "Wall time and reported maximum RSS measured by /usr/bin/time -l, including native compilation. No process-group aggregate-memory claim. Preserve Brave and unrelated workloads."
+    "scope": "Wall time and reported maximum RSS measured by /usr/bin/time -l, including native compilation. No process-group aggregate-memory claim. Preserve Brave and unrelated workloads.",
+    "phase_note": "Two40-cell fixed-target calculations plus ten coating state/wave evaluations. No background sweep or new production API."
   },
   "method": {
     "normalization": "Replace row2*n of HalfSpace.stability(profile,k) by V(0)=1. Solve the real system; return the original omitted row applied to that vector.",
@@ -121,8 +187,8 @@
       "np.trapz deprecation warnings occurred in the optional smooth-work projections; retained producer uses the same operation."
     ]
   },
-  "total_experiment_wall_seconds": 1500.3,
-  "reproduction": "Use a temporary copy of the repository and execute each producer_text in the listed order with the repository virtualenv, VECLIB_MAXIMUM_THREADS=1 and OPENBLAS_NUM_THREADS=1. Producers are frozen verification protocols with fixed filenames; keep original published receipts intact. The root32 protocol uses the published fixed prediction. All other inputs are in the repository.",
+  "total_experiment_wall_seconds": 2407.09,
+  "reproduction": "Use a temporary repository copy, preserve published receipts, and execute each frozen producer_text in listed order with the repository virtualenv, VECLIB_MAXIMUM_THREADS=1 and OPENBLAS_NUM_THREADS=1. All inputs are public. Existing-output guards require relocating the target output in the temporary copy. Prior source_commit identifies unchanged production/test code.",
   "seed_inputs": {
     "born_calibrated_bulk": "98542243230a848e7bc012db75c4e2d5e144b3e6d153ab1c88f739acf31b0bdb",
     "born_calibrated_bulk_zero": "3dea467466f11794c237871e334a0b3b80d09c14795486781569b9bb9548cbed",
@@ -130,5 +196,77 @@
     "born_boundary_interior": "de3ee3fd10a17484bb00dd262be91475c45729e04d4ed281c9820fdff6b01efd"
   },
   "goal_achieved": false,
-  "decision": "Continue targeted original-equation null verification before a full sweep."
+  "decision": "Continue toward the first coating/substrate physical null and wave minimum; a full sweep remains premature.",
+  "previous_evidence_sha256": "c19296a7a43c021adef4e7ff215c8fe28335634f4d2ec72140a34c90f92545fd",
+  "matched_null_phase_wall_seconds": 906.79,
+  "matched_comparison": {
+    "bulk32_tesla": 0.4734006063837631,
+    "bulk40_tesla": 0.4745971179996854,
+    "observed_null_field_shift_percent": 0.25274822207397296,
+    "coating_background_tesla": 0.49464161972276205,
+    "background_minus_bulk_null_tesla": 0.020044501723076646,
+    "scope": "Field difference between a saved background and a fixed-wave bulk near-null. Not Bsh enhancement or an error bound."
+  },
+  "coating_map_observations": [
+    {
+      "qs": 0.0,
+      "wave": 0.05,
+      "outward_map_relative_asymmetry": 1.8285747070143018e-14,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    },
+    {
+      "qs": 9.0,
+      "wave": 0.05,
+      "outward_map_relative_asymmetry": 0.02843653893381997,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    },
+    {
+      "qs": 0.0,
+      "wave": 0.1,
+      "outward_map_relative_asymmetry": 3.007240551347852e-14,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    },
+    {
+      "qs": 9.0,
+      "wave": 0.1,
+      "outward_map_relative_asymmetry": 0.02715337201335823,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    },
+    {
+      "qs": 0.0,
+      "wave": 0.2,
+      "outward_map_relative_asymmetry": 7.756461272471438e-15,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    },
+    {
+      "qs": 9.0,
+      "wave": 0.2,
+      "outward_map_relative_asymmetry": 0.014528997893183095,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    },
+    {
+      "qs": 0.0,
+      "wave": 0.8,
+      "outward_map_relative_asymmetry": 6.476320535505121e-17,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    },
+    {
+      "qs": 9.0,
+      "wave": 0.8,
+      "outward_map_relative_asymmetry": 0.0004523270474669402,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    },
+    {
+      "qs": 0.0,
+      "wave": 0.4,
+      "outward_map_relative_asymmetry": 5.684461333267727e-15,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    },
+    {
+      "qs": 9.0,
+      "wave": 0.4,
+      "outward_map_relative_asymmetry": 0.00345844932513062,
+      "scope": "Algebraic asymmetry after orienting the outer magnetic row outward. Not an energy-Hessian or field-error claim; maps remain unsymmetrized."
+    }
+  ]
 }
