@@ -115,8 +115,48 @@ class CellStackTests(unittest.TestCase):
     def test_study_cli_help_has_no_conflicting_options(self):
         result=subprocess.run([sys.executable,str(ROOT/'cell_stack_pilot.py'),'--help'],capture_output=True,text=True)
         self.assertEqual(result.returncode,0,result.stderr)
-        for option in ['--comparison','--critical','--nb-reference','--coating-q']:
+        for option in ['--comparison','--critical','--nb-reference','--coating-q','--nb-controls','--stack-refined']:
             self.assertIn(option,result.stdout)
+
+    def test_refined_upper_seed_preserves_pilot_and_reconverges(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            study=load('cell_stack_pilot')
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory)
+            for name in ['born_coating_depth64_corrected.json','cell_stack_pilot.json',
+                         'cell_stack_comparison.json','born_cell.py','cell_stack.py','cell_stack_pilot.py']:
+                shutil.copyfile(ROOT/name,target/name)
+            prior=(target/'cell_stack_pilot.json').read_bytes()
+            study.__file__=str(target/'cell_stack_pilot.py')
+            with patch.object(coupled.Stack,'solve',side_effect=RuntimeError('test stop')) as solve:
+                with self.assertRaisesRegex(RuntimeError,'test stop'):study.main(True)
+            qs,seed=solve.call_args.args
+            self.assertEqual(qs,10.65)
+            self.assertEqual(seed.shape,(120,))
+            self.assertTrue(np.isfinite(seed).all())
+            self.assertEqual((target/'cell_stack_pilot.json').read_bytes(),prior)
+            saved=json.loads((target/'cell_stack_refined.json').read_text())
+            self.assertEqual(len(saved['cases']),1)
+            self.assertEqual(saved['cases'][0]['failure'],'test stop')
+            self.assertNotIn('field_tesla',saved['cases'][0])
+
+    def test_figure_denominator_is_temperature_dependent_not_headline_bc0(self):
+        stability=load('stability');bcs=load('bcs_reference')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,
+                                    'stability':stability,'bcs_reference':bcs}):
+            study=load('cell_stack_pilot')
+            units=study.nb_reference_units(.2749294611719659)
+        self.assertAlmostEqual(units['bc_temperature_over_bc0'],.956800107564,places=8)
+        self.assertAlmostEqual(units['independent_matsubara_ratio'],
+                               units['bc_temperature_over_bc0'],places=7)
+        self.assertAlmostEqual(units['field_over_bc0'],1.37464730586,places=9)
+        self.assertAlmostEqual(units['field_over_bc_temperature'],1.43671316,places=7)
+        # A historical receipt's headline approximation is not an acceptance target.
+        stale={'reference_field_over_bc0':1.44}
+        self.assertGreater(abs(units['field_over_bc0']/stale['reference_field_over_bc0']-1),.04)
+        self.assertLess(abs(units['field_over_bc_temperature']/1.44-1),.003)
+        self.assertNotIn('passed',units)
 
     def test_spectrum_preserves_double_negative_modes_and_asymmetry(self):
         matrix=np.diag([-2.,-1.,3.]);result=coupled.spectrum(matrix,np.ones(3))
