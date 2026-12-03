@@ -1,0 +1,31 @@
+{
+  "scope": "Completed fixed-field coarse screen plus interrupted focused refinement; no global Bsh or material enhancement.",
+  "screen_monitor": {
+    "exit_code": 0,
+    "monotonic_seconds": 1690.8163479159998,
+    "peak_group_rss_bytes": 106561536,
+    "stop_reason": null,
+    "owned_pgid": 8959
+  },
+  "fine_monitor": {
+    "exit_code": -15,
+    "monotonic_seconds": 923.22706325,
+    "peak_group_rss_bytes": 675889152,
+    "stop_reason": "memory pressure",
+    "owned_pgid": 46556
+  },
+  "charged_stage_monotonic_seconds": 2614.0434111659997,
+  "phase_cap_seconds": 7200,
+  "remaining_seconds": 4585.956588834,
+  "fine_status": "Interrupted by macOS warning pressure; d250_g2 background, uniform/endpoints and six Nb finite waves complete. Remaining waves, d250_g1 refinement and angular control unexecuted.",
+  "checks": {
+    "focused": "34 tests passed in 5.430s",
+    "screen_integrity": "Embedded protocol hash and all completed spectral diagnostics verified finite",
+    "full_gate": "Pending remote CI"
+  },
+  "figure_python": "import json\nfrom pathlib import Path\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nfrom matplotlib.patches import Rectangle\nroot=Path('research/srf')\nfig,ax=plt.subplots(figsize=(9,4.8))\nlabels=[['Unresolved\\ntime budget','Reused baseline\\nfull sampled band positive','Coarse positive\\n6 probes'],['Unresolved\\ntime budget','Unresolved\\nNewton line search','Coarse positive\\npartial fine positive*']]\nfor row in range(2):\n for col in range(3):\n  color='#d9e1e6' if 'Unresolved' in labels[row][col] else '#b3d9cf'\n  ax.add_patch(Rectangle((col,row),1,1,facecolor=color,edgecolor='white',lw=3))\n  ax.text(col+.5,row+.5,labels[row][col],ha='center',va='center',fontsize=10)\nax.set(xlim=(0,3),ylim=(0,2),xticks=[.5,1.5,2.5],xticklabels=['150 nm','186.711 nm','250 nm'],yticks=[.5,1.5],yticklabels=['Gamma; ell/xi = 0.5075','2 Gamma; ell/xi = 0.2537'],xlabel='Coating thickness',title='Exploratory survival screen at 539.596 mT, 1.85 K')\nax.invert_yaxis();ax.tick_params(length=0)\nfor spine in ax.spines.values():spine.set_visible(False)\nfig.text(.03,.02,'New screen: 16/32 cells, 8x16 angles. *24/48 cells, 16x32 angles: uniform, endpoints and six Nb waves positive;\\nremaining Nb/coating waves not run before memory-pressure stop. Positive samples are not Bsh thresholds.',fontsize=9)\nfig.tight_layout(rect=(0,.12,1,1));fig.savefig(root/'exploratory_map.png',dpi=170)\n",
+  "artifacts": {
+    "exploratory_screen.json": "b7a1ab26eb857cf8676135bc3322062a632ff0b85b07b6268bb6b94bc1164ff4",
+    "exploratory_fine.json": "d853d691c2de6dbb289d135ecdfb2e51f0ab329b41bccf447be27e03d094538c"
+  }
+}
