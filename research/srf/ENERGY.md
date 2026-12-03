@@ -1,3 +1,5 @@
+> **Update, 3 December:** the conservative539.596 mT baseline now passes all16 sampled finite waves, both endpoints and coupled uniform response on24/48 cells and16x32 angles. The doubled-rate contrast remains unresolved after a trial-backtracking correction and resource interruption. [Latest complete evidence and next step](CONSERVATIVE.md).
+
 # Response controls and the next scientific comparison
 
 **Decision: continue, with a conservative full-wave comparison before precision root tuning or a thickness/disorder map.** Angular and depth changes independently reverse a near-crossing mode. A surface-resolved bulk coating remains unstable below the previously positive selected-mode multilayer state. Global stability and a validated enhancement remain open. Milestone 2 stays frozen; no archival.
@@ -25,7 +27,7 @@ This preserves the nonzero-wave interface sector. It differs from the physical c
 
 **Physical qualification and limits.** Same 1.85 K, 186.710991 nm ideal coating, conserving Born Gamma=3.095321319, ell/xi=.5075: finite scattering, not a strict dirty-limit material prediction. Previous independent Gibbs-action controls match the small nonuniform zero-wave Hessian within 4.14e-8; freezing Born feedback fails by .124698. Homogeneous energy/normal/Anderson/current-reversal controls and finite-wave Fourier/RK4 controls retain their scope. Energy/current conventions follow [Lin–Gurevich](https://arxiv.org/html/1202.5513) and the conserving [Born functional](https://arxiv.org/html/1909.00992); the calibrated work-density ratio is (Bc_coat/Bc_Nb)^2=7.29. These controls do not validate the actual nonlinear 2D candidate action, other spatial sectors, strong coupling, anisotropy, defects, realistic interfaces or RF performance.
 
-**Next decisive step.** Qualify a conservative approximately 540 mT multilayer point over the refined wave envelope, with both bulk controls; then test one stronger-scattering contrast before a map. Use the inexpensive long-wave endpoint alongside finite-wave competitors. The original goal remains validated Bsh(d,ell) with numerical sensitivity and public reproduction; these controls do not achieve it or bound publication time.
+**Next decisive step (updated).** The conservative sampled envelope and both bulk witnesses are now checked; finish the unresolved stronger-scattering contrast before a map, as recorded in CONSERVATIVE.md. Use the inexpensive long-wave endpoint alongside finite-wave competitors. The original goal remains validated Bsh(d,ell) with numerical sensitivity and public reproduction; these controls do not achieve it or bound publication time.
 
 **Replay and cost.** Python 3.13.12/NumPy 2.2.6, one worker, both BLAS thread limits 1; no setup changes. The three new JSON files (`cell_resolution_split`, `cell_bulk_surface_control`, `cell_angles24`) embed exact `protocol_python`. In a copied checkout:
 

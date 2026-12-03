@@ -18,7 +18,7 @@ def load(name):
     spec=importlib.util.spec_from_file_location(name,ROOT/(name+'.py'))
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
 born=load('born_cell');film=load('cell_film')
-with patch.dict(sys.modules,{'cell_film':film}):coupled=load('cell_stack')
+with patch.dict(sys.modules,{'cell_film':film,'born_cell':born}):coupled=load('cell_stack')
 
 
 class CellStackTests(unittest.TestCase):
@@ -88,6 +88,36 @@ class CellStackTests(unittest.TestCase):
     def test_layer_domain_boundaries(self):
         for layers in [[],[(None,[.1],1.,.1)],[(None,[.1,.2],0.,.1)],[(None,[.1,.2],1.,-.1)]]:
             with self.assertRaises(ValueError):coupled.Background(layers)
+
+    def test_failed_inner_born_trial_is_backtracked_and_reconverged(self):
+        model=self.model();seed=np.r_[np.ones(6),np.linspace(.19,.01,6)]
+        expected=model.solve(.2,seed);assemble=model.assemble;states=[]
+        def evaluated(state,qs):
+            states.append(state.copy())
+            if len(states)==2:raise born.BornConvergenceError('Cell Born line search failed.')
+            return assemble(state,qs)
+        with patch.object(model,'assemble',side_effect=evaluated):result=model.solve(.2,seed)
+        np.testing.assert_allclose(states[2]-seed,(states[1]-seed)/2,atol=1e-15)
+        np.testing.assert_allclose(result['state'],expected['state'],atol=2e-8)
+        self.assertLess(result['history'][-1],2e-8)
+        self.assertGreater(np.max(abs(result['state']-seed)),1e-4)
+
+    def test_inner_failure_does_not_hide_invalid_seed_or_unrelated_error(self):
+        model=self.model();seed=np.r_[np.ones(6),np.linspace(.19,.01,6)]
+        with patch.object(model,'assemble',side_effect=born.BornConvergenceError('invalid seed')):
+            with self.assertRaisesRegex(born.BornConvergenceError,'invalid seed'):model.solve(.2,seed)
+        first=model.assemble(seed,.2)
+        for error in [RuntimeError('unrelated error'),ValueError('invalid inputs')]:
+            with patch.object(model,'assemble',side_effect=[first,error]):
+                with self.assertRaisesRegex(type(error),str(error)):model.solve(.2,seed)
+
+    def test_all_inner_trials_failing_never_returns_a_stale_profile(self):
+        model=self.model();seed=np.r_[np.ones(6),np.linspace(.19,.01,6)]
+        first=model.assemble(seed,.2);failure=born.BornConvergenceError('trial failed')
+        with patch.object(model,'assemble',side_effect=[first]+[failure]*12) as assemble:
+            with self.assertRaisesRegex(RuntimeError,'Coupled cell Newton line search failed'):
+                model.solve(.2,seed)
+        self.assertEqual(assemble.call_count,13)
 
     def test_failed_reconvergence_never_promotes_stale_seed_or_blocks_other_materials(self):
         stability=load('stability')
