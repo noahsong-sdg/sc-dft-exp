@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-02",
+  "base_commit": "5ad0627dade3f6623f011af946db81682f2d121e",
+  "decision": "Continue to global first-loss search and joint convergence; no accepted global Bsh or material enhancement.",
+  "runs": [
+    {
+      "name": "initial_scalar_wave",
+      "wall_seconds": 6.62,
+      "user_seconds": 6.39,
+      "system_seconds": 0.1,
+      "peak_rss_bytes": 199966720,
+      "swaps": 0,
+      "exit_code": 0
+    },
+    {
+      "name": "coupled_action",
+      "wall_seconds": 31.1,
+      "user_seconds": 30.43,
+      "system_seconds": 0.23,
+      "peak_rss_bytes": 196558848,
+      "swaps": 0,
+      "exit_code": 0
+    },
+    {
+      "name": "richardson_control",
+      "wall_seconds": 15.92,
+      "user_seconds": 15.7,
+      "system_seconds": 0.09,
+      "peak_rss_bytes": 186089472,
+      "swaps": 0,
+      "exit_code": 0
+    },
+    {
+      "name": "final_energy_replay",
+      "wall_seconds": 15.29,
+      "user_seconds": 15.15,
+      "system_seconds": 0.08,
+      "peak_rss_bytes": 183943168,
+      "swaps": 0,
+      "exit_code": 0
+    },
+    {
+      "name": "local_wave_refinement",
+      "wall_seconds": 363.13,
+      "user_seconds": 358.93,
+      "system_seconds": 3.05,
+      "peak_rss_bytes": 77463552,
+      "swaps": 0,
+      "exit_code": 0
+    }
+  ],
+  "total_recorded_study_wall_seconds": 432.06,
+  "peak_rss_bytes": 199966720,
+  "scope_of_cost": "Named timed protocols include repeated qualification revisions. Preliminary short interactive probes and tests are not included; no exact end-to-end session cost is claimed.",
+  "local_wave": 0.6488131428685605,
+  "positive_field_tesla": 0.4994674525316309,
+  "negative_field_tesla": 0.4995905807941045,
+  "physical_limits": "Direct nonuniform trace-action curvature tested at zero wave on a small coupled system; finite-wave continuum convergence tested in homogeneous slabs. No direct two-dimensional nonlinear energy at the actual candidate, no globally minimized or continuum-converged Bsh.",
+  "compaction": {
+    "cell_energy_reference.json": {
+      "original_pretty_sha256": "b3b5b48388a1bfd8fb45b8f3daa635d25b5b3dcd23d15635b05421d0f5fa5901",
+      "compact_sha256": "212a666fd5e5ddbec826caa331eae6a7d30cf753d0f6df5948fb2c43f584ec18",
+      "original_bytes": 21118,
+      "compact_bytes": 12556
+    },
+    "cell_coating_minimum.json": {
+      "original_pretty_sha256": "6f9ebb339067d7bdbfb707a135ab806115279e0d47d8ee565d49559621b33df7",
+      "compact_sha256": "3d0361144b9f3619b06f02efb247faf63dc76e41f90d3879cd1c243f6a37399e",
+      "original_bytes": 63535,
+      "compact_bytes": 40807
+    }
+  },
+  "additional_source_sha256": {
+    "cell_film.py": "8bd5032d8fee865feda4e19d8e121ba635ca169a6f6cf373fb7fbc9ad6441662",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "checks": {
+    "energy_regressions": "python -m unittest discover -s research -p test_srf_energy_reference.py -v:6 passed in0.461 s",
+    "cell_regressions": "python -m unittest discover -s research -p test_srf_*cell*.py -v:28 passed in3.170 s",
+    "moment": "python research/moment_refinement.py:passed",
+    "compilation": "python -m py_compile research/srf/fourier_born_reference.py research/srf/cell_stack_pilot.py research/test_srf_energy_reference.py research/test_srf_cell_stack.py:passed",
+    "diff": "git diff --check:passed",
+    "source_pins": "All directly recorded study sources match the final implementation. Compaction preserves all values and reconstructs original hashes.",
+    "full_gate": "Required Linux full suite/native fixtures and moment replay pending on public commit; final status is recorded on the public PR.",
+    "initial_failure": "Initial uniform-curvature test failed by5.816e-7 at step5e-4. Error decreased from2.327e-6 by a factor4 upon halving step, demonstrating central mixed-derivative truncation. Richardson extrapolation resolves it without loosening the threshold.",
+    "exploratory_warning": "An initial uncommitted spatial projection using NumPy matmul emitted floating-point warnings despite finite outputs. Final protocol uses explicit einsum projections; final timed runs emitted no warnings. No invalid result was accepted."
+  }
+}

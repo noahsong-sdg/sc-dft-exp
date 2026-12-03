@@ -1,3 +1,5 @@
+> **Subsequent thermodynamic and local-wave controls:** [energy and refined-wave study](ENERGY.md). Prior observations below retain their original scope.
+
 # Coating wave competition — 2 December 2026
 
 **Decision: continue this candidate, before any thickness/ell sweep.** The tested multilayer/bulk separation survives separate bulk depth and angle refinement. This is not a global Bsh enhancement. Same model:1.85 K,186.710991 nm coating, Gamma=3.095321319, ell/xi=.5075 (finite scattering, not a strict dirty-limit material prediction). Milestone2 remains frozen; no archival.

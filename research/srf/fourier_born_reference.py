@@ -83,3 +83,70 @@ def response(gap,q,gamma,omega,weights,bulk,normal_wave,parallel_wave,
             result[row]-=math.sqrt(6)*frequency_weight*np.einsum(
                 'v,v,vc->c',weight,velocity,dg[:,2,:].imag)
     return result
+
+
+def free_energy(gap,q,gamma,omega,weights,bulk,polar=96):
+    """Homogeneous conserving Born energy relative to the normal state.
+
+    F/(2 N(0) Delta0**2), with the same positive Matsubara energy weights
+    as response(). This is the stationary scalar reduction of Lin/Gurevich
+    Eq.30 and the Born generating functional (Virtanen et al. Eq.22).
+    dF/dgap = gap residual; dF/dq = -pi/(2 sqrt(6))*current.
+    No cell transport, tangent, or integration of a solver residual is used.
+    """
+    omega=np.asarray(omega,dtype=float);weights=np.asarray(weights,dtype=float)
+    if (not np.isfinite([gap,q,gamma,bulk]).all() or min(gap,gamma)<0 or bulk<=0
+        or omega.ndim!=1 or not len(omega) or weights.shape!=omega.shape
+        or not np.isfinite([omega,weights]).all() or min(omega)<=0
+        or min(weights)<=0 or polar<2):
+        raise ValueError('Nonnegative gap/rate and positive finite energy rule required.')
+    if gap==0:return 0.
+    velocity,angular_weight=np.polynomial.legendre.leggauss(polar)
+    total=0.
+    for om,w in zip(omega,weights):
+        s,d=equilibrium(gap,q,gamma,om)
+        z=s+1j*math.pi*q*velocity/2;energy=np.sqrt(z*z+d*d)
+        # E-z=d^2/(E+z) avoids ultraviolet subtraction of two large energies.
+        electronic=np.dot(angular_weight/2,(d*d/(energy+z)).real)
+        born=((s-om-gamma)**2+(d-gap)**2)/(2*gamma) if gamma else 0.
+        total+=w*(gap*gap/(2*math.hypot(om,bulk))-electronic+born)
+    return float(total)
+
+
+def specular_free_energy(gap,q,widths,omega,gamma,sigma,bulk,polar=8,azimuths=16):
+    """One-frequency nonuniform slab energy from Andreev transfer eigenvalues.
+
+    Sigma is the stationary cell Born self-energy, shape (2,N), not a tangent.
+    The closed reflected orbit has spectral energy pi*mu*log|lambda_max|.
+    Full azimuthal quadrature and matrix exponentials are independent of the
+    Riccati orbit, cell Green averages, and their implicit response vertex.
+    """
+    gap,q,widths=[np.asarray(v,dtype=float) for v in (gap,q,widths)]
+    sigma=np.asarray(sigma,dtype=float);n=len(gap)
+    if (gap.ndim!=1 or not n or q.shape!=gap.shape or widths.shape!=gap.shape
+        or sigma.shape!=(2,n) or not np.isfinite([gap,q,widths]).all()
+        or not np.isfinite(sigma).all() or min(gap)<=0 or min(widths)<=0
+        or not np.isfinite([omega,gamma,bulk]).all() or min(omega,bulk)<=0
+        or gamma<0 or polar<2 or azimuths<4 or min(omega+sigma[0])<=0
+        or min(gap+sigma[1])<=0 or (gamma==0 and np.any(sigma))):
+        raise ValueError('Positive finite slab, gap, frequency and compatible self-energy required.')
+    mu,weight=np.polynomial.legendre.leggauss(polar)
+    mu=np.repeat((mu+1)/2,azimuths);weight=np.repeat(weight/(4*azimuths),azimuths)
+    phi=np.tile(2*np.pi*(np.arange(azimuths)+.5)/azimuths,polar)
+    vy=np.sqrt(1-mu*mu)*np.cos(phi)
+    product=np.broadcast_to(np.eye(2,dtype=complex),(len(mu),2,2)).copy()
+    logarithm=np.zeros(len(mu))
+    for i in [*range(n),*range(n-1,-1,-1)]:
+        z=omega+sigma[0,i]+1j*np.pi*q[i]*vy/2;d=gap[i]+sigma[1,i]
+        energy=np.sqrt(z*z+d*d);argument=energy*widths[i]/(np.pi*mu)
+        t=np.tanh(argument)/energy
+        matrix=np.empty_like(product);matrix[:,0,0]=1-z*t;matrix[:,1,1]=1+z*t
+        matrix[:,0,1]=matrix[:,1,0]=d*t
+        product=np.einsum('vij,vjk->vik',matrix,product)
+        scale=np.max(abs(product),axis=(1,2));product/=scale[:,None,None]
+        logarithm+=np.log(scale)+argument.real+np.log(abs(1+np.exp(-2*argument)))-np.log(2)
+    logarithm+=np.log(np.max(abs(np.linalg.eigvals(product)),axis=1))
+    spectral=np.dot(weight,np.pi*mu*logarithm-2*np.dot(widths,omega+sigma[0]))
+    counter=np.dot(widths,gap*gap/(2*math.hypot(omega,bulk)))
+    born=np.dot(widths,((sigma[0]-gamma)**2+sigma[1]**2)/(2*gamma)) if gamma else 0.
+    return float(counter-spectral+born)

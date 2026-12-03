@@ -18,7 +18,7 @@ def load(name):
     spec=importlib.util.spec_from_file_location(name,ROOT/(name+'.py'))
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);return module
 born=load('born_cell');film=load('cell_film')
-with patch.dict(sys.modules,{'cell_film':film}):coupled=load('cell_stack')
+with patch.dict(sys.modules,{'cell_film':film,'born_cell':born}):coupled=load('cell_stack')
 
 
 class CellStackTests(unittest.TestCase):
@@ -89,6 +89,36 @@ class CellStackTests(unittest.TestCase):
         for layers in [[],[(None,[.1],1.,.1)],[(None,[.1,.2],0.,.1)],[(None,[.1,.2],1.,-.1)]]:
             with self.assertRaises(ValueError):coupled.Background(layers)
 
+    def test_failed_inner_born_trial_is_backtracked_and_reconverged(self):
+        model=self.model();seed=np.r_[np.ones(6),np.linspace(.19,.01,6)]
+        expected=model.solve(.2,seed);assemble=model.assemble;states=[]
+        def evaluated(state,qs):
+            states.append(state.copy())
+            if len(states)==2:raise born.BornConvergenceError('Cell Born line search failed.')
+            return assemble(state,qs)
+        with patch.object(model,'assemble',side_effect=evaluated):result=model.solve(.2,seed)
+        np.testing.assert_allclose(states[2]-seed,(states[1]-seed)/2,atol=1e-15)
+        np.testing.assert_allclose(result['state'],expected['state'],atol=2e-8)
+        self.assertLess(result['history'][-1],2e-8)
+        self.assertGreater(np.max(abs(result['state']-seed)),1e-4)
+
+    def test_inner_failure_does_not_hide_invalid_seed_or_unrelated_error(self):
+        model=self.model();seed=np.r_[np.ones(6),np.linspace(.19,.01,6)]
+        with patch.object(model,'assemble',side_effect=born.BornConvergenceError('invalid seed')):
+            with self.assertRaisesRegex(born.BornConvergenceError,'invalid seed'):model.solve(.2,seed)
+        first=model.assemble(seed,.2)
+        for error in [RuntimeError('unrelated error'),ValueError('invalid inputs')]:
+            with patch.object(model,'assemble',side_effect=[first,error]):
+                with self.assertRaisesRegex(type(error),str(error)):model.solve(.2,seed)
+
+    def test_all_inner_trials_failing_never_returns_a_stale_profile(self):
+        model=self.model();seed=np.r_[np.ones(6),np.linspace(.19,.01,6)]
+        first=model.assemble(seed,.2);failure=born.BornConvergenceError('trial failed')
+        with patch.object(model,'assemble',side_effect=[first]+[failure]*12) as assemble:
+            with self.assertRaisesRegex(RuntimeError,'Coupled cell Newton line search failed'):
+                model.solve(.2,seed)
+        self.assertEqual(assemble.call_count,13)
+
     def test_failed_reconvergence_never_promotes_stale_seed_or_blocks_other_materials(self):
         stability=load('stability')
         with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
@@ -116,7 +146,7 @@ class CellStackTests(unittest.TestCase):
     def test_study_cli_help_has_no_conflicting_options(self):
         result=subprocess.run([sys.executable,str(ROOT/'cell_stack_pilot.py'),'--help'],capture_output=True,text=True)
         self.assertEqual(result.returncode,0,result.stderr)
-        for option in ['--comparison','--critical','--nb-reference','--coating-q','--nb-controls','--stack-refined','--coating-search','--coating-controls','--coating-resume','--coating-bulk']:
+        for option in ['--comparison','--critical','--nb-reference','--coating-q','--nb-controls','--stack-refined','--coating-search','--coating-controls','--coating-resume','--coating-bulk','--energy-reference','--coating-minimum']:
             self.assertIn(option,result.stdout)
 
     def test_refined_upper_seed_preserves_pilot_and_reconverges(self):
@@ -199,6 +229,30 @@ class CellStackTests(unittest.TestCase):
             (target/'cell_coating_search_initial.json').write_text(json.dumps(dict(cases=[prior],source_sha256=pins)))
             with patch.dict(sys.modules,{'cell_stack':coupled}):
                 with self.assertRaisesRegex(ValueError,'different scientific inputs'):study.coating_search(resume=True)
+
+    def test_minimum_failure_preserves_existing_brackets(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            study=load('cell_stack_pilot')
+        with tempfile.TemporaryDirectory() as directory:
+            target=Path(directory)
+            names=['born_coating_depth64_corrected.json','cell_stack_pilot.json',
+                   'cell_stack_comparison.json','cell_stack_critical.json','cell_coating_band.json',
+                   'cell_coating_upper.json','cell_coating_search.json','born_cell.py',
+                   'cell_stack.py','cell_stack_pilot.py']
+            for name in names:shutil.copyfile(ROOT/name,target/name)
+            parents={name:(target/name).read_bytes() for name in names if name.endswith('.json')}
+            study.__file__=str(target/'cell_stack_pilot.py')
+            with patch.object(coupled.Background,'solve',side_effect=RuntimeError('fresh minimum failed')):
+                with patch.dict(sys.modules,{'cell_stack':coupled}),contextlib.redirect_stdout(io.StringIO()):
+                    study.coating_search(bulk_only=True,minimum=True)
+            saved=json.loads((target/'cell_coating_minimum.json').read_text())
+            self.assertNotIn('parabolic_wave_proposal',saved)
+            for case in saved['cases']:
+                self.assertEqual(case['modes'],[])
+                self.assertNotIn('field_tesla',case)
+                self.assertEqual(case['failure'],'fresh minimum failed')
+            for name,content in parents.items():self.assertEqual((target/name).read_bytes(),content)
 
     def test_wave_crossings_ignore_positive_small_eigenvalues_and_coordinate_scaling(self):
         stability=load('stability')

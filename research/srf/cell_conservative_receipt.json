@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-03",
+  "source_parent_commit": "f1c9d68fe63c001beabbdd68336f3de388cdb2b3",
+  "decision": "Continue the scientific comparison; do not start a thickness/disorder map. Baseline survives the sampled envelope; stronger-scattering robustness is unresolved.",
+  "model": {
+    "temperature_kelvin": 1.85,
+    "coating_cells": 24,
+    "nb_cells": 48,
+    "polar": 16,
+    "azimuths": 32,
+    "coating_gamma": 3.095321319166544,
+    "thickness_nm": 186.71099075780822,
+    "field_tesla": 0.5395962110542112,
+    "interface_field_tesla": 0.27257724426100605,
+    "transport_kappa": 0.7310923627802507
+  },
+  "baseline": {
+    "finite_wave_probes": 16,
+    "nonzero_wave_endpoints": 2,
+    "physical_uniform_positive": true,
+    "residual": 9.024256897305349e-10,
+    "diagnostic_maxima": {
+      "asymmetry": 3.3074875994952866e-16,
+      "eigen_residual": 4.0751413745224174e-12,
+      "max_imag": 0.0,
+      "ward_defect": 2.6711965972481266e-13
+    },
+    "bulk_coating_negative_witness_tesla": 0.5040176871703631,
+    "bulk_nb_negative_witness_tesla": 0.27485347514926683,
+    "tested_state_field_separation_tesla": 0.03557852388384808
+  },
+  "scattering_contrast": {
+    "gamma_factor": 2,
+    "first_attempt": "Cell Born line search failed during an outer Newton trial; no qualified result.",
+    "retry": "Passed the formerly failing trial after trial-only Born backtracking; memory guard interrupted before a converged background. No physical sign inferred."
+  },
+  "solver_fix": "Typed inner-convergence error is backtracked only for trial states; initial/unrelated/all-trial failures remain explicit. Equations and tolerances unchanged.",
+  "verification": {
+    "focused_command": "OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python -m unittest research.test_srf_cell_stack research.test_srf_born_cell -q",
+    "focused_tests": 31,
+    "focused_seconds": 7.168,
+    "result": "passed",
+    "historical_and_current_source_pins": "verified",
+    "embedded_protocol_compilation": "passed",
+    "baseline_geometry_and_spectra": "passed",
+    "linux_gate": "Public PR records the final gate.",
+    "field_units": "Imported transport KAPPA, not GL kappa; reconstructed surface field matches saved field within 1e-12 T and interface field recomputes to 0.27257724426100606 T."
+  },
+  "resources": {
+    "hardware": "Apple M5; 32 GiB physical RAM",
+    "environment": "Existing Python 3.9.6, NumPy 2.0.2; no installation",
+    "workers": 1,
+    "blas_threads": 1,
+    "charged_monotonic_seconds": 4053.4415295839995,
+    "phase_cap_seconds": 5400,
+    "remaining_seconds": 1346.5584704160005,
+    "main_completed_process": {
+      "exit_code": 1,
+      "real_seconds": 25017.62,
+      "user_seconds": 2973.9,
+      "system_seconds": 22.74,
+      "peak_rss_bytes": 734691328,
+      "swaps": 0
+    },
+    "interrupted_attempts": [
+      {
+        "exit_code": -15,
+        "wall_seconds": 316.65863225,
+        "peak_group_rss_bytes": 626163712,
+        "stop_reason": "Owned job stopped: group bytes=623427584, pressure=2, elapsed=316.7",
+        "owned_pgid": 43443
+      },
+      {
+        "exit_code": -15,
+        "wall_seconds": 697.9523667919999,
+        "peak_group_rss_bytes": 714080256,
+        "stop_reason": "Owned job stopped: group bytes=551682048, pressure=2, elapsed=698.0",
+        "owned_pgid": 20912
+      }
+    ],
+    "peak_observed_rss_bytes": 734691328,
+    "partial_cpu_and_swap_totals": "Unknown for signal-terminated attempts, not reported as zero.",
+    "historical_budgets_reset": false,
+    "brave_and_unrelated_workloads": "Untouched; only owned science groups stopped.",
+    "setup_changes": "None",
+    "disk_reserve": "21 GiB observed before final verification."
+  },
+  "limitations": [
+    "No continuous/global wave minimum or rigorous mesh/angular/frequency/domain error bound.",
+    "Negative bulk witnesses are not converged first-loss thresholds or global upper bounds.",
+    "Original validated Bsh(d,ell), material accuracy, other spatial sectors, and RF performance remain open.",
+    "No converged doubled-rate state; failed/partial trials are not physical instability evidence."
+  ],
+  "plot_python": "\"\"\"Display measured layer-sector spectra; connecting lines are not error bounds.\"\"\"\nimport json\nfrom pathlib import Path\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nroot=Path('research/srf');d=json.loads((root/'cell_conservative.json').read_text())\nfig,axes=plt.subplots(1,2,figsize=(10,4.5),constrained_layout=True)\ncolors=['#2369ad','#cc641b']\nfor layer,ax in enumerate(axes):\n for c,color in zip(d['cases'],colors):\n  if 'field_tesla' not in c:continue\n  pts=[v for v in c.get('modes',[]) if v['layer']==layer]\n  ends=[v for v in c.get('endpoints',[]) if v['layer']==layer]\n  name='baseline' if c['label']=='stack_baseline' else 'doubled Born rate'\n  label=f\"{name}: {1000*c['field_tesla']:.3f} mT\"\n  if pts:ax.plot([v['wave'] for v in pts],[v['lowest_real'] for v in pts],'o-',color=color,ms=4,lw=1,label=label)\n  if ends:ax.plot([0],[ends[0]['lowest_real']],'s',color=color,ms=5,label=None if pts else label)\n ax.axhline(0,color='#444444',lw=.8)\n ax.set_xscale('symlog',linthresh=.03125,base=2)\n ax.set_yscale('symlog',linthresh=.001)\n ax.set_xticks([0,.03125,.125,.5,1,2,4],['0+','.031','.125','.5','1','2','4'])\n ax.set_xlim(0,4.4)\n ax.set_xlabel('in-plane wave $k\\\\xi_0$ in this material')\n ax.set_ylabel('lowest work-weighted eigenvalue')\n ax.set_title('Coating sector' if layer==0 else 'Clean-Nb sector')\n ax.grid(alpha=.18);ax.legend(fontsize=8,loc='best')\nfig.suptitle('Fixed-thickness model: sampled magnetic stability',fontsize=13)\nfig.text(.5,-.04,'Squares: nonzero-wave limit, distinct from physical uniform mode. Lines guide the eye; no continuous-wave or error bound.',ha='center',fontsize=8)\nfig.savefig(root/'cell_conservative_spectra.png',dpi=170,bbox_inches='tight');plt.close(fig)\n",
+  "artifacts_sha256": {
+    "cell_conservative.json": "481a8f76843857ff313b78c54bca2f134e1955063456c603c68812027a9c4bed",
+    "cell_scattering_retry.json": "6d05f42227956777f80aeedd81a08da62461ece94d96cb3d6d20f2773893c5b0",
+    "cell_conservative_interrupted.json": "d3918aaee1aa5894bce6479186877441564d86aa9013d04cda565fa2e8983ae9",
+    "cell_conservative_plan.json": "7873c28fb886c6d54e80802ed2bc395c837107ccc6950a7d7740cb169cb9b75e",
+    "cell_conservative_spectra.png": "00ef42ff9672b0e431cdddf485cbd1a75a698a5ce40d5de5019043e273c4e6d0"
+  }
+}

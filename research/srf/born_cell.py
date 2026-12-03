@@ -8,6 +8,10 @@ This is a frequency kernel, not yet a magnetic-stability solver.
 import numpy as np
 
 
+class BornConvergenceError(RuntimeError):
+    """The inner self-consistent Born solve did not converge."""
+
+
 def angles(polar, azimuths):
     mu, w = np.polynomial.legendre.leggauss(polar)
     # Reflection phi -> 2*pi-phi leaves vy (the only azimuthal input) equal.
@@ -188,8 +192,8 @@ def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16):
             test = _bare(gap,q,widths,omega,trial,0.,mu,vy,weight)[0]
             if np.max(abs(trial-gamma*test[[2,0]].real)) < norm:
                 sigma = trial; break
-        else: raise RuntimeError('Cell Born line search failed.')
-    else: raise RuntimeError('Cell Born background did not converge.')
+        else: raise BornConvergenceError('Cell Born line search failed.')
+    else: raise BornConvergenceError('Cell Born background did not converge.')
     if wave!=0: values = _bare(gap,q,widths,omega,sigma,wave,mu,vy,weight)
     mean,kernel,jy,flux,current,flux_jump = values
     external = np.r_[np.arange(n,2*n),np.arange(3*n,5*n-1)]

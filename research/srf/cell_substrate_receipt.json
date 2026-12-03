@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-02",
+  "question": "Does the multilayer candidate survive substrate wave competition and joint depth/angle controls?",
+  "decision": "Continue; selected joint modes survive, but long-wave crossing intervals shift and global/convergence gates remain open.",
+  "source_commit": "7a29661a60dccc51d1cbff6458b64aaf61c73a68",
+  "production_code_changed": false,
+  "workers": 1,
+  "blas_threads": 1,
+  "python": "3.13.12",
+  "numpy": "2.2.6",
+  "timed_batches": {
+    "cell_substrate_band": {
+      "elapsed_seconds": 374.02,
+      "user_seconds": 349.44,
+      "system_seconds": 4.35,
+      "peak_rss_bytes": 296599552,
+      "swaps": 0
+    },
+    "cell_substrate_search": {
+      "elapsed_seconds": 658.11,
+      "user_seconds": 638.33,
+      "system_seconds": 6.36,
+      "peak_rss_bytes": 291274752,
+      "swaps": 0
+    },
+    "cell_substrate_root": {
+      "elapsed_seconds": 199.83,
+      "user_seconds": 187.71,
+      "system_seconds": 2.13,
+      "peak_rss_bytes": 292585472,
+      "swaps": 0
+    },
+    "cell_joint_candidate": {
+      "elapsed_seconds": 654.2,
+      "user_seconds": 631.06,
+      "system_seconds": 5.95,
+      "peak_rss_bytes": 727547904,
+      "swaps": 0
+    },
+    "cell_joint_upper": {
+      "elapsed_seconds": 470.06,
+      "user_seconds": 463.67,
+      "system_seconds": 3.82,
+      "peak_rss_bytes": 686407680,
+      "swaps": 0
+    }
+  },
+  "total_elapsed_seconds": 2356.2200000000003,
+  "total_cpu_seconds": 2292.82,
+  "peak_rss_bytes": 727547904,
+  "failures": [],
+  "checks": {
+    "source_pins": "All input pins match current bytes.",
+    "embedded_protocols": "All four parse; actual batches exited zero.",
+    "equilibria": 6,
+    "finite_wave_evaluations": 24,
+    "maxima": {
+      "max_imag": 0.0,
+      "asymmetry": 8.025545699289017e-16,
+      "ward_defect": 2.879918525877656e-13,
+      "eigen_residual": 1.6016129394946788e-12
+    }
+  },
+  "limitations": [
+    "Observed fixed-grid crossing intervals, not physical error bounds or global Bsh.",
+    "Selected refined modes do not replace a complete refined wave search.",
+    "Eigenvalue magnitudes across grids/waves are coordinate dependent.",
+    "Both bulk controls, higher Matsubara/domain controls and material uncertainty remain open."
+  ],
+  "brave_and_unrelated_workloads": "No actions taken.",
+  "publication": "https://github.com/noahsong-sdg/sc-dft-exp/pull/10",
+  "artifacts_sha256": {
+    "cell_substrate_band.json": "d9277ddc172567e88f3f7d68d398ef58208a422ef69f50e470782708e06c50ce",
+    "cell_substrate_search.json": "af1b780be5a782116462463b9802067f948c93648953a13a27d602b2c4f1e75d",
+    "cell_substrate_root.json": "e444de0b7f59ae8ef089cb3e65df0829735b18a3186badd2c1de9600008c65b5",
+    "cell_joint_candidate.json": "551f151cd70330e9b443fe8bdac78f597ff5047cadc3e3778a0137324a3a64e3",
+    "cell_joint_upper.json": "6c0a303b1af45b31d77a6e5211bdedfe30974f56ceecd8c2235d5353b731ed85"
+  }
+}

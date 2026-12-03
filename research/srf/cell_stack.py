@@ -6,6 +6,7 @@ Nb boundary is a finite-domain approximation, not an infinite-medium proof.
 """
 import numpy as np
 from cell_film import geometry
+from born_cell import BornConvergenceError
 
 
 class Background:
@@ -62,7 +63,10 @@ class Background:
             for power in range(12):
                 trial=state+step*2.**(-power)
                 if min(trial[:self.n])<=0:continue
-                tested=self.assemble(trial,surface_q)
+                try:
+                    tested=self.assemble(trial,surface_q)
+                except BornConvergenceError:
+                    continue
                 if max(abs(tested[0]))<norm:state=trial;values=tested;break
             else:raise RuntimeError('Coupled cell Newton line search failed: '+str(history))
         raise RuntimeError('Coupled cell Newton failed: '+str(history))
