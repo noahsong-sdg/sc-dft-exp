@@ -89,6 +89,52 @@ class CellStackTests(unittest.TestCase):
         for layers in [[],[(None,[.1],1.,.1)],[(None,[.1,.2],0.,.1)],[(None,[.1,.2],1.,-.1)]]:
             with self.assertRaises(ValueError):coupled.Background(layers)
 
+    def test_fixed_field_map_matches_original_boundary_and_full_jacobian(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            mapping=load('exploratory_map')
+        original=self.model();seed=np.r_[np.ones(6),np.linspace(.19,.01,6)]
+        reference=original.solve(.2,seed);field=reference['magnetic'][0]
+        layers=[(call,original.h[a:b]/scale,scale,original.c[a]) for a,b,scale,call in original.layers]
+        model=mapping.FieldBackground(layers)
+        result=model.solve(field,seed)
+        np.testing.assert_allclose(result['state'],reference['state'],atol=3e-7)
+        self.assertAlmostEqual(result['surface_q'],.2,places=7)
+        self.assertAlmostEqual(result['magnetic'][0],field,places=12)
+        np.testing.assert_allclose(model.zero_wave(result),original.zero_wave(reference),atol=2e-7)
+        np.testing.assert_allclose(model.branch_tangent(result)[0],original.branch_tangent(reference)[0],atol=2e-7)
+        residual,jac,_=model.assemble(result['state'],field);eps=1e-5
+        self.assertLess(max(abs(residual)),2e-8)
+        for column in range(len(seed)):
+            step=np.zeros(len(seed));step[column]=eps
+            difference=(model.assemble(result['state']+step,field)[0]-model.assemble(result['state']-step,field)[0])/(2*eps)
+            np.testing.assert_allclose(difference,jac[:,column],atol=2e-8,rtol=2e-7)
+
+    def test_map_rejects_nonfinite_spectrum_diagnostics(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            mapping=load('exploratory_map')
+        for key,value in [('eigenvalues',np.array([np.nan])),('asymmetry',float('nan'))]:
+            result=dict(eigenvalues=np.array([1.+0j]),vectors=np.ones((1,1)),asymmetry=0.)
+            result[key]=value
+            with patch.object(mapping,'spectrum',return_value=result):
+                with self.assertRaisesRegex(RuntimeError,'Nonfinite spectrum'):
+                    mapping.eigen_record(np.ones((1,1)),np.ones(1))
+
+    def test_map_geometry_changes_only_coating_extent_and_interpolation_is_local(self):
+        stability=load('stability')
+        with patch.dict(sys.modules,{'born_cell':born,'cell_stack':coupled,'stability':stability}):
+            mapping=load('exploratory_map')
+        material={'xi0_model_nm':5.}
+        h=mapping.widths(16,32,150.,material);other=mapping.widths(16,32,250.,material)
+        self.assertAlmostEqual(sum(h[0]),30.)
+        self.assertAlmostEqual(sum(h[1]),8.)
+        np.testing.assert_array_equal(h[1],other[1])
+        self.assertGreater(min(np.concatenate(h)),0.)
+        old={'widths':[[.1,.2],[.3,.4]],'gap':[1.,1.,2.,2.],'potential':[3.,3.,4.,4.]}
+        values=mapping.interpolate(old,h)
+        np.testing.assert_array_equal(values,np.r_[np.ones(16),np.full(32,2.),np.full(16,3.),np.full(32,4.)])
+
     def test_failed_inner_born_trial_is_backtracked_and_reconverged(self):
         model=self.model();seed=np.r_[np.ones(6),np.linspace(.19,.01,6)]
         expected=model.solve(.2,seed);assemble=model.assemble;states=[]

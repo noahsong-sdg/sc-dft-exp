@@ -1,0 +1,95 @@
+{
+  "scope": "Matched doubled-scattering bulk negative witness; not Bsh enhancement",
+  "artifacts_sha256": {
+    "bulk_doubled_control.json": "31c0aee89ef259802b4d497c541de75068525d3334dc1f7222306a45bc0effc5",
+    "bulk_doubled_retry.json": "f5bc8b1fd45833e3a8b1dea4b69d13151ac231aeb3953b65287f774baf152d86",
+    "bulk_doubled_domain.json": "8ca0c2199209d06c3d2dd42d28c997d6a0d62cc2fb86deb8acb5b68a16f12f81",
+    "bulk_doubled_angles24.json": "1f53853d3eacf2ca1c11689ce980f365f60dca1ba0f8a2af5720221377107f54",
+    "cell_conservative_interrupted.json": "d3918aaee1aa5894bce6479186877441564d86aa9013d04cda565fa2e8983ae9"
+  },
+  "runs": {
+    "control": {
+      "monitor": {
+        "exit_code": -15,
+        "admission_seconds": 120.508985792,
+        "monotonic_seconds": 335.638575166,
+        "peak_group_rss_bytes": 282509312,
+        "stop_reason": "memory pressure",
+        "owned_pgid": 70927
+      },
+      "time_real_user_sys_seconds": null,
+      "child_max_rss_bytes": null,
+      "process_swaps": null
+    },
+    "retry": {
+      "monitor": {
+        "exit_code": 0,
+        "admission_seconds": 120.599133916,
+        "monotonic_seconds": 706.154322875,
+        "peak_group_rss_bytes": 290324480,
+        "stop_reason": null,
+        "owned_pgid": 98825
+      },
+      "time_real_user_sys_seconds": [
+        705.22,
+        628.45,
+        9.44
+      ],
+      "child_max_rss_bytes": 289112064,
+      "process_swaps": 0
+    },
+    "domain": {
+      "monitor": {
+        "exit_code": 0,
+        "admission": "Normal pressure guarded throughout preceding706-second run; checked again immediately before launch.",
+        "monotonic_seconds": 781.405603375,
+        "peak_group_rss_bytes": 444235776,
+        "stop_reason": null,
+        "owned_pgid": 21341
+      },
+      "time_real_user_sys_seconds": [
+        779.8,
+        674.37,
+        7.83
+      ],
+      "child_max_rss_bytes": 443711488,
+      "process_swaps": 0
+    },
+    "angles24": {
+      "monitor": {
+        "exit_code": 0,
+        "admission": "Normal pressure guarded throughout preceding781-second run; checked again immediately before launch.",
+        "monotonic_seconds": 523.565424916,
+        "peak_group_rss_bytes": 629653504,
+        "stop_reason": null,
+        "owned_pgid": 61131
+      },
+      "time_real_user_sys_seconds": [
+        523.14,
+        490.49,
+        4.11
+      ],
+      "child_max_rss_bytes": 635011072,
+      "process_swaps": 0
+    }
+  },
+  "budget_seconds": {
+    "previous": 4746.337743167,
+    "added": 2346.763926332,
+    "total": 7093.101669499,
+    "cap": 7200,
+    "remaining": 106.898330501
+  },
+  "tested_state_separation_mT": 11.99879700716644,
+  "domain_field_shift_mT": -0.007820179100836988,
+  "failures": [
+    "Initial run stopped by owned-process memory-pressure guard before equilibrium; unqualified status remains running in raw artifact.",
+    "Angular preflight assertion had exec namespace collision; AST and actual data confirmed correct 24x48 protocol. Subsequent header re-exec refused existing output; no numeric input changed."
+  ],
+  "limitations": [
+    "Separate domain and angular controls, not joint convergence",
+    "Identical angular field reflects no required Newton update, not zero error",
+    "No first-loss or global wave minimization",
+    "No rigorous remaining depth/domain/frequency error bound"
+  ]
+}

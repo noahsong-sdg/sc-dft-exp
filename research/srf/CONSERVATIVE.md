@@ -1,3 +1,5 @@
+> **Superseded sequencing, 3 December:** the user authorized the small map. Its executed coarse results and pressure-interrupted focused refinement are recorded in [EXPLORATORY_MAP.md](EXPLORATORY_MAP.md). The single-point-before-map recommendation below is historical.
+
 # Conservative-field comparison: signal survives, disorder contrast unresolved
 
 **Decision: continue the scientific comparison; do not start a thickness/disorder map.** At 1.85 K and fixed 186.710991 nm thickness, the baseline stack survives the complete sampled response envelope. The doubled-rate calculation remains unqualified. Neither a global Bsh nor a validated material enhancement is claimed.
