@@ -1,6 +1,6 @@
 # Three thicknesses, two scattering rates: selected controls survive
 
-**Continue at250nm/2Gamma; obtain its matching bulk control before expanding the map.** At **539.596211mT and1.85K**, this candidate now has positive uniform mode, both k→0+ layer sectors and **all16 sampled finite waves** on24/48cells with16x32angles. Fresh24x48-angle equilibrium and controls of the weakest sampled wave in each layer also remain positive. This is fixed-field survival, not Bsh(d,ell), a continuous-wave minimum or real RF performance.
+**Continue at 250 nm/2Gamma: the matching bulk negative witness now survives separate domain and angular controls.** See [matched-rate evidence](DOUBLED_BULK.md). At **539.596211mT and1.85K**, this candidate now has positive uniform mode, both k→0+ layer sectors and **all16 sampled finite waves** on24/48cells with16x32angles. Fresh24x48-angle equilibrium and controls of the weakest sampled wave in each layer also remain positive. This is fixed-field survival, not Bsh(d,ell), a continuous-wave minimum or real RF performance.
 
 |Thickness, nm|Gamma; ell/xi=.5075|2Gamma; ell/xi=.2537|
 |---|---|---|
@@ -30,7 +30,7 @@ These are work-weighted eigenvalues on the same depth grid, not fields or physic
 
 ## Meaning and next decisive test
 
-Thicker coating is a promising way to retain this field at stronger scattering. Three map cells remain unresolved, so neither a robust disorder trend nor an optimum thickness is established. The cheapest next scientific comparison is a **matching2Gamma bulk-coating control**; the existing Gamma bulk witness cannot establish a2Gamma enhancement. Subsequently locate first loss over field and wave number, with matched bulk controls and separate depth/domain/frequency sensitivity. A missed earlier mode, model correction or adverse bulk comparison could overturn the apparent advantage. The original validated goal remains open; numerical tests do not establish material accuracy.
+Thicker coating is a promising way to retain this field at stronger scattering. Three map cells remain unresolved, so neither a robust disorder trend nor an optimum thickness is established. The matching 2Gamma bulk control is now negative near 527.60 mT, with separate domain/angular controls preserving its sign: approximately 12 mT tested-state separation. See [complete evidence and updated phase costs](DOUBLED_BULK.md). Next locate first loss over field and wave number, with matched bulk controls and separate depth/domain/frequency sensitivity. A missed earlier mode, model correction or adverse bulk comparison could overturn the apparent advantage. The original validated goal remains open; numerical tests do not establish material accuracy.
 
 ## Execution, costs and replay
 

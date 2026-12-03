@@ -1,4 +1,4 @@
-> **Update, 3 December:** the conservative539.596 mT baseline now passes all16 sampled finite waves, both endpoints and coupled uniform response on24/48 cells and16x32 angles. The doubled-rate contrast remains unresolved after a trial-backtracking correction and resource interruption. [Latest complete evidence and next step](CONSERVATIVE.md).
+> **Update, 3 December:** the 250 nm doubled-rate stack survives its sampled controls at 539.596 mT; a matching bulk negative witness survives separate domain/angular controls near 527.60 mT. This approximately 12 mT separation is not a Bsh enhancement. [Latest evidence and next step](DOUBLED_BULK.md).
 
 # Response controls and the next scientific comparison
 
