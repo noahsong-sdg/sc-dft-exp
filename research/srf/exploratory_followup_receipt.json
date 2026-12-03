@@ -1,0 +1,73 @@
+{
+  "scope": "Completed remaining fine wave band and selected fresh-equilibrium angular controls; no global Bsh or material-level enhancement.",
+  "monitors": {
+    "wave_tail": {
+      "exit_code": -15,
+      "admission_seconds": 120.72471116599999,
+      "monotonic_seconds": 883.675054792,
+      "peak_group_rss_bytes": 723648512,
+      "stop_reason": "memory pressure",
+      "owned_pgid": 10666
+    },
+    "preflight_failure": {
+      "exit_code": 1,
+      "admission_seconds": 148.80125775,
+      "monotonic_seconds": 2.0339247090000185,
+      "peak_group_rss_bytes": 3784704,
+      "stop_reason": null,
+      "owned_pgid": 72405
+    },
+    "wave_completion": {
+      "exit_code": 0,
+      "admission": "Prior 148.80-second guarded admission; normal pressure rechecked immediately before retry.",
+      "monotonic_seconds": 223.13982158299999,
+      "peak_group_rss_bytes": 173309952,
+      "stop_reason": null,
+      "owned_pgid": 78033
+    },
+    "angular": {
+      "exit_code": 0,
+      "admission": "Normal pressure monitored throughout prior 223.14-second computation and rechecked immediately before angular launch.",
+      "monotonic_seconds": 1023.445530917,
+      "peak_group_rss_bytes": 1346863104,
+      "stop_reason": null,
+      "owned_pgid": 86462
+    }
+  },
+  "previous_charged_seconds": 2614.0434111659997,
+  "additional_charged_seconds": 2132.294332001,
+  "total_map_phase_seconds": 4746.337743167,
+  "phase_cap_seconds": 7200,
+  "remaining_phase_seconds": 2453.6622568330004,
+  "admission_and_waiting": "Reported separately in monitors; scientific stage charges include all owned-job wall time, including the failed preflight. No full task elapsed-time measurement was made.",
+  "failure": "The first resumed tail attempt was stopped on warning memory pressure after seven new positive modes. An output/input path replacement typo then caused a 2.03-second startup failure before any numerical work; corrected explicit previous input path, verified 13 reused waves, then completed the last three. A header check initially used system Python without NumPy; it was repeated successfully with the project venv. No physics source or tolerance changed.",
+  "angular_protocol_python": "\"\"\"Fresh angular background; control weakest sampled wave in each layer.\"\"\"\nimport hashlib,json,sys\nfrom pathlib import Path\nsys.path.insert(0,str(Path('research/srf').resolve()))\nimport exploratory_map as study\nroot=study.ROOT\nfine_path=root/'exploratory_fine.json';tail_path=root/'exploratory_wave_completion.json'\nfine=json.loads(fine_path.read_text());tail=json.loads(tail_path.read_text());seed=fine['cases'][0]\nassert tail['status']=='sampled_positive' and tail['complete_band']\nassert tail['parent_sha256']==hashlib.sha256(fine_path.read_bytes()).hexdigest()\nfor name in ('born_cell.py','cell_stack.py','stability.py','exploratory_map.py'):\n assert hashlib.sha256((root/name).read_bytes()).hexdigest()==fine['source_sha256'][name],name\nassert seed['background_qualified'] and seed['history'][-1]<2e-8\nmodes=[*tail['reused_modes'],*tail['modes']]\nselected=[min((m for m in modes if m['layer']==i),key=lambda m:m['lowest_real']) for i in (1,0)]\nstudy.SCREEN_WAVES=[(m['layer'],m['wave']) for m in selected]\ninterpolation=study.interpolate\ndef fine_starting_guess(unused,h):\n return interpolation(seed,h)\nstudy.interpolate=fine_starting_guess\nprint('ANGULAR selected weakest fine waves',study.SCREEN_WAVES,flush=True)\nsys.argv=['exploratory_map.py','--resolution','angular','--points','d250_g2']\nstudy.main()\n",
+  "checks": {
+    "wave_count": "16 distinct expected finite waves; seven Nb and nine coating; all positive",
+    "source_integrity": "Unchanged physics/driver SHA256 pins and parent chain verified",
+    "spectral": "Finite modes/diagnostics, work asymmetry <=1e-9, eigen residual <=1e-8, Ward defect <=1e-8",
+    "saved_background": "New tail responses have gap residual <=2e-8; unchanged field and parent equilibrium",
+    "angular": "Fresh equilibrium residual 1.3733344572663952e-8 <2e-8; field matched within1e-10T; uniform/endpoints and both selected waves positive",
+    "final_gate": "See final-commit CI on PR #11; no production source changes in this follow-up"
+  },
+  "artifacts": {
+    "exploratory_fine.json": "d853d691c2de6dbb289d135ecdfb2e51f0ab329b41bccf447be27e03d094538c",
+    "exploratory_wave_tail.json": "738d03f326731419cb4e49ee8b51947b896faec6d2848d110611cb9e61779bd8",
+    "exploratory_wave_completion.json": "c4b52b925c688b2a25bc43bda947205a52817e20b0030a659ba16753aaa3f97b",
+    "exploratory_angular.json": "10d8a03612e8c5daf5c4e35446eb881195907e896cf9ee337b1767e78f40bf00"
+  },
+  "wave_completion_completed_time": {
+    "real_seconds": 222.01,
+    "user_seconds": 208.82,
+    "system_seconds": 3.25,
+    "peak_rss_bytes": 174440448
+  },
+  "angular_completed_time": {
+    "real_seconds": 1021.89,
+    "user_seconds": 909.06,
+    "system_seconds": 26.05,
+    "peak_rss_bytes": 1352941568
+  },
+  "interrupted_stage_cpu_and_swap": "Unavailable; do not substitute wall time.",
+  "figure_python": "import json\nfrom pathlib import Path\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nfrom matplotlib.patches import Rectangle\nroot=Path('research/srf')\nfig,ax=plt.subplots(figsize=(9,4.8))\nlabels=[['Unresolved\\ntime budget','Reused baseline\\nfull sampled band positive','Coarse positive\\n6 probes'],['Unresolved\\ntime budget','Unresolved\\nNewton line search','Fine band positive\\nangular controls positive*']]\nfor row in range(2):\n for col in range(3):\n  color='#d9e1e6' if 'Unresolved' in labels[row][col] else '#b3d9cf'\n  ax.add_patch(Rectangle((col,row),1,1,facecolor=color,edgecolor='white',lw=3))\n  ax.text(col+.5,row+.5,labels[row][col],ha='center',va='center',fontsize=10)\nax.set(xlim=(0,3),ylim=(0,2),xticks=[.5,1.5,2.5],xticklabels=['150 nm','186.711 nm','250 nm'],yticks=[.5,1.5],yticklabels=['Gamma; ell/xi = 0.5075','2 Gamma; ell/xi = 0.2537'],xlabel='Coating thickness',title='Exploratory survival screen at 539.596 mT, 1.85 K')\nax.invert_yaxis();ax.tick_params(length=0)\nfor spine in ax.spines.values():spine.set_visible(False)\nfig.text(.03,.02,'New screen: 16/32 cells, 8x16 angles. *24/48 cells, 16x32 angles: full 16-wave band positive; fresh 24x48-angle\\nuniform/endpoints and both selected kxi=4 controls positive. Positive samples are not Bsh thresholds.',fontsize=9)\nfig.tight_layout(rect=(0,.12,1,1));fig.savefig(root/'exploratory_map.png',dpi=170)\n"
+}
