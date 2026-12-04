@@ -1,0 +1,93 @@
+{
+  "runs": {
+    "fourier-screen": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/gradient_screen.py",
+        "--output",
+        "research/srf/gradient_screen.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 5.092794042080641,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 29786112,
+      "sampled_peak_group_rss_bytes": 30932992,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 600,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "curvature": {
+      "status": "FAIL",
+      "error": "RuntimeError: Native command exit 1",
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/gradient_curvature.py"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 1.3059524176642299,
+      "exit": 1,
+      "max_individual_descendant_rss_bytes": 27164672,
+      "sampled_peak_group_rss_bytes": 1376256,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 600,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "curvature-corrected": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/gradient_curvature.py",
+        "--output",
+        "research/srf/gradient_curvature.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 3.1688720425590873,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 29294592,
+      "sampled_peak_group_rss_bytes": 29638656,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 600,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "curvature-refined": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/gradient_curvature.py",
+        "--refined",
+        "--output",
+        "research/srf/gradient_curvature_refined.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 11.963755332864821,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 42418176,
+      "sampled_peak_group_rss_bytes": 43565056,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 600,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    }
+  },
+  "scientific_wall_seconds": 21.53137383516878,
+  "scope": "Includes failed first curvature attempt; test and admission time excluded."
+}

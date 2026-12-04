@@ -1,0 +1,391 @@
+{
+  "scope": "Independent homogeneous curvature check for the quadratic response screen.\n\nRelax the gap on each homogeneous finite-Gamma branch before comparing the\nmaterial energy Schur complement. No Maxwell/film Bsh or global stability\ncriterion is inferred from this local Fourier diagnostic.\n",
+  "gamma": 6.190642638333088,
+  "ratio": 0.10277777777777779,
+  "polar": 64,
+  "azimuths": 32,
+  "protocol_python": "\"\"\"Independent homogeneous curvature check for the quadratic response screen.\n\nRelax the gap on each homogeneous finite-Gamma branch before comparing the\nmaterial energy Schur complement. No Maxwell/film Bsh or global stability\ncriterion is inferred from this local Fourier diagnostic.\n\"\"\"\nimport hashlib,json\nfrom pathlib import Path\nimport resource,time\nimport numpy as np\nfrom bulk_threshold_benchmark import reference_gap\nfrom fourier_born_reference import response\nfrom gradient_screen import expansion,predict\nfrom stability import bulk_gap,matsubara_rule\n\n\ndef curvature(result):\n    h=np.array([1.,-np.pi/(2*np.sqrt(6)),-np.pi/(2*np.sqrt(6))])[:,None]*result[[0,2,3]]\n    if np.max(abs(h-h.T))>1e-8 or h[0,0]<=0:\n        raise ValueError('Symmetric material Hessian and positive gap block required')\n    return float(h[2,2]-h[2,0]*h[0,2]/h[0,0])\n\n\ndef main():\n    root=Path(__file__).parent;path=root/'gradient_curvature.json'\n    if path.exists():raise FileExistsError(path)\n    started=time.monotonic();ratio=1.85/18;gamma=6.190642638333088\n    rule=matsubara_rule(8);factor=2*ratio*np.exp(.5772156649015329);omega=factor*(rule[0]+.5);weight=factor*rule[1];bulk=bulk_gap(ratio)\n    files=['gradient_curvature.py','gradient_screen.py','fourier_born_reference.py','bulk_threshold_benchmark.py','stability.py','gradient_screen.json']\n    out=dict(scope=__doc__,gamma=gamma,ratio=ratio,polar=64,azimuths=32,protocol_python=Path(__file__).read_text(),source_sha256={f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in files},frequency_nodes=rule[0].tolist(),frequency_weights=rule[1].tolist(),selection='q=1.60:0.05:1.80 brackets sampled mode-region momenta 1.621..1.798; waves are the two saved coating waves, not fitted zeroes.',cases=[],status='running')\n    def save():\n        out.update(wall_seconds=time.monotonic()-started,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss);path.write_text(json.dumps(out,indent=2)+'\\n')\n    try:\n        for q in [1.6,1.65,1.7,1.75,1.8]:\n            state=reference_gap(q,gamma,omega,weight,bulk);state.pop('g')\n            cache={}\n            def call(p):\n                key=tuple(p)\n                if key not in cache:cache[key]=response(state['gap'],q,gamma,omega,weight,bulk,*p,64,32)\n                return cache[key]\n            for wave in [.6488131428685605,1.]:\n                coefficients=expansion(call,[0.,wave],1/128);coarse=expansion(call,[0.,wave],1/64)\n                exact=call([0.,wave]);estimated=predict(coefficients)\n                record=dict(state=state,wave=wave,exact=exact.tolist(),quadratic=estimated.tolist(),exact_curvature=curvature(exact),quadratic_curvature=curvature(estimated),step_change=curvature(predict(coarse))-curvature(estimated))\n                record['sign_agrees']=bool(record['exact_curvature']*record['quadratic_curvature']>0)\n                out['cases'].append(record);save();print('CURVATURE',q,wave,record['exact_curvature'],record['quadratic_curvature'],record['sign_agrees'],flush=True)\n        out['status']='complete'\n    except Exception as error:out.update(status='unresolved',failure=repr(error));save();raise\n    save()\n\n\nif __name__=='__main__':main()\n",
+  "source_sha256": {
+    "gradient_curvature.py": "d45f5fb935c8f6f3a750c7b8ecd25713fcb16c0a6bac553d711c2415bf9b1996",
+    "gradient_screen.py": "409e1573e75bd7b256d6b377f9f2408f19e2664fa8e0fc333ad83a86372c7592",
+    "fourier_born_reference.py": "8434d5daacd49df069ff600dc29a1ce82d34ffd3bc19dafa0898da428aae6065",
+    "bulk_threshold_benchmark.py": "0b42428760b448cd7bdc73955139d96a72eb3e69654505de4c10760e4fc7d6dd",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "gradient_screen.json": "f91a76ac2ad620f5c8b5aaabbbd73835e8ba784204f04bec984313b0d262baaa"
+  },
+  "frequency_nodes": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.009888652329426,
+    9.171339734811404,
+    10.668183496408368,
+    12.331816503591632,
+    13.828660265188596,
+    14.990111347670574,
+    16.167595602637064,
+    18.34860017716041,
+    21.64287167412131,
+    25.357128325878694,
+    28.65139982283959,
+    30.832404397362932,
+    32.644995455021665,
+    36.98756684664057,
+    43.707142108778086,
+    51.292857891221914,
+    58.012433153359424,
+    62.355004544978335,
+    65.69332938403423,
+    74.37448898147063,
+    87.87660967231596,
+    103.12339032768402,
+    116.62551101852938,
+    125.30667061596577,
+    131.83814038091919,
+    149.1991605585344,
+    176.23457149234721,
+    206.76542850765279,
+    233.8008394414656,
+    251.16185961908081,
+    264.1519983692242,
+    298.8734750140346,
+    352.95984233692343,
+    414.04015766307657,
+    468.1265249859654,
+    502.8480016307758,
+    528.7918526502631,
+    598.2345347851937,
+    706.4150372475233,
+    828.5849627524767,
+    936.7654652148063,
+    1006.2081473497369,
+    1058.0776328951993,
+    1196.9628629245217,
+    1413.3277511436995,
+    1657.6722488563005,
+    1874.0371370754783,
+    2012.9223671048007,
+    2116.6522295425884,
+    2394.4226226480414,
+    2827.154340656941,
+    3315.8456593430597,
+    3748.5773773519586,
+    4026.3477704574116,
+    4233.802940955628,
+    4789.343693710823,
+    5654.808100504303,
+    6632.191899495697,
+    7497.656306289177,
+    8053.197059044372
+  ],
+  "frequency_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0413052103264224,
+    1.3251231164215203,
+    1.6335716732520582,
+    1.6335716732520613,
+    1.3251231164215198,
+    1.0413052103264198,
+    1.5351695760663069,
+    2.82251396077862,
+    3.6423164631550766,
+    3.642316463155071,
+    2.8225139607786125,
+    1.5351695760663038,
+    2.821203296156116,
+    5.740981951595702,
+    7.437814752248163,
+    7.437814752248166,
+    5.7409819515957095,
+    2.821203296156116,
+    5.522091445985234,
+    11.528868558395388,
+    14.949039995619422,
+    14.949039995619412,
+    11.528868558395379,
+    5.522091445985214,
+    10.984583727016194,
+    23.081003019768314,
+    29.934413253215457,
+    29.93441325321545,
+    23.08100301976832,
+    10.984583727016185,
+    21.93943841670434,
+    46.17361419982456,
+    59.88694738347104,
+    59.886947383470996,
+    46.173614199824634,
+    21.939438416704434,
+    43.86402115539804,
+    92.35302933553523,
+    119.78294950906685,
+    119.78294950906682,
+    92.35302933553527,
+    43.86402115539808,
+    87.72061557757009,
+    184.70895874457275,
+    239.570425677857,
+    239.57042567785723,
+    184.7089587445728,
+    87.72061557756984,
+    175.43751792677136,
+    369.4193674765475,
+    479.14311459668124,
+    479.14311459668073,
+    369.419367476547,
+    175.43751792677145,
+    350.8731792566396,
+    738.8394599406262,
+    958.2873608027352,
+    958.2873608027363,
+    738.839459940627,
+    350.8731792566384
+  ],
+  "selection": "q=1.60:0.05:1.80 brackets sampled mode-region momenta 1.621..1.798; waves are the two saved coating waves, not fitted zeroes.",
+  "cases": [
+    {
+      "state": {
+        "q": 1.6,
+        "gap": 0.807031676678518,
+        "residual": 1.0535450983839567e-11,
+        "current": -0.2709480226990958
+      },
+      "wave": 0.6488131428685605,
+      "exact": [
+        [
+          0.7317762601480534,
+          1.56392702388358e-20,
+          0.21377315545610892
+        ],
+        [
+          0.1718629353228247,
+          3.082545258760576e-20,
+          0.05155769686539439
+        ],
+        [
+          -1.3659158666929778e-19,
+          -0.1688497822199473,
+          -3.7204750890351346e-19
+        ],
+        [
+          -0.3333564909975159,
+          -8.927216845157644e-20,
+          -0.10000465125700175
+        ]
+      ],
+      "quadratic": [
+        [
+          0.7319947940921986,
+          -1.3969835571813767e-15,
+          0.2131644652173638
+        ],
+        [
+          0.18145723397770125,
+          -3.127236120023357e-20,
+          0.0511691238969908
+        ],
+        [
+          4.894678788335833e-15,
+          -0.16884707538021904,
+          -2.9060186838730432e-15
+        ],
+        [
+          -0.3324073033845303,
+          1.1404751467080253e-15,
+          -0.1003299120402563
+        ]
+      ],
+      "exact_curvature": 0.0016811103011327919,
+      "quadratic_curvature": 0.002263355825367179,
+      "step_change": -1.1390974181957336e-07,
+      "sign_agrees": true
+    },
+    {
+      "state": {
+        "q": 1.6,
+        "gap": 0.807031676678518,
+        "residual": 1.0535450983839567e-11,
+        "current": -0.2709480226990958
+      },
+      "wave": 1.0,
+      "exact": [
+        [
+          0.7687742172921402,
+          -1.7438600442443325e-20,
+          0.19912698297370285
+        ],
+        [
+          0.2467399839784976,
+          1.1907366893350363e-19,
+          0.07962396074972433
+        ],
+        [
+          -6.481357811657825e-21,
+          -0.1681807509156293,
+          8.132008168004871e-20
+        ],
+        [
+          -0.3105173433278168,
+          1.1063123929953185e-19,
+          -0.10020516479972688
+        ]
+      ],
+      "quadratic": [
+        [
+          0.7700780591420618,
+          -6.742784612917918e-16,
+          0.1959107495864775
+        ],
+        [
+          0.2796743397477135,
+          -9.464159359214516e-20,
+          0.07886580467952556
+        ],
+        [
+          1.8054615346696275e-15,
+          -0.16816558445045449,
+          -1.2781852508683053e-15
+        ],
+        [
+          -0.30550196957024633,
+          1.435034749712217e-15,
+          -0.10181407656091788
+        ]
+      ],
+      "exact_curvature": 0.012681424365405126,
+      "quadratic_curvature": 0.015450383036192325,
+      "step_change": -5.896912497818652e-07,
+      "sign_agrees": true
+    },
+    {
+      "state": {
+        "q": 1.65,
+        "gap": 0.7902708669407724,
+        "residual": -3.701513401344059e-11,
+        "current": -0.26957168409643867
+      },
+      "wave": 0.6488131428685605,
+      "exact": [
+        [
+          0.7019840307449141,
+          -7.321574729596394e-22,
+          0.22398124850852152
+        ],
+        [
+          0.18388882074193375,
+          8.237314974679585e-21,
+          0.04684491362420663
+        ],
+        [
+          1.251335947282925e-19,
+          -0.16290948158913784,
+          1.5844436013462947e-20
+        ],
+        [
+          -0.3492749259968364,
+          -5.995128674094879e-20,
+          -0.08897633729667911
+        ]
+      ],
+      "quadratic": [
+        [
+          0.7021507563029331,
+          -2.5646314340095884e-15,
+          0.22332443405544206
+        ],
+        [
+          0.1943217756109129,
+          1.8868333829550375e-20,
+          0.04592349811862947
+        ],
+        [
+          2.240093957240893e-15,
+          -0.1629070458736625,
+          -1.6774729487330216e-15
+        ],
+        [
+          -0.34825069371378,
+          -4.812651550413104e-15,
+          -0.0893966651077018
+        ]
+      ],
+      "exact_curvature": -0.014407149780822193,
+      "quadratic_curvature": -0.013702210483225896,
+      "step_change": -1.3778967702243738e-07,
+      "sign_agrees": true
+    },
+    {
+      "state": {
+        "q": 1.65,
+        "gap": 0.7902708669407724,
+        "residual": -3.701513401344059e-11,
+        "current": -0.26957168409643867
+      },
+      "wave": 1.0,
+      "exact": [
+        [
+          0.7391710191171322,
+          2.267393398703279e-20,
+          0.2084099807597148
+        ],
+        [
+          0.26371968078046876,
+          -1.5156232707396095e-19,
+          0.07326779184731502
+        ],
+        [
+          2.622077230548436e-19,
+          -0.16227457928503922,
+          -8.513818030147895e-20
+        ],
+        [
+          -0.32499319068704197,
+          1.5381296575237334e-19,
+          -0.090291074889003
+        ]
+      ],
+      "quadratic": [
+        [
+          0.7402136730368397,
+          -3.647738109738776e-15,
+          0.20494027683066912
+        ],
+        [
+          0.2995020315449962,
+          5.144866113445088e-20,
+          0.07078092446738521
+        ],
+        [
+          -1.3495106805920958e-14,
+          -0.16226091487099453,
+          -3.745733751394544e-15
+        ],
+        [
+          -0.31958255656842033,
+          -3.753792914904165e-15,
+          -0.09238227201587065
+        ]
+      ],
+      "exact_curvature": -0.0008599934196178854,
+      "quadratic_curvature": 0.0025013619809811233,
+      "step_change": -7.148968329401262e-07,
+      "sign_agrees": false
+    }
+  ],
+  "status": "unresolved",
+  "wall_seconds": 1.140138583,
+  "peak_rss_bytes": 27099136,
+  "failure": "RuntimeError('Nonpositive analytic Born self-energy')"
+}
