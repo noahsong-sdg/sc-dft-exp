@@ -1,0 +1,270 @@
+{
+  "scope": "Sampled uniform-crossing candidates, cubic field-fold estimates; not solved critical states, global-wave minima, accuracy bounds or material predictions.",
+  "records": [
+    {
+      "file": "nb_scattering_crossing_clean.json",
+      "sha256": "d72712f685cd4cf4d3042923bf55ef11347e7fb716250c18e92bec6b6add61e7",
+      "ell_over_xi": null,
+      "cells": 24,
+      "depth": 8.0,
+      "angles": [
+        16,
+        32
+      ],
+      "frequency_nodes": 68,
+      "q_bracket": [
+        1.525,
+        1.53
+      ],
+      "endpoint_fields_mt": [
+        275.3801849395892,
+        275.37899645327695
+      ],
+      "endpoint_slopes_tesla": [
+        0.0006263244058594275,
+        -0.0011010970214005889
+      ],
+      "interpolated_q": 1.5268116405358534,
+      "interpolated_field_mt": 275.3807522029743,
+      "interpolated_field_over_bc_temperature": 1.4390714947971404,
+      "lower_state_sampled_waves": [
+        0.00390625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "lower_state_minimum_sampled_eigenvalue": 0.00018278571245065582,
+      "maximum_ward_defect": 5.10702591327572e-15,
+      "maximum_background_residual": 4.634084227461699e-10
+    },
+    {
+      "file": "nb_scattering_crossing_ell10.json",
+      "sha256": "54bbd043e30032046b9a413de3306012b39cd954865e7933bc8b2572372dda0a",
+      "ell_over_xi": 10.0,
+      "cells": 24,
+      "depth": 8.0,
+      "angles": [
+        16,
+        32
+      ],
+      "frequency_nodes": 68,
+      "q_bracket": [
+        1.54,
+        1.546
+      ],
+      "endpoint_fields_mt": [
+        270.67729905109564,
+        270.67524054381596
+      ],
+      "endpoint_slopes_tesla": [
+        0.0008620440058702398,
+        -0.001547484400898429
+      ],
+      "interpolated_q": 1.5421453372440102,
+      "interpolated_field_mt": 270.67822363872017,
+      "interpolated_field_over_bc_temperature": 1.4144972471195123,
+      "lower_state_sampled_waves": [
+        0.00390625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "lower_state_minimum_sampled_eigenvalue": 0.000248961221887208,
+      "maximum_ward_defect": 1.5987211554602254e-13,
+      "maximum_background_residual": 1.045935338339632e-09
+    },
+    {
+      "file": "nb_scattering_crossing_ell3.json",
+      "sha256": "c5768866a33df7f102930180e523b776f880397742d343fa408c4e4c78b9f7e2",
+      "ell_over_xi": 3.0,
+      "cells": 24,
+      "depth": 8.0,
+      "angles": [
+        16,
+        32
+      ],
+      "frequency_nodes": 68,
+      "q_bracket": [
+        1.596,
+        1.603
+      ],
+      "endpoint_fields_mt": [
+        261.27520878800743,
+        261.27521356920704
+      ],
+      "endpoint_slopes_tesla": [
+        0.0014378630106219401,
+        -0.0014363585220866144
+      ],
+      "interpolated_q": 1.599501579190944,
+      "interpolated_field_mt": 261.27772612296036,
+      "interpolated_field_over_bc_temperature": 1.3653725791693343,
+      "lower_state_sampled_waves": [
+        0.00390625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "lower_state_minimum_sampled_eigenvalue": 0.00040342163554436133,
+      "maximum_ward_defect": 7.771561172376096e-14,
+      "maximum_background_residual": 5.978448402998993e-09
+    },
+    {
+      "file": "nb_scattering_crossing_ell1.json",
+      "sha256": "dba7c043fe777eae495cee3f4566c2c684c17ffc87d476911663a77a52b1f219",
+      "ell_over_xi": 1.0,
+      "cells": 24,
+      "depth": 8.0,
+      "angles": [
+        16,
+        32
+      ],
+      "frequency_nodes": 68,
+      "q_bracket": [
+        1.78,
+        1.82
+      ],
+      "endpoint_fields_mt": [
+        242.84414923068843,
+        242.75347646848496
+      ],
+      "endpoint_slopes_tesla": [
+        0.004747340065700849,
+        -0.009269476256763273
+      ],
+      "interpolated_q": 1.7935255183337706,
+      "interpolated_field_mt": 242.87624545454412,
+      "interpolated_field_over_bc_temperature": 1.2692110062193844,
+      "lower_state_sampled_waves": [
+        0.00390625,
+        0.125,
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0,
+        8.0
+      ],
+      "lower_state_minimum_sampled_eigenvalue": 0.0012443284419200425,
+      "maximum_ward_defect": 4.3010039973978564e-13,
+      "maximum_background_residual": 1.2009104821686378e-10
+    },
+    {
+      "file": "nb_scattering_joint_clean.json",
+      "sha256": "5a5c80b4eb9e170ce81e3a4df758825dadd82584f86a70acaa9346090a04ba03",
+      "ell_over_xi": null,
+      "cells": 32,
+      "depth": 10.0,
+      "angles": [
+        24,
+        48
+      ],
+      "frequency_nodes": 68,
+      "q_bracket": [
+        1.51,
+        1.54
+      ],
+      "endpoint_fields_mt": [
+        275.39770821235203,
+        275.36551895545244
+      ],
+      "endpoint_slopes_tesla": [
+        0.00517301399249157,
+        -0.007291068347903037
+      ],
+      "interpolated_q": 1.5224021632399682,
+      "interpolated_field_mt": 275.42975693032764,
+      "interpolated_field_over_bc_temperature": 1.4393275813452389,
+      "lower_state_sampled_waves": [
+        0.00390625,
+        0.125,
+        0.5
+      ],
+      "lower_state_minimum_sampled_eigenvalue": 0.001368732846638901,
+      "maximum_ward_defect": 6.661338147750939e-15,
+      "maximum_background_residual": 3.6848302187308946e-13
+    },
+    {
+      "file": "nb_scattering_joint_ell10.json",
+      "sha256": "0791b00f93e1155600d2294ee7ea27e65a4bb0dd9e2330eb7e92bda7d94485eb",
+      "ell_over_xi": 10.0,
+      "cells": 32,
+      "depth": 10.0,
+      "angles": [
+        24,
+        48
+      ],
+      "frequency_nodes": 68,
+      "q_bracket": [
+        1.52,
+        1.56
+      ],
+      "endpoint_fields_mt": [
+        270.54352753898246,
+        270.54940769634624
+      ],
+      "endpoint_slopes_tesla": [
+        0.00851338304811386,
+        -0.008234851679197363
+      ],
+      "interpolated_q": 1.5403603228491363,
+      "interpolated_field_mt": 270.63023597303237,
+      "interpolated_field_over_bc_temperature": 1.414246475483366,
+      "lower_state_sampled_waves": [
+        0.00390625,
+        0.125,
+        0.5
+      ],
+      "lower_state_minimum_sampled_eigenvalue": 0.002249071846772283,
+      "maximum_ward_defect": 1.603162047558726e-13,
+      "maximum_background_residual": 3.093525435815536e-12
+    },
+    {
+      "file": "nb_scattering_joint_ell1.json",
+      "sha256": "66102879a39ebf5cec42370116d37ba6b17ebe45200d7d98f1dbc4c16de8d522",
+      "ell_over_xi": 1.0,
+      "cells": 32,
+      "depth": 10.0,
+      "angles": [
+        24,
+        48
+      ],
+      "frequency_nodes": 68,
+      "q_bracket": [
+        1.76,
+        1.82
+      ],
+      "endpoint_fields_mt": [
+        242.526149116779,
+        242.53644599293224
+      ],
+      "endpoint_slopes_tesla": [
+        0.010733848999895133,
+        -0.010390380371198618
+      ],
+      "interpolated_q": 1.7904872739952307,
+      "interpolated_field_mt": 242.6897710722184,
+      "interpolated_field_over_bc_temperature": 1.2682365373577513,
+      "lower_state_sampled_waves": [
+        0.00390625,
+        0.125,
+        0.5
+      ],
+      "lower_state_minimum_sampled_eigenvalue": 0.002547764141174502,
+      "maximum_ward_defect": 4.531930386519889e-13,
+      "maximum_background_residual": 1.9207524459829983e-11
+    }
+  ]
+}

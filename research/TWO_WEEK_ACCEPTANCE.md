@@ -2,6 +2,8 @@
 
 Canonical scope: [SRF research plan](SRF_RESEARCH_PLAN.md). These supersede the parked SCDFT response campaign's acceptance gates, preserved in the archive.
 
+**First deliverable, authorized4 December:** the [low-kappa Nb mean-free-path crossover](../NEXT_RESULT_PLAN.md), with [current experiments](srf/NB_SCATTERING.md). Apply the transport, substrate, physical-interpretation and reproduction criteria below to each conclusion-bearing scattering rate. The scientific comparison for this first deliverable is a resolved low-temperature field/wave crossover against a matched clean control and the impurity-dependent near-Tc GL comparator, with appropriate limiting references. A sampled uniform crossing or interpolated field fold is provisional. Interface/coating and stack-enhancement gates remain required for the broader multilayer goal; they do not require restarting the rejected ideal-map search now.
+
 1. **Transport:** independent weak-field nonlocal kernel, local and zero-temperature limits; consistent energy/length/current units; zero-field bulk solution; angular, frequency and depth controls. Passing this is only component qualification.
 2. **Bare substrate:** converged nonlinear Maxwell–Eilenberger profiles and coupled linearized stability, minimizing over in-plane wave number. Reproduce Kubo 2026's clean-Nb benchmark with documented conventions and resolved numerical uncertainty. Do not substitute a local depairing criterion for finite-k stability.
 3. **Interface/coating:** correct electromagnetic matching and no pair transport across an ideal insulator; controlled coating scattering regime; relevant dirty-limit and near-Tc references. Demonstrate that coupled perturbations, rather than independent bulk thresholds, determine stability.

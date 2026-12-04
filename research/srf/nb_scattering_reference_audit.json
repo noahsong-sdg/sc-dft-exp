@@ -1,0 +1,27 @@
+{
+  "scope": "Independent published-figure convention audit; approximate digitization is not author data or an error bound on either calculation.",
+  "source_url": "https://journals.aps.org/prab/pdf/10.1103/2hv4-v8wf",
+  "source_title": "Takayuki Kubo, Superheating field of clean superconductors near the type-I-type-II boundary: The low-temperature Meissner stability limit of niobium, Phys. Rev. Accel. Beams 29 L111201 (2026), DOI 10.1103/2hv4-v8wf",
+  "pdf_sha256": "57a89ca6448aaadf51cabb04a7157007d2481042553c8fd79f303e25f4605cde",
+  "figure": "Page 3, Figure 2(a), purple kappa0=.732 curve, T/Tc=.2",
+  "render_command": "pdftoppm -f 3 -l 3 -scale-to 1700 -png -singlefile kubo2026.pdf kubo-page3",
+  "render_sha256": "e18cbb8a68dd4486620559502eed5c04f55fb398ad23f5332b0163f72e683b3f",
+  "pixel_calibration": {
+    "zero_temperature_x": 797,
+    "unit_temperature_x": 1144,
+    "ratio145_y": 108,
+    "ratio125_y": 366,
+    "target_x": 866.4,
+    "purple_centroid_y": 125.30434782608695,
+    "purple_pixel_rows": [
+      123,
+      127
+    ]
+  },
+  "approximate_ratio": 1.4365857768790022,
+  "conservative_digitization_halfwidth": 0.002,
+  "halfwidth_scope": "Conservative read-off allowance for rendering, marker size and manually selected axes; not a statistical interval.",
+  "bc_temperature_over_bc0": 0.9568001075644734,
+  "figure_implied_field_mt": 274.90508516868437,
+  "interpretation": "The plotted scale corresponds to about275 mT; do not tune to the rounded290mT abstract headline. Existing separate numerical sensitivities and kappa0 rounding remain. The full threshold is not accepted by a visual match."
+}

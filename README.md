@@ -1,4 +1,4 @@
-> **Current scientific path, 4 December:** use the existing full one-layer Born/Eilenberger solver to determine the low-temperature, low-intrinsic-kappa Nb mean-free-path crossover and critical instability wave. The November2026 clean-Nb paper explicitly leaves intermediate scattering open. First: clean convention audit plus three finite-scattering pilots; no reduced coating solver or broad map. This is a literature-supported candidate, not a verified novel result or publication promise. [Critical path and compute gate](NEXT_RESULT_PLAN.md).
+> **Current result, 4 December:** the Nb-like scattering pilot is complete. Refined field-fold estimates are 275.43 mT (clean), 270.63 mT (ell/xi0=10), and 242.69 mT (ell/xi0=1). Suppression survives selected spatial/angular/domain and frequency controls; these are exploratory uniform-fold estimates, not global Bsh. Twelve runs took 167.67 minutes and peaked at 615.5 MiB for the owned process group. **Continue:** resolve competing wave thresholds and the matched finite-scattering near-Tc GL limit. [Results, limitations and replay](research/srf/NB_SCATTERING.md). The broader multilayer goal remains unfinished; Milestone 2 stays frozen.
 
 > **4 December: quadratic finite-scattering shortcut rejected.** At qxi0=1.65,kxi0=1 the independent gap-relaxed homogeneous material curvature is−0.00086004, while the quadratic approximation gives+0.00250132; finer angular/frequency controls retain the mismatch. No film threshold or physical discovery inferred. Do not build this quadratic film solver or resume map tuning. The general finite-scattering reduced-model question and original validated goal remain open. [Evidence and next decision](research/srf/GRADIENT_SCREEN.md).
 
@@ -62,11 +62,11 @@ Public, commodity-hardware superconductivity research.
 
 ## Active question
 
-Can an Nb3Sn–insulator–clean-niobium stack at approximately 2 K sustain a higher **ideal magnetic stability field** than either bulk material alone, once nonlocal clean-Nb response and coupled finite-wave-number instabilities are included?
+How does uniform nonmagnetic scattering change the **ideal magnetic stability field and first unstable wavelength of low-intrinsic-kappa Nb near2K**, and does impurity-dependent near-Tc GL extrapolation capture that crossover?
 
-The intended contribution is a low-temperature microscopic answer with quantified numerical uncertainty and measured Mac cost. Generic coating optimization already exists; the particular gap and its limits are documented in the [research plan](research/SRF_RESEARCH_PLAN.md).
+The first intended contribution is a resolved microscopic crossover in the intermediate-scattering, low-kappa regime explicitly left open in the November2026 clean-Nb paper. The broader goal remains validated predictions for scattering coatings on nonlocal Nb. Generic impurity enhancement and ideal coating optimization already exist; neither is our novelty claim. [Checked prior art and critical path](NEXT_RESULT_PLAN.md).
 
-The route is: independent nonlocal transport controls → published bare-Nb stability reproduction → coupled coating/substrate stability → bounded thickness comparison against both bulk controls. Early pilot results do not complete this goal.
+The current route is: reuse full conserving Born/cell transport → matched clean and finite-scattering field/wave crossings → focused numerical/limiting controls and comparison with GL → a public quantitative result. The first four-rate curve is computed; sampled waves and interpolated folds do not complete validation. Do not resume the rejected thickness-map or quadratic-coating shortcuts. [Methods and actual evidence](research/srf/NB_SCATTERING.md).
 
 - [Current execution state](CAMPAIGN_STATE.md)
 - [Scientific roadmap and checked prior art](research/SRF_RESEARCH_PLAN.md)
@@ -76,4 +76,4 @@ The route is: independent nonlocal transport controls → published bare-Nb stab
 
 The earlier SCDFT/SCTK benchmarks and niobium stiffness campaign are parked and unfinished. Their methods, findings and public data remain in the repository. The pre-pivot overview is preserved in [the archive](research/archive/20261130_PRE_SRF_README.md). This direction does not claim an actual RF operating gradient or a new result before the calculation is validated.
 
-Latest execution: [surface-grid and independent GL controls 004](research/srf/REFERENCE_004.md). The near-Tc sampled crossing now agrees with an independently discretized GL reference within the tested intervals. The provisional low-temperature advantage still needs matched surface-grid controls; the validated scientific goal remains incomplete.
+Latest execution: [Nb-scattering crossover and focused controls](research/srf/NB_SCATTERING.md). The validated microscopic field/wave result and broader multilayer goal remain incomplete. Older checkpoint summaries above are historical evidence, not the current execution route.
