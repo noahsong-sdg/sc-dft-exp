@@ -1,0 +1,58 @@
+{
+  "scope": "Standard near-Tc isotropic Born gradient coefficient; comparison hypothesis only. Not a low-temperature effective kappa, physical renormalization applied to the solver, or matched stability benchmark.",
+  "formula": "rho=Gamma/exp(EulerGamma); chi(rho)=8/(7*zeta(3))*sum[n>=0] 1/((2*n+1)^2*(2*n+1+rho)); kappa_GL(Gamma)=kappa_GL(clean)/chi, clean kappa_GL=.7.",
+  "derivation": "Linearized conserving Born response has gradient coefficient proportional to sum 1/[omega_n^2*(omega_n+Gamma)]. Near Tc omega_n=(2*n+1)*exp(EulerGamma) in Delta0 units. The quartic/local coefficients are unchanged by isotropic nonmagnetic scattering; lambda_GL scales as chi^-1/2 and xi_GL as chi^1/2, giving kappa_GL/chi.",
+  "primary_coefficient_reference": {
+    "title": "Werner, Falco, Schuller, Impurity scattering time in aluminum, Phys. Rev. B25,4510 (1982), Eqs2-4",
+    "url": "https://ischuller.ucsd.edu/pdfs/Paper%20List/Paper%2024.pdf",
+    "pdf_sha256": "83d9d883c5e7e898b77c64443d385c4d29a7339d8aea6a1649781fcd9f5b344e"
+  },
+  "gl_bifurcation_reference": {
+    "url": "https://sethna.lassp.cornell.edu/pubPDF/SuperheatingGL.pdf",
+    "kappa_c": 1.1495,
+    "scope": "Transtrum, Catelani, Sethna, PRB83 094505 (2011), near-Tc GL regime only"
+  },
+  "records": [
+    {
+      "ell_over_xi": null,
+      "gamma": 0.0,
+      "rho": 0.0,
+      "chi_8192": 0.9999999991145432,
+      "chi_16384": 0.9999999997786353,
+      "observed_sum_change": 6.640921146328083e-10,
+      "kappa_gl_near_tc": 0.7000000001549552,
+      "above_published_gl_wave_bifurcation": false
+    },
+    {
+      "ell_over_xi": 10.0,
+      "gamma": 0.15707963267948966,
+      "rho": 0.08819384944310228,
+      "chi_8192": 0.9217471085352869,
+      "chi_16384": 0.9217471091993762,
+      "observed_sum_change": 6.640893390752467e-10,
+      "kappa_gl_near_tc": 0.7594273885035729,
+      "above_published_gl_wave_bifurcation": false
+    },
+    {
+      "ell_over_xi": 3.0,
+      "gamma": 0.5235987755982988,
+      "rho": 0.29397949814367424,
+      "chi_8192": 0.7802358729212973,
+      "chi_16384": 0.78023587358538,
+      "observed_sum_change": 6.640827887594014e-10,
+      "kappa_gl_near_tc": 0.8971645930394406,
+      "above_published_gl_wave_bifurcation": false
+    },
+    {
+      "ell_over_xi": 1.0,
+      "gamma": 1.5707963267948966,
+      "rho": 0.8819384944310228,
+      "chi_8192": 0.5447508411755156,
+      "chi_16384": 0.54475084183958,
+      "observed_sum_change": 6.640643590571926e-10,
+      "kappa_gl_near_tc": 1.2849911303232795,
+      "above_published_gl_wave_bifurcation": true
+    }
+  ],
+  "wall_seconds": 0.0005128750000000029
+}

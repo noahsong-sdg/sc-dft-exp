@@ -1,0 +1,62 @@
+{
+  "scope": "Observed change in Hermite fold estimate as the Qs bracket narrows; not an interpolation-error bound. ell1 uses q=1.7 from the broad pilot and q=1.82 from the near-crossing run.",
+  "method": "Cubic Hermite interpolation of endpoint fields and exact branch slopes, stationary maximum within the interval.",
+  "records": [
+    {
+      "material": "clean",
+      "wide_qs": [
+        1.5,
+        1.58
+      ],
+      "wide_estimate_mt": 275.3837805138215,
+      "narrow_estimate_mt": 275.3807522029743,
+      "difference_mt": 0.003028310847184912,
+      "inputs": {
+        "nb_scattering_clean.json": "d17a6ed239eb0f1c6539c4c494cfab96721307625191e49432fb27f263ed5849",
+        "nb_scattering_crossing_clean.json": "d72712f685cd4cf4d3042923bf55ef11347e7fb716250c18e92bec6b6add61e7"
+      }
+    },
+    {
+      "material": "ell10",
+      "wide_qs": [
+        1.5,
+        1.7
+      ],
+      "wide_estimate_mt": 270.68406527468323,
+      "narrow_estimate_mt": 270.67822363872017,
+      "difference_mt": 0.005841635963065528,
+      "inputs": {
+        "nb_scattering_ell10.json": "a862a375d5592940e5d3a9381240f8664f7a825a53d2dd7af416365b29535d22",
+        "nb_scattering_crossing_ell10.json": "54bbd043e30032046b9a413de3306012b39cd954865e7933bc8b2572372dda0a"
+      }
+    },
+    {
+      "material": "ell3",
+      "wide_qs": [
+        1.5,
+        1.7
+      ],
+      "wide_estimate_mt": 261.2616589691883,
+      "narrow_estimate_mt": 261.27772612296036,
+      "difference_mt": -0.01606715377204182,
+      "inputs": {
+        "nb_scattering_ell3.json": "a1f87c677c39c40a1a48960b91312dbcbe04036fdcd5dd0f2023ac35059524c5",
+        "nb_scattering_crossing_ell3.json": "c5768866a33df7f102930180e523b776f880397742d343fa408c4e4c78b9f7e2"
+      }
+    },
+    {
+      "material": "ell1",
+      "wide_qs": [
+        1.7,
+        1.82
+      ],
+      "wide_estimate_mt": 242.875134157395,
+      "narrow_estimate_mt": 242.87624545454412,
+      "difference_mt": -0.0011112971491229473,
+      "inputs": {
+        "nb_scattering_ell1.json": "fd330d2b634c453235bf3eab2b5f20f9a02255ece889d17921869511f45f5a3a",
+        "nb_scattering_crossing_ell1.json": "dba7c043fe777eae495cee3f4566c2c684c17ffc87d476911663a77a52b1f219"
+      }
+    }
+  ]
+}
