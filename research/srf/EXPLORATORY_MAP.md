@@ -1,3 +1,5 @@
+> **Latest evidence:** [first-loss searches and depth/frequency controls](FIRST_LOSS.md) supersede this note’s next-step/status statement; results below remain historical evidence.
+
 # Three thicknesses, two scattering rates: selected controls survive
 
 **Continue at 250 nm/2Gamma: the matching bulk negative witness now survives separate domain and angular controls.** See [matched-rate evidence](DOUBLED_BULK.md). At **539.596211mT and1.85K**, this candidate now has positive uniform mode, both k→0+ layer sectors and **all16 sampled finite waves** on24/48cells with16x32angles. Fresh24x48-angle equilibrium and controls of the weakest sampled wave in each layer also remain positive. This is fixed-field survival, not Bsh(d,ell), a continuous-wave minimum or real RF performance.

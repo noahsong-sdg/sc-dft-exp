@@ -1,3 +1,5 @@
+> **Latest evidence:** [first-loss searches and depth/frequency controls](FIRST_LOSS.md) supersede this note’s next-step/status statement; results below remain historical evidence.
+
 > **Update, 3 December:** the 250 nm doubled-rate stack survives its sampled controls at 539.596 mT; a matching bulk negative witness survives separate domain/angular controls near 527.60 mT. This approximately 12 mT separation is not a Bsh enhancement. [Latest evidence and next step](DOUBLED_BULK.md).
 
 # Response controls and the next scientific comparison
