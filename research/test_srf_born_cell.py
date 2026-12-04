@@ -14,6 +14,16 @@ cell=load('born_cell');fourier=load('fourier_born_reference');film=load('cell_fi
 
 
 class CellBornTests(unittest.TestCase):
+    def test_high_rate_current_carrying_state_reaches_born_tolerance(self):
+        gap, q, omega, gamma = .6714499829149035, 8.221921916437788, .1830546651823259, 160.
+        r = cell.frequency([gap], [q], [.7], omega, gamma, 0., 16, 32)
+        s, d = fourier.equilibrium(gap, q, gamma, omega)
+        flow = np.pi*q/2
+        z = s+1j*flow
+        expected = [d*np.arcsinh(z/d).imag/flow, 0., np.sqrt(z*z+d*d).imag/flow]
+        np.testing.assert_allclose(r['mean'][:, 0].real, expected, atol=3e-11, rtol=3e-10)
+        self.assertLess(r['residual'], 2e-12*(1+gamma))
+
     def test_reflected_azimuth_fold_matches_full_rule_and_odd_unpaired_point(self):
         def full_angles(polar,azimuths):
             mu,w=np.polynomial.legendre.leggauss(polar)

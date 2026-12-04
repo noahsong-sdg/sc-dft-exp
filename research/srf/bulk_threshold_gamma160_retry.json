@@ -1,0 +1,629 @@
+{
+  "settings": {
+    "gamma": 160.0,
+    "ratio": 0.10277777777777779,
+    "first": 8,
+    "order": 6,
+    "cutoff": 8192,
+    "polar": 16,
+    "azimuths": 32,
+    "integral_order": 12,
+    "root_steps": 16,
+    "output": "research/srf/bulk_threshold_gamma160_retry.json"
+  },
+  "protocol_python": "\"\"\"Independent bulk threshold in the shared kappa->infinity limit.\n\nProduction: self-consistent cell transport, exact current tangent, Maxwell\ncurrent integral. Reference: analytic angular Born equilibrium, scalar current\nmaximum, Lin/Gurevich Eqs.34-35. No finite-kappa/stack acceptance is implied.\nEnergies Delta00, lengths clean xi0, Gamma=hbar/(2 tau Delta00), B/Bc0.\n\"\"\"\nimport argparse\nimport hashlib\nimport json\nimport math\nfrom pathlib import Path\nimport resource\nimport time\n\nimport numpy as np\n\nfrom born_cell import evaluate\nfrom stability import bulk_gap, matsubara_rule\n\n\ndef analytic_state(gap, q, gamma, omega, weight):\n    \"\"\"Independent analytic angular averages, not cell/Riccati transport.\"\"\"\n    if q == 0:\n        energy = np.hypot(omega, gap)\n        return gap/energy, omega/energy, 0.\n    p = math.pi*q/2\n    bare = np.hypot(omega, gap)\n    s = omega*(1+gamma/bare)\n    d = gap*(1+gamma/bare)\n    for _ in range(45):\n        z = s+1j*p\n        e = np.sqrt(z*z+d*d)\n        a = np.arcsinh(z/d)\n        g = e.imag/p\n        f = d*a.imag/p\n        r, t = s-omega-gamma*g, d-gap-gamma*f\n        if max(np.max(abs(r)), np.max(abs(t))) < 2e-12*(1+gamma):\n            break\n        gs, gd = (z/e).imag/p, (d/e).imag/p\n        fs, fd = d*(1/e).imag/p, a.imag/p-gs\n        aa, bb, cc, dd = 1-gamma*gs, -gamma*gd, -gamma*fs, 1-gamma*fd\n        det = aa*dd-bb*cc\n        s -= (dd*r-bb*t)/det\n        d -= (aa*t-cc*r)/det\n        if min(np.min(s), np.min(d)) <= 0:\n            raise RuntimeError('Nonpositive analytic Born self-energy')\n    else:\n        raise RuntimeError('Analytic Born self-energy did not converge')\n    velocity, aw = np.polynomial.legendre.leggauss(64)\n    z = s[:, None]+1j*p*velocity\n    green = z/np.sqrt(z*z+d[:, None]**2)\n    current = -math.sqrt(6)*np.einsum('i,ij,j->', weight, green.imag, aw*velocity/2)\n    return f, g, float(current)\n\n\ndef dirty_zero_temperature():\n    \"\"\"Kubo arXiv:2006.12003, depairing solution and Eq.18, B/Bc0.\"\"\"\n    coefficient = 4/math.pi+3*math.pi/4\n    zeta = 2/(coefficient+math.sqrt(coefficient**2-4))\n    delta = math.exp(-math.pi*zeta/4)\n    alpha = zeta*delta\n    field = math.sqrt(1-(1-math.pi*zeta/2)*math.exp(-math.pi*zeta/2)-2*alpha**2/3)\n    return dict(zeta=zeta, gap=delta, alpha=alpha, field_over_bc0=field)\n\n\ndef reference_gap(q, gamma, omega, weight, bulk):\n    low, high = .3*bulk, bulk\n    def state(delta):\n        f, g, current = analytic_state(delta, q, gamma, omega, weight)\n        residual = np.dot(weight, delta/np.hypot(omega, bulk)-f)\n        return float(residual), g, current\n    assert state(low)[0] < 0 < state(high)[0]\n    for _ in range(33):\n        delta = (low+high)/2\n        residual, g, current = state(delta)\n        if residual > 0:\n            high = delta\n        else:\n            low = delta\n    return dict(q=q, gap=delta, residual=residual, current=current, g=g)\n\n\ndef reference_threshold(gamma, ratio, rule):\n    factor = 2*ratio*math.exp(.5772156649015329)\n    omega, weight = factor*(rule[0]+.5), factor*rule[1]\n    bulk = bulk_gap(ratio)\n    # The bracket contains the positive-gap depairing maximum for Gamma>=6.\n    low, high = .25*math.sqrt(gamma), .65*math.sqrt(gamma)\n    fraction = (math.sqrt(5)-1)/2\n    left, right = high-fraction*(high-low), low+fraction*(high-low)\n    a = reference_gap(left, gamma, omega, weight, bulk)\n    b = reference_gap(right, gamma, omega, weight, bulk)\n    for _ in range(30):\n        if a['current'] < b['current']:\n            high, right, b = right, left, a\n            left = high-fraction*(high-low)\n            a = reference_gap(left, gamma, omega, weight, bulk)\n        else:\n            low, left, a = left, right, b\n            right = low+fraction*(high-low)\n            b = reference_gap(right, gamma, omega, weight, bulk)\n    peak = reference_gap((low+high)/2, gamma, omega, weight, bulk)\n    # Stable forms of Eqs.35 and34; field normalized to Bc(0), not Bc(T).\n    energy = np.hypot(omega, bulk)\n    bc2 = 2*np.dot(weight, bulk**4/(energy*(energy+omega)**2))\n    g = peak.pop('g')\n    field2 = bc2-2*np.dot(weight, omega*(1-g)**2/g)\n    return dict(**peak, field_over_bc0=float(np.sqrt(field2)),\n                bc_over_bc0=float(np.sqrt(bc2)), q_bracket=[low, high])\n\n\ndef production_state(q, gamma, ratio, rule, polar, azimuths):\n    bulk = bulk_gap(ratio)\n    delta = bulk\n    history = []\n    for _ in range(12):\n        r = evaluate([delta], [q], [.7], ratio, gamma, rule, bulk,\n                     polar=polar, azimuths=azimuths)\n        residual = float(r['gap'][0])\n        history.append(residual)\n        if abs(residual) < 2e-10:\n            gap_q = -r['gap_tangent'][0, 1]/r['gap_tangent'][0, 0]\n            slope = r['jy'][0, 1]+r['jy'][0, 0]*gap_q\n            return dict(q=q, gap=delta, current=float(r['current'][0]),\n                        slope=float(slope), history=history,\n                        born_residual=float(r['born_residual']))\n        delta -= residual/r['gap_tangent'][0, 0]\n        if not .3*bulk < delta <= 1.001*bulk:\n            raise RuntimeError('Gap Newton step left the superconducting bracket')\n    raise RuntimeError('Production homogeneous gap did not converge')\n\n\ndef production_threshold(gamma, ratio, rule, polar=16, azimuths=32,\n                         integral_order=12, root_steps=16):\n    states = []\n    def state(q):\n        value = production_state(q, gamma, ratio, rule, polar, azimuths)\n        states.append(value)\n        return value\n    low, high = .25*math.sqrt(gamma), .65*math.sqrt(gamma)\n    assert state(low)['slope'] < 0 < state(high)['slope']\n    for _ in range(root_steps):\n        mid = (low+high)/2\n        if state(mid)['slope'] < 0:\n            low = mid\n        else:\n            high = mid\n    critical = state((low+high)/2)\n    nodes, weights = np.polynomial.legendre.leggauss(integral_order)\n    qs = (nodes+1)*critical['q']/2\n    currents = np.array([state(float(q))['current'] for q in qs])\n    integral = critical['q']/2*np.dot(weights, currents)\n    field = math.sqrt(-2*math.pi/math.sqrt(6)*integral)\n    return dict(critical=critical, q_bracket=[low, high], field_over_bc0=field,\n                integral_order=integral_order, states=states)\n\n\ndef main():\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument('--gamma', type=float, default=6.190642638333088)\n    parser.add_argument('--ratio', type=float, default=1.85/18)\n    parser.add_argument('--first', type=int, default=8)\n    parser.add_argument('--order', type=int, default=6)\n    parser.add_argument('--cutoff', type=int, default=8192)\n    parser.add_argument('--polar', type=int, default=16)\n    parser.add_argument('--azimuths', type=int, default=32)\n    parser.add_argument('--integral-order', type=int, default=12)\n    parser.add_argument('--root-steps', type=int, default=16)\n    parser.add_argument('--output', type=Path, required=True)\n    args = parser.parse_args()\n    if args.gamma < 6 or not 0 < args.ratio < 1:\n        raise ValueError('This depairing bracket requires Gamma>=6 and0<T/Tc<1')\n    if args.output.exists():\n        raise FileExistsError(args.output)\n    rule = matsubara_rule(args.first, args.cutoff, args.order)\n    settings = vars(args).copy()\n    settings['output'] = str(args.output)\n    root = Path(__file__).parent\n    files = ['bulk_threshold_benchmark.py', 'born_cell.py', 'stability.py']\n    out = dict(settings=settings, protocol_python=Path(__file__).read_text(),\n               source_sha256={p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in files},\n               frequency_indices=rule[0].tolist(), frequency_weights=rule[1].tolist(),\n               published_dirty_t0=dirty_zero_temperature(),\n               scope='Matched homogeneous kappa->infinity threshold, not finite-kappa or stack acceptance', status='running')\n    began = time.monotonic()\n    try:\n        out['reference'] = reference_threshold(args.gamma, args.ratio, rule)\n        print('REFERENCE', out['reference'], flush=True)\n        args.output.write_text(json.dumps(out, indent=2)+'\\n')\n        out['production'] = production_threshold(args.gamma, args.ratio, rule,\n            args.polar, args.azimuths, args.integral_order, args.root_steps)\n        out['field_difference'] = out['production']['field_over_bc0']-out['reference']['field_over_bc0']\n        out['status'] = 'complete'\n    except Exception as error:\n        out['status'], out['failure'] = 'unresolved', repr(error)\n    out.update(wall_seconds=time.monotonic()-began,\n               peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)\n    args.output.write_text(json.dumps(out, indent=2)+'\\n')\n    print('RESULT', out['status'], out.get('field_difference'), out['wall_seconds'], flush=True)\n\n\nif __name__ == '__main__':\n    main()\n",
+  "source_sha256": {
+    "bulk_threshold_benchmark.py": "0b42428760b448cd7bdc73955139d96a72eb3e69654505de4c10760e4fc7d6dd",
+    "born_cell.py": "56ae28a4d0e4f2c4f857cfd2d8991baf7c5e8e1fe4bd423297736241f6361db9",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "frequency_indices": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.009888652329426,
+    9.171339734811404,
+    10.668183496408368,
+    12.331816503591632,
+    13.828660265188596,
+    14.990111347670574,
+    16.167595602637064,
+    18.34860017716041,
+    21.64287167412131,
+    25.357128325878694,
+    28.65139982283959,
+    30.832404397362932,
+    32.644995455021665,
+    36.98756684664057,
+    43.707142108778086,
+    51.292857891221914,
+    58.012433153359424,
+    62.355004544978335,
+    65.69332938403423,
+    74.37448898147063,
+    87.87660967231596,
+    103.12339032768402,
+    116.62551101852938,
+    125.30667061596577,
+    131.83814038091919,
+    149.1991605585344,
+    176.23457149234721,
+    206.76542850765279,
+    233.8008394414656,
+    251.16185961908081,
+    264.1519983692242,
+    298.8734750140346,
+    352.95984233692343,
+    414.04015766307657,
+    468.1265249859654,
+    502.8480016307758,
+    528.7918526502631,
+    598.2345347851937,
+    706.4150372475233,
+    828.5849627524767,
+    936.7654652148063,
+    1006.2081473497369,
+    1058.0776328951993,
+    1196.9628629245217,
+    1413.3277511436995,
+    1657.6722488563005,
+    1874.0371370754783,
+    2012.9223671048007,
+    2116.6522295425884,
+    2394.4226226480414,
+    2827.154340656941,
+    3315.8456593430597,
+    3748.5773773519586,
+    4026.3477704574116,
+    4233.802940955628,
+    4789.343693710823,
+    5654.808100504303,
+    6632.191899495697,
+    7497.656306289177,
+    8053.197059044372
+  ],
+  "frequency_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0413052103264224,
+    1.3251231164215203,
+    1.6335716732520582,
+    1.6335716732520613,
+    1.3251231164215198,
+    1.0413052103264198,
+    1.5351695760663069,
+    2.82251396077862,
+    3.6423164631550766,
+    3.642316463155071,
+    2.8225139607786125,
+    1.5351695760663038,
+    2.821203296156116,
+    5.740981951595702,
+    7.437814752248163,
+    7.437814752248166,
+    5.7409819515957095,
+    2.821203296156116,
+    5.522091445985234,
+    11.528868558395388,
+    14.949039995619422,
+    14.949039995619412,
+    11.528868558395379,
+    5.522091445985214,
+    10.984583727016194,
+    23.081003019768314,
+    29.934413253215457,
+    29.93441325321545,
+    23.08100301976832,
+    10.984583727016185,
+    21.93943841670434,
+    46.17361419982456,
+    59.88694738347104,
+    59.886947383470996,
+    46.173614199824634,
+    21.939438416704434,
+    43.86402115539804,
+    92.35302933553523,
+    119.78294950906685,
+    119.78294950906682,
+    92.35302933553527,
+    43.86402115539808,
+    87.72061557757009,
+    184.70895874457275,
+    239.570425677857,
+    239.57042567785723,
+    184.7089587445728,
+    87.72061557756984,
+    175.43751792677136,
+    369.4193674765475,
+    479.14311459668124,
+    479.14311459668073,
+    369.419367476547,
+    175.43751792677145,
+    350.8731792566396,
+    738.8394599406262,
+    958.2873608027352,
+    958.2873608027363,
+    738.839459940627,
+    350.8731792566384
+  ],
+  "published_dirty_t0": {
+    "zeta": 0.30038619050666443,
+    "gap": 0.7898416771046369,
+    "alpha": 0.2372575324888568,
+    "field_over_bc0": 0.7956025843087908
+  },
+  "scope": "Matched homogeneous kappa->infinity threshold, not finite-kappa or stack acceptance",
+  "status": "complete",
+  "reference": {
+    "q": 6.862904016906969,
+    "gap": 0.7930123063899538,
+    "residual": 1.0390334426180203e-12,
+    "current": -0.058459969533603766,
+    "field_over_bc0": 0.7954037113623941,
+    "bc_over_bc0": 0.9887672588321984,
+    "q_bracket": [
+      6.862902657151609,
+      6.8629053766623285
+    ]
+  },
+  "production": {
+    "critical": {
+      "q": 6.862860520178657,
+      "gap": 0.7930153879672965,
+      "current": -0.058459969526511224,
+      "slope": -1.767219066847736e-07,
+      "history": [
+        0.18238134010428395,
+        0.018103733114652576,
+        0.00033149660290574586,
+        1.224634678641102e-07,
+        -7.531208683509058e-14
+      ],
+      "born_residual": 2.814601884892909e-10
+    },
+    "q_bracket": [
+      6.862821918156437,
+      6.862899122200876
+    ],
+    "field_over_bc0": 0.7953996111685737,
+    "integral_order": 12,
+    "states": [
+      {
+        "q": 3.1622776601683795,
+        "gap": 0.96046490525916,
+        "current": -0.03654210952144632,
+        "slope": -0.010039132278009635,
+        "history": [
+          0.03868845693534828,
+          0.0007606177804100743,
+          3.2735552938700477e-07,
+          1.0045775481469449e-13
+        ],
+        "born_residual": 1.6726175999792758e-10
+      },
+      {
+        "q": 8.221921916437788,
+        "gap": 0.6714181774955641,
+        "current": -0.05292653376567089,
+        "slope": 0.009644403906889563,
+        "history": [
+          0.2619405717310829,
+          0.0396826973203881,
+          0.00269650332819917,
+          1.8101789532896288e-05,
+          8.430407093556983e-10,
+          -7.853603303986468e-14
+        ],
+        "born_residual": 2.8403768226326065e-10
+      },
+      {
+        "q": 5.692099788303084,
+        "gap": 0.8643014657801016,
+        "current": -0.05570234204279535,
+        "slope": -0.0044234382811520305,
+        "history": [
+          0.12541585489484,
+          0.008308053632560248,
+          5.371013010048756e-05,
+          2.3217292181140367e-09,
+          -3.8564459294005e-15
+        ],
+        "born_residual": 2.7912960831599776e-10
+      },
+      {
+        "q": 6.957010852370436,
+        "gap": 0.7862557213863391,
+        "current": -0.058439219362339576,
+        "slope": 0.00044394493137995747,
+        "history": [
+          0.18742647893715295,
+          0.019177080004484117,
+          0.0003820471761031301,
+          1.6854937387168149e-07,
+          4.851449865360314e-14
+        ],
+        "born_residual": 1.9798562789219432e-10
+      },
+      {
+        "q": 6.32455532033676,
+        "gap": 0.8284936280442612,
+        "current": -0.05783459243344606,
+        "slope": -0.002249061905496722,
+        "history": [
+          0.15486349093925555,
+          0.012855059957695092,
+          0.00014610808629986403,
+          2.0031889216498284e-08,
+          -1.6568571929735974e-15
+        ],
+        "born_residual": 3.026912054338027e-10
+      },
+      {
+        "q": 6.640783086353598,
+        "gap": 0.8082757328592184,
+        "current": -0.05834925815556091,
+        "slope": -0.0009825507877927828,
+        "history": [
+          0.17075511628567694,
+          0.015763510629054414,
+          0.0002369345939231586,
+          5.793600127519444e-08,
+          1.8040151968093583e-14
+        ],
+        "born_residual": 1.6768808563938364e-10
+      },
+      {
+        "q": 6.798896969362017,
+        "gap": 0.797506780670247,
+        "current": -0.05845058256971514,
+        "slope": -0.0002920580356784346,
+        "history": [
+          0.1789932616611738,
+          0.017402750644908,
+          0.00030099211249644687,
+          9.865750294965411e-08,
+          -2.4552730827985712e-14
+        ],
+        "born_residual": 1.7922729966812767e-10
+      },
+      {
+        "q": 6.877953910866227,
+        "gap": 0.7919438026906891,
+        "current": -0.058459444429435646,
+        "slope": 6.983013294495528e-05,
+        "history": [
+          0.1831854767050647,
+          0.018272433873231162,
+          0.00033912905919708595,
+          1.2888377428865314e-07,
+          4.9657542563808066e-14
+        ],
+        "born_residual": 3.213074251107173e-10
+      },
+      {
+        "q": 6.838425440114122,
+        "gap": 0.794740627162673,
+        "current": -0.05845858954122676,
+        "slope": -0.00011258493509110415,
+        "history": [
+          0.18108327203557112,
+          0.01783329851667902,
+          0.000319498939406522,
+          1.1274918263427087e-07,
+          4.811786176470548e-14
+        ],
+        "born_residual": 2.2714630176778883e-10
+      },
+      {
+        "q": 6.858189675490174,
+        "gap": 0.79334608550322,
+        "current": -0.0584599182973072,
+        "slope": -2.175202550934452e-05,
+        "history": [
+          0.18213284993034135,
+          0.01805178332611361,
+          0.0003291692746847309,
+          1.205430782312628e-07,
+          -1.9126871840135682e-14
+        ],
+        "born_residual": 2.702904566831421e-10
+      },
+      {
+        "q": 6.868071793178201,
+        "gap": 0.7926459164226546,
+        "current": -0.058459907619052676,
+        "slope": 2.394451331511928e-05,
+        "history": [
+          0.18265878218826978,
+          0.0181618366909496,
+          0.0003341124307863605,
+          1.246426710434309e-07,
+          4.4419995067288885e-14
+        ],
+        "born_residual": 2.9470470508385915e-10
+      },
+      {
+        "q": 6.863130734334188,
+        "gap": 0.7929962434549594,
+        "current": -0.05845996940545887,
+        "slope": 1.0727204586670827e-06,
+        "history": [
+          0.1823957207794113,
+          0.018106742180815774,
+          0.00033163173879443566,
+          1.225754785265339e-07,
+          8.148082916071752e-14
+        ],
+        "born_residual": 2.821423095156206e-10
+      },
+      {
+        "q": 6.860660204912181,
+        "gap": 0.7931712250287791,
+        "current": -0.058459957948680585,
+        "slope": -1.0345519528521044e-05,
+        "history": [
+          0.18226426153523803,
+          0.01807924581515246,
+          0.00033039823694990986,
+          1.2155497839694008e-07,
+          3.882824475612844e-14
+        ],
+        "born_residual": 2.7617375053523574e-10
+      },
+      {
+        "q": 6.861895469623184,
+        "gap": 0.7930837493883924,
+        "current": -0.05845996720320099,
+        "slope": -4.637868012224641e-06,
+        "history": [
+          0.18232998520232696,
+          0.0180929897611982,
+          0.0003310144192604433,
+          1.2206418663955745e-07,
+          4.648671072466185e-14
+        ],
+        "born_residual": 2.7921487344428897e-10
+      },
+      {
+        "q": 6.862513101978687,
+        "gap": 0.7930400002093719,
+        "current": -0.058459969186079895,
+        "slope": -1.782941108359297e-06,
+        "history": [
+          0.1823628515021596,
+          0.01809986491141237,
+          0.00033132293682278205,
+          1.2231960990811812e-07,
+          2.780341315128386e-14
+        ],
+        "born_residual": 2.8052227207808755e-10
+      },
+      {
+        "q": 6.862821918156437,
+        "gap": 0.7930181227792822,
+        "current": -0.05845996951624478,
+        "slope": -3.5520218751288607e-07,
+        "history": [
+          0.18237928576855247,
+          0.01810330328124484,
+          0.0003314773022614392,
+          1.2244741725839393e-07,
+          -1.486954056927189e-14
+        ],
+        "born_residual": 2.8134650165156927e-10
+      },
+      {
+        "q": 6.862976326245313,
+        "gap": 0.7930071833538269,
+        "current": -0.05845996951596494,
+        "slope": 3.58736169170544e-07,
+        "history": [
+          0.18238750318096167,
+          0.018105022664765005,
+          0.00033155451159775165,
+          1.2251153020517856e-07,
+          -2.876757095574829e-14
+        ],
+        "born_residual": 2.817159838741645e-10
+      },
+      {
+        "q": 6.862899122200876,
+        "gap": 0.7930126531257802,
+        "current": -0.0584599695298887,
+        "slope": 1.7612468159247663e-09,
+        "history": [
+          0.1823833944515388,
+          0.018104162956339587,
+          0.0003315159047728913,
+          1.2247945108562523e-07,
+          2.055740979700659e-14
+        ],
+        "born_residual": 2.815738753270125e-10
+      },
+      {
+        "q": 6.862860520178657,
+        "gap": 0.7930153879672965,
+        "current": -0.058459969526511224,
+        "slope": -1.767219066847736e-07,
+        "history": [
+          0.18238134010428395,
+          0.018103733114652576,
+          0.00033149660290574586,
+          1.224634678641102e-07,
+          -7.531208683509058e-14
+        ],
+        "born_residual": 2.814601884892909e-10
+      },
+      {
+        "q": 0.06327339762266244,
+        "gap": 0.9999845212073747,
+        "current": -0.0007783920915997875,
+        "slope": -0.012301454374329782,
+        "history": [
+          1.5485418869557513e-05,
+          1.1991019578213977e-10
+        ],
+        "born_residual": 2.3575807972520124e-10
+      },
+      {
+        "q": 0.3290149479107397,
+        "gap": 0.9995812003952538,
+        "current": -0.004045032152222709,
+        "slope": -0.01227843727539978,
+        "history": [
+          0.00041871213066955884,
+          8.767559756813359e-08,
+          3.541769779712286e-14
+        ],
+        "born_residual": 2.4203927750932053e-10
+      },
+      {
+        "q": 0.789562926535296,
+        "gap": 0.9975855173552353,
+        "current": -0.009677221384425646,
+        "slope": -0.012164527663963455,
+        "history": [
+          0.002411364321803711,
+          2.9102570153441676e-06,
+          4.286150737513206e-12
+        ],
+        "born_residual": 1.7969625787372934e-10
+      },
+      {
+        "q": 1.4160896594564687,
+        "gap": 0.9922106085149208,
+        "current": -0.017211677717769908,
+        "slope": -0.011857583709722758,
+        "history": [
+          0.0077568316670594325,
+          3.018117805365893e-05,
+          4.666065952687242e-10,
+          -1.7214618655951952e-14
+        ],
+        "born_residual": 2.850981672963826e-10
+      },
+      {
+        "q": 2.1692421238129556,
+        "gap": 0.9816149380090194,
+        "current": -0.025930593682098827,
+        "slope": -0.011251777425200619,
+        "history": [
+          0.01820310183739234,
+          0.00016693517456324008,
+          1.4751504801833058e-08,
+          4.378751018228267e-14
+        ],
+        "born_residual": 2.8751401259796694e-10
+      },
+      {
+        "q": 3.0017005525489457,
+        "gap": 0.9644582476936162,
+        "current": -0.03491146371233701,
+        "slope": -0.010268482160343755,
+        "history": [
+          0.03485831466773943,
+          0.0006164694156103412,
+          2.123281974608526e-07,
+          7.840157315708062e-14
+        ],
+        "born_residual": 2.722231329244096e-10
+      },
+      {
+        "q": 3.861159967629711,
+        "gap": 0.9403775325209223,
+        "current": -0.04316935352254298,
+        "slope": -0.008882179634379456,
+        "history": [
+          0.057685350712777875,
+          0.001704763825008656,
+          1.7537107064737113e-06,
+          1.8772477279535948e-12
+        ],
+        "born_residual": 1.9129231532133417e-10
+      },
+      {
+        "q": 4.693618396365701,
+        "gap": 0.9103225314539023,
+        "current": -0.049866900292505935,
+        "slope": -0.007138349192647395,
+        "history": [
+          0.08525437002988183,
+          0.003768840173284711,
+          9.456370398926878e-06,
+          6.027993721467387e-11
+        ],
+        "born_residual": 2.8279600883251987e-10
+      },
+      {
+        "q": 5.4467708607221885,
+        "gap": 0.8767185792377342,
+        "current": -0.05452538024906799,
+        "slope": -0.005162879230342419,
+        "history": [
+          0.11483048069755994,
+          0.00693003775001011,
+          3.580273360106442e-05,
+          9.816738154553275e-10,
+          1.893871881014042e-14
+        ],
+        "born_residual": 1.865032572823111e-10
+      },
+      {
+        "q": 6.073297593643361,
+        "gap": 0.8434129462018876,
+        "current": -0.057153030780938925,
+        "slope": -0.003163882091637704,
+        "history": [
+          0.14279211065133535,
+          0.010861712522057037,
+          9.882121680243573e-05,
+          8.578115011209852e-09,
+          1.5887992047454796e-14
+        ],
+        "born_residual": 2.6662405616662e-10
+      },
+      {
+        "q": 6.533845572267917,
+        "gap": 0.815302660333966,
+        "current": -0.05822028078182462,
+        "slope": -0.0014267581276512075,
+        "history": [
+          0.16529390283638706,
+          0.014726836462399603,
+          0.00020137372347637557,
+          4.045656212549344e-08,
+          -4.804462806370948e-14
+        ],
+        "born_residual": 3.1675995160185266e-10
+      },
+      {
+        "q": 6.7995871225559945,
+        "gap": 0.7974587444074537,
+        "current": -0.05845078306173714,
+        "slope": -0.00028894912374752366,
+        "history": [
+          0.17902964792539602,
+          0.01741019504899855,
+          0.0003013059819494698,
+          9.888751240714132e-08,
+          4.2475471562323656e-14
+        ],
+        "born_residual": 1.7931256479641888e-10
+      }
+    ]
+  },
+  "field_difference": -4.1001938203555355e-06,
+  "wall_seconds": 75.802767583,
+  "peak_rss_bytes": 27803648
+}

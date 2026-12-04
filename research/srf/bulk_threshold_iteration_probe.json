@@ -1,0 +1,30 @@
+{
+  "protocol_python": "import hashlib,importlib.util,json,resource,sys,tempfile,time\nfrom pathlib import Path\nimport numpy as np\nroot=Path('research/srf');sys.path.insert(0,str(root.absolute()))\npath=root/'bulk_threshold_iteration_probe.json'\nif path.exists():raise FileExistsError(path)\nsource=(root/'born_cell.py').read_text();old='for iteration in range(30):';assert source.count(old)==1\nchanged=source.replace(old,'for iteration in range(100):')\nbegan=time.monotonic();rows=[]\nwith tempfile.TemporaryDirectory() as tmp:\n p=Path(tmp)/'born_cell_probe.py';p.write_text(changed)\n spec=importlib.util.spec_from_file_location('iteration_probe',p);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)\n for gamma in [160.,640.]:\n  row=dict(gamma=gamma,gap=.6714499829149035,q=.65*np.sqrt(gamma),omega=.1830546651823259,width=.7)\n  try:\n   r=m.frequency([row['gap']],[row['q']],[.7],row['omega'],gamma,0.,16,32)\n   row.update(status='converged',iteration_index=r['iterations'],born_residual=float(r['residual']))\n  except Exception as error:row.update(status='unresolved',failure=repr(error))\n  rows.append(row)\nout=dict(protocol_python=Path(__file__).read_text(),source_sha256={'born_cell.py':hashlib.sha256(source.encode()).hexdigest()},diagnostic_only_change='30->100 maximum iterations in disposable module; tolerance/backtracking/equations unchanged; not production qualification',cases=rows,wall_seconds=time.monotonic()-began,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)\npath.write_text(json.dumps(out,indent=2)+'\\n');print('RESULT',rows,out['wall_seconds'],flush=True)\n",
+  "source_sha256": {
+    "born_cell.py": "2bc08f50c72bd64ef78997fb5149a4cdd2df5f341906bd113e651a813bac5518"
+  },
+  "diagnostic_only_change": "30->100 maximum iterations in disposable module; tolerance/backtracking/equations unchanged; not production qualification",
+  "cases": [
+    {
+      "gamma": 160.0,
+      "gap": 0.6714499829149035,
+      "q": 8.221921916437788,
+      "omega": 0.1830546651823259,
+      "width": 0.7,
+      "status": "converged",
+      "iteration_index": 30,
+      "born_residual": 5.684341886080802e-14
+    },
+    {
+      "gamma": 640.0,
+      "gap": 0.6714499829149035,
+      "q": 16.443843832875576,
+      "omega": 0.1830546651823259,
+      "width": 0.7,
+      "status": "unresolved",
+      "failure": "BornConvergenceError('Cell Born background did not converge.')"
+    }
+  ],
+  "wall_seconds": 1.29395825,
+  "peak_rss_bytes": 28311552
+}

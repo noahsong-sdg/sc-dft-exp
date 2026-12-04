@@ -1,0 +1,139 @@
+{
+  "protocol_python": "import hashlib,inspect,json,resource,sys,time\nfrom pathlib import Path\nimport numpy as np\nroot=Path('research/srf');sys.path.insert(0,str(root.absolute()))\nimport born_cell as cell\nimport bulk_threshold_benchmark as benchmark\nfrom stability import matsubara_rule\npath=root/'bulk_threshold_failure_diagnostic.json'\nif path.exists():raise FileExistsError(path)\nbegan=time.monotonic();out=dict(protocol_python=Path(__file__).read_text(),source_sha256={p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in ['born_cell.py','bulk_threshold_benchmark.py','stability.py']},scope='Locate high-Gamma convergence failure; no accepted threshold from failed calls',calls=[])\noriginal=cell.frequency\ndef watched(*args,**kw):\n try:return original(*args,**kw)\n except Exception as error:\n  out['failed_input']=dict(gap=np.asarray(args[0]).tolist(),q=np.asarray(args[1]).tolist(),widths=np.asarray(args[2]).tolist(),omega=float(args[3]),gamma=float(args[4]),failure=repr(error));raise\ncell.frequency=watched\ntry:benchmark.production_threshold(160.,1.85/18,matsubara_rule(8),root_steps=1,integral_order=1)\nexcept Exception as error:out['threshold_failure']=repr(error)\ncell.frequency=original\nbad=out['failed_input'];source,start=inspect.getsourcelines(original)\nline=start+next(i for i,s in enumerate(source) if 'if norm <' in s)\nfor width in [.7,.07,.007]:\n norms=[]\n def trace(frame,event,arg):\n  if event=='line' and frame.f_code is original.__code__ and frame.f_lineno==line:norms.append(float(frame.f_locals['norm']))\n  return trace\n row=dict(width=width)\n try:\n  sys.settrace(trace)\n  result=original(bad['gap'],bad['q'],[width],bad['omega'],bad['gamma'],0.,16,32)\n  row.update(status='converged',residual=float(result['residual']),mean=result['mean'].real.tolist(),current=result['current'].tolist())\n except Exception as error:row.update(status='unresolved',failure=repr(error))\n finally:sys.settrace(None)\n row['norm_history']=norms;out['calls'].append(row)\nout.update(wall_seconds=time.monotonic()-began,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)\npath.write_text(json.dumps(out,indent=2)+'\\n');print('RESULT',bad,[(r['width'],r['status'],r['norm_history'][-3:]) for r in out['calls']],out['wall_seconds'],flush=True)\n",
+  "source_sha256": {
+    "born_cell.py": "2bc08f50c72bd64ef78997fb5149a4cdd2df5f341906bd113e651a813bac5518",
+    "bulk_threshold_benchmark.py": "0b42428760b448cd7bdc73955139d96a72eb3e69654505de4c10760e4fc7d6dd",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "scope": "Locate high-Gamma convergence failure; no accepted threshold from failed calls",
+  "calls": [
+    {
+      "width": 0.7,
+      "status": "unresolved",
+      "failure": "BornConvergenceError('Cell Born background did not converge.')",
+      "norm_history": [
+        0.1318646886498982,
+        0.05685851431345412,
+        0.052254052932852346,
+        0.05215339191551038,
+        0.051953531829184385,
+        0.051665391117666104,
+        0.051298807102568844,
+        0.050862659493077444,
+        0.05036497653662764,
+        0.049813026747330014,
+        0.049213398575091105,
+        0.04857206992977581,
+        0.04789446911686923,
+        0.047185528476148875,
+        0.046449731767921776,
+        0.04631520951417656,
+        0.04583793522468227,
+        0.04508933354034639,
+        0.044127762880179944,
+        0.04300118097120276,
+        0.04174916154067887,
+        0.04157991860927268,
+        0.04023315705003938,
+        0.03816583125112061,
+        0.037762311356431155,
+        0.03352233115583658,
+        0.028882343673757305,
+        0.013362336271399045,
+        4.1710138333428404e-05,
+        3.5134206655129674e-08
+      ]
+    },
+    {
+      "width": 0.07,
+      "status": "unresolved",
+      "failure": "BornConvergenceError('Cell Born background did not converge.')",
+      "norm_history": [
+        0.1318646886498982,
+        0.05685851431353939,
+        0.052254052932852346,
+        0.05215339191559565,
+        0.05195353182924123,
+        0.05166539111755242,
+        0.05129880710248358,
+        0.05086265949296376,
+        0.050364976536599215,
+        0.049813026747330014,
+        0.04921339857517637,
+        0.04857206992980423,
+        0.04789446911689765,
+        0.04718552847609203,
+        0.046449731767921776,
+        0.04631520951414814,
+        0.04583793522468227,
+        0.045089333540317966,
+        0.04412776288026521,
+        0.043001180971316444,
+        0.04174916154065045,
+        0.04157991860924426,
+        0.04023315705003938,
+        0.038165831251092186,
+        0.03776231135637431,
+        0.03352233115592185,
+        0.02888234367398468,
+        0.013362336271171671,
+        4.1710138333428404e-05,
+        3.5134206655129674e-08
+      ]
+    },
+    {
+      "width": 0.007,
+      "status": "unresolved",
+      "failure": "BornConvergenceError('Cell Born background did not converge.')",
+      "norm_history": [
+        0.13186468864992662,
+        0.056858514313560704,
+        0.05225405293276708,
+        0.05215339191551038,
+        0.05195353182912754,
+        0.05166539111758084,
+        0.051298807102568844,
+        0.05086265949296376,
+        0.050364976536599215,
+        0.04981302674730159,
+        0.04921339857514795,
+        0.048572069929747386,
+        0.04789446911684081,
+        0.047185528476148875,
+        0.046449731767921776,
+        0.04631520951417656,
+        0.04583793522468227,
+        0.04508933354040323,
+        0.04412776288026521,
+        0.0430011809712596,
+        0.04174916154073571,
+        0.041579918609357946,
+        0.04023315705015307,
+        0.038165831251092186,
+        0.037762311356488,
+        0.03352233115580816,
+        0.028882343673728883,
+        0.01336233627131378,
+        4.171013836185011e-05,
+        3.513392243803537e-08
+      ]
+    }
+  ],
+  "failed_input": {
+    "gap": [
+      0.6714499829149035
+    ],
+    "q": [
+      8.221921916437788
+    ],
+    "widths": [
+      0.7
+    ],
+    "omega": 0.1830546651823259,
+    "gamma": 160.0,
+    "failure": "BornConvergenceError('Cell Born background did not converge.')"
+  },
+  "threshold_failure": "BornConvergenceError('Cell Born background did not converge.')",
+  "wall_seconds": 4.812625791,
+  "peak_rss_bytes": 28229632
+}

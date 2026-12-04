@@ -1,0 +1,839 @@
+{
+  "protocol_python": "import hashlib,json,resource,sys,time\nfrom pathlib import Path\nimport numpy as np\nroot=Path('research/srf');sys.path.insert(0,str(root.absolute()))\nfrom born_cell import frequency\npath=root/'bulk_threshold_width_probe.json'\nif path.exists():raise FileExistsError(path)\nbegan=time.monotonic();out=dict(protocol_python=Path(__file__).read_text(),source_sha256={'born_cell.py':hashlib.sha256((root/'born_cell.py').read_bytes()).hexdigest()},scope='Homogeneous cell-width invariance at high Born rate; per-frequency diagnostics, not a threshold',cases=[])\nfor gap,q in [(1.,.25*np.sqrt(160)),(1.,.65*np.sqrt(160)),(.793,6.863)]:\n for width in [.7,.07,.007]:\n  for omega in [.183,1.,10.,100.]:\n   row=dict(gap=gap,q=q,width=width,omega=omega,gamma=160.)\n   try:\n    r=frequency([gap],[q],[width],omega,160.,0.,16,32)\n    row.update(status='converged',born_residual=float(r['residual']),mean=r['mean'].real.tolist(),current=r['current'].tolist())\n   except Exception as error:row.update(status='unresolved',failure=repr(error))\n   out['cases'].append(row)\nout.update(wall_seconds=time.monotonic()-began,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)\npath.write_text(json.dumps(out,indent=2)+'\\n');print('RESULT',len(out['cases']),[(r['width'],r['omega'],r['gap'],r['q']) for r in out['cases'] if r['status']=='unresolved'],out['wall_seconds'],flush=True)\n",
+  "source_sha256": {
+    "born_cell.py": "2bc08f50c72bd64ef78997fb5149a4cdd2df5f341906bd113e651a813bac5518"
+  },
+  "scope": "Homogeneous cell-width invariance at high Born rate; per-frequency diagnostics, not a threshold",
+  "cases": [
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.7,
+      "omega": 0.183,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.4874680093489587e-10,
+      "mean": [
+        [
+          0.9820914102180675
+        ],
+        [
+          -1.504632769052528e-36
+        ],
+        [
+          0.18921519091206165
+        ]
+      ],
+      "current": [
+        -0.024289599184497468
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.7,
+      "omega": 1.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.4210854715202004e-13,
+      "mean": [
+        [
+          0.6943150701566234
+        ],
+        [
+          -3.76158192263132e-37
+        ],
+        [
+          0.7197768346693538
+        ]
+      ],
+      "current": [
+        -0.012108583191402645
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.7,
+      "omega": 10.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.4033219031261979e-13,
+      "mean": [
+        [
+          0.09903204484689201
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9950856453838028
+        ]
+      ],
+      "current": [
+        -0.00023380463711074862
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.7,
+      "omega": 100.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 3.028333139809547e-10,
+      "mean": [
+        [
+          0.009996338764192557
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9999500414346009
+        ]
+      ],
+      "current": [
+        -1.5584395519845405e-06
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.07,
+      "omega": 0.183,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.4871837922546547e-10,
+      "mean": [
+        [
+          0.9820914102180662
+        ],
+        [
+          -1.2037062152420224e-35
+        ],
+        [
+          0.18921519091206906
+        ]
+      ],
+      "current": [
+        -0.024289599184497402
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.07,
+      "omega": 1.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.5579538487363607e-13,
+      "mean": [
+        [
+          0.6943150701567291
+        ],
+        [
+          0.0
+        ],
+        [
+          0.7197768346692531
+        ]
+      ],
+      "current": [
+        -0.012108583191406282
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.07,
+      "omega": 10.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.3855583347321954e-13,
+      "mean": [
+        [
+          0.09903204484689201
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9950856453838028
+        ]
+      ],
+      "current": [
+        -0.00023380463711074865
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.07,
+      "omega": 100.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 3.028333139809547e-10,
+      "mean": [
+        [
+          0.009996338764192557
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9999500414346009
+        ]
+      ],
+      "current": [
+        -1.5584395519845375e-06
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.007,
+      "omega": 0.183,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.489173311914783e-10,
+      "mean": [
+        [
+          0.9820914102180738
+        ],
+        [
+          -2.407412430484045e-35
+        ],
+        [
+          0.18921519091202296
+        ]
+      ],
+      "current": [
+        -0.02428959918449785
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.007,
+      "omega": 1.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.4210854715202004e-13,
+      "mean": [
+        [
+          0.6943150701566194
+        ],
+        [
+          -1.2037062152420224e-35
+        ],
+        [
+          0.7197768346693582
+        ]
+      ],
+      "current": [
+        -0.012108583191402473
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.007,
+      "omega": 10.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.1901590823981678e-13,
+      "mean": [
+        [
+          0.09903204484689411
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9950856453838024
+        ]
+      ],
+      "current": [
+        -0.0002338046371107581
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 3.1622776601683795,
+      "width": 0.007,
+      "omega": 100.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 3.028333139809547e-10,
+      "mean": [
+        [
+          0.00999633876419256
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9999500414346009
+        ]
+      ],
+      "current": [
+        -1.5584395519844545e-06
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.7,
+      "omega": 0.183,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 7.105427357601002e-15,
+      "mean": [
+        [
+          0.9652823519115211
+        ],
+        [
+          -7.52316384526264e-37
+        ],
+        [
+          0.26500180937893236
+        ]
+      ],
+      "current": [
+        -0.06093611433365367
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.7,
+      "omega": 1.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.7053025658242404e-13,
+      "mean": [
+        [
+          0.6187254765439222
+        ],
+        [
+          0.0
+        ],
+        [
+          0.786125286894454
+        ]
+      ],
+      "current": [
+        -0.024946174215906263
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.7,
+      "omega": 10.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.7842972372127406e-10,
+      "mean": [
+        [
+          0.09640260306094926
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9953513577244286
+        ]
+      ],
+      "current": [
+        -0.0005745459963824666
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.7,
+      "omega": 100.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 5.684341886080802e-14,
+      "mean": [
+        [
+          0.009978180581372632
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9999502575808709
+        ]
+      ],
+      "current": [
+        -4.032718439096181e-06
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.07,
+      "omega": 0.183,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.7053025658242404e-13,
+      "mean": [
+        [
+          0.9652823519115442
+        ],
+        [
+          -1.2037062152420224e-35
+        ],
+        [
+          0.2650018093788513
+        ]
+      ],
+      "current": [
+        -0.060936114333656505
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.07,
+      "omega": 1.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.2789769243681803e-13,
+      "mean": [
+        [
+          0.6187254765439357
+        ],
+        [
+          3.76158192263132e-37
+        ],
+        [
+          0.7861252868944454
+        ]
+      ],
+      "current": [
+        -0.024946174215907276
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.07,
+      "omega": 10.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.7842972372127406e-10,
+      "mean": [
+        [
+          0.09640260306094926
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9953513577244286
+        ]
+      ],
+      "current": [
+        -0.0005745459963824674
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.07,
+      "omega": 100.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 5.684341886080802e-14,
+      "mean": [
+        [
+          0.009978180581372632
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9999502575808709
+        ]
+      ],
+      "current": [
+        -4.032718439096066e-06
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.007,
+      "omega": 0.183,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 8.526512829121202e-14,
+      "mean": [
+        [
+          0.9652823519115256
+        ],
+        [
+          -1.2037062152420224e-35
+        ],
+        [
+          0.2650018093789121
+        ]
+      ],
+      "current": [
+        -0.06093611433365438
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.007,
+      "omega": 1.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.1368683772161603e-13,
+      "mean": [
+        [
+          0.6187254765439244
+        ],
+        [
+          0.0
+        ],
+        [
+          0.7861252868944534
+        ]
+      ],
+      "current": [
+        -0.024946174215906378
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.007,
+      "omega": 10.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.7843505279179226e-10,
+      "mean": [
+        [
+          0.09640260306094937
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9953513577244286
+        ]
+      ],
+      "current": [
+        -0.0005745459963824754
+      ]
+    },
+    {
+      "gap": 1.0,
+      "q": 8.221921916437788,
+      "width": 0.007,
+      "omega": 100.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 5.684341886080802e-14,
+      "mean": [
+        [
+          0.009978180581372623
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9999502575808709
+        ]
+      ],
+      "current": [
+        -4.032718439095382e-06
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.7,
+      "omega": 0.183,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.809201760101132e-10,
+      "mean": [
+        [
+          0.9517763212278154
+        ],
+        [
+          0.0
+        ],
+        [
+          0.30899460046023414
+        ]
+      ],
+      "current": [
+        -0.049532716319471856
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.7,
+      "omega": 1.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 8.526512829121202e-14,
+      "mean": [
+        [
+          0.5513493291590089
+        ],
+        [
+          0.0
+        ],
+        [
+          0.8345450803888725
+        ]
+      ],
+      "current": [
+        -0.016559532519981292
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.7,
+      "omega": 10.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.1502799540940032e-11,
+      "mean": [
+        [
+          0.07730876475892041
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9970112024243412
+        ]
+      ],
+      "current": [
+        -0.000308738682968404
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.7,
+      "omega": 100.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 5.684341886080802e-14,
+      "mean": [
+        [
+          0.007917960067198155
+        ],
+        [
+          0.0
+        ],
+        [
+          0.99996867040204
+        ]
+      ],
+      "current": [
+        -2.1205008030597983e-06
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.07,
+      "omega": 0.183,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.8123281481384765e-10,
+      "mean": [
+        [
+          0.9517763212278986
+        ],
+        [
+          6.018531076210112e-36
+        ],
+        [
+          0.3089946004599786
+        ]
+      ],
+      "current": [
+        -0.049532716319480426
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.07,
+      "omega": 1.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.1368683772161603e-13,
+      "mean": [
+        [
+          0.5513493291589683
+        ],
+        [
+          0.0
+        ],
+        [
+          0.8345450803888985
+        ]
+      ],
+      "current": [
+        -0.01655953251997888
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.07,
+      "omega": 10.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.1501023184100632e-11,
+      "mean": [
+        [
+          0.0773087647589204
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9970112024243412
+        ]
+      ],
+      "current": [
+        -0.00030873868296840397
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.07,
+      "omega": 100.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 5.684341886080802e-14,
+      "mean": [
+        [
+          0.007917960067198155
+        ],
+        [
+          0.0
+        ],
+        [
+          0.99996867040204
+        ]
+      ],
+      "current": [
+        -2.120500803060389e-06
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.007,
+      "omega": 0.183,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.807212240441004e-10,
+      "mean": [
+        [
+          0.9517763212278687
+        ],
+        [
+          0.0
+        ],
+        [
+          0.3089946004600721
+        ]
+      ],
+      "current": [
+        -0.04953271631947737
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.007,
+      "omega": 1.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 1.1368683772161603e-13,
+      "mean": [
+        [
+          0.5513493291589743
+        ],
+        [
+          0.0
+        ],
+        [
+          0.8345450803888956
+        ]
+      ],
+      "current": [
+        -0.016559532519979235
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.007,
+      "omega": 10.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 2.1517010395655234e-11,
+      "mean": [
+        [
+          0.07730876475892032
+        ],
+        [
+          0.0
+        ],
+        [
+          0.9970112024243414
+        ]
+      ],
+      "current": [
+        -0.0003087386829684017
+      ]
+    },
+    {
+      "gap": 0.793,
+      "q": 6.863,
+      "width": 0.007,
+      "omega": 100.0,
+      "gamma": 160.0,
+      "status": "converged",
+      "born_residual": 5.684341886080802e-14,
+      "mean": [
+        [
+          0.007917960067198153
+        ],
+        [
+          0.0
+        ],
+        [
+          0.99996867040204
+        ]
+      ],
+      "current": [
+        -2.120500803063994e-06
+      ]
+    }
+  ],
+  "wall_seconds": 0.563482167,
+  "peak_rss_bytes": 26165248
+}

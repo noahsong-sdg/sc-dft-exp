@@ -1,0 +1,69 @@
+{
+  "base_commit": "0e5c940d74fc5acb9b7f4e50bef3ffd9a42c25d7",
+  "comparison": "All frequency return values, old versus 40-iteration cap",
+  "rows": [
+    {
+      "gamma": 6.190642638333088,
+      "q": 1.5734302878474766,
+      "gap": 0.8153563564269364,
+      "omega": 0.1830546651823259,
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "gamma": 6.190642638333088,
+      "q": 1.5734302878474766,
+      "gap": 0.8153563564269364,
+      "omega": 1.0,
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "gamma": 6.190642638333088,
+      "q": 1.5734302878474766,
+      "gap": 0.8153563564269364,
+      "omega": 100.0,
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "gamma": 40,
+      "q": 3.5,
+      "gap": 0.8,
+      "omega": 0.1830546651823259,
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "gamma": 40,
+      "q": 3.5,
+      "gap": 0.8,
+      "omega": 1.0,
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "gamma": 40,
+      "q": 3.5,
+      "gap": 0.8,
+      "omega": 100.0,
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "gamma": 6.190642638333088,
+      "q": 0.0,
+      "gap": 1.0,
+      "omega": 0.1830546651823259,
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "gamma": 6.190642638333088,
+      "q": 0.0,
+      "gap": 1.0,
+      "omega": 1.0,
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "gamma": 6.190642638333088,
+      "q": 0.0,
+      "gap": 1.0,
+      "omega": 100.0,
+      "all_outputs_bitwise_equal": true
+    }
+  ]
+}

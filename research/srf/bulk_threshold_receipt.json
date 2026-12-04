@@ -1,0 +1,293 @@
+{
+  "question": "Independent production bulk threshold in shared homogeneous kappa-infinity limit",
+  "scope": "Not finite-kappa, global wave minimization or stack acceptance",
+  "base_commit": "0e5c940d74fc5acb9b7f4e50bef3ffd9a42c25d7",
+  "source_sha256": {
+    "born_cell.py": "56ae28a4d0e4f2c4f857cfd2d8991baf7c5e8e1fe4bd423297736241f6361db9",
+    "bulk_threshold_benchmark.py": "0b42428760b448cd7bdc73955139d96a72eb3e69654505de4c10760e4fc7d6dd",
+    "usadel_threshold_reference.py": "da327450c02dd42192f1271bb05b1d6eaca3547cc4d56fc1aa454beee3d410b3",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "raw_sha256": {
+    "bulk_threshold_iteration_probe.json": "34544ebb15e302f7c863fc038ce647dce0b9edc3205e88e666b2807b863faa55",
+    "bulk_threshold_usadel.json": "caf88ff545bfdca1509c0d78c96e80be8df0139f5abc6d92a294c0bf4399737e",
+    "bulk_threshold_actual.json": "f8f60d21204a2648862724b2e8c1ccee862695102ab0c5b3d1d3aa8b3e96d714",
+    "bulk_threshold_compatibility.json": "a7ee94b7e1cce03fafca450ae6c646f691fe45ca3f7f0ed9f2c77cd55ff6b191",
+    "bulk_threshold_failure_diagnostic.json": "9448efcbdfb46f9cd34f358ffe1f9e0b1b7644a6bb4759669893464f22f8bffc",
+    "bulk_threshold_gamma160_retry.json": "66d1a622647984957032305deb53ce079e184f3b0d0131abdfecabede0c36d6b",
+    "bulk_threshold_gamma160.json": "f9459311d2c1f3ac54046a4209f3eef0be0170eedf4c31d2af023329c61d5f95",
+    "bulk_threshold_refined.json": "e9118e62bc6383cfb26e4a01ea45c8674102d010f652672b342ee0ca5ae894e8",
+    "bulk_threshold_gamma40.json": "a3a4aeed8930604f18096559afc10369352d161bd789309e9339cca88658cb46",
+    "bulk_threshold_width_probe.json": "60529806d8a7eccfff4dd91c56391845185e8fe9081a32e818da8ba5bc4c886d"
+  },
+  "resource_receipts": {
+    "iteration_probe": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "/tmp/srf-bulk-iteration-probe.py"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 1.403061917051673,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 28311552,
+      "sampled_peak_group_rss_bytes": 1441792,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 300,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "actual": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/bulk_threshold_benchmark.py",
+        "--output",
+        "research/srf/bulk_threshold_actual.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 54.30377604160458,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 27869184,
+      "sampled_peak_group_rss_bytes": 28950528,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "failure_diagnostic": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "/tmp/srf-bulk-failure-diagnostic.py"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 4.975276916287839,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 28246016,
+      "sampled_peak_group_rss_bytes": 29442048,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 300,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "gamma40": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/bulk_threshold_benchmark.py",
+        "--gamma",
+        "40",
+        "--output",
+        "research/srf/bulk_threshold_gamma40.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 60.3587185414508,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 27852800,
+      "sampled_peak_group_rss_bytes": 28934144,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "gamma160": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/bulk_threshold_benchmark.py",
+        "--gamma",
+        "160",
+        "--output",
+        "research/srf/bulk_threshold_gamma160.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 4.659099167212844,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 27574272,
+      "sampled_peak_group_rss_bytes": 28753920,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "gamma160_retry_venv": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/bulk_threshold_benchmark.py",
+        "--gamma",
+        "160",
+        "--output",
+        "research/srf/bulk_threshold_gamma160_retry.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 75.92902379203588,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 27803648,
+      "sampled_peak_group_rss_bytes": 29016064,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "gamma160_retry": {
+      "status": "FAIL",
+      "error": "RuntimeError: Native command exit 1",
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3.9",
+        "-u",
+        "research/srf/bulk_threshold_benchmark.py",
+        "--gamma",
+        "160",
+        "--output",
+        "research/srf/bulk_threshold_gamma160_retry.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 0.15040520764887333,
+      "exit": 1,
+      "max_individual_descendant_rss_bytes": 12795904,
+      "sampled_peak_group_rss_bytes": 1441792,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "refined": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/bulk_threshold_benchmark.py",
+        "--first",
+        "16",
+        "--order",
+        "8",
+        "--cutoff",
+        "16384",
+        "--polar",
+        "24",
+        "--azimuths",
+        "48",
+        "--integral-order",
+        "24",
+        "--root-steps",
+        "22",
+        "--output",
+        "research/srf/bulk_threshold_refined.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 209.89926708303392,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 31145984,
+      "sampled_peak_group_rss_bytes": 32210944,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "width_probe": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "/tmp/srf-bulk-width-probe.py"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 0.6793746249750257,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 26345472,
+      "sampled_peak_group_rss_bytes": 1359872,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 300,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "usadel": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "/tmp/srf-usadel-benchmark.py"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 4.874486958608031,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 32505856,
+      "sampled_peak_group_rss_bytes": 33701888,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 600,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    }
+  },
+  "phase_cap_seconds": 1800,
+  "charged_seconds": 417.23249024990946,
+  "prior_first_loss_seconds": 10410.485853415914,
+  "prior_first_loss_cap_seconds": 10800,
+  "peak_group_bytes": 33701888,
+  "source_versions": {
+    "initial_thresholds": "actual, refined, gamma40, unresolved gamma160: born_cell.py at base_commit; embedded hashes must match that version",
+    "retry": "gamma160_retry: current 40-iteration born_cell.py",
+    "iteration_probe": "Disposable base clone with 100 iterations; embedded protocol; diagnostic only, Gamma640 unresolved",
+    "others": "Each diagnostic and Usadel artifact embeds exact protocol; compatibility artifact lists old/new bitwise comparisons"
+  },
+  "root_cause": "30 evaluations cut off a converging Gamma160 Born solve; exact case needs31; bounded40 cap preserves equations and tolerance",
+  "failures": [
+    "Original Gamma160 threshold unresolved; preserved",
+    "Gamma640 single-state diagnostic unresolved with100 evaluations; no full run",
+    "First retry launch resolved venv symlink to system Python, lacked NumPy, failed before science; charged0.1504052076s; corrected by preserving venv path"
+  ],
+  "verification": {
+    "red": "Exact high-rate regression raises BornConvergenceError with base30 cap",
+    "green": "17 tests pass: research.test_srf_born_cell research.test_srf_bulk_threshold_benchmark",
+    "compatibility": "Nine representative frequency calls, every return value bitwise equal old/new",
+    "final_gate": "Required GitHub native fixtures, full offline regression suite and moment replay on final commit; see PR checks"
+  },
+  "references": [
+    "https://arxiv.org/html/1202.5513",
+    "https://arxiv.org/html/2006.12003"
+  ],
+  "decision": "Continue to matched finite-kappa spatial bulk validation; skip separate candidate energy and map expansion",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "hardware": "Apple M5,32GiB",
+    "threads": 1
+  }
+}
