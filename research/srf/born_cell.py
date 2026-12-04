@@ -178,7 +178,7 @@ def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16):
     n = len(gap); mu,vy,weight = angles(polar,azimuths)
     energy = np.hypot(omega,gap)
     sigma = gamma*np.array([omega/energy,gap/energy])
-    for iteration in range(30):
+    for iteration in range(40):
         values = _bare(gap,q,widths,omega,sigma,0.,mu,vy,weight)
         mean,kernel = values[:2]
         residual = sigma-gamma*mean[[2,0]].real

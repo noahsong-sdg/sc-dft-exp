@@ -2,6 +2,8 @@
 
 **Decision: continue to independent physical validation: the selected 59.8 mT tested-state separation survives the completed separate controls.** At 1.85 K the baseline 250 nm, doubled-scattering stack changes sign on its Nb long-wave branch between **544.8 and 545.1 mT**; the matching bulk coating changes sign in its sampled interior wave band between **475 and 485 mT**. These are finite-grid, selected-sector crossing candidates, not globally minimized or continuum-converged superheating fields.
 
+The next independent homogeneous threshold benchmark is now complete; see [its matched-limit result and remaining spatial gate](BULK_THRESHOLD.md). It does not promote these selected crossings to accepted global thresholds.
+
 ## Evidence that changes the decision
 
 The stack's coupled uniform mode stays positive at 545.1 mT, while its Nb k→0+ sector is negative. The explicit kξ=.00390625 mode follows that endpoint: +.000322156 at 544.8 mT and −.000100310 at 545.1 mT. At 545.1 mT, kξ=.125 is still positive. The limiting sector permits no perturbed field through the ideal current-free insulator at nonzero k; it differs from the coupled uniform sector, whose interface field may vary. The calculated interface background is approximately 275 mT near this crossing.

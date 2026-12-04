@@ -1,0 +1,69 @@
+{
+  "protocol_python": "import hashlib,json,resource,sys,time\nfrom pathlib import Path\nimport numpy as np\nroot=Path('research/srf');sys.path.insert(0,str(root.absolute()))\nfrom stability import bulk_gap,matsubara_rule\nfrom usadel_threshold_reference import threshold\npath=root/'bulk_threshold_usadel.json'\nif path.exists():raise FileExistsError(path)\nbegan=time.monotonic()\nout=dict(protocol_python=Path(__file__).read_text(),source_sha256={p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in ['usadel_threshold_reference.py','stability.py']},cases=[],status='running')\npath.write_text(json.dumps(out,indent=2)+'\\n')\ntry:\n for label,ratio,dense in [('actual',1.85/18,False),('cold',.025,False),('cold_dense',.025,True)]:\n  rule=(np.arange(65536,dtype=float),np.ones(65536)) if dense else matsubara_rule(16,65536,8)\n  result=threshold(ratio,*rule,bulk_gap(ratio))\n  out['cases'].append(dict(label=label,ratio=ratio,dense=dense,cutoff=65536,nodes=len(rule[0]),**result))\n  path.write_text(json.dumps(out,indent=2)+'\\n');print('CASE',out['cases'][-1],flush=True)\n out['status']='complete'\nexcept Exception as error:out['status']='unresolved';out['failure']=repr(error)\nout.update(wall_seconds=time.monotonic()-began,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)\npath.write_text(json.dumps(out,indent=2)+'\\n');print('RESULT',out['status'],out['wall_seconds'],flush=True)\n",
+  "source_sha256": {
+    "usadel_threshold_reference.py": "da327450c02dd42192f1271bb05b1d6eaca3547cc4d56fc1aa454beee3d410b3",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "cases": [
+    {
+      "label": "actual",
+      "ratio": 0.10277777777777779,
+      "dense": false,
+      "cutoff": 65536,
+      "nodes": 112,
+      "critical": {
+        "u": 0.5356206890270651,
+        "gap": 0.790982982502904,
+        "residual": 1.7930101847696278e-14,
+        "current": -0.7451628479613706
+      },
+      "u_bracket": [
+        0.5356206867388351,
+        0.535620691315295
+      ],
+      "field_over_bc0": 0.7937901806604333,
+      "integral_order": 32
+    },
+    {
+      "label": "cold",
+      "ratio": 0.025,
+      "dense": false,
+      "cutoff": 65536,
+      "nodes": 112,
+      "critical": {
+        "u": 0.5371274395949026,
+        "gap": 0.7898543295210765,
+        "residual": 1.6851103845638704e-14,
+        "current": -0.7456590732761068
+      },
+      "u_bracket": [
+        0.5371274373066727,
+        0.5371274418831326
+      ],
+      "field_over_bc0": 0.7956104484472011,
+      "integral_order": 32
+    },
+    {
+      "label": "cold_dense",
+      "ratio": 0.025,
+      "dense": true,
+      "cutoff": 65536,
+      "nodes": 65536,
+      "critical": {
+        "u": 0.5371274350184427,
+        "gap": 0.7898543336768182,
+        "residual": 1.677130656574377e-14,
+        "current": -0.7456590732767476
+      },
+      "u_bracket": [
+        0.5371274327302128,
+        0.5371274373066727
+      ],
+      "field_over_bc0": 0.7956104429465167,
+      "integral_order": 32
+    }
+  ],
+  "status": "complete",
+  "wall_seconds": 4.70798625,
+  "peak_rss_bytes": 32489472
+}
