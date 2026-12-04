@@ -1,3 +1,5 @@
+> **Latest evidence:** [first-loss searches and depth/frequency controls](FIRST_LOSS.md) supersede this note’s next-step/status statement; results below remain historical evidence.
+
 # Matched-scattering bulk control survives two resolution checks
 
 **Continue to first-loss searches, rather than expanding the map.** At 1.85 K the 250 nm doubled-scattering multilayer retains its previously positive sampled envelope at **539.596211 mT**. A freshly equilibrated bulk coating at the same scattering rate has a negative finite-wave mode at **527.597414 mT** after a longer-domain check. The observed tested-state separation is **11.998797 mT**. This is not a superheating-field enhancement, a threshold bracket, or a material prediction.

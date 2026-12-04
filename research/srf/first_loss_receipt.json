@@ -1,0 +1,1055 @@
+{
+  "date": "2026-12-03",
+  "base_commit": "14cd9bdae8378f26523281678f4cdeb9a00e7e44",
+  "scope": "Wave extension, selected-sector first-loss brackets and isolated depth/frequency controls; no validated global Bsh or material prediction.",
+  "phase_plan": {
+    "question": "Does a first-instability advantage survive wave, depth and frequency controls for the250nm doubled-scattering stack?",
+    "authorized_steps": [
+      "extend wave search",
+      "bracket field crossings",
+      "check depth and frequency at decisive points"
+    ],
+    "new_phase_cap_seconds": 10800,
+    "previous_map_seconds": 7093.101669499,
+    "previous_map_cap_seconds": 7200,
+    "estimated_seconds": [
+      6500,
+      10000
+    ],
+    "resource_limits": {
+      "workers": 1,
+      "blas_threads": 1,
+      "group_rss_bytes": 3221225472,
+      "disk_reserve_bytes": 1610612736
+    },
+    "acceptance": "Qualified equilibrium and work-conjugate spectrum; report observed crossing brackets and sensitivity, not continuous-k proof or material prediction",
+    "stop_conditions": [
+      "owned group memory cap",
+      "host warning pressure",
+      "10800 seconds new numerical runtime",
+      "unqualified numerical state"
+    ],
+    "cheaper_alternatives": "Reuse saved qualified profiles, endpoints and completed waves; selected-wave field brackets before targeted resolution controls, no map expansion",
+    "resource_adjustment": {
+      "attempted_stack_cells": [
+        36,
+        72
+      ],
+      "interruption": "Host pressure warning before equilibrium; no physical verdict",
+      "retry_stack_cells": [
+        30,
+        60
+      ],
+      "policy": "Fresh120s normal-pressure admission; same equations,domains,grading,angles,tolerance; no unrelated processes changed",
+      "frequency_controls": "Separate compression and cutoff checks unchanged",
+      "additional_relocalization": "Only if the depth sign reverses and actual phase balance supports it"
+    }
+  },
+  "artifacts_sha256": {
+    "first_loss_bulk475.json": "3265fa44919fee4098b44769f84b6fc65f8563cf92d3bb7e9161c5a2014fb219",
+    "first_loss_bulk485.json": "e9766ff9b9c114f2af9f5b9c222249e6d15506fe2afee147615c1a121084b4af",
+    "first_loss_bulk505.json": "3fe348774738b42183c0b65757bbd524d4add844ee477fd240475d1f7b5b6867",
+    "first_loss_bulk520.json": "f2dc553a293684a258c89ee4c9e7935ba152c690e3d593b1d4ceae3ee68347d8",
+    "first_loss_compression_bulk.json": "db3cff5634e81aefdd86ed17fe03b45ea2b5f65d5b51ce346b36e05847aac798",
+    "first_loss_compression_stack.json": "d2b6533b5842ab84486d0ce26e39dd8d166b67c130f994c5ac9fb98b096ce9a0",
+    "first_loss_cutoff_bulk.json": "c42c22dcdee4713c5a9acb1ff1b067fe633733455fa63a800ba71f35f29fdee0",
+    "first_loss_cutoff_stack.json": "a524962ab3fe1990c96ea442c0304009dd0cdfccfd37a008387d7e386190567d",
+    "first_loss_depth_bulk485.json": "55627d9bca7379ad84bbf71603cb9fc9936cf613e18e632ab187726a7b3b30f1",
+    "first_loss_depth_stack30.json": "492b2ad911e24b076ccce58dc8888071b5aa0e3e98bbe89411bde1c35a07fc18",
+    "first_loss_depth_stack5448.json": "650c564dae3082fad3fe802b6c3b56c199d942d1da946f2e04ef4de0e680c3bc",
+    "first_loss_stack542.json": "1f0a086446ca9b5e17ecc122ef32f0fe1d1038d408872a1eb83513a3d1eeb79e",
+    "first_loss_stack5448.json": "234f89c34499c8e7431bb97619dbd4a1b3212c0bb270455604cd5ada520792b4",
+    "first_loss_stack5451.json": "15c4cfa36d1b7b0294c701fa38560ed255e33aefd799ba8ff7931b988d0063db",
+    "first_loss_stack546.json": "ac02d8f5088d934c9f7645f40802c62c33017c45ebd5bee44bc4a7e9ffd8f154",
+    "first_loss_waves.json": "70d4e0ffcdb3754b732cc0a2e38bd7464f997c651cd6a2d7c7f57540a3f6a6bb"
+  },
+  "runs": {
+    "bulk475": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-bulk475.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 843.7633964167908,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 290783232,
+        "sampled_peak_group_rss_bytes": 291995648,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 2500,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "53e9e5c6aca9348b4d8c848b42b899cac1396ee4240257118ea7c3b6c3faf40f",
+      "time_real_user_sys_seconds": [
+        843.7,
+        834.78,
+        7.18
+      ],
+      "child_max_rss_bytes": 290783232,
+      "peak_memory_footprint_bytes": 282870216,
+      "process_swaps": 0
+    },
+    "bulk485": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-bulk485.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 1280.7834052918479,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 286310400,
+        "sampled_peak_group_rss_bytes": 282853376,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 3000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "ecefdfd7ee5d6da9f816855bef28a0d57da715526464ca309c9b0a37ca4deab8",
+      "time_real_user_sys_seconds": [
+        1280.71,
+        1258.68,
+        16.49
+      ],
+      "child_max_rss_bytes": 286310400,
+      "peak_memory_footprint_bytes": 285704648,
+      "process_swaps": 0
+    },
+    "bulk505": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-bulk505.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 924.1268997499719,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 287342592,
+        "sampled_peak_group_rss_bytes": 288407552,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 3000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "6904b6894e327394ed8a0ac305b89b3d31695e63802d21ec9a51b583aa9229ed",
+      "time_real_user_sys_seconds": [
+        924.03,
+        916.14,
+        7.11
+      ],
+      "child_max_rss_bytes": 287342592,
+      "peak_memory_footprint_bytes": 258179528,
+      "process_swaps": 0
+    },
+    "bulk520": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-bulk520.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 741.678124666214,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 272171008,
+        "sampled_peak_group_rss_bytes": 273235968,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 3000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "a7f7510a49c70dfb607ceed4cc50012c6ecd9fe891e980cdb06b2dced3212370",
+      "time_real_user_sys_seconds": [
+        741.61,
+        733.56,
+        6.97
+      ],
+      "child_max_rss_bytes": 272171008,
+      "peak_memory_footprint_bytes": 257933768,
+      "process_swaps": 0
+    },
+    "compression_bulk": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-compression_bulk.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 272.2756031258032,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 290668544,
+        "sampled_peak_group_rss_bytes": 283377664,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 1252.0147605007514,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "8ac85356dbeea58c9ea7785cb9be141ea3be4dcd91313ba91cd6b373634aba31",
+      "time_real_user_sys_seconds": [
+        272.16,
+        256.4,
+        3.06
+      ],
+      "child_max_rss_bytes": 290668544,
+      "peak_memory_footprint_bytes": 285589960,
+      "process_swaps": 0
+    },
+    "compression_stack": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-compression_stack.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 235.94304341636598,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 656539648,
+        "sampled_peak_group_rss_bytes": 657752064,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 1487.9578039171174,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "ec0cd3b1655b7c4fdc5a7d5db42ff0896e46e6db74d9ac57533077ae8c560894",
+      "time_real_user_sys_seconds": [
+        235.85,
+        232.02,
+        2.5
+      ],
+      "child_max_rss_bytes": 656539648,
+      "peak_memory_footprint_bytes": 604488424,
+      "process_swaps": 0
+    },
+    "cutoff_bulk": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-cutoff_bulk.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 294.4923935830593,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 291520512,
+        "sampled_peak_group_rss_bytes": 292601856,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 683.0065401671454,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "47e2333084a404e41d5ee291614fee6763ac4e816b7fc7cfd3e97043d0f1d6ec",
+      "time_real_user_sys_seconds": [
+        294.39,
+        290.14,
+        3.43
+      ],
+      "child_max_rss_bytes": 291520512,
+      "peak_memory_footprint_bytes": 283967944,
+      "process_swaps": 0
+    },
+    "cutoff_stack": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-cutoff_stack.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 296.73261720780283,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 719175680,
+        "sampled_peak_group_rss_bytes": 719699968,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 979.7391573749483,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "b54cb59d7230e40e9eacb2ac0589befa781805823705d7c9fe7025a8a562e3a2",
+      "time_real_user_sys_seconds": [
+        296.61,
+        291.85,
+        3.04
+      ],
+      "child_max_rss_bytes": 719175680,
+      "peak_memory_footprint_bytes": 721912624,
+      "process_swaps": 0
+    },
+    "depth_bulk485": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-depth_bulk485.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 1228.3025454161689,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 608452608,
+        "sampled_peak_group_rss_bytes": 608927744,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 3000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "e0f47abcf209ec48da95d3478bdbc6d38c85e7ae43ef4c826d08b6a28b260909",
+      "time_real_user_sys_seconds": [
+        1228.2,
+        1139.15,
+        13.71
+      ],
+      "child_max_rss_bytes": 608452608,
+      "peak_memory_footprint_bytes": 618906344,
+      "process_swaps": 0
+    },
+    "depth_stack30": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-depth_stack30.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 690.5710349585861,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 1044758528,
+        "sampled_peak_group_rss_bytes": 1045282816,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 2178.5288388757035,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "0c36ce4243dcc2618ba884844458700cb431bb1f6121c7191b7efa12d42ad6fd",
+      "time_real_user_sys_seconds": [
+        690.5,
+        676.93,
+        8.07
+      ],
+      "child_max_rss_bytes": 1044758528,
+      "peak_memory_footprint_bytes": 1045759008,
+      "process_swaps": 0
+    },
+    "depth_stack5448": {
+      "guard": {
+        "status": "FAIL",
+        "error": "RuntimeError: Host memory pressure not normal",
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-depth_stack5448.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 268.1382975829765,
+        "exit": -15,
+        "max_individual_descendant_rss_bytes": 1212416,
+        "sampled_peak_group_rss_bytes": 1414037504,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 2446.66713645868,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "15e8dfeb5d3c952d0d867ae0e38597c08ed0d0fffd37f4e46e0c8f812bd48849",
+      "time_real_user_sys_seconds": null,
+      "child_max_rss_bytes": null,
+      "peak_memory_footprint_bytes": null,
+      "process_swaps": null
+    },
+    "stack542": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-stack542.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 824.1773670418188,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 717045760,
+        "sampled_peak_group_rss_bytes": 717570048,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 3000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "c7e6d3f02c10c8a792d7f25102a3d3ae134857dd935cff8d231e651c9cef1af9",
+      "time_real_user_sys_seconds": [
+        824.03,
+        771.33,
+        10.87
+      ],
+      "child_max_rss_bytes": 717045760,
+      "peak_memory_footprint_bytes": 718324528,
+      "process_swaps": 0
+    },
+    "stack5448": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-stack5448.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 749.3116111662239,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 686964736,
+        "sampled_peak_group_rss_bytes": 688177152,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 2500,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "b842151f871156f7edc1dbdec12e2b974268108a64db9bc6bb32c327c18cd7e0",
+      "time_real_user_sys_seconds": [
+        749.25,
+        743.96,
+        4.69
+      ],
+      "child_max_rss_bytes": 686964736,
+      "peak_memory_footprint_bytes": 631915240,
+      "process_swaps": 0
+    },
+    "stack5451": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-stack5451.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 461.07926929183304,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 649674752,
+        "sampled_peak_group_rss_bytes": 650887168,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 2000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "ab44df8526d79c8940e88f021c0c0e005312a72dcc9b1c3e7d8159a2b3e97428",
+      "time_real_user_sys_seconds": [
+        461.02,
+        454.34,
+        5.88
+      ],
+      "child_max_rss_bytes": 649674752,
+      "peak_memory_footprint_bytes": 626361040,
+      "process_swaps": 0
+    },
+    "stack546": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-study.py",
+          "/tmp/srf-first-stack546.json"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 779.4828969584778,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 672563200,
+        "sampled_peak_group_rss_bytes": 673775616,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 2500,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "1a1cce89a0d5e85a98528f804354a40fa8fa2d29ec39dfbcc4275bb46af2fb9f",
+      "time_real_user_sys_seconds": [
+        779.37,
+        773.42,
+        5.23
+      ],
+      "child_max_rss_bytes": 672563200,
+      "peak_memory_footprint_bytes": 642253544,
+      "process_swaps": 0
+    },
+    "waves": {
+      "guard": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "{repository}/.venv/bin/python",
+          "-u",
+          "/tmp/srf-first-loss-waves.py"
+        ],
+        "cwd": "{repository}",
+        "wall_s": 519.627347541973,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 715046912,
+        "sampled_peak_group_rss_bytes": 715571200,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 1800,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      },
+      "console_sha256": "bc83bd299aaa185ba4b5ccaec41ffcd829bd251362d2766cc1ca7b75f589b26a",
+      "time_real_user_sys_seconds": [
+        519.49,
+        482.15,
+        6.69
+      ],
+      "child_max_rss_bytes": 715046912,
+      "peak_memory_footprint_bytes": 641483544,
+      "process_swaps": 0
+    }
+  },
+  "numerical_guard_seconds": 10410.485853415914,
+  "diagnostic_maxima": {
+    "eigen_residual": 1.1531552765590271e-10,
+    "asymmetry": 4.182058089773092e-16,
+    "max_imag": 0.0,
+    "ward_defect": 4.4986236957811343e-13,
+    "gap_residual": 2.3406269163858485e-09
+  },
+  "observations": [
+    {
+      "artifact": "first_loss_bulk475.json",
+      "field_millitesla": 475.0000000000172,
+      "status": "sampled_positive",
+      "background_residual": 1.1881737296095533e-11,
+      "finite_modes": [
+        {
+          "layer": 0,
+          "wave": 0.5,
+          "lowest_real": 0.007936759028467756
+        },
+        {
+          "layer": 0,
+          "wave": 0.6488131428685605,
+          "lowest_real": 0.0045481903852902785
+        },
+        {
+          "layer": 0,
+          "wave": 0.8,
+          "lowest_real": 0.0033902563703500327
+        },
+        {
+          "layer": 0,
+          "wave": 0.9,
+          "lowest_real": 0.0032621518808237833
+        },
+        {
+          "layer": 0,
+          "wave": 1.1,
+          "lowest_real": 0.0037590265500811217
+        }
+      ],
+      "endpoints": [
+        0.08978881794281425
+      ]
+    },
+    {
+      "artifact": "first_loss_bulk485.json",
+      "field_millitesla": 485.00000000000296,
+      "status": "sampled_negative",
+      "background_residual": 7.16917844534315e-15,
+      "finite_modes": [
+        {
+          "layer": 0,
+          "wave": 0.1625,
+          "lowest_real": 0.04956960714410692
+        },
+        {
+          "layer": 0,
+          "wave": 0.325,
+          "lowest_real": 0.01246896655137145
+        },
+        {
+          "layer": 0,
+          "wave": 0.5,
+          "lowest_real": 0.0017657345646839016
+        },
+        {
+          "layer": 0,
+          "wave": 0.6488131428685605,
+          "lowest_real": -0.0010368676554232987
+        },
+        {
+          "layer": 0,
+          "wave": 0.9,
+          "lowest_real": -0.0014150452127101086
+        },
+        {
+          "layer": 0,
+          "wave": 1.3,
+          "lowest_real": 0.0013484984104666022
+        },
+        {
+          "layer": 0,
+          "wave": 2.6,
+          "lowest_real": 0.006843071943724265
+        },
+        {
+          "layer": 0,
+          "wave": 5.2,
+          "lowest_real": 0.004397761935932477
+        }
+      ],
+      "endpoints": [
+        0.08516964263386272
+      ]
+    },
+    {
+      "artifact": "first_loss_bulk505.json",
+      "field_millitesla": 505.0000000000141,
+      "status": "sampled_negative",
+      "background_residual": 1.908167874197072e-12,
+      "finite_modes": [
+        {
+          "layer": 0,
+          "wave": 0.08125,
+          "lowest_real": 0.07064141792651316
+        },
+        {
+          "layer": 0,
+          "wave": 0.1625,
+          "lowest_real": 0.02671958744399541
+        },
+        {
+          "layer": 0,
+          "wave": 0.325,
+          "lowest_real": -0.006923854869416236
+        },
+        {
+          "layer": 0,
+          "wave": 0.6488131428685605,
+          "lowest_real": -0.017318135454489732
+        },
+        {
+          "layer": 0,
+          "wave": 1.3,
+          "lowest_real": -0.00884494332988595
+        }
+      ],
+      "endpoints": [
+        0.07354485578945533
+      ]
+    },
+    {
+      "artifact": "first_loss_bulk520.json",
+      "field_millitesla": 520.0000000000126,
+      "status": "sampled_negative",
+      "background_residual": 1.1438520808901304e-12,
+      "finite_modes": [
+        {
+          "layer": 0,
+          "wave": 0.325,
+          "lowest_real": -0.030363893985252716
+        },
+        {
+          "layer": 0,
+          "wave": 0.6488131428685605,
+          "lowest_real": -0.039194736552788656
+        },
+        {
+          "layer": 0,
+          "wave": 1.3,
+          "lowest_real": -0.024299388457685072
+        }
+      ],
+      "endpoints": [
+        0.060545300525251054
+      ]
+    },
+    {
+      "artifact": "first_loss_compression_bulk.json",
+      "field_millitesla": 485.00000000000296,
+      "status": "sampled_negative",
+      "background_residual": 1.1306340937879161e-10,
+      "finite_modes": [
+        {
+          "layer": 0,
+          "wave": 0.9,
+          "lowest_real": -0.001415045229376092
+        }
+      ],
+      "endpoints": [
+        0.085169642709813
+      ]
+    },
+    {
+      "artifact": "first_loss_compression_stack.json",
+      "field_millitesla": 544.8000000000113,
+      "status": "sampled_positive",
+      "background_residual": 2.804297905001363e-10,
+      "finite_modes": [
+        {
+          "layer": 1,
+          "wave": 0.00390625,
+          "lowest_real": 0.00032215600766338906
+        }
+      ],
+      "endpoints": [
+        0.12222906504082515,
+        0.00032193187160276025
+      ]
+    },
+    {
+      "artifact": "first_loss_cutoff_bulk.json",
+      "field_millitesla": 485.00000000000296,
+      "status": "sampled_negative",
+      "background_residual": 1.8924900396364356e-13,
+      "finite_modes": [
+        {
+          "layer": 0,
+          "wave": 0.9,
+          "lowest_real": -0.0014145109595504752
+        }
+      ],
+      "endpoints": [
+        0.08520631616188189
+      ]
+    },
+    {
+      "artifact": "first_loss_cutoff_stack.json",
+      "field_millitesla": 544.8000000000113,
+      "status": "sampled_positive",
+      "background_residual": 4.991695945477659e-11,
+      "finite_modes": [
+        {
+          "layer": 1,
+          "wave": 0.00390625,
+          "lowest_real": 0.0003225087366591389
+        }
+      ],
+      "endpoints": [
+        0.12226867270207802,
+        0.0003222845834459854
+      ]
+    },
+    {
+      "artifact": "first_loss_depth_bulk485.json",
+      "field_millitesla": 485.0000000000234,
+      "status": "sampled_negative",
+      "background_residual": 1.773394139089373e-11,
+      "finite_modes": [
+        {
+          "layer": 0,
+          "wave": 0.6488131428685605,
+          "lowest_real": -0.0023007653758650545
+        },
+        {
+          "layer": 0,
+          "wave": 0.9,
+          "lowest_real": -0.001950882823590915
+        }
+      ],
+      "endpoints": [
+        0.059141630020018196
+      ]
+    },
+    {
+      "artifact": "first_loss_depth_stack30.json",
+      "field_millitesla": 544.8000000000092,
+      "status": "sampled_positive",
+      "background_residual": 7.882514641011085e-10,
+      "finite_modes": [
+        {
+          "layer": 1,
+          "wave": 0.00390625,
+          "lowest_real": 0.00014411933924335173
+        },
+        {
+          "layer": 0,
+          "wave": 0.6488131428685605,
+          "lowest_real": 0.01186797763570034
+        }
+      ],
+      "endpoints": [
+        0.09918118088133998,
+        0.00014394580147826633
+      ]
+    },
+    {
+      "artifact": "first_loss_depth_stack5448.json",
+      "status": "resource_interrupted",
+      "physical_verdict": null
+    },
+    {
+      "artifact": "first_loss_stack542.json",
+      "field_millitesla": 541.9999999999903,
+      "status": "sampled_positive",
+      "background_residual": 8.954188279730602e-09,
+      "finite_modes": [
+        {
+          "layer": 1,
+          "wave": 0.00390625,
+          "lowest_real": 0.0034664419412763214
+        },
+        {
+          "layer": 1,
+          "wave": 0.5,
+          "lowest_real": 0.0073128307864022786
+        },
+        {
+          "layer": 1,
+          "wave": 2.0,
+          "lowest_real": 0.009476314418186117
+        },
+        {
+          "layer": 0,
+          "wave": 0.6488131428685605,
+          "lowest_real": 0.020752402599730276
+        },
+        {
+          "layer": 0,
+          "wave": 2.0,
+          "lowest_real": 0.013163855023840444
+        }
+      ],
+      "endpoints": [
+        0.12389383400655757,
+        0.0034660881340016214
+      ]
+    },
+    {
+      "artifact": "first_loss_stack5448.json",
+      "field_millitesla": 544.8000000000113,
+      "status": "sampled_positive",
+      "background_residual": 6.306066779870889e-12,
+      "finite_modes": [
+        {
+          "layer": 1,
+          "wave": 0.00390625,
+          "lowest_real": 0.00032215601057215793
+        },
+        {
+          "layer": 1,
+          "wave": 0.125,
+          "lowest_real": 0.0005587436130085552
+        },
+        {
+          "layer": 0,
+          "wave": 0.6488131428685605,
+          "lowest_real": 0.01873454520851138
+        }
+      ],
+      "endpoints": [
+        0.12222906493245869,
+        0.0003219318745141251
+      ]
+    },
+    {
+      "artifact": "first_loss_stack5451.json",
+      "field_millitesla": 545.0999999999963,
+      "status": "sampled_negative",
+      "background_residual": 6.7488181709762785e-09,
+      "finite_modes": [
+        {
+          "layer": 1,
+          "wave": 0.00390625,
+          "lowest_real": -0.00010030956139819813
+        },
+        {
+          "layer": 1,
+          "wave": 0.125,
+          "lowest_real": 0.00011580749528213233
+        }
+      ],
+      "endpoints": [
+        0.1220205497063017,
+        -0.00010051193077387212
+      ]
+    },
+    {
+      "artifact": "first_loss_stack546.json",
+      "field_millitesla": 546.0000000000117,
+      "status": "sampled_negative",
+      "background_residual": 2.0833144098730827e-09,
+      "finite_modes": [
+        {
+          "layer": 1,
+          "wave": 0.00390625,
+          "lowest_real": -0.0018284682879292798
+        },
+        {
+          "layer": 1,
+          "wave": 0.125,
+          "lowest_real": -0.001681760081453725
+        },
+        {
+          "layer": 1,
+          "wave": 1.0,
+          "lowest_real": 0.006857707602606011
+        }
+      ],
+      "endpoints": [
+        0.12127560475276646,
+        -0.0018285990638839487
+      ]
+    },
+    {
+      "artifact": "first_loss_waves.json",
+      "field_millitesla": 539.5962110542166,
+      "status": "sampled_positive",
+      "background_residual": null,
+      "finite_modes": [
+        {
+          "layer": 1,
+          "wave": 8.0,
+          "lowest_real": 0.0012656774500735255
+        },
+        {
+          "layer": 0,
+          "wave": 8.0,
+          "lowest_real": 0.0036552909669906046
+        },
+        {
+          "layer": 1,
+          "wave": 16.0,
+          "lowest_real": 0.00039419208640075224
+        },
+        {
+          "layer": 0,
+          "wave": 16.0,
+          "lowest_real": 0.0012133930270939964
+        },
+        {
+          "layer": 1,
+          "wave": 32.0,
+          "lowest_real": 0.00011864698905267817
+        },
+        {
+          "layer": 0,
+          "wave": 32.0,
+          "lowest_real": 0.0003746714376918217
+        }
+      ],
+      "endpoints": []
+    }
+  ],
+  "guard_record_path_normalization": "Only local repository absolute path strings replaced by {repository}; numerical receipt fields unchanged.",
+  "transitive_geometry_pin": {
+    "file": "research/srf/cell_film.py",
+    "sha256": "8bd5032d8fee865feda4e19d8e121ba635ca169a6f6cf373fb7fbc9ad6441662",
+    "base_commit": "14cd9bdae8378f26523281678f4cdeb9a00e7e44",
+    "scope": "Transitive finite-volume geometry dependency; unchanged from qualified parent commit for every run"
+  },
+  "hardware": {
+    "model": "Mac17,2",
+    "processor": "Apple M5",
+    "physical_memory_bytes": 34359738368,
+    "os": "macOS26.6.2 build25G83"
+  },
+  "costs": {
+    "numerical_guard_seconds": 10410.485853415914,
+    "numerical_cap_seconds": 10800,
+    "previous_map_seconds": 7093.101669499,
+    "previous_map_cap_seconds": 7200,
+    "sampled_peak_group_rss_bytes": 1414037504,
+    "successful_sampled_peak_group_rss_bytes": 1045282816,
+    "generated_output_bytes": 626446,
+    "admission": "Initial120s normal-pressure admission and fresh120s after pressure stop; queue/setup/test/report time not part of numerical ledger and not fully timed.",
+    "setup": "Reused existing Python3.9.6/NumPy2.0.2 venv and qualified model inputs; no new installation or download. A prelaunch admission watcher was stopped to retain the venv executable path instead of resolving its symlink; no numerical computation had started, and setup time is unmeasured.",
+    "interrupted_process_cpu_and_swaps": "Unknown; /usr/bin/time did not emit final child statistics for interrupted depth_stack5448. Guard group RSS is the useful interrupted peak."
+  },
+  "interpretation": {
+    "stack_baseline_millitesla": [
+      544.8,
+      545.1
+    ],
+    "bulk_sampled_band_millitesla": [
+      475,
+      485
+    ],
+    "controlled_tested_state_separation_millitesla": 59.8,
+    "refined_stack_both_sides_checked": false,
+    "numerical_limits": "Finite sampled wave window; no proof of global minimum, earlier crossings or unbounded high-k exclusion. Separate controls are not joint convergence. Depth-coordinate eigenvalue magnitudes are not error estimates. Bulk-gap calibration remains8192 frequencies.",
+    "physical_limits": "Ideal specular insulating boundary, weak-coupling isotropic Born model and nonlocal clean Nb; no strong coupling, realistic interface/defect or RF claim. Large-kappa literature asymptote is not a matched finite-kappa benchmark."
+  },
+  "checks": {
+    "focused_regression": ".venv/bin/python -m unittest research.test_srf_cell_stack.CellStackTests.test_fixed_field_map_matches_original_boundary_and_full_jacobian:1 passed in2.914s",
+    "geometry": "Positive widths and invariant domains under same grading family; original bulk geometric family recovered within1e-12.30/60 retry invariants passed.",
+    "unchanged_execution_path": "born_cell.py, cell_stack.py, cell_film.py, stability.py, exploratory_map.py unchanged from base commit; source hashes checked for every artifact.",
+    "warm_starts": "Qualified profiles or explicitly unqualified interpolated guesses; shape,finiteness,positive-gap and SHA source checks; fresh equilibrium at unchanged2e-8 tolerance.",
+    "audit_python": "\"\"\"Audit completed scientific artifacts without rerunning numerical kernels.\"\"\"\nimport ast\nimport hashlib\nimport json\nimport math\nimport re\nfrom pathlib import Path\n\nroot = Path('research/srf')\nresources = Path('/tmp/srf-first-loss-resources/results')\nsha = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()\nartifacts = {}\ndiagnostics = {k: 0. for k in ('eigen_residual', 'asymmetry', 'max_imag', 'ward_defect', 'gap_residual')}\nrows = []\nfor path in sorted(root.glob('first_loss_*.json')):\n    if path.name == 'first_loss_receipt.json':\n        continue\n    data = json.loads(path.read_text())\n    ast.parse(data['protocol_python'])\n    assert data['status'] in ('sampled_positive', 'sampled_negative', 'running'), path.name\n    for name, digest in data['source_sha256'].items():\n        assert sha(root/name) == digest, (path.name, name)\n    if data['status'] == 'running':\n        assert path.name == 'first_loss_depth_stack5448.json'\n        assert not data.get('background_qualified', False)\n        artifacts[path.name] = sha(path)\n        rows.append(dict(artifact=path.name, status='resource_interrupted', physical_verdict=None))\n        continue\n    if 'history' in data:\n        assert data['background_qualified'] and data['history'][-1] < 2e-8\n        assert all(h > 0 for layer in data['widths'] for h in layer)\n        assert min(data['gap']) > 0\n    modes = data['modes'] + data.get('endpoints', [])\n    if 'uniform' in data:\n        modes += [data['uniform']]\n    for mode in modes:\n        for name in diagnostics:\n            if name in mode:\n                assert math.isfinite(mode[name])\n                diagnostics[name] = max(diagnostics[name], mode[name])\n        assert mode['eigen_residual'] < 1e-8 and mode['asymmetry'] < 1e-9 and mode['max_imag'] < 1e-9\n        if 'ward_defect' in mode:\n            assert mode['ward_defect'] < 1e-8 and mode['gap_residual'] < 2e-8\n    assert (min(m['lowest_real'] for m in modes) < 0) == (data['status'] == 'sampled_negative')\n    artifacts[path.name] = sha(path)\n    rows.append(dict(artifact=path.name, field_millitesla=data['field_tesla']*1000,\n                     status=data['status'], background_residual=data.get('history', [None])[-1],\n                     finite_modes=[{k:m[k] for k in ('layer','wave','lowest_real')} for m in data['modes']],\n                     endpoints=[m['lowest_real'] for m in data.get('endpoints', [])]))\nruns = {}\nfor path in sorted(resources.glob('*/receipt.json')):\n    receipt = json.loads(path.read_text())\n    completed = receipt['status'] == 'PASS' and receipt['exit'] == 0\n    if not completed:\n        assert path.parent.name == 'depth_stack5448' and receipt['exit'] == -15\n        assert 'Host memory pressure not normal' in receipt['error']\n    log = (path.parent/'console.log').read_text()\n    timing = re.search(r'([\\d.]+) real\\s+([\\d.]+) user\\s+([\\d.]+) sys', log)\n    numeric = lambda label: int(re.search(r'(\\d+)\\s+'+label, log).group(1))\n    assert timing or not completed, path\n    runs[path.parent.name] = dict(guard=receipt, console_sha256=sha(path.parent/'console.log'),\n        time_real_user_sys_seconds=list(map(float, timing.groups())) if timing else None,\n        child_max_rss_bytes=numeric('maximum resident set size') if completed else None,\n        peak_memory_footprint_bytes=numeric('peak memory footprint') if completed else None,\n        process_swaps=numeric('swaps') if completed else None)\nused = sum(r['guard']['wall_s'] for r in runs.values())\nassert used <= 10800, used\nresult = dict(artifacts_sha256=artifacts, runs=runs, numerical_guard_seconds=used,\n              diagnostic_maxima=diagnostics, observations=rows)\nPath('/tmp/srf-first-loss-audited.json').write_text(json.dumps(result, indent=2)+'\\n')\nprint(json.dumps(dict(artifacts=len(artifacts), runs=len(runs), numerical_guard_seconds=used,\n                     diagnostic_maxima=diagnostics), indent=2))\n",
+    "audit_result": "All completed input hashes, protocol syntax, positive grids/gaps, equilibrium residuals, spectral/Ward/gap gates and status/sign agreement passed. Interrupted snapshot is explicitly excluded from physical verdicts.",
+    "final_gate": "Commit-scoped Offline research regressions workflow: native compiler/application fixtures, full offline suite and moment refinement. Final outcome on public PR; no local full-suite repeat."
+  },
+  "replay": {
+    "working_directory": "Disposable checkout of the published commit, repository root; existing requirements are NumPy and the native fixture toolchain for CI.",
+    "field_or_control": "Extract protocol_python and configuration from the selected artifact. Change only configuration.output to a fresh replay filename, preserving all physics and source hashes. Save configuration and protocol to /tmp, then execute the embedded protocol with that configuration using the project venv.",
+    "waves": "Extract protocol_python from first_loss_waves.json in a disposable checkout. Preserve expected output outside that checkout, remove only its generated first_loss_waves.json there, then execute the extracted protocol unchanged.",
+    "resources": "Use existing macos_native_guard_v2.run with fresh ROOT/label and normal-pressure admission; OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=VECLIB_MAXIMUM_THREADS=1. Preserve failures and never overwrite source inputs."
+  },
+  "decision": "Continue to independent matched physical threshold/energy validation and joint convergence before a larger map. Full validated goal remains open; no reliable total completion-cost estimate yet."
+}
