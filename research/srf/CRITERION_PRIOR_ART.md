@@ -1,3 +1,5 @@
+> **Executed follow-up:** the conditional quadratic-wave shortcut fails the independent material-curvature sign screen under refinement. See [result and scope](GRADIENT_SCREEN.md). The broader lead remains open; no new film solver endorsed.
+
 # Can good screening profiles hide a wrong film-failure prediction?
 
 **Decision, 4 December 2026:** the generic question is already substantially answered in prior art. Do not promote it to a new campaign or build a new spatial solver merely to reproduce that fact. A low-temperature finite-scattering coating/clean-Nb model-transfer study remains a conditional lead, not an established novel or consequential contribution.
