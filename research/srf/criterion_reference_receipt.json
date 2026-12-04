@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "error": null,
+  "command": [
+    "/usr/bin/time",
+    "-l",
+    "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+    "-u",
+    "/tmp/srf-criterion-audit/replay.py"
+  ],
+  "cwd": "/Users/noahs/Developer/sc-dft-exp",
+  "wall_s": 1.6101510003209114,
+  "exit": 0,
+  "max_individual_descendant_rss_bytes": 25837568,
+  "sampled_peak_group_rss_bytes": 1441792,
+  "macos_ru_maxrss_units": "bytes",
+  "rss_sample_interval_s": 2,
+  "continuous_deadline_s": 600,
+  "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+  "scope": "Paired homogeneous constitutive-limit check only; no new finite-wave film benchmark implemented.",
+  "carried_guarded_seconds": 3352.6763620860875,
+  "cumulative_comparative_seconds": 3354.2865130864084,
+  "original_comparative_cap_seconds": 14400,
+  "peak_memory_caveat": "Sub-2s run: sampled group peak underresolves memory. Use max_individual_descendant_rss_bytes (macOS wait4 bytes).",
+  "admission": {
+    "pid": 78310,
+    "phase": "waiting",
+    "pressure": "1",
+    "normal_seconds": 120.070027958
+  },
+  "artifact_sha256": "63e79a35c8fbd7bc54be3bd28538dcee06ec0ca185df1a220441c15efa23fc49",
+  "replay_command": ".venv/bin/python - <<'PY'\nimport json\nfrom pathlib import Path\np=Path('research/srf/criterion_reference_audit.json')\nprotocol=json.loads(p.read_text())['protocol_python']\nassert not Path('/tmp/srf-criterion-audit-replay.py').exists()\nPath('/tmp/srf-criterion-audit-replay.py').write_text(protocol)\nprint('Run that script from the repository root in a separate checkout to preserve the committed audit output.')\nPY",
+  "verification": "Both finite-Born reference replays matched the existing saved values within 2e-10; source and recorded artifact hashes checked. Production code unchanged. No full local suite repeated.",
+  "additional_input_sha256": {
+    "born_coating_depth64_corrected.json": "aa389b1d2699c432448af9a9c22615a7249a85e17676af22737a7aba55ee1e0d"
+  },
+  "checks": [
+    "Both saved finite-Born references replayed within2e-10",
+    "All9 recorded source/input hashes match; material-unit input additionally hashed",
+    "JSON artifacts parsed; relative links resolve; git diff --check passed",
+    "Production/test code unchanged; required final-commit offline/native/moment gate in public CI"
+  ]
+}
