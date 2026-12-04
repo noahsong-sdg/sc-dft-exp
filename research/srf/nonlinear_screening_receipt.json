@@ -1,0 +1,231 @@
+{
+  "scope": "Matched nonlinear-coating equilibrium comparison and one spatial stability witness; not global Bsh, physical material validation or a novelty claim.",
+  "recommendation": "Stop expanding/tuning the present ideal-model map as the novelty thesis; revise the scientific question before further precision.",
+  "carried_guarded_seconds": 2338.4062442099676,
+  "new_guarded_seconds": 1014.2701178761199,
+  "cumulative_comparative_seconds": 3352.6763620860875,
+  "original_allocation_seconds": 14400,
+  "new_batch_cap_seconds": 3600,
+  "peak_group_rss_bytes": 656506880,
+  "resource_receipts": {
+    "nonlinear250": {
+      "status": "FAIL",
+      "error": "RuntimeError: Native command exit 1",
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3.9",
+        "-u",
+        "research/srf/nonlinear_screening.py",
+        "--case",
+        "250",
+        "--output",
+        "research/srf/nonlinear_250.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 0.14785837475210428,
+      "exit": 1,
+      "max_individual_descendant_rss_bytes": 12238848,
+      "sampled_peak_group_rss_bytes": 1327104,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "nonlinear250retry": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/nonlinear_screening.py",
+        "--case",
+        "250",
+        "--output",
+        "research/srf/nonlinear_250.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 181.42800029274076,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 602259456,
+      "sampled_peak_group_rss_bytes": 603373568,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "nonlinear300": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/nonlinear_screening.py",
+        "--case",
+        "300",
+        "--output",
+        "research/srf/nonlinear_300.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 209.5451587503776,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 545669120,
+      "sampled_peak_group_rss_bytes": 546816000,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "nonlinear560retry": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/nonlinear_screening.py",
+        "--case",
+        "560",
+        "--output",
+        "research/srf/nonlinear_560.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 208.08317645825446,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 634683392,
+      "sampled_peak_group_rss_bytes": 635830272,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "ranking300": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/exploratory_map.py",
+        "--points",
+        "d300_g2",
+        "--thicknesses",
+        "300",
+        "--resolution",
+        "fine",
+        "--seed",
+        "research/srf/contrast_d300.json",
+        "--field-mt",
+        "544.8",
+        "--waves",
+        "0:1",
+        "--output",
+        "research/srf/nonlinear_ranking300_5448.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 415.065923999995,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 655294464,
+      "sampled_peak_group_rss_bytes": 656506880,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    }
+  },
+  "admission": {
+    "pid": 56849,
+    "phase": "waiting",
+    "pressure": "1",
+    "normal_seconds": 120.081914125
+  },
+  "plan": {
+    "question": "Does self-consistent nonlinear coating screening reproduce the full-model comparison?",
+    "carried_guarded_seconds": 2338.4062442099676,
+    "original_allocation_seconds": 14400,
+    "new_batch_cap_seconds": 3600,
+    "cases": [
+      "300 pilot",
+      "250 matched geometry",
+      "560 failed-field contrast",
+      "300 nm at 544.8 mT: direct design-ranking witness, coating kxi=1; no bisection"
+    ],
+    "policy": "One worker, single BLAS thread, normal memory pressure and existing 3GiB guard; preserve unrelated workloads. No finite-wave local-coating stability claim.",
+    "decision_before_ranking": "Nonlinear interface discrepancies 0.131/0.278 mT at 250/300 nm remove most London discrepancy; one same-field spatial stability comparison tests practical ranking."
+  },
+  "comparisons": [
+    {
+      "case": "250",
+      "field_mt": 539.5962110542166,
+      "thickness_nm": 250.0,
+      "full_interface_field_tesla": 0.273444122282665,
+      "london_interface_field_tesla": 0.2613981868274162,
+      "nonlinear_interface_error_mt": 0.13109463610699867,
+      "london_interface_error_mt": -12.045935455248792,
+      "max_gap_change": 0.011274633531533351,
+      "max_coating_gap_change": 0.011274633531533351,
+      "max_nb_gap_change": 0.0021956416021298164,
+      "surface_q_relative_change": 0.0008633121083283513,
+      "max_potential_change": 0.011537600026898076
+    },
+    {
+      "case": "300",
+      "field_mt": 539.5962110542166,
+      "thickness_nm": 300.0,
+      "full_interface_field_tesla": 0.23004403950161245,
+      "london_interface_field_tesla": 0.20990798144175343,
+      "nonlinear_interface_error_mt": 0.278266870977123,
+      "london_interface_error_mt": -20.136058059859018,
+      "max_gap_change": 0.01672146932522167,
+      "max_coating_gap_change": 0.01672146932522167,
+      "max_nb_gap_change": 0.000411272724402556,
+      "surface_q_relative_change": 0.0012035960083445207,
+      "max_potential_change": 0.01707460421872753
+    },
+    {
+      "case": "560",
+      "field_mt": 559.9999999999906,
+      "thickness_nm": 300.0,
+      "full_interface_field_tesla": 0.24186368159198163,
+      "london_interface_field_tesla": 0.21784524649964437,
+      "nonlinear_interface_error_mt": 0.4666180929407404,
+      "london_interface_error_mt": -24.018435092337253,
+      "max_gap_change": 0.027568469857673028,
+      "max_coating_gap_change": 0.027568469857673028,
+      "max_nb_gap_change": 0.0009563415863764746,
+      "surface_q_relative_change": 0.0019573553084599737,
+      "max_potential_change": 0.029183013291975257
+    }
+  ],
+  "source_sha256": {
+    "nonlinear_screening.py": "7b60de5549260a24e2b0bca80694beb0faf3fcc9101619afd7adccc563cb60ea",
+    "nonlinear_250.json": "63a37f60bb9844a6836f40e5c7b1a15749ba0a27d1e22717d720b083227317f5",
+    "nonlinear_300.json": "90198df908c0e60073b351c26be804fd44236fbb3c20fc7142e052c5d909e7d4",
+    "nonlinear_560.json": "4670cbac74b043f554f427629c58635053ad1e049b77f6f6158d87f32e33df39",
+    "nonlinear_ranking300_5448.json": "315ac74c79ec357c3c061706e6e388ed14504fb9a4972b646785c14df041d078",
+    "first_loss_stack5448.json": "234f89c34499c8e7431bb97619dbd4a1b3212c0bb270455604cd5ada520792b4",
+    "critical_bulk475_joint.json": "4b2c505d2af6c1dec5237323b34defd7dd3037b3859e8f7c378d99806d16166c",
+    "critical_bulk480_joint.json": "f1a89949d54848d2d074b78d0147f9b514b0766494ae32b8e40b16c03fb5e9b7"
+  },
+  "checks": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m unittest research.test_srf_nonlinear_screening research.test_srf_cell_stack research.test_srf_london_comparison -q",
+      "result": "26 passed in 6.705s"
+    },
+    {
+      "command": ".venv/bin/python -m py_compile research/srf/nonlinear_screening.py research/test_srf_nonlinear_screening.py",
+      "result": "passed"
+    },
+    {
+      "command": "git diff --check",
+      "result": "passed"
+    }
+  ],
+  "final_gate": "Final-commit native/offline regressions and committed moment replay tracked in the public PR; not replaced by focused checks."
+}

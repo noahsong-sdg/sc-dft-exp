@@ -1,5 +1,7 @@
 # Decisive contrast: does the microscopic stack change a design prediction?
 
+> Follow-up completed: [matched nonlinear screening and stop/revise decision](NONLINEAR_SCREENING.md). This note preserves the preceding London comparison.
+
 ## Frozen question and spending decision
 
 At 1.85 K and Gamma=6.190642638333088, does a 300 or 350 nm coating retain the 539.596211 mT state that a bulk-calibrated London model rejects? Reuse the 250 nm candidate, its completed sampled waves and bulk controls. This is a targeted falsification of the baseline, not a new map or a publication claim.
