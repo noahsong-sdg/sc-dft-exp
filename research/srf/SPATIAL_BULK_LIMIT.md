@@ -2,6 +2,8 @@
 
 **Continue; finite-kappa/global calibration remains open.** The spatial solver matches the independent current-to-field integral within0.22% on the initial grid, improves with depth refinement, and exhibits the expected screening-dependent instability. This supports the calculation, not a validated global Bsh or multilayer enhancement.
 
+The subsequent [actual-parameter critical-wave/joint control](CRITICAL_WAVE.md) finds a480mT sign reversal under joint resolution; the matched-limit trend here does not certify that threshold.
+
 ## Matched evidence
 
 Execution: `spatial_bulk_limit.py` → `Background.solve/assemble` → `born_cell.evaluate`; `finite_wave_matrix` supplies the work-conjugate spectrum. Production equations are unchanged. The bulk Maxwell coefficient exactly matches the earlier stack-to-local-coordinate conversion.
