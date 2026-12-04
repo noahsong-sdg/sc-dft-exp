@@ -1,0 +1,56 @@
+{
+  "scope": "Descriptive saved-profile comparison, not a nonlinear-local equilibrium/stability solve or causal isolation of nonlocality.",
+  "method": "Infer cell mean current from the solved discrete Maxwell equation; evaluate independent homogeneous Born current at each actual gap/momentum; compare with zero-flow homogeneous stiffness.",
+  "results": [
+    {
+      "field_mt": 539.5962110542166,
+      "layer": "coating",
+      "surface_current_observed": -0.26346209352147015,
+      "surface_current_homogeneous_at_actual_gap": -0.2607171635178046,
+      "surface_current_linear_zero_flow": -0.4333658996658072,
+      "surface_current_fraction_of_linear": 0.6079437577452231,
+      "homogeneous_current_relative_weighted_l2": 0.0018298086680427947,
+      "max_homogeneous_gap_residual": 0.0088089302916124
+    },
+    {
+      "field_mt": 539.5962110542166,
+      "layer": "Nb",
+      "surface_current_observed": -0.6968774011545026,
+      "surface_current_homogeneous_at_actual_gap": -0.6131818773318969,
+      "surface_current_linear_zero_flow": -1.2718850294829425,
+      "surface_current_fraction_of_linear": 0.5479091152113043,
+      "homogeneous_current_relative_weighted_l2": 0.12423661584019305,
+      "max_homogeneous_gap_residual": 0.23101406734984323
+    },
+    {
+      "field_mt": 559.9999999999906,
+      "layer": "coating",
+      "surface_current_observed": -0.24738490255320195,
+      "surface_current_homogeneous_at_actual_gap": -0.24339124862881842,
+      "surface_current_linear_zero_flow": -0.4554701337805057,
+      "surface_current_fraction_of_linear": 0.5431418751869656,
+      "homogeneous_current_relative_weighted_l2": 0.002569288565173326,
+      "max_homogeneous_gap_residual": 0.011562056786713251
+    },
+    {
+      "field_mt": 559.9999999999906,
+      "layer": "Nb",
+      "surface_current_observed": -0.6975380542697346,
+      "surface_current_homogeneous_at_actual_gap": -0.5604914022018642,
+      "surface_current_linear_zero_flow": -1.3649320254440198,
+      "surface_current_fraction_of_linear": 0.5110423385683412,
+      "homogeneous_current_relative_weighted_l2": 0.1343478019534755,
+      "max_homogeneous_gap_residual": 0.273497688323888
+    }
+  ],
+  "wall_seconds": 0.10449504199999998,
+  "protocol_python": "import sys,json,time,hashlib\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom bulk_threshold_benchmark import analytic_state\nfrom cell_film import geometry\nfrom stability import KAPPA,bulk_gap,matsubara_rule\nroot=Path('research/srf');material_path=root/'born_coating_depth64_corrected.json';m=json.loads(material_path.read_text())['settings']['parent_settings']['material'];xi=m['xi0_model_nm']/m['xi_nb_nm'];cn=np.sqrt(6)/(np.pi*KAPPA**2);cc=cn*(m['bc_tesla']/m['bc_nb_tesla'])/(m['lambda_clean_nm']/m['lambda_nb_nm']);scale=np.pi*KAPPA/np.sqrt(6)*m['bc_nb_tesla'];started=time.monotonic();results=[]\nfiles=['contrast_d300.json','contrast_d300_560.json']\nfor name in files:\n c=json.loads((root/name).read_text())['cases'][0];assert c['background_qualified'];h=[np.array(v) for v in c['widths']];nc=len(h[0]);n=sum(map(len,h));common=np.r_[h[0]*xi,h[1]];gap=np.array(c['gap']);q=np.array(c['potential']);_,_,gradient,divergence=geometry(common)\n b=np.r_[-c['field_tesla']/scale,np.einsum('ij,j->i',gradient,q),-2*q[-1]/common[-1]];coeff=np.r_[np.full(nc,cc),np.full(n-nc,cn)];current=-(np.einsum('ij,j->i',divergence,b))/coeff\n np.testing.assert_allclose(current,-np.diff(b)/common/coeff,rtol=1e-12,atol=1e-12)\n for i,cut in enumerate([slice(0,nc),slice(nc,None)]):\n  ratio=[1.85/18,.2][i];gamma=[2*m['gamma'],0.][i];factor=2*ratio*np.exp(.5772156649015329);indices,weights=matsubara_rule(8);omega=factor*(indices+.5);weight=factor*weights;bulk=bulk_gap(ratio);e=np.hypot(omega,bulk);slope=-np.pi/np.sqrt(6)*np.dot(weight,bulk**2/(e**2*(e+gamma)));mom=q[cut]*[xi,1.][i];local=[];residual=[]\n  for delta,v in zip(gap[cut],mom):\n   f,_,j=analytic_state(delta,float(v),gamma,omega,weight);local.append(j);residual.append(float(np.dot(weight,delta/np.hypot(omega,bulk)-f)))\n  local=np.array(local);observed=current[cut];linear=slope*mom;w=h[i];norm=np.sqrt(np.dot(w,observed**2));results.append(dict(field_mt=c['field_tesla']*1000,layer=['coating','Nb'][i],surface_current_observed=float(observed[0]),surface_current_homogeneous_at_actual_gap=float(local[0]),surface_current_linear_zero_flow=float(linear[0]),surface_current_fraction_of_linear=float(observed[0]/linear[0]),homogeneous_current_relative_weighted_l2=float(np.sqrt(np.dot(w,(local-observed)**2))/norm),max_homogeneous_gap_residual=float(max(abs(np.array(residual))))))\noutput=dict(scope='Descriptive saved-profile comparison, not a nonlinear-local equilibrium/stability solve or causal isolation of nonlocality.',method='Infer cell mean current from the solved discrete Maxwell equation; evaluate independent homogeneous Born current at each actual gap/momentum; compare with zero-flow homogeneous stiffness.',results=results,wall_seconds=time.monotonic()-started,protocol_python=Path('/tmp/local-profile-contrast.py').read_text(),source_sha256={name:hashlib.sha256((root/name).read_bytes()).hexdigest() for name in [*files,'bulk_threshold_benchmark.py','cell_film.py','stability.py','born_coating_depth64_corrected.json']})\n(root/'local_profile_contrast.json').write_text(json.dumps(output,indent=2)+'\\n');print(json.dumps(results,indent=2))\n",
+  "source_sha256": {
+    "contrast_d300.json": "e6ea6f0c54c1994602c0d466201aa9f8bac19ed2d51a8120879a055e31b233a2",
+    "contrast_d300_560.json": "dd3f8f79f52e08882ab265d3072d0e9e0a923ef6e5019ad1f6be1e0d03fe579c",
+    "bulk_threshold_benchmark.py": "0b42428760b448cd7bdc73955139d96a72eb3e69654505de4c10760e4fc7d6dd",
+    "cell_film.py": "8bd5032d8fee865feda4e19d8e121ba635ca169a6f6cf373fb7fbc9ad6441662",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "born_coating_depth64_corrected.json": "aa389b1d2699c432448af9a9c22615a7249a85e17676af22737a7aba55ee1e0d"
+  }
+}

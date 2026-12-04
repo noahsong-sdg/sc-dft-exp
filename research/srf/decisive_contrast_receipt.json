@@ -1,0 +1,156 @@
+{
+  "scope": "Bounded comparative scientific value gate, not global Bsh or material validation.",
+  "recommendation": "Revise: stop precision/map expansion; require a matched nonlinear comparator before attributing a novel design effect to nonlocality.",
+  "scientific_guarded_seconds": 2338.4062442099676,
+  "phase_cap_seconds": 14400,
+  "peak_group_rss_bytes": 684163072,
+  "resource_receipts": {
+    "d300": {
+      "status": "FAIL",
+      "error": "RuntimeError: Native command exit -15",
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/exploratory_map.py",
+        "--points",
+        "d300_g2",
+        "--thicknesses",
+        "300",
+        "--resolution",
+        "fine",
+        "--seed",
+        "research/srf/first_loss_stack5448.json",
+        "--output",
+        "research/srf/contrast_d300.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 13.288896375335753,
+      "exit": -15,
+      "max_individual_descendant_rss_bytes": 1212416,
+      "sampled_peak_group_rss_bytes": 169820160,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 3200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "d300_admitted": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/exploratory_map.py",
+        "--points",
+        "d300_g2",
+        "--thicknesses",
+        "300",
+        "--resolution",
+        "fine",
+        "--seed",
+        "research/srf/first_loss_stack5448.json",
+        "--output",
+        "research/srf/contrast_d300.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 1898.5144597925246,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 683638784,
+      "sampled_peak_group_rss_bytes": 684163072,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 3200,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "d300_560": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/exploratory_map.py",
+        "--points",
+        "d300_g2",
+        "--thicknesses",
+        "300",
+        "--resolution",
+        "fine",
+        "--seed",
+        "research/srf/contrast_d300.json",
+        "--field-mt",
+        "560",
+        "--waves",
+        "0:1",
+        "0:0.8",
+        "0:1.3",
+        "1:0.00390625",
+        "--output",
+        "research/srf/contrast_d300_560.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 426.6028880421072,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 660406272,
+      "sampled_peak_group_rss_bytes": 661618688,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1800,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    }
+  },
+  "admission": {
+    "pid": 37646,
+    "phase": "waiting",
+    "pressure": "1",
+    "normal_seconds": 120.07166112499999
+  },
+  "failed_attempt": "First study started before full normal-pressure admission; owned group stopped after 13.288896 seconds. Partial output is not a qualified state.",
+  "small_analysis_costs": {
+    "london_reported_seconds": 0.006822209000000003,
+    "local_profile_wall_seconds": 0.362422167,
+    "initial_local_profile_warning_attempt_wall_seconds": 0.456978125
+  },
+  "diagnostics": {
+    "max_ward": 1.4455103780619538e-13,
+    "max_asymmetry": 2.1594721534582148e-16,
+    "max_eigen_residual": 4.2514798105630636e-12
+  },
+  "artifacts": [
+    {
+      "artifact": "contrast_d300_admission_interrupted.json",
+      "sha256": "0c6c87b930d998a512997680d8e8c4f368471e85272e6e2f09706952da03255e"
+    },
+    {
+      "artifact": "contrast_d300.json",
+      "sha256": "e6ea6f0c54c1994602c0d466201aa9f8bac19ed2d51a8120879a055e31b233a2"
+    },
+    {
+      "artifact": "contrast_d300_560.json",
+      "sha256": "dd3f8f79f52e08882ab265d3072d0e9e0a923ef6e5019ad1f6be1e0d03fe579c"
+    },
+    {
+      "artifact": "london_comparison.json",
+      "sha256": "4b097f22f94680b857a1336bc80dad6c25fa1c9808138a3acd785706affb9d9c"
+    },
+    {
+      "artifact": "local_profile_contrast.json",
+      "sha256": "de3690de6b4e31cd89fc2d1f39dd20e2ee0c82489d71f9dd7498e3366ce67750"
+    }
+  ],
+  "metadata_correction": {
+    "path": "reused_baseline.field_tesla",
+    "previous": 0.56,
+    "correct": 0.5395962110542112,
+    "original_output_sha256": "c319b6a8735f7a3fd4af952f4a1d81094e941e73403630976f991d764be2b81a",
+    "reason": "Requested field was incorrectly copied into the historical baseline label. Computed target/profile/modes and embedded protocol are unchanged."
+  },
+  "source_versions": "Each raw experiment embeds the exact exploratory_map.py used. Later optional-probe/field and historical-label corrections change orchestration/metadata, not transport or stability equations. Embedded protocol hashes were verified, as were all kernel/input hashes.",
+  "analysis_warning": "Initial saved-profile analysis emitted known macOS BLAS floating-status warnings for matmul; equivalent explicit contractions produced identical reported results with warnings treated as errors and matched independent finite differences of magnetic flux. This did not affect the guarded science.",
+  "figure_protocol_python": "from pathlib import Path\nimport json,sys\nimport numpy as np\nimport matplotlib\nmatplotlib.use('Agg')\nimport matplotlib.pyplot as plt\nsys.path.insert(0,'research/srf')\nfrom london_comparison import screening\nroot=Path('research/srf');d=json.loads((root/'london_comparison.json').read_text());lam=next(r['lambda_nm'] for r in d['rows'] if r['gamma_factor']==2);nb=d['substrate_lambda_nm'];x=np.linspace(100,400,601);c1,c2=screening(x,lam,nb)\nfig,axes=plt.subplots(1,2,figsize=(11,4.4),layout='constrained')\na=axes[0];lo=np.minimum(c1*475,c2*274.929461);hi=np.minimum(c1*480,c2*274.929461)\na.fill_between(x,lo,hi,color='#a9bccc',alpha=.8,label='London: two bulk-cap calibrations')\na.plot(x,c2*274.929461,ls=':',color='#617687',label='London substrate cap')\na.plot([250],[544.95],'o',color='#226c48',label='250 nm selected crossing (existing)')\na.axhline(539.596211,color='#777',lw=1,ls='--',label='Targeted fixed field')\nfor nm in [300,350]:\n p=root/f'contrast_d{nm}.json'\n if p.exists():\n  c=json.loads(p.read_text())['cases'][0];status=c.get('status','unresolved')\n  color={'sampled_positive':'#226c48','sampled_negative':'#b43738'}.get(status,'#888')\n  label={'sampled_positive':'sampled survival','sampled_negative':'negative witness'}.get(status,'pending')\n  a.plot([nm],[539.596211],marker='x' if status=='sampled_negative' else '^',color=color,ms=8)\n  a.annotate(f'{nm} nm: {label}',(nm,539.596211),xytext=(-90,-28 if nm==300 else -30),textcoords='offset points',fontsize=8)\np=root/'contrast_d300_560.json'\nif p.exists():\n c=json.loads(p.read_text())['cases'][0];a.plot([300],[1000*c['field_tesla']],'x',color='#b43738',ms=8);a.annotate('300 nm: negative coating mode',(300,560),xytext=(-70,25),textcoords='offset points',fontsize=8)\na.set(xlabel='Coating thickness (nm)',ylabel='Applied field (mT)',ylim=(350,650),title='Does the calibrated baseline miss a useful design?');a.legend(fontsize=7,loc='lower right')\na=axes[1];a.plot(x,539.596211/c2,color='#617687',label='London screening')\nbase=json.loads((root/'exploratory_fine.json').read_text())['cases'][0]\na.plot([250],[1000*base['interface_field_tesla']],'o',color='#226c48',label='Microscopic equilibrium')\nfor nm in [300,350]:\n p=root/f'contrast_d{nm}.json'\n if p.exists():\n  c=json.loads(p.read_text())['cases'][0]\n  if c.get('background_qualified'):a.plot([nm],[1000*c['interface_field_tesla']],'o',color='#226c48')\na.axhline(274.929461,color='#999',ls=':',label='Reused Nb numerical reference')\na.set(xlabel='Coating thickness (nm)',ylabel='Interface field (mT)',ylim=(120,450),title='Screening discrepancy does not isolate nonlocality');a.legend(fontsize=8)\nfig.suptitle('Exploratory comparison \u00b7 1.85 K \u00b7 doubled coating scattering\\nBulk caps are numerical candidates; shading is not an uncertainty bound',fontsize=11)\nfig.savefig(root/'decisive_contrast.png',dpi=160)\n",
+  "replay": "Use the pinned kernels and embedded experiment protocol in a separate checkout, single BLAS threads and fresh output paths. Seed profiles initialize fresh equilibria. Final code gives the same physical workflow; metadata/source hashes can differ. No new dependency, outreach or paid compute; unrelated workloads untouched."
+}

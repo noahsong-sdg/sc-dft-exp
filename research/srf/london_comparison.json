@@ -1,0 +1,185 @@
+{
+  "question": "Does the expensive candidate depart substantially from a bulk-calibrated London baseline?",
+  "scope": "Approximate screening model; not a matched nonlocal/local ablation or a validated Bsh map.",
+  "reference": "https://arxiv.org/html/2006.12003v1#S4.SS2",
+  "bulk_calibration": {
+    "coating_selected_mode_mt": [
+      475.0,
+      480.0
+    ],
+    "substrate_reference_mt": 274.929461,
+    "caveat": "Selected numerical candidates, not global/continuum bounds; interval propagation is not an error bar."
+  },
+  "substrate_lambda_nm": 30.644394658881787,
+  "rows": [
+    {
+      "thickness_nm": 150.0,
+      "gamma_factor": 1,
+      "lambda_nm": 160.0000340351302,
+      "stiffness": 0.3094139308631932,
+      "coating_gain": 1.2322776833724072,
+      "attenuation": 1.6796368695531803,
+      "substrate_cap_mt": 461.78165922198315,
+      "interface_at_539596_mt": 321.25766037961785
+    },
+    {
+      "thickness_nm": 186.71099075780822,
+      "gamma_factor": 1,
+      "lambda_nm": 160.0000340351302,
+      "stiffness": 0.3094139308631932,
+      "coating_gain": 1.1407793510875774,
+      "attenuation": 2.039533701201016,
+      "substrate_cap_mt": 560.7279011625304,
+      "interface_at_539596_mt": 264.568421047541
+    },
+    {
+      "thickness_nm": 250.0,
+      "gamma_factor": 1,
+      "lambda_nm": 160.0000340351302,
+      "stiffness": 0.3094139308631932,
+      "coating_gain": 1.0614561547939776,
+      "attenuation": 2.926961326273391,
+      "substrate_cap_mt": 804.7078998001886,
+      "interface_at_539596_mt": 184.3537207534663
+    },
+    {
+      "thickness_nm": 300.0,
+      "gamma_factor": 1,
+      "lambda_nm": 160.0000340351302,
+      "stiffness": 0.3094139308631932,
+      "coating_gain": 1.0324319681896417,
+      "attenuation": 3.946857528175858,
+      "substrate_cap_mt": 1085.107412865181,
+      "interface_at_539596_mt": 136.71540134092155
+    },
+    {
+      "thickness_nm": 350.0,
+      "gamma_factor": 1,
+      "lambda_nm": 160.0000340351302,
+      "stiffness": 0.3094139308631932,
+      "coating_gain": 1.0172297373200383,
+      "attenuation": 5.3553357778227655,
+      "substrate_cap_mt": 1472.3395788708287,
+      "interface_at_539596_mt": 100.75861409746658
+    },
+    {
+      "thickness_nm": 150.0,
+      "gamma_factor": 2,
+      "lambda_nm": 205.60136143568297,
+      "stiffness": 0.1873820737960466,
+      "coating_gain": 1.4158575262034974,
+      "attenuation": 1.396796871592042,
+      "substrate_cap_mt": 384.02061103328634,
+      "interface_at_539596_mt": 386.3097218888948,
+      "coating_cap_mt": [
+        672.5323249466612,
+        679.6116125776788
+      ],
+      "predicted_limit_mt": [
+        384.02061103328634,
+        384.02061103328634
+      ]
+    },
+    {
+      "thickness_nm": 186.71099075780822,
+      "gamma_factor": 2,
+      "lambda_nm": 205.60136143568297,
+      "stiffness": 0.1873820737960466,
+      "coating_gain": 1.2738730057697338,
+      "attenuation": 1.596210119124282,
+      "substrate_cap_mt": 438.84518769358465,
+      "interface_at_539596_mt": 338.04835875619875,
+      "coating_cap_mt": [
+        605.0896777406235,
+        611.4590427694723
+      ],
+      "predicted_limit_mt": [
+        438.84518769358465,
+        438.84518769358465
+      ]
+    },
+    {
+      "thickness_nm": 250.0,
+      "gamma_factor": 2,
+      "lambda_nm": 205.60136143568297,
+      "stiffness": 0.1873820737960466,
+      "coating_gain": 1.1392077996041716,
+      "attenuation": 2.0642691428096094,
+      "substrate_cap_mt": 567.528402791578,
+      "interface_at_539596_mt": 261.39818680115195,
+      "coating_cap_mt": [
+        541.1237048119815,
+        546.8197438100024
+      ],
+      "predicted_limit_mt": [
+        541.1237048119815,
+        546.8197438100024
+      ]
+    },
+    {
+      "thickness_nm": 300.0,
+      "gamma_factor": 2,
+      "lambda_nm": 205.60136143568297,
+      "stiffness": 0.1873820737960466,
+      "coating_gain": 1.0833571778687867,
+      "attenuation": 2.570632175813415,
+      "substrate_cap_mt": 706.7425185256395,
+      "interface_at_539596_mt": 209.90798142066268,
+      "coating_cap_mt": [
+        514.5946594876737,
+        520.0114453770176
+      ],
+      "predicted_limit_mt": [
+        514.5946594876737,
+        520.0114453770176
+      ]
+    },
+    {
+      "thickness_nm": 350.0,
+      "gamma_factor": 2,
+      "lambda_nm": 205.60136143568297,
+      "stiffness": 0.1873820737960466,
+      "coating_gain": 1.0504423732905332,
+      "attenuation": 3.2297754892358976,
+      "substrate_cap_mt": 887.9604344066366,
+      "interface_at_539596_mt": 167.06926311081085,
+      "coating_cap_mt": [
+        498.9601273130033,
+        504.21233917945597
+      ],
+      "predicted_limit_mt": [
+        498.9601273130033,
+        504.21233917945597
+      ]
+    }
+  ],
+  "optimum_candidates": [
+    {
+      "coating_cap_mt": 475.0,
+      "thickness_nm": 241.5,
+      "field_mt": 547.2570156847913
+    },
+    {
+      "coating_cap_mt": 480.0,
+      "thickness_nm": 243.3,
+      "field_mt": 551.592598643115
+    }
+  ],
+  "nonlocal_stack_selected_crossing_mt": [
+    544.8,
+    545.1
+  ],
+  "prediction": "Test 300 and 350 nm at 539.596211 mT: calibrated London predicts coating-limited failure.",
+  "source_sha256": {
+    "london_comparison.py": "ed6076da6dbd9db72ca740b48fd7b03cc0587a393ec4464f5b1c4c6eb5cb5981",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "born_coating_depth64_corrected.json": "aa389b1d2699c432448af9a9c22615a7249a85e17676af22737a7aba55ee1e0d",
+    "critical_bulk475_joint.json": "4b2c505d2af6c1dec5237323b34defd7dd3037b3859e8f7c378d99806d16166c",
+    "critical_bulk480_joint.json": "f1a89949d54848d2d074b78d0147f9b514b0766494ae32b8e40b16c03fb5e9b7",
+    "REFERENCE_CONTROLS.md": "ebcf9c10f13ea22cbb035b579a27c22e55671637ecb3fc2b655fd9cd00af68a4",
+    "first_loss_stack5448.json": "234f89c34499c8e7431bb97619dbd4a1b3212c0bb270455604cd5ada520792b4",
+    "first_loss_stack5451.json": "15c4cfa36d1b7b0294c701fa38560ed255e33aefd799ba8ff7931b988d0063db"
+  },
+  "protocol_python": "\"\"\"Bulk-calibrated London baseline, not a causal isolation of nonlocality.\n\nKubo 2021 arXiv:2006.12003 Eqs.21-23. Calibrating its bulk limits with\nselected numerical crossings is exploratory, not physical validation.\n\"\"\"\nimport hashlib\nimport json\nfrom pathlib import Path\nimport time\nimport numpy as np\nfrom stability import bulk_gap, matsubara_rule\n\n\ndef screening(thickness, coating_lambda, substrate_lambda):\n    \"\"\"Return coating-current gain c1 and field attenuation c2.\"\"\"\n    u=np.asarray(thickness)/coating_lambda\n    r=substrate_lambda/coating_lambda\n    c2=np.cosh(u)+r*np.sinh(u)\n    return c2/(np.sinh(u)+r*np.cosh(u)),c2\n\n\ndef penetration_depth(clean_lambda,gamma,ratio):\n    \"\"\"Homogeneous zero-flow Born stiffness, spherical s-wave Fermi surface.\n\n    At zero flow the angular mean of the first-order self-energy vanishes;\n    <vy^2>=1/3 leaves sum w Delta^2/[E^2(E+Gamma)]. No extra dirty\n    penetration-depth rescaling is applied to the production calculation.\n    \"\"\"\n    n,w=matsubara_rule(8);factor=2*ratio*np.exp(.5772156649015329)\n    omega=factor*(n+.5);weight=factor*w;delta=bulk_gap(ratio)\n    energy=np.hypot(omega,delta)\n    stiffness=float(np.dot(weight,delta**2/(energy**2*(energy+gamma))))\n    return float(clean_lambda/np.sqrt(stiffness)),stiffness\n\n\ndef main():\n    root=Path(__file__).parent;output=root/'london_comparison.json'\n    if output.exists():raise FileExistsError(output)\n    began=time.monotonic()\n    source='born_coating_depth64_corrected.json'\n    material=json.loads((root/source).read_text())['settings']['parent_settings']['material']\n    nb_lambda,_=penetration_depth(material['lambda_nb_nm'],0.,.2)\n    # Nb is a reused selected numerical reference, not a precise paper value.\n    nb_limit=274.929461\n    rows=[]\n    for rate in (1,2):\n        lam,stiffness=penetration_depth(89.,rate*material['gamma'],1.85/18)\n        for d in (150.,186.71099075780822,250.,300.,350.):\n            c1,c2=screening(d,lam,nb_lambda)\n            row=dict(thickness_nm=d,gamma_factor=rate,lambda_nm=lam,stiffness=stiffness,\n                     coating_gain=float(c1),attenuation=float(c2),\n                     substrate_cap_mt=float(c2*nb_limit),\n                     interface_at_539596_mt=float(539.596211/c2))\n            if rate==2:\n                row['coating_cap_mt']=[float(c1*b) for b in (475.,480.)]\n                row['predicted_limit_mt']=[min(row['substrate_cap_mt'],b) for b in row['coating_cap_mt']]\n            rows.append(row)\n    lam,_=penetration_depth(89.,2*material['gamma'],1.85/18)\n    ds=np.linspace(1.,600.,5991);c1,c2=screening(ds,lam,nb_lambda)\n    opts=[]\n    for cap in (475.,480.):\n        fields=np.minimum(c1*cap,c2*nb_limit);i=int(np.argmax(fields))\n        opts.append(dict(coating_cap_mt=cap,thickness_nm=float(ds[i]),field_mt=float(fields[i])))\n    inputs=[source,'critical_bulk475_joint.json','critical_bulk480_joint.json',\n            'REFERENCE_CONTROLS.md','first_loss_stack5448.json','first_loss_stack5451.json']\n    out=dict(question='Does the expensive candidate depart substantially from a bulk-calibrated London baseline?',\n        scope='Approximate screening model; not a matched nonlocal/local ablation or a validated Bsh map.',\n        reference='https://arxiv.org/html/2006.12003v1#S4.SS2',\n        bulk_calibration=dict(coating_selected_mode_mt=[475.,480.],substrate_reference_mt=nb_limit,\n            caveat='Selected numerical candidates, not global/continuum bounds; interval propagation is not an error bar.'),\n        substrate_lambda_nm=nb_lambda,rows=rows,optimum_candidates=opts,\n        nonlocal_stack_selected_crossing_mt=[544.8,545.1],\n        prediction='Test 300 and 350 nm at 539.596211 mT: calibrated London predicts coating-limited failure.',\n        source_sha256={n:hashlib.sha256((root/n).read_bytes()).hexdigest() for n in ['london_comparison.py','stability.py',*inputs]},\n        protocol_python=Path(__file__).read_text(),wall_seconds=time.monotonic()-began)\n    output.write_text(json.dumps(out,indent=2)+'\\n')\n    print(json.dumps(dict(optimum_candidates=opts,rows=[r for r in rows if r['gamma_factor']==2]),indent=2))\n\n\nif __name__=='__main__':main()\n",
+  "wall_seconds": 0.006822209000000003
+}
