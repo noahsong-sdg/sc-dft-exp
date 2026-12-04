@@ -2,6 +2,8 @@
 
 **Decision: continue with finite-kappa physical validation before expanding the map.** The production Born current, exact gap-relaxed tangent and Maxwell field integral reproduce an independent homogeneous bulk threshold at the coating parameters. This qualifies the shared kappa→infinity limit; it does not validate the existing finite-kappa bulk crossing or the multilayer enhancement.
 
+The subsequent [spatial selected-wave limit test](SPATIAL_BULK_LIMIT.md) now follows the expected screening trend and passes separate depth/angular controls; global/finite-kappa physical acceptance remains open.
+
 ## What was compared
 
 At T/Tc=1.85/18 and Gamma=6.190642638333088, production reconverges the gap at each momentum, locates the current maximum using its conserving tangent, then integrates current through Maxwell's first integral. The independent route uses analytic angular Born self-energies, scalar current maximization and [Lin–Gurevich Eqs.34–35](https://arxiv.org/html/1202.5513). It does not use cell transport or the production tangent. Both share the BCS zero-flow calibration and Matsubara integration convention; this is not an independent test of those inputs.
