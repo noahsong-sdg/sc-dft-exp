@@ -1,0 +1,250 @@
+{
+  "scope": "Spatial selected-wave large-kappa limit with separate depth and angular controls; not global Bsh or stack acceptance",
+  "base_commit": "dd751ac629718137cdbaeaa7ccf84527eb091cef",
+  "plan": {
+    "question": "Does the spatial finite-wave threshold approach the independently qualified homogeneous limit as lambda/xi increases?",
+    "phase_cap_seconds": 1800,
+    "estimated_seconds": [
+      300,
+      1500
+    ],
+    "policy": "One thread,3GiB guard,normal pressure,120s admission,leave unrelated workloads alone",
+    "prior_bulk_benchmark_seconds": 417.23249024990946,
+    "prior_bulk_benchmark_cap_seconds": 1800,
+    "acceptance": "Observed field/selected-wave approach and targeted resolution control; no global Bsh",
+    "stop": "Unqualified solver,warning pressure,cap; do not broaden map"
+  },
+  "resource_receipts": {
+    "factor16_pilot": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/spatial_bulk_limit.py",
+        "--factor",
+        "16",
+        "--seed",
+        "spatial_bulk_factor4_retry.json",
+        "--qs",
+        "1.68",
+        "1.62",
+        "--waves",
+        ".3",
+        "--output",
+        "research/srf/spatial_bulk_factor16_pilot.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 468.7530141249299,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 173752320,
+      "sampled_peak_group_rss_bytes": 169164800,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1000,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "factor4_retry": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/spatial_bulk_limit.py",
+        "--factor",
+        "4",
+        "--qs",
+        "1.68",
+        "--waves",
+        ".3",
+        ".45",
+        ".65",
+        "--output",
+        "research/srf/spatial_bulk_factor4_retry.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 391.21188887488097,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 175489024,
+      "sampled_peak_group_rss_bytes": 176701440,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 900,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "factor16_angular16": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/spatial_bulk_limit.py",
+        "--factor",
+        "16",
+        "--seed",
+        "spatial_bulk_factor16_high_seed.json",
+        "--polar",
+        "16",
+        "--azimuths",
+        "32",
+        "--qs",
+        "1.68",
+        "--waves",
+        ".3",
+        "--output",
+        "research/srf/spatial_bulk_factor16_angular16.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 185.50840412452817,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 289603584,
+      "sampled_peak_group_rss_bytes": 290586624,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 357.8965491671115,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "factor16_depth40": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/spatial_bulk_limit.py",
+        "--factor",
+        "16",
+        "--seed",
+        "spatial_bulk_factor4_retry.json",
+        "--cells",
+        "40",
+        "--qs",
+        "1.68",
+        "--waves",
+        ".3",
+        "--output",
+        "research/srf/spatial_bulk_factor16_depth40.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 350.1687321662903,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 250413056,
+      "sampled_peak_group_rss_bytes": 247660544,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 650,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "factor4_pilot": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/spatial_bulk_limit.py",
+        "--factor",
+        "4",
+        "--qs",
+        "1.68",
+        "--waves",
+        ".3",
+        ".45",
+        ".65",
+        "--output",
+        "research/srf/spatial_bulk_factor4_pilot.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 231.96981566678733,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 172982272,
+      "sampled_peak_group_rss_bytes": 168411136,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 900,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    }
+  },
+  "charged_seconds": 1627.6118549574167,
+  "phase_cap_seconds": 1800,
+  "peak_group_bytes": 290586624,
+  "process_swaps": {
+    "factor16_pilot": [
+      "0"
+    ],
+    "factor4_retry": [
+      "0"
+    ],
+    "factor16_angular16": [
+      "0"
+    ],
+    "factor16_depth40": [
+      "0"
+    ],
+    "factor4_pilot": [
+      "0"
+    ]
+  },
+  "verification_seconds_separate": "Focused tests0.416s; red replay0.009s; three local-integral spot checks took under2s. Guarded science ledger excludes these verification calls and120s admission.",
+  "raw_sha256": {
+    "spatial_bulk_factor4_pilot.json": "21a3f353cd088cb004911fa8c3640cbf01dce2138438e64882fdaea8df4cd00c",
+    "spatial_bulk_factor4_retry.json": "dc5c816d82ca5b1918700039947404a247336ec86cd27211bca9393f6bf63382",
+    "spatial_bulk_factor16_pilot.json": "f6815b33c502aa54d4b30d4f117d2f94921747e5334fda1b2f3c6b920e8c2c6b",
+    "spatial_bulk_factor16_depth40.json": "30b2c3d66ffc370db3d182111f087ab6f76ee67708b999b31b729491188e96c9",
+    "spatial_bulk_factor16_angular16.json": "0bf655d27fde6eacd429d71297b0a5d9a82e2a1cecf4e5187e6b553ebe0ee48b",
+    "spatial_bulk_factor16_high_seed.json": "89892c51f18b602ab1654f47fc31107183bfaeef987a975d41ec98fb6c7c7677"
+  },
+  "source_sha256": {
+    "spatial_bulk_limit.py": "464ae5f322efd6b820b9fb1cd97522e787b9b7367dc887b9bc649c5c0f868cac",
+    "born_cell.py": "56ae28a4d0e4f2c4f857cfd2d8991baf7c5e8e1fe4bd423297736241f6361db9",
+    "cell_stack.py": "75bb90a08eed85e3acffae8a46e3869e33d3b9919f32a0907bd77fbc3497b066",
+    "cell_film.py": "8bd5032d8fee865feda4e19d8e121ba635ca169a6f6cf373fb7fbc9ad6441662",
+    "exploratory_map.py": "22f1f3262b2c148f493ab1a231a8aeef0d569ed10df4b0e997533407b1f1d821",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "bulk_threshold_benchmark.py": "0b42428760b448cd7bdc73955139d96a72eb3e69654505de4c10760e4fc7d6dd"
+  },
+  "source_versions": {
+    "first_failed_pilot": "Uses the original embedded spatial_bulk_limit.py protocol; its hash differs from corrected source. It solved an equilibrium but failed before recording the profile or any wave; no qualified physical sign from it.",
+    "completed_runs": "Current corrected experiment source, production physics unchanged relative to base commit",
+    "seed": "Exact selection of cases[0] from factor16 pilot; derivation and parent hash embedded"
+  },
+  "spot_checks": [
+    {
+      "surface_q": 1.5734345441332431,
+      "local_field_over_bc0": 0.8139339741074577,
+      "method": "spatial_bulk_limit.local_field(q,6.190642638333088,1.85/18,matsubara_rule(8))"
+    },
+    {
+      "surface_q": 1.68,
+      "local_field_over_bc0": 0.8580940905087471,
+      "method": "spatial_bulk_limit.local_field(q,6.190642638333088,1.85/18,matsubara_rule(8))"
+    },
+    {
+      "surface_q": 1.7390107595710356,
+      "local_field_over_bc0": 0.8812215718997913,
+      "method": "spatial_bulk_limit.local_field(q,6.190642638333088,1.85/18,matsubara_rule(8))"
+    }
+  ],
+  "diagnostics": {
+    "max_ward": 1.1829426327381043e-13,
+    "max_asymmetry": 1.545938090920921e-16,
+    "max_eigen_residual": 2.3588497908427764e-11,
+    "max_gap_residual": 5.810598445435829e-12
+  },
+  "verification": {
+    "red": "Original embedded pilot protocol fails persistence regression with KeyError background_qualified",
+    "green": "research.test_srf_spatial_bulk_limit:2 tests pass",
+    "provenance": "All completed source pins and raw hashes verified; selected seed values unchanged",
+    "final_gate": "Final commit required native/full offline suite and moment replay recorded in PR checks"
+  },
+  "decision": "Continue: field normalization and selected-mode approach supported; finite-kappa/global threshold calibration remains open. No map expansion or stack-energy calculation.",
+  "remaining": "Joint depth/angle and wave convergence at critical sectors, matched spatial independent reference, clean-Nb benchmark, and multilayer acceptance gates"
+}
