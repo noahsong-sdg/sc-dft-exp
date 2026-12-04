@@ -1,0 +1,205 @@
+{
+  "scope": "Actual-parameter local critical-wave candidates and joint resolution control; fixed-k selected crossing, not global Bsh or validated enhancement",
+  "base_commit": "9be2459c86c1168fa65070448b4407e4821b2db3",
+  "plan": {
+    "question": "Does a locally refined actual-parameter bulk critical wave retain a five-mT crossing bracket under joint depth/angular control?",
+    "cap_seconds": 3600,
+    "estimated_seconds": [
+      1800,
+      3300
+    ],
+    "sequence": [
+      "480mT baseline32/16x32 local wave fit",
+      "480mT joint40/20x40 same band",
+      "joint475 or485mT selected by480mT sign"
+    ],
+    "policy": "One scientific worker,one BLAS thread,normal pressure,120s admission,3GiB guard; leave Brave/unrelated workloads alone",
+    "acceptance": "Qualified profiles and work-conjugate eigenvalues, both endpoint signs in tested band, report observed sensitivity not global Bsh/error bounds",
+    "cheaper_alternative": "Reuse existing475/485 and depth48 data; no map, no kernel sweep or repeated full suite locally",
+    "prior_phases": {
+      "spatial_limit_seconds": 1627.6118549574167,
+      "spatial_limit_cap": 1800,
+      "bulk_benchmark_seconds": 417.23249024990946,
+      "bulk_benchmark_cap": 1800,
+      "first_loss_seconds": 10410.485853415914,
+      "first_loss_cap": 10800
+    },
+    "stop": "Warning pressure,owned memory cap,unqualified state,3600s aggregate new run time"
+  },
+  "resource_receipts": {
+    "joint480": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/spatial_bulk_limit.py",
+        "--factor",
+        "1",
+        "--seed",
+        "critical_bulk480_baseline.json",
+        "--cells",
+        "40",
+        "--polar",
+        "20",
+        "--azimuths",
+        "40",
+        "--field-mt",
+        "480",
+        "--waves",
+        ".65",
+        ".8",
+        ".95",
+        "--refine-wave",
+        "--output",
+        "research/srf/critical_bulk480_joint.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 1671.4172416254878,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 697614336,
+      "sampled_peak_group_rss_bytes": 698793984,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 2400,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "joint475": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/spatial_bulk_limit.py",
+        "--factor",
+        "1",
+        "--seed",
+        "first_loss_bulk475.json",
+        "--cells",
+        "40",
+        "--polar",
+        "20",
+        "--azimuths",
+        "40",
+        "--field-mt",
+        "475",
+        "--waves",
+        "0.8",
+        "--output",
+        "research/srf/critical_bulk475_joint.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 850.6697446666658,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 602783744,
+      "sampled_peak_group_rss_bytes": 603848704,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1137.4511347906664,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    },
+    "baseline480": {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+        "-u",
+        "research/srf/spatial_bulk_limit.py",
+        "--factor",
+        "1",
+        "--seed",
+        "first_loss_bulk485.json",
+        "--cells",
+        "32",
+        "--polar",
+        "16",
+        "--azimuths",
+        "32",
+        "--field-mt",
+        "480",
+        "--waves",
+        ".65",
+        ".8",
+        ".95",
+        "--refine-wave",
+        "--output",
+        "research/srf/critical_bulk480_baseline.json"
+      ],
+      "cwd": "/Users/noahs/Developer/sc-dft-exp",
+      "wall_s": 791.1316235838458,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 289685504,
+      "sampled_peak_group_rss_bytes": 288407552,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1500,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+    }
+  },
+  "charged_seconds": 3313.2186098759994,
+  "cap_seconds": 3600,
+  "peak_group_bytes": 698793984,
+  "process_swaps": {
+    "joint480": [
+      "0"
+    ],
+    "joint475": [
+      "0"
+    ],
+    "baseline480": [
+      "0"
+    ]
+  },
+  "raw_sha256": {
+    "critical_bulk480_baseline.json": "03a23afd5a041bf799d20048b11f0bb67343686f52ccaf9db1239902d11e005e",
+    "critical_bulk480_joint.json": "f1a89949d54848d2d074b78d0147f9b514b0766494ae32b8e40b16c03fb5e9b7",
+    "critical_bulk475_joint.json": "4b2c505d2af6c1dec5237323b34defd7dd3037b3859e8f7c378d99806d16166c"
+  },
+  "source_sha256": {
+    "spatial_bulk_limit.py": "31e2165accfcbafa859cdc117faa3391d7e03953a33faca154eac6d92481f019",
+    "born_cell.py": "56ae28a4d0e4f2c4f857cfd2d8991baf7c5e8e1fe4bd423297736241f6361db9",
+    "cell_stack.py": "75bb90a08eed85e3acffae8a46e3869e33d3b9919f32a0907bd77fbc3497b066",
+    "cell_film.py": "8bd5032d8fee865feda4e19d8e121ba635ca169a6f6cf373fb7fbc9ad6441662",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "exploratory_map.py": "22f1f3262b2c148f493ab1a231a8aeef0d569ed10df4b0e997533407b1f1d821",
+    "bulk_threshold_benchmark.py": "0b42428760b448cd7bdc73955139d96a72eb3e69654505de4c10760e4fc7d6dd"
+  },
+  "protocol_versions": "All three outputs embed current experiment protocol; prior spatial-limit artifacts remain pinned to their original embedded protocols/base commit",
+  "environment": {
+    "python": "3.9.6 (default, Dec  2 2025, 07:27:58) \n[Clang 17.0.0 (clang-1700.6.3.2)]",
+    "numpy": "2.0.2",
+    "threads": 1
+  },
+  "diagnostics": {
+    "max_ward": 2.360334150353083e-13,
+    "max_asymmetry": 1.1691612488851336e-16,
+    "max_eigen_residual": 3.597424251934947e-12,
+    "max_gap": 4.352324483612451e-12
+  },
+  "verification": {
+    "focused": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m unittest research.test_srf_spatial_bulk_limit -q:4 tests passed",
+    "compile": "python -m py_compile research/srf/spatial_bulk_limit.py:passed",
+    "provenance": "All source/input hashes and imposed field invariants checked; no old result overwritten",
+    "final_gate": "Required native fixtures, full offline tests and moment replay on final public commit; see PR checks"
+  },
+  "verification_cost": "Focused tests0.422s; compilation and provenance checks separate from guarded numerical ledger;120s normal-pressure admission also separate",
+  "findings": {
+    "baseline480_best": 0.8495313791078273,
+    "joint480_best": 0.8,
+    "selected_crossing_mt": [
+      475,
+      480
+    ],
+    "selected_wave": 0.8,
+    "lower_eigenvalue": 0.0018635348249895225,
+    "upper_eigenvalue": -3.7814635877744354e-05
+  },
+  "decision": "Revise the480mT stable classification: it fails joint resolution. Continue the project, with numerical/global/physical acceptance open.",
+  "next": "Finer-depth bulk480mT critical-wave check and joint conservative stack comparison; reuse existing clean-Nb reference controls, do not expand map"
+}
