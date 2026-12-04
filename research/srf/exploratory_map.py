@@ -21,6 +21,24 @@ FULL_WAVES=[(1,k) for k in (.00390625,.03125,.125,.5,1.,2.,4.)]+[(0,k) for k in 
 SCREEN_WAVES=[(1,.00390625),(0,.6488131428685605),(0,1.)]
 
 
+def wave_probe(value):
+    layer,wave=value.split(':');layer=int(layer);wave=float(wave)
+    if layer not in (0,1) or not np.isfinite(wave) or wave<=0:
+        raise ValueError('Probe requires layer 0/1 and a positive finite wave')
+    return layer,wave
+
+
+def qualified_seed(record):
+    if 'cases' in record:
+        if len(record['cases'])!=1:
+            raise ValueError('Select a single equilibrium seed case')
+        record=record['cases'][0]
+    if (not record.get('background_qualified') or not record.get('history')
+            or not np.isfinite(record['history'][-1]) or record['history'][-1]>=2e-8):
+        raise ValueError('Qualified equilibrium seed required')
+    return record
+
+
 class FieldBackground(Background):
     """Eliminate Qs to impose the outer magnetic field in reference units."""
     def assemble(self,state,magnetic_field):
@@ -68,6 +86,11 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--points',nargs='+',default=['d250_g2','d250_g1','d150_g1','d187_g2','d150_g2'])
     parser.add_argument('--resolution',choices=['screen','fine','angular'],default='screen')
+    parser.add_argument('--thicknesses',type=float,nargs='+',default=THICKNESSES)
+    parser.add_argument('--seed',type=Path)
+    parser.add_argument('--output',type=Path)
+    parser.add_argument('--field-mt',type=float)
+    parser.add_argument('--waves',type=wave_probe,nargs='+')
     args=parser.parse_args();started=time.monotonic()
     names=['born_cell.py','cell_stack.py','stability.py','exploratory_map.py','cell_conservative.json','born_coating_depth64_corrected.json']
     saved=json.loads((ROOT/'cell_conservative.json').read_text());baseline=saved['cases'][0]
@@ -76,19 +99,32 @@ def main():
     nc,ns,polar,azimuths=(16,32,8,16) if args.resolution=='screen' else (24,48,16,32) if args.resolution=='fine' else (24,48,24,48)
     xi=material['xi0_model_nm']/material['xi_nb_nm'];cn=np.sqrt(6)/(np.pi*KAPPA**2)
     cc=cn*(material['bc_tesla']/material['bc_nb_tesla'])/(material['lambda_clean_nm']/material['lambda_nb_nm'])
-    scale=np.pi*KAPPA/np.sqrt(6)*material['bc_nb_tesla'];target=baseline['field_tesla'];rule=matsubara_rule(8)
+    scale=np.pi*KAPPA/np.sqrt(6)*material['bc_nb_tesla'];target=baseline['field_tesla'] if args.field_mt is None else args.field_mt/1000;rule=matsubara_rule(8)
+    if not np.isfinite(target) or target<=0:
+        raise ValueError('Positive finite applied field required')
     ratios=[1.85/18,.2];bulks=[bulk_gap(t) for t in ratios]
-    out=dict(question='Where does the 539.596 mT candidate survive a three-thickness/two-scattering-rate exploratory screen?',scope='Fixed-field finite-grid sampled sectors; not Bsh(d,ell), continuous-wave minima or material accuracy.',command=sys.argv,protocol_python=Path(__file__).read_text(),source_sha256={n:hashlib.sha256((ROOT/n).read_bytes()).hexdigest() for n in names},settings=dict(resolution=args.resolution,cells=[nc,ns],polar=polar,azimuths=azimuths,target_field_tesla=target,temperature_kelvin=1.85,workers=1,blas_threads=1,python=sys.version,numpy=np.__version__,case_budget_seconds=600 if args.resolution=='screen' else 3000 if args.resolution=='fine' else 1500,phase_cap_seconds=7200,matsubara_nodes=rule[0].tolist(),matsubara_weights=rule[1].tolist()),reused_baseline=dict(point='d187_g1',artifact='cell_conservative.json',field_tesla=target,scope='Qualified 24/48-cell,16x32-angle uniform/endpoints/16-wave result reused; not recomputed.'),cases=[])
-    path=ROOT/('exploratory_'+args.resolution+'.json')
+    out=dict(question='Fixed-field thickness/disorder contrast at '+str(target*1000)+' mT',scope='Fixed-field finite-grid sampled sectors; not Bsh(d,ell), continuous-wave minima or material accuracy.',command=sys.argv,protocol_python=Path(__file__).read_text(),source_sha256={n:hashlib.sha256((ROOT/n).read_bytes()).hexdigest() for n in names},settings=dict(resolution=args.resolution,cells=[nc,ns],polar=polar,azimuths=azimuths,target_field_tesla=target,temperature_kelvin=1.85,workers=1,blas_threads=1,python=sys.version,numpy=np.__version__,case_budget_seconds=600 if args.resolution=='screen' else 3000 if args.resolution=='fine' else 1500,phase_cap_seconds=7200,matsubara_nodes=rule[0].tolist(),matsubara_weights=rule[1].tolist()),reused_baseline=dict(point='d187_g1',artifact='cell_conservative.json',field_tesla=baseline['field_tesla'],scope='Historical qualified baseline; not recomputed or promoted to the requested field.'),cases=[])
+    path=args.output or ROOT/('exploratory_'+args.resolution+'.json')
     if path.exists():raise FileExistsError('Preserve the existing experiment artifact: '+str(path))
     def save():
         out.update(monotonic_seconds=time.monotonic()-started,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
         path.write_text(json.dumps(out,indent=2)+'\n')
-    configurations={f'd{round(d)}_g{g}':(d,g) for d in THICKNESSES for g in (1,2)}
+    if any(not np.isfinite(d) or d<=0 for d in args.thicknesses):
+        raise ValueError('Positive finite coating thicknesses required')
+    configurations={f'd{round(d)}_g{g}':(d,g) for d in args.thicknesses for g in (1,2)}
+    if len(configurations)!=2*len(args.thicknesses):
+        raise ValueError('Thickness labels must be distinct after rounding')
+    if any(point not in configurations for point in args.points):
+        raise ValueError('Requested point absent from thickness/rate configurations')
+    supplied_seed=None
+    if args.seed:
+        supplied_seed=qualified_seed(json.loads(args.seed.read_text()))
+        out['source_sha256'][str(args.seed)]=hashlib.sha256(args.seed.read_bytes()).hexdigest()
+    out['settings']['thicknesses_nm']=list(args.thicknesses)
     for point in args.points:
         thickness,factor=configurations[point];case_started=time.monotonic();h=widths(nc,ns,thickness,material)
-        seed=baseline
-        if args.resolution!='screen':
+        seed=supplied_seed or baseline
+        if args.resolution!='screen' and supplied_seed is None:
             screen=json.loads((ROOT/'exploratory_screen.json').read_text())
             seed=next(c for c in screen['cases'] if c['point']==point and c.get('background_qualified'))
             out['source_sha256']['exploratory_screen.json']=hashlib.sha256((ROOT/'exploratory_screen.json').read_bytes()).hexdigest()
@@ -115,7 +151,7 @@ def main():
                 coefficient=[cc*xi**3,cn][i];n=len(h[i]);beta=np.pi/(2*np.sqrt(6)*coefficient);weights=np.r_[h[i],np.full(n-1,beta),h[i]*beta]
                 record=eigen_record(finite_wave_matrix(p['responses'][i],h[i],0.,coefficient),weights);record.update(layer=i,wave=0.);case['endpoints'].append(record)
             save()
-            wave_list=FULL_WAVES if args.resolution=='fine' else SCREEN_WAVES
+            wave_list=args.waves if args.waves is not None else (FULL_WAVES if args.resolution=='fine' else SCREEN_WAVES)
             if min(v['lowest_real'] for v in [case['uniform'],*case['endpoints']])>0:
                 for i,k in wave_list:
                     cut=slice(0,nc) if i==0 else slice(nc,None);coefficient=[cc*xi**3,cn][i];n=len(h[i]);beta=np.pi/(2*np.sqrt(6)*coefficient);weights=np.r_[h[i],np.full(n-1,beta),h[i]*beta]
