@@ -1,0 +1,50 @@
+{
+  "scope": "Homogeneous finite-gap Fourier comparator; not a spatial stability threshold",
+  "protocol_python": "\"\"\"Near-Tc normal-gradient coefficient versus cell width; diagnostic only.\"\"\"\nimport argparse\nimport hashlib\nimport json\nfrom pathlib import Path\nimport time\nimport numpy as np\nfrom born_cell import evaluate\nfrom stability import bulk_gap, matsubara_rule\nfrom fourier_born_reference import response as fourier_response\n\nROOT = Path(__file__).parent\n\n\ndef reference_only():\n    \"\"\"Compare retained cell data with the independent homogeneous Fourier kernel.\"\"\"\n    output = ROOT/'nb_near_tc_dispersion_reference.json'\n    if output.exists():\n        raise FileExistsError(output)\n    parents = [ROOT/'nb_near_tc_dispersion.json', ROOT/'nb_near_tc_dispersion_refined.json']\n    data = [json.loads(p.read_text()) for p in parents]\n    ratio, gamma = data[0]['ratio'], data[0]['gamma']\n    bulk = bulk_gap(ratio)\n    nodes, weights = matsubara_rule(8, 8192, 6)\n    factor = 2*ratio*np.exp(.5772156649015329)\n    omega, weights = factor*(nodes+.5), factor*weights\n    local = fourier_response(bulk, 0., gamma, omega, weights, bulk, 0., 0., 32, 32)[0, 0]\n    sources = [Path(__file__), ROOT/'fourier_born_reference.py', ROOT/'stability.py', *parents]\n    start = time.monotonic()\n    rows = []\n    for parent in data:\n        for row in parent['records']:\n            wave = row['wave_xi0']\n            gradient = (fourier_response(bulk, 0., gamma, omega, weights, bulk, wave, 0., 32, 32)[0, 0]-local)/wave**2\n            rows.append(dict(label=row['label'], wave_xi0=wave,\n                             cell_coefficient=row['normal_gradient_coefficient'],\n                             independent_fourier_coefficient=float(gradient),\n                             relative_cell_excess=float(row['normal_gradient_coefficient']/gradient-1)))\n    output.write_text(json.dumps(dict(scope='Homogeneous finite-gap Fourier comparator; not a spatial stability threshold',\n        protocol_python=Path(__file__).read_text(), status='complete', records=rows,\n        source_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},\n        wall_seconds=time.monotonic()-start), indent=2)+'\\n')\n\n\ndef main():\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument('--refine', action='store_true')\n    parser.add_argument('--reference-only', action='store_true')\n    args = parser.parse_args()\n    if args.reference_only:\n        reference_only()\n        return\n    output = ROOT/('nb_near_tc_dispersion_refined.json' if args.refine else 'nb_near_tc_dispersion.json')\n    if output.exists():\n        raise FileExistsError(output)\n    parent = json.loads((ROOT/'nb_near_tc.json').read_text())\n    coefficient = json.loads((ROOT/'nb_scattering_gl_coefficients.json').read_text())['records'][-1]\n    ratio = parent['settings']['ratio']\n    bulk = bulk_gap(ratio)\n    expected = 7*1.2020569031595943*np.pi**2/(48*np.exp(2*.5772156649015329))*coefficient['chi_16384']\n    sources = [Path(__file__), ROOT/'nb_near_tc.json', ROOT/'born_cell.py', ROOT/'stability.py',\n               ROOT/'nb_scattering_gl_coefficients.json']\n    result = dict(scope=__doc__, protocol_python=Path(__file__).read_text(),\n                  source_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},\n                  ratio=ratio, gamma=coefficient['gamma'], expected_gradient_coefficient=expected,\n                  records=[], status='running')\n    start = time.monotonic()\n    def save():\n        result['wall_seconds'] = time.monotonic()-start\n        output.write_text(json.dumps(result, indent=2)+'\\n')\n    try:\n        meshes = [('near_tc_mesh', np.array(parent['widths'])),\n                  ('uniform16_depth16', np.ones(16)),\n                  ('uniform32_depth16', np.full(32, .5))]\n        if args.refine:\n            meshes = [('uniform64_depth16', np.full(64, .25)),\n                      ('uniform32_depth8', np.full(32, .25))]\n        for label, h in meshes:\n            n = len(h)\n            r = evaluate(np.full(n, bulk), np.zeros(n), h, ratio, coefficient['gamma'],\n                         matsubara_rule(8, 8192, 6), bulk, 0., 8, 16)\n            jac = r['gap_tangent'][:, :n]\n            wave = np.pi/sum(h)\n            v = np.cos(wave*(np.cumsum(h)-h/2))\n            local = float(np.dot(h, jac@np.ones(n))/sum(h))\n            measured = float(np.dot(h*v, jac@v-local*v)/(wave**2*np.dot(h*v, v)))\n            result['records'].append(dict(label=label, cells=n, depth=float(sum(h)),\n                widths=h.tolist(), wave_xi0=float(wave), bulk_gap_mass=local,\n                normal_gradient_coefficient=measured, relative_to_expected=measured/expected,\n                born_residual=float(r['born_residual'])))\n            save()\n            print(json.dumps(result['records'][-1]), flush=True)\n        result['status'] = 'complete'\n    except Exception as error:\n        result.update(status='unresolved', failure=repr(error))\n        raise\n    finally:\n        save()\n\n\nif __name__ == '__main__':\n    main()\n",
+  "status": "complete",
+  "records": [
+    {
+      "label": "near_tc_mesh",
+      "wave_xi0": 0.017729708342142866,
+      "cell_coefficient": 3.9416258270586306,
+      "independent_fourier_coefficient": 0.29695525850101445,
+      "relative_cell_excess": 12.273467009661205
+    },
+    {
+      "label": "uniform16_depth16",
+      "wave_xi0": 0.19634954084936207,
+      "cell_coefficient": 0.5877190015536383,
+      "independent_fourier_coefficient": 0.29488032633397976,
+      "relative_cell_excess": 0.9930763400200229
+    },
+    {
+      "label": "uniform32_depth16",
+      "wave_xi0": 0.19634954084936207,
+      "cell_coefficient": 0.3914658914217063,
+      "independent_fourier_coefficient": 0.29488032633397976,
+      "relative_cell_excess": 0.3275415701294846
+    },
+    {
+      "label": "uniform64_depth16",
+      "wave_xi0": 0.19634954084936207,
+      "cell_coefficient": 0.3242073366181057,
+      "independent_fourier_coefficient": 0.29488032633397976,
+      "relative_cell_excess": 0.09945394000585295
+    },
+    {
+      "label": "uniform32_depth8",
+      "wave_xi0": 0.39269908169872414,
+      "cell_coefficient": 0.3176793280015389,
+      "independent_fourier_coefficient": 0.28880175302972866,
+      "relative_cell_excess": 0.09999099613788576
+    }
+  ],
+  "source_sha256": {
+    "nb_near_tc_dispersion.py": "1e94d68939c51843737e838ed6c6f4aef4ffc960b726de37a78a652e4536b727",
+    "fourier_born_reference.py": "8434d5daacd49df069ff600dc29a1ce82d34ffd3bc19dafa0898da428aae6065",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "nb_near_tc_dispersion.json": "eee0af71a02b5a5fe88019fcab3b6a3c318d7e8133c4b39bc73cdc8715f75cb0",
+    "nb_near_tc_dispersion_refined.json": "9754e367e973541bb0428305c1ea5cb2819c38b5e9fc874c9a0a1dd88c0b758f"
+  },
+  "wall_seconds": 0.259880334
+}

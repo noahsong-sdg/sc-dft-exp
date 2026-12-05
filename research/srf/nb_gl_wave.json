@@ -1,0 +1,356 @@
+{
+  "scope": "Near-Tc GL wave comparator for the Nb impurity pilot, not low-T physics.",
+  "protocol_python": "\"\"\"Near-Tc GL wave comparator for the Nb impurity pilot, not low-T physics.\"\"\"\nimport hashlib\nimport json\nfrom pathlib import Path\nimport time\nimport numpy as np\nfrom gl_reference import GL\nfrom born_cell import evaluate\nfrom stability import bulk_gap, matsubara_rule\n\nROOT = Path(__file__).parent\n\n\ndef calculate(cells, kappa):\n    model = GL(cells, kappa)\n    cache = {}\n    def profile(q):\n        if q not in cache:\n            seed = cache[min(cache, key=lambda old: abs(old-q))]['state'] if cache else None\n            cache[q] = model.solve(q, seed)\n            if min(cache[q]['f']) <= 0:\n                raise RuntimeError('Positive Meissner GL profile required')\n        return cache[q]\n    roots = []\n    for wave in [0., .125, .25, .375, .5, .625, .75, 1.]:\n        low, high = .5, 1.3\n        if not model.eigenvalue(profile(low), wave) > 0 > model.eigenvalue(profile(high), wave):\n            raise RuntimeError('GL wave threshold not bracketed')\n        for _ in range(12):\n            mid = (low+high)/2\n            if model.eigenvalue(profile(mid), wave) > 0:\n                low = mid\n            else:\n                high = mid\n        roots.append(dict(wave_lambda=wave, qs_gl=[low, high],\n                          field_over_bc=[profile(low)['field'], profile(high)['field']],\n                          eigenvalues=[model.eigenvalue(profile(low), wave),\n                                       model.eigenvalue(profile(high), wave)]))\n    return dict(cells=cells, kappa_gl=kappa, roots=roots,\n                earliest_sampled=min(roots, key=lambda row: sum(row['qs_gl'])))\n\n\ndef stiffness_limit(gamma, chi):\n    \"\"\"Homogeneous current tangent only; not a spatial stability benchmark.\"\"\"\n    rows = []\n    for ratio in [.98, .99, .995, .999]:\n        bulk = bulk_gap(ratio)\n        slopes = []\n        residuals = []\n        for rate in [0., gamma]:\n            response = evaluate(np.full(2, bulk), np.zeros(2), np.ones(2),\n                                ratio, rate, matsubara_rule(8, 8192, 6), bulk,\n                                0., 8, 16)\n            slopes.append(float(np.mean(response['jy'][:, 3:].sum(axis=1))))\n            residuals.append(float(response['born_residual']))\n        measured = slopes[1]/slopes[0]\n        rows.append(dict(ratio=ratio, current_slopes=slopes,\n                         born_residuals=residuals, stiffness_ratio=measured,\n                         near_tc_chi=chi, relative_difference=measured/chi-1))\n    return rows\n\n\ndef main():\n    output = ROOT/'nb_gl_wave.json'\n    if output.exists():\n        raise FileExistsError(output)\n    coefficients = ROOT/'nb_scattering_gl_coefficients.json'\n    coefficient = json.loads(coefficients.read_text())['records'][-1]\n    kappa = coefficient['kappa_gl_near_tc']\n    start = time.monotonic()\n    result = dict(scope=__doc__, protocol_python=Path(__file__).read_text(),\n                  source_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest()\n                                 for p in [Path(__file__), ROOT/'gl_reference.py',\n                                           ROOT/'stability.py', ROOT/'born_cell.py',\n                                           ROOT/'cell_film.py', coefficients]},\n                  results=[], status='running')\n    try:\n        for cells in [96, 192]:\n            result['results'].append(calculate(cells, kappa))\n            print(json.dumps(result['results'][-1]), flush=True)\n        result['homogeneous_stiffness_limit'] = stiffness_limit(\n            coefficient['gamma'], coefficient['chi_16384'])\n        result['status'] = 'complete'\n    except Exception as error:\n        result.update(status='unresolved', failure=repr(error))\n        raise\n    finally:\n        result['wall_seconds'] = time.monotonic()-start\n        output.write_text(json.dumps(result, indent=2)+'\\n')\n\n\nif __name__ == '__main__':\n    main()\n",
+  "source_sha256": {
+    "nb_gl_wave.py": "02babde2f16d0b277ea1141e9c7e8a4bc38ed283f67c13e72d150c12e916ee97",
+    "gl_reference.py": "9c787a682388506c70c28d5b2cc9b8bf3aa8cf02fe1aae147aace85559273880",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "born_cell.py": "56ae28a4d0e4f2c4f857cfd2d8991baf7c5e8e1fe4bd423297736241f6361db9",
+    "cell_film.py": "8bd5032d8fee865feda4e19d8e121ba635ca169a6f6cf373fb7fbc9ad6441662",
+    "nb_scattering_gl_coefficients.json": "ccfa1bf1041bf29187cde4051106c45937a2afba3101a2561ac37385934446d4"
+  },
+  "results": [
+    {
+      "cells": 96,
+      "kappa_gl": 1.2849911303232795,
+      "roots": [
+        {
+          "wave_lambda": 0.0,
+          "qs_gl": [
+            1.26171875,
+            1.2619140625
+          ],
+          "field_over_bc": [
+            1.2144486870899525,
+            1.2144486516002946
+          ],
+          "eigenvalues": [
+            1.3798533275632014e-05,
+            -0.00015697483681175104
+          ]
+        },
+        {
+          "wave_lambda": 0.125,
+          "qs_gl": [
+            1.2607421874999998,
+            1.2609374999999998
+          ],
+          "field_over_bc": [
+            1.2144475945103457,
+            1.2144479823920904
+          ],
+          "eigenvalues": [
+            0.00016929127038457615,
+            -2.4992098238483453e-06
+          ]
+        },
+        {
+          "wave_lambda": 0.25,
+          "qs_gl": [
+            1.2589843749999998,
+            1.2591796874999999
+          ],
+          "field_over_bc": [
+            1.2144402914435857,
+            1.2144414418406497
+          ],
+          "eigenvalues": [
+            4.9715824663250645e-05,
+            -0.00012435192927470612
+          ]
+        },
+        {
+          "wave_lambda": 0.375,
+          "qs_gl": [
+            1.2572265625,
+            1.257421875
+          ],
+          "field_over_bc": [
+            1.2144261228646256,
+            1.2144280363436395
+          ],
+          "eigenvalues": [
+            5.6030918652172796e-05,
+            -0.00012073678431793225
+          ]
+        },
+        {
+          "wave_lambda": 0.5,
+          "qs_gl": [
+            1.25703125,
+            1.2572265625
+          ],
+          "field_over_bc": [
+            1.214424124565879,
+            1.2144261228646256
+          ],
+          "eigenvalues": [
+            4.221488053451015e-05,
+            -0.00013641769482865252
+          ]
+        },
+        {
+          "wave_lambda": 0.625,
+          "qs_gl": [
+            1.259375,
+            1.2595703125
+          ],
+          "field_over_bc": [
+            1.2144425075459164,
+            1.2144434883834654
+          ],
+          "eigenvalues": [
+            0.00014001242623372487,
+            -3.881341755464852e-05
+          ]
+        },
+        {
+          "wave_lambda": 0.75,
+          "qs_gl": [
+            1.265234375,
+            1.2654296875
+          ],
+          "field_over_bc": [
+            1.2144351030739469,
+            1.2144335450746397
+          ],
+          "eigenvalues": [
+            8.972475285766886e-05,
+            -8.695805739662157e-05
+          ]
+        },
+        {
+          "wave_lambda": 1.0,
+          "qs_gl": [
+            1.2878906250000002,
+            1.2880859375
+          ],
+          "field_over_bc": [
+            1.2136932133470513,
+            1.2136819215437253
+          ],
+          "eigenvalues": [
+            7.874709086813193e-05,
+            -8.635913918343121e-05
+          ]
+        }
+      ],
+      "earliest_sampled": {
+        "wave_lambda": 0.5,
+        "qs_gl": [
+          1.25703125,
+          1.2572265625
+        ],
+        "field_over_bc": [
+          1.214424124565879,
+          1.2144261228646256
+        ],
+        "eigenvalues": [
+          4.221488053451015e-05,
+          -0.00013641769482865252
+        ]
+      }
+    },
+    {
+      "cells": 192,
+      "kappa_gl": 1.2849911303232795,
+      "roots": [
+        {
+          "wave_lambda": 0.0,
+          "qs_gl": [
+            1.26171875,
+            1.2619140625
+          ],
+          "field_over_bc": [
+            1.2143375832693164,
+            1.2143375798613543
+          ],
+          "eigenvalues": [
+            7.852516751072275e-05,
+            -9.225638631284863e-05
+          ]
+        },
+        {
+          "wave_lambda": 0.125,
+          "qs_gl": [
+            1.2609374999999998,
+            1.2611328124999999
+          ],
+          "field_over_bc": [
+            1.21433675047437,
+            1.2143370856498752
+          ],
+          "eigenvalues": [
+            6.240116234030183e-05,
+            -0.0001092997298035267
+          ]
+        },
+        {
+          "wave_lambda": 0.25,
+          "qs_gl": [
+            1.2589843749999998,
+            1.2591796874999999
+          ],
+          "field_over_bc": [
+            1.2143287408889094,
+            1.214329923046316
+          ],
+          "eigenvalues": [
+            0.00011503569934569796,
+            -5.9040317332156446e-05
+          ]
+        },
+        {
+          "wave_lambda": 0.375,
+          "qs_gl": [
+            1.2572265625,
+            1.257421875
+          ],
+          "field_over_bc": [
+            1.2143142874989572,
+            1.2143162325317005
+          ],
+          "eigenvalues": [
+            0.00012175487522963493,
+            -5.502146138245278e-05
+          ]
+        },
+        {
+          "wave_lambda": 0.5,
+          "qs_gl": [
+            1.25703125,
+            1.2572265625
+          ],
+          "field_over_bc": [
+            1.214312257668761,
+            1.2143142874989572
+          ],
+          "eigenvalues": [
+            0.00010805109458970788,
+            -7.059091150866121e-05
+          ]
+        },
+        {
+          "wave_lambda": 0.625,
+          "qs_gl": [
+            1.2595703125,
+            1.259765625
+          ],
+          "field_over_bc": [
+            1.214332033180011,
+            1.2143329611676663
+          ],
+          "eigenvalues": [
+            2.662903346250128e-05,
+            -0.00015211191295421968
+          ]
+        },
+        {
+          "wave_lambda": 0.75,
+          "qs_gl": [
+            1.265234375,
+            1.2654296875
+          ],
+          "field_over_bc": [
+            1.2143245802124747,
+            1.2143230547060513
+          ],
+          "eigenvalues": [
+            0.00015416021430613163,
+            -2.2535183306159226e-05
+          ]
+        },
+        {
+          "wave_lambda": 1.0,
+          "qs_gl": [
+            1.2878906250000002,
+            1.2880859375
+          ],
+          "field_over_bc": [
+            1.2135866099242258,
+            1.2135753532127491
+          ],
+          "eigenvalues": [
+            0.00013909035780226546,
+            -2.603359984355613e-05
+          ]
+        }
+      ],
+      "earliest_sampled": {
+        "wave_lambda": 0.5,
+        "qs_gl": [
+          1.25703125,
+          1.2572265625
+        ],
+        "field_over_bc": [
+          1.214312257668761,
+          1.2143142874989572
+        ],
+        "eigenvalues": [
+          0.00010805109458970788,
+          -7.059091150866121e-05
+        ]
+      }
+    }
+  ],
+  "status": "complete",
+  "homogeneous_stiffness_limit": [
+    {
+      "ratio": 0.98,
+      "current_slopes": [
+        -0.051112092565148176,
+        -0.027725451894833032
+      ],
+      "born_residuals": [
+        0.0,
+        2.220446049250313e-15
+      ],
+      "stiffness_ratio": 0.5424440773872404,
+      "near_tc_chi": 0.54475084183958,
+      "relative_difference": -0.004234531230001948
+    },
+    {
+      "ratio": 0.99,
+      "current_slopes": [
+        -0.025604047024463332,
+        -0.013918362133690616
+      ],
+      "born_residuals": [
+        0.0,
+        2.220446049250313e-15
+      ],
+      "stiffness_ratio": 0.5436000847987955,
+      "near_tc_chi": 0.54475084183958,
+      "relative_difference": -0.002112446557950176
+    },
+    {
+      "ratio": 0.995,
+      "current_slopes": [
+        -0.012813825888942615,
+        -0.006972978072723992
+      ],
+      "born_residuals": [
+        0.0,
+        2.220446049250313e-15
+      ],
+      "stiffness_ratio": 0.5441761214143823,
+      "near_tc_chi": 0.54475084183958,
+      "relative_difference": -0.0010550152125637924
+    },
+    {
+      "ratio": 0.999,
+      "current_slopes": [
+        -0.0025646348296266353,
+        -0.001396792462970837
+      ],
+      "born_residuals": [
+        0.0,
+        1.7763568394002505e-15
+      ],
+      "stiffness_ratio": 0.5446360030812593,
+      "near_tc_chi": 0.54475084183958,
+      "relative_difference": -0.00021080969408504568
+    }
+  ],
+  "wall_seconds": 2.803226833
+}

@@ -1,0 +1,232 @@
+{
+  "decision": "revise spatial qualification before physical wavelength interpretation",
+  "prior_receipt_sha256": "8a6757461a7e1bed862f792497f747ad176dd1f18a2e864c634dd6e96ac77de1",
+  "original_allocation_seconds": 14400,
+  "prior_charged_total_seconds": 13435.77385204751,
+  "additional_scientific_seconds": 873.140303584747,
+  "remaining_allocation_seconds": 91.08584436774254,
+  "maximum_group_rss_bytes": 297533440,
+  "source_checks": "All current sources or embedded executed driver snapshots match recorded SHA256; no production physics modules changed.",
+  "raw_records": [
+    {
+      "file": "nb_scattering_wavefold_ell1.json",
+      "sha256": "acc0a05bf2057139c09c7515d1e0f04c1813f4668f1c311d9f52cab066f66eeb"
+    },
+    {
+      "file": "nb_gl_wave.json",
+      "sha256": "be6db809d4e1b02d6722e5c0ba4baae564bd322442fcf65b26f7cb72b6bb7ed7"
+    },
+    {
+      "file": "nb_near_tc.json",
+      "sha256": "664952a6c5135aa2e1fff8644cb9bc44a9d6c7208c99b8846ef9feb0fbb05916"
+    },
+    {
+      "file": "nb_near_tc_dispersion.json",
+      "sha256": "eee0af71a02b5a5fe88019fcab3b6a3c318d7e8133c4b39bc73cdc8715f75cb0"
+    },
+    {
+      "file": "nb_near_tc_dispersion_refined.json",
+      "sha256": "9754e367e973541bb0428305c1ea5cb2819c38b5e9fc874c9a0a1dd88c0b758f"
+    },
+    {
+      "file": "nb_near_tc_dispersion_reference.json",
+      "sha256": "2de4b41a0f9989c3125a10f787623d0935937f85ebbb86f3694a82e35e320bcd"
+    }
+  ],
+  "low_temperature_summary": {
+    "file": "nb_scattering_wavefold_ell1.json",
+    "sha256": "acc0a05bf2057139c09c7515d1e0f04c1813f4668f1c311d9f52cab066f66eeb",
+    "ell_over_xi": 1.0,
+    "cells": 24,
+    "depth": 8.0,
+    "angles": [
+      16,
+      32
+    ],
+    "frequency_nodes": 68,
+    "q_bracket": [
+      1.7933,
+      1.794
+    ],
+    "endpoint_fields_mt": [
+      242.8762642183509,
+      242.87623508433117
+    ],
+    "endpoint_slopes_tesla": [
+      8.12078618130552e-05,
+      -0.00016444722079690958
+    ],
+    "interpolated_q": 1.7935314024142417,
+    "interpolated_field_mt": 242.87627361418973,
+    "interpolated_field_over_bc_temperature": 1.2692111533747066,
+    "lower_state_sampled_waves": [
+      0.00390625,
+      0.03125,
+      0.0625,
+      0.125,
+      0.25,
+      0.5
+    ],
+    "lower_state_minimum_sampled_eigenvalue": 2.0812535178856194e-05,
+    "maximum_ward_defect": 4.2388315080188477e-13,
+    "maximum_background_residual": 7.482903185973555e-14
+  },
+  "bc_near_tc": {
+    "real_energy": 0.0017361866778907433,
+    "matsubara": 0.0017361866817415701
+  },
+  "scientific_benchmark_failure": "Near-Tc spatial field/mode comparison disagrees with GL; normal-gradient cell-width qualification fails despite successful nonlinear/conservation checks.",
+  "focused_checks": {
+    "command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m unittest research.test_srf_gl_reference research.test_srf_nb_scattering research.test_srf_cell_stack.CellStackTests.test_branch_tangent_and_fixed_field_boundary research.test_srf_cell_stack.CellStackTests.test_nonuniform_finite_wave_work_conjugacy research.test_srf_born_cell.CellBornTests.test_finite_current_fourier_reference_clean_and_dirty -q",
+    "result": "11 tests passed in 1.305 s",
+    "stale_output_command": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -m unittest research.test_srf_nb_near_tc -q",
+    "stale_output_result": "1 test with five CLI stale-output cases passed in 0.483 s",
+    "static_checks": "py_compile of three experiment drivers and git diff --check passed"
+  },
+  "runs": [
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_scattering.py",
+        "--ell",
+        "1",
+        "--qs",
+        "1.7933",
+        "1.794",
+        "--waves",
+        ".00390625",
+        ".03125",
+        ".0625",
+        ".125",
+        ".25",
+        ".5",
+        "--seed",
+        "research/srf/nb_scattering_crossing_ell1.json",
+        "--output",
+        "research/srf/nb_scattering_wavefold_ell1.json"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 647.9813879588619,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 177012736,
+      "sampled_peak_group_rss_bytes": 178225152,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 960,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-wavefold"
+    },
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_gl_wave.py"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 3.0207163337618113,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 39452672,
+      "sampled_peak_group_rss_bytes": 40386560,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 120,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-gl-comparator"
+    },
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_near_tc.py"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 145.06863362435251,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 92143616,
+      "sampled_peak_group_rss_bytes": 93356032,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 300,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc"
+    },
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_near_tc_dispersion.py"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 25.451937125064433,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 100909056,
+      "sampled_peak_group_rss_bytes": 102088704,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 160,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc-dispersion"
+    },
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_near_tc_dispersion.py",
+        "--refine"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 51.11073312535882,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 300711936,
+      "sampled_peak_group_rss_bytes": 297533440,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 135,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc-dispersion-refined"
+    },
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_near_tc_dispersion.py",
+        "--reference-only"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 0.5068954173475504,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 26443776,
+      "sampled_peak_group_rss_bytes": 1441792,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 60,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc-fourier"
+    }
+  ]
+}
