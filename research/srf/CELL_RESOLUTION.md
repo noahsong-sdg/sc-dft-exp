@@ -1,3 +1,5 @@
+> **5 December follow-up:** the authorized finer-grid pilot and isolated mesh/polar controls are complete. Field/profile agreement improves substantially, but depth-sensitive mode signs leave GL stability acceptance open. [Results, costs and next test](SPATIAL_GL_PILOT.md).
+
 # Resolved transport on the Mac: exact resolution predictor and angular streaming
 
 ## Result and scope

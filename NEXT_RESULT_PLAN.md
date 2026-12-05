@@ -2,7 +2,7 @@
 
 Decision, 4 December 2026: use the full existing single-material Born/Eilenberger solver to answer **how nonmagnetic scattering changes the intrinsic Meissner stability limit of Nb-like low-kappa material near 2 K, and whether its critical instability changes wavelength**. Do not build a reduced coating solver. Multilayer data and code remain preserved; this first result supplies the substrate baseline for returning to them.
 
-Execution update: [the near-fold wavelength test passes, but the matched near-Tc spatial GL benchmark fails](research/srf/NB_WAVELENGTH.md). Independent Fourier controls identify strong cell-width dependence in the normal-gradient response. Qualify the transport-scale mesh before another physical sweep; do not interpret this mismatch as a physical temperature crossover.
+Execution update: [the refined spatial GL pilot](research/srf/SPATIAL_GL_PILOT.md) reduces the field mismatch to0.342% atT/Tc=.98. Same-temperature controls identify depth resolution, rather than polar quadrature, as the dominant observed sensitivity. Near-threshold signs remain depth-sensitive and fail the matched GL sign pattern; qualify the spatial response before a physical wavelength claim or another sweep. The separately authorized hour used52.4min; inherited budgets remain intact.
 
 ## Why this question
 

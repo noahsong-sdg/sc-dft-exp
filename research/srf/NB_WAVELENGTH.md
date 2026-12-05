@@ -1,3 +1,5 @@
+> **5 December follow-up:** the authorized finer-grid pilot and isolated mesh/polar controls are complete. Field/profile agreement improves substantially, but depth-sensitive mode signs leave GL stability acceptance open. [Results, costs and next test](SPATIAL_GL_PILOT.md).
+
 # Nb wavelength comparison: revise the validation path
 
 **Decision, 4 December 2026: preserve the low-temperature scattering signal, but withhold the proposed physical wavelength contrast.** A matched near-Tc calculation fails its GL control. Independent Fourier response and cell-width controls locate a large normal-gradient discretization error. This phase identifies a concrete qualification dependency; it does not achieve the superconducting-response or publication goal.

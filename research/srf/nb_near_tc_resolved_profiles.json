@@ -1,0 +1,34 @@
+{
+  "scope": "Profile agreement at common normalized coordinates; combined discretization/finite-temperature differences, not error bounds",
+  "protocol_python": "import sys,json,time,hashlib\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,\"research/srf\")\nfrom gl_reference import GL\nfrom stability import bulk_gap\nstarted=time.monotonic();rows=[]\nfor name in [\"nb_near_tc.json\",\"nb_near_tc_resolved.json\",\"nb_near_tc_resolved_mesh.json\"]:\n p=Path(\"research/srf\")/name;d=json.loads(p.read_text());s=d[\"settings\"];ref=json.loads(Path(\"research/srf/nb_gl_wave.json\").read_text())[\"results\"][-1];gl=GL(192,ref[\"kappa_gl\"]);profile=gl.solve(s[\"qs_gl\"],gl.solve(.5)[\"state\"]);h=np.array(d[\"widths\"]);x=(np.cumsum(h)-h/2)/s[\"lambda_gl_over_xi0\"];f=np.array(d[\"gap\"])/bulk_gap(s[\"ratio\"]);q=np.array(d[\"potential\"])*s[\"xi_gl_over_xi0\"];fg=np.interp(x,gl.x,profile[\"f\"]);qg=np.interp(x,gl.x,profile[\"q\"]);rows.append(dict(file=name,sha256=hashlib.sha256(p.read_bytes()).hexdigest(),gap_max_absolute_in_bulk_units=float(max(abs(f-fg))),momentum_max_absolute_in_gl_units=float(max(abs(q-qg))),gap_l2_in_bulk_units=float(np.sqrt(np.sum(h*(f-fg)**2)/sum(h))),momentum_l2_in_gl_units=float(np.sqrt(np.sum(h*(q-qg)**2)/sum(h))),field_relative_gl=float(d[\"field_over_bc\"]/d[\"gl\"][\"field_over_bc\"]-1)))\nPath(\"research/srf/nb_near_tc_resolved_profiles.json\").write_text(json.dumps(dict(scope=\"Profile agreement at common normalized coordinates; combined discretization/finite-temperature differences, not error bounds\",protocol_python=Path(__file__).read_text() if False else None,rows=rows,wall_seconds=time.monotonic()-started),indent=2)+\"\\n\")\nprint(json.dumps(rows))",
+  "rows": [
+    {
+      "file": "nb_near_tc.json",
+      "sha256": "664952a6c5135aa2e1fff8644cb9bc44a9d6c7208c99b8846ef9feb0fbb05916",
+      "gap_max_absolute_in_bulk_units": 0.20139646017302382,
+      "momentum_max_absolute_in_gl_units": 0.048262926670568085,
+      "gap_l2_in_bulk_units": 0.06071417093896091,
+      "momentum_l2_in_gl_units": 0.018485152690749226,
+      "field_relative_gl": 0.18503677292069565
+    },
+    {
+      "file": "nb_near_tc_resolved.json",
+      "sha256": "080123f3af186d1c3c0d4f66ab5619a92974072168e4e6588e4c224502a96673",
+      "gap_max_absolute_in_bulk_units": 0.0031476406006462065,
+      "momentum_max_absolute_in_gl_units": 0.0012178045715217078,
+      "gap_l2_in_bulk_units": 0.0010924375174359735,
+      "momentum_l2_in_gl_units": 0.000613735499227979,
+      "field_relative_gl": 0.0034180520805786596
+    },
+    {
+      "file": "nb_near_tc_resolved_mesh.json",
+      "sha256": "3fdf847f1f8a90b2ef621c4a0bad3117e4dc1709db71e156c42d45f252eba9d8",
+      "gap_max_absolute_in_bulk_units": 0.006164120438485687,
+      "momentum_max_absolute_in_gl_units": 0.0009136964121016777,
+      "gap_l2_in_bulk_units": 0.0021054721806153505,
+      "momentum_l2_in_gl_units": 0.00043388950457928267,
+      "field_relative_gl": 0.0061707618815385334
+    }
+  ],
+  "wall_seconds": 0.03725562500000001
+}

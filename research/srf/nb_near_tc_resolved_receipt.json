@@ -1,0 +1,159 @@
+{
+  "scope": "Finer-grid near-Tc GL pilot and isolated same-state mesh/polar controls; not accepted Bsh",
+  "source_commit": "b4512a120eb0914c2a502d83a684db4ff4e31924",
+  "original_allocation_remaining_seconds": 38.01026082597673,
+  "additional_allocation_seconds": 3600,
+  "additional_charged_seconds": 3144.326688750647,
+  "additional_remaining_seconds": 455.673311249353,
+  "admission": "120s normal-pressure observation before each full pilot; profile postprocessing ran during angular admission, no concurrent scientific worker",
+  "metrics": {
+    "mesh_field_relative": -0.0027358276599214193,
+    "polar_field_relative": -1.6465498812734403e-05,
+    "mesh_finite_mode_change": -1.3945858673895398e-05,
+    "polar_finite_mode_change": -5.974182383372376e-08
+  },
+  "runs": [
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_near_tc.py",
+        "--ratio",
+        ".98",
+        "--cells",
+        "192",
+        "--polar",
+        "4",
+        "--azimuths",
+        "8",
+        "--angular-batch",
+        "2",
+        "--output",
+        "research/srf/nb_near_tc_resolved.json"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 1144.6225644582883,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 192167936,
+      "sampled_peak_group_rss_bytes": 192544768,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 3290,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc-resolved"
+    },
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_near_tc.py",
+        "--ratio",
+        ".98",
+        "--cells",
+        "128",
+        "--polar",
+        "4",
+        "--azimuths",
+        "8",
+        "--angular-batch",
+        "2",
+        "--output",
+        "research/srf/nb_near_tc_resolved_mesh.json"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 690.8462956259027,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 116981760,
+      "sampled_peak_group_rss_bytes": 118194176,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1100,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc-resolved-mesh"
+    },
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_near_tc.py",
+        "--ratio",
+        ".98",
+        "--cells",
+        "128",
+        "--polar",
+        "8",
+        "--azimuths",
+        "8",
+        "--angular-batch",
+        "2",
+        "--output",
+        "research/srf/nb_near_tc_resolved_angular.json"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 1308.6970903752372,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 110952448,
+      "sampled_peak_group_rss_bytes": 107167744,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 1690,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc-resolved-angular"
+    },
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "<repository>/.venv/bin/python",
+        "-c",
+        "import sys,json,time,hashlib\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,\"research/srf\")\nfrom gl_reference import GL\nfrom stability import bulk_gap\nstarted=time.monotonic();rows=[]\nfor name in [\"nb_near_tc.json\",\"nb_near_tc_resolved.json\",\"nb_near_tc_resolved_mesh.json\"]:\n p=Path(\"research/srf\")/name;d=json.loads(p.read_text());s=d[\"settings\"];ref=json.loads(Path(\"research/srf/nb_gl_wave.json\").read_text())[\"results\"][-1];gl=GL(192,ref[\"kappa_gl\"]);profile=gl.solve(s[\"qs_gl\"],gl.solve(.5)[\"state\"]);h=np.array(d[\"widths\"]);x=(np.cumsum(h)-h/2)/s[\"lambda_gl_over_xi0\"];f=np.array(d[\"gap\"])/bulk_gap(s[\"ratio\"]);q=np.array(d[\"potential\"])*s[\"xi_gl_over_xi0\"];fg=np.interp(x,gl.x,profile[\"f\"]);qg=np.interp(x,gl.x,profile[\"q\"]);rows.append(dict(file=name,sha256=hashlib.sha256(p.read_bytes()).hexdigest(),gap_max_absolute_in_bulk_units=float(max(abs(f-fg))),momentum_max_absolute_in_gl_units=float(max(abs(q-qg))),gap_l2_in_bulk_units=float(np.sqrt(np.sum(h*(f-fg)**2)/sum(h))),momentum_l2_in_gl_units=float(np.sqrt(np.sum(h*(q-qg)**2)/sum(h))),field_relative_gl=float(d[\"field_over_bc\"]/d[\"gl\"][\"field_over_bc\"]-1)))\nPath(\"research/srf/nb_near_tc_resolved_profiles.json\").write_text(json.dumps(dict(scope=\"Profile agreement at common normalized coordinates; combined discretization/finite-temperature differences, not error bounds\",protocol_python=Path(__file__).read_text() if False else None,rows=rows,wall_seconds=time.monotonic()-started),indent=2)+\"\\n\")\nprint(json.dumps(rows))"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 0.16073829121887684,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 28295168,
+      "sampled_peak_group_rss_bytes": 2572288,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 20,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc-resolved-profiles"
+    }
+  ],
+  "data": [
+    {
+      "file": "nb_near_tc_resolved.json",
+      "sha256": "080123f3af186d1c3c0d4f66ab5619a92974072168e4e6588e4c224502a96673"
+    },
+    {
+      "file": "nb_near_tc_resolved_mesh.json",
+      "sha256": "3fdf847f1f8a90b2ef621c4a0bad3117e4dc1709db71e156c42d45f252eba9d8"
+    },
+    {
+      "file": "nb_near_tc_resolved_angular.json",
+      "sha256": "eeb70ef24e1a9bb87f4be267febceba1758cd653607a01b3f6d15abf5c2287fa"
+    },
+    {
+      "file": "nb_near_tc_resolved_profiles.json",
+      "sha256": "73f823e67d10a4f6f84cfb99d174346236b1a2d121acdb3fd89b4ce999a81c05"
+    }
+  ],
+  "checks": [
+    "All three outputs complete; background residuals below2e-11; finite-wave Ward defects below1e-8; eigenpair residuals below1e-10",
+    "All recorded production/comparator source hashes and profile input hashes verified",
+    "No production code changed in this batch; parent full/native/moment CI passed1322 tests with10skipped",
+    "2 near-Tc stale-output/temperature-boundary tests passed in0.309s; git diff --check passed"
+  ]
+}
