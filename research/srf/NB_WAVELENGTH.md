@@ -1,4 +1,4 @@
-> **5 December follow-up:** the authorized finer-grid pilot and isolated mesh/polar controls are complete. Field/profile agreement improves substantially, but depth-sensitive mode signs leave GL stability acceptance open. [Results, costs and next test](SPATIAL_GL_PILOT.md).
+> **256-cell follow-up:** the unchanged model now reproduces the qualitative GL mode signs on this grid. Depth sensitivity still exceeds the mode margins; quantitative convergence remains open. [Combined results and next scientific gate](SPATIAL_GL_PILOT.md).
 
 # Nb wavelength comparison: revise the validation path
 
