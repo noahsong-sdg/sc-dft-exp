@@ -1,0 +1,36 @@
+{
+  "scope": "Single-frequency resource pilot; not an end-to-end computation estimate.",
+  "protocol_python": "\"\"\"Single-frequency resource pilot; not an end-to-end computation estimate.\"\"\"\nimport hashlib\nimport json\nimport os\nfrom pathlib import Path\nimport resource\nimport subprocess\nimport sys\nimport time\nimport numpy as np\nfrom born_cell import frequency\n\nROOT = Path(__file__).parent\n\n\ndef main():\n    if len(sys.argv) > 1:\n        cells, batch = int(sys.argv[1]), int(sys.argv[2])\n        start = time.monotonic()\n        result = frequency(np.full(cells, .05489554915590976), np.zeros(cells),\n                           np.full(cells, .125), 1.779291350558166, np.pi/2,\n                           .2, 8, 16, None if batch == 0 else batch)\n        print(json.dumps(dict(cells=cells, angular_batch=batch or None,\n            seconds=time.monotonic()-start,\n            peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,\n            born_residual=float(result['residual']), flux_jump=float(result['flux_jump']),\n            response=result['response'].real.tolist())))\n        return\n    output = ROOT/'cell_batch_benchmark.json'\n    if output.exists():\n        raise FileExistsError(output)\n    rows = []\n    for cells, batch in [(64, 64), (64, 0), (128, 0)]:\n        run = subprocess.run([sys.executable, str(Path(__file__)), str(cells), str(batch)],\n            env=dict(os.environ, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', VECLIB_MAXIMUM_THREADS='1'),\n            check=True, text=True, capture_output=True)\n        rows.append(json.loads(run.stdout))\n    difference = float(np.max(abs(np.array(rows[0]['response'])-np.array(rows[1]['response']))))\n    if difference > 1e-10:\n        raise RuntimeError('Batched representative response changed')\n    for row in rows:\n        del row['response']\n    output.write_text(json.dumps(dict(scope=__doc__, protocol_python=Path(__file__).read_text(),\n        source_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest()\n                       for p in [Path(__file__), ROOT/'born_cell.py']},\n        status='complete', maximum_response_difference=difference, records=rows), indent=2)+'\\n')\n\n\nif __name__ == '__main__':\n    main()\n",
+  "source_sha256": {
+    "cell_batch_benchmark.py": "1db8c38918bac9d7adc7fce373320130ff071d9a9668aaa1bf3350bc77cd7eb8",
+    "born_cell.py": "69391f9b1968dae2d7c7905ba2f8dee00dcd7427bb0f5a518e039d0ffca17caa"
+  },
+  "status": "complete",
+  "maximum_response_difference": 8.326672684688674e-17,
+  "records": [
+    {
+      "cells": 64,
+      "angular_batch": 64,
+      "seconds": 1.163815666,
+      "peak_rss_bytes": 237322240,
+      "born_residual": 8.881784197001252e-16,
+      "flux_jump": 1.0842021724855044e-19
+    },
+    {
+      "cells": 64,
+      "angular_batch": null,
+      "seconds": 1.425495875,
+      "peak_rss_bytes": 112132096,
+      "born_residual": 6.938893903907228e-18,
+      "flux_jump": 5.421010862427522e-20
+    },
+    {
+      "cells": 128,
+      "angular_batch": null,
+      "seconds": 6.936117875,
+      "peak_rss_bytes": 133349376,
+      "born_residual": 6.938893903907228e-18,
+      "flux_jump": 1.3552527156068805e-20
+    }
+  ]
+}

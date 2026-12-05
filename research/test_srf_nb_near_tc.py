@@ -28,6 +28,18 @@ class NbNearTcReplayTests(unittest.TestCase):
                 self.assertIn('FileExistsError', result.stderr)
                 self.assertEqual((root/output).read_bytes(), stale)
 
+    def test_invalid_temperature_rejected_before_loading_reference(self):
+        sources = Path(__file__).parent/'srf'
+        with tempfile.TemporaryDirectory() as temporary:
+            script = Path(temporary)/'nb_near_tc.py'
+            script.write_bytes((sources/script.name).read_bytes())
+            result = subprocess.run([sys.executable, str(script), '--ratio', '0'],
+                env=dict(os.environ, PYTHONPATH=str(sources.resolve()), OPENBLAS_NUM_THREADS='1'),
+                capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('ValueError', result.stderr)
+            self.assertNotIn('FileNotFoundError', result.stderr)
+
 
 if __name__ == '__main__':
     unittest.main()
