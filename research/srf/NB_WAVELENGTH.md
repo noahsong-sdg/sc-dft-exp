@@ -1,3 +1,5 @@
+> **256-cell follow-up:** the unchanged model now reproduces the qualitative GL mode signs on this grid. Depth sensitivity still exceeds the mode margins; quantitative convergence remains open. [Combined results and next scientific gate](SPATIAL_GL_PILOT.md).
+
 # Nb wavelength comparison: revise the validation path
 
 **Decision, 4 December 2026: preserve the low-temperature scattering signal, but withhold the proposed physical wavelength contrast.** A matched near-Tc calculation fails its GL control. Independent Fourier response and cell-width controls locate a large normal-gradient discretization error. This phase identifies a concrete qualification dependency; it does not achieve the superconducting-response or publication goal.

@@ -1,0 +1,87 @@
+{
+  "scope": "One256-cell fixed-input near-Tc control: qualitative GL sign pattern recovered; quantitative spatial stability acceptance remains open",
+  "source_commit": "e6ba678978be50b6cb2a747c4960a23b6a7a1066",
+  "new_allocation_seconds": 3000,
+  "charged_seconds": 1928.435522374697,
+  "remaining_new_seconds": 1071.564477625303,
+  "preserved_original_remaining_seconds": 38.01026082597673,
+  "preserved_prior_hour_remaining_seconds": 455.673311249353,
+  "prior_allocation_sha256": "13917ae574134e41cc30b228b8546a771b6d13ead02aded05d0cbea4a6494790",
+  "metrics": {
+    "field_step_relative": -0.001062651066807252,
+    "uniform_step": -3.5428952381334135e-06,
+    "finite_step": -2.87936694508967e-06,
+    "uniform_step_over_fine_margin": 1.5088001939495126,
+    "finite_step_over_fine_margin": 1.6002033035743877
+  },
+  "runs": [
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "/usr/bin/time",
+        "-l",
+        "<repository>/.venv/bin/python",
+        "-u",
+        "research/srf/nb_near_tc.py",
+        "--ratio",
+        ".98",
+        "--cells",
+        "256",
+        "--polar",
+        "4",
+        "--azimuths",
+        "8",
+        "--angular-batch",
+        "2",
+        "--output",
+        "research/srf/nb_near_tc_256.json"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 1928.282081624493,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 327401472,
+      "sampled_peak_group_rss_bytes": 328613888,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 2990,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc-256"
+    },
+    {
+      "status": "PASS",
+      "error": null,
+      "command": [
+        "<repository>/.venv/bin/python",
+        "-c",
+        "import sys,json,time,hashlib\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,\"research/srf\")\nfrom gl_reference import GL\nfrom stability import bulk_gap\ns=Path(\"research/srf\");started=time.monotonic();rows=[]\nref=json.loads((s/\"nb_gl_wave.json\").read_text())[\"results\"][-1]\nfiles=[\"nb_near_tc_resolved_mesh.json\",\"nb_near_tc_resolved.json\",\"nb_near_tc_256.json\",\"nb_near_tc_resolved_angular.json\"]\nbase=json.loads((s/files[0]).read_text())[\"settings\"]\ngl=GL(192,ref[\"kappa_gl\"]);profile=gl.solve(base[\"qs_gl\"],gl.solve(.5)[\"state\"])\nfor name in files:\n p=s/name;d=json.loads(p.read_text());settings=d[\"settings\"]\n for key in [\"ratio\",\"gamma\",\"kappa_clean\",\"depth\",\"frequency_nodes\",\"frequency_weights\",\"xi_gl_over_xi0\",\"lambda_gl_over_xi0\",\"qs_gl\",\"qs\"]:\n  if key==\"depth\":assert abs(settings[key]-base[key])<1e-12\n  else:assert settings[key]==base[key],key\n h=np.array(d[\"widths\"]);x=(np.cumsum(h)-h/2)/settings[\"lambda_gl_over_xi0\"]\n f=np.array(d[\"gap\"])/bulk_gap(settings[\"ratio\"]);q=np.array(d[\"potential\"])*settings[\"xi_gl_over_xi0\"]\n fg=np.interp(x,gl.x,profile[\"f\"]);qg=np.interp(x,gl.x,profile[\"q\"])\n rows.append(dict(file=name,sha256=hashlib.sha256(p.read_bytes()).hexdigest(),cells=settings[\"cells\"],polar=settings[\"polar\"],azimuths=settings[\"azimuths\"],field_over_bc=d[\"field_over_bc\"],field_relative_gl=d[\"field_over_bc\"]/profile[\"field\"]-1,uniform=d[\"uniform\"][\"lowest_real\"],finite=d[\"finite\"][\"lowest_real\"],gap_max_absolute_in_bulk_units=float(max(abs(f-fg))),momentum_max_absolute_in_gl_units=float(max(abs(q-qg)))))\nfine,old=rows[2],rows[1]\nmetrics=dict(field_step_relative=fine[\"field_over_bc\"]/old[\"field_over_bc\"]-1,uniform_step=fine[\"uniform\"]-old[\"uniform\"],finite_step=fine[\"finite\"]-old[\"finite\"],uniform_step_over_fine_margin=abs((fine[\"uniform\"]-old[\"uniform\"])/fine[\"uniform\"]),finite_step_over_fine_margin=abs((fine[\"finite\"]-old[\"finite\"])/fine[\"finite\"]))\nout=dict(scope=\"Fixed-temperature mesh/polar comparison; GL cell-center profile interpolation; sensitivities, not continuum error bounds\",reference_sha256={name:hashlib.sha256((s/name).read_bytes()).hexdigest() for name in [\"nb_gl_wave.json\",\"gl_reference.py\",\"stability.py\"]},rows=rows,metrics=metrics,gl_field=profile[\"field\"],wall_seconds=time.monotonic()-started)\n(s/\"nb_near_tc_256_comparison.json\").write_text(json.dumps(out,indent=2)+\"\\n\")\nprint(json.dumps(out))"
+      ],
+      "cwd": "<repository>",
+      "wall_s": 0.1534407502040267,
+      "exit": 0,
+      "max_individual_descendant_rss_bytes": 28459008,
+      "sampled_peak_group_rss_bytes": 1736704,
+      "macos_ru_maxrss_units": "bytes",
+      "rss_sample_interval_s": 2,
+      "continuous_deadline_s": 20,
+      "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2",
+      "label": "ell1-near-tc-256-comparison"
+    }
+  ],
+  "data": [
+    {
+      "file": "nb_near_tc_256.json",
+      "sha256": "b9bcf3673bf9cb42f8a2626251e9ba8d88a2b1ab6c58ee1eeb9f4aecf3474bd1"
+    },
+    {
+      "file": "nb_near_tc_256_comparison.json",
+      "sha256": "61d862d7098852b5a891b72ff2a28dc505a813187311c5342a99a6bc897a4f03"
+    }
+  ],
+  "checks": [
+    "Completed raw output; background residual<2e-11; Ward defect<1e-8; eigenpair residuals<1e-10; all numeric values finite",
+    "Every recorded production/comparator source hash and comparison input hash verified",
+    "No production code changed; historical states, receipts and allocations retained",
+    "2 focused near-Tc stale-output/temperature-boundary tests passed in0.275s; git diff --check passed"
+  ]
+}

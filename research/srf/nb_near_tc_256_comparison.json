@@ -1,0 +1,72 @@
+{
+  "scope": "Fixed-temperature mesh/polar comparison; GL cell-center profile interpolation; sensitivities, not continuum error bounds",
+  "reference_sha256": {
+    "nb_gl_wave.json": "be6db809d4e1b02d6722e5c0ba4baae564bd322442fcf65b26f7cb72b6bb7ed7",
+    "gl_reference.py": "9c787a682388506c70c28d5b2cc9b8bf3aa8cf02fe1aae147aace85559273880",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "rows": [
+    {
+      "file": "nb_near_tc_resolved_mesh.json",
+      "sha256": "3fdf847f1f8a90b2ef621c4a0bad3117e4dc1709db71e156c42d45f252eba9d8",
+      "cells": 128,
+      "polar": 4,
+      "azimuths": 8,
+      "field_over_bc": 1.2218248881870102,
+      "field_relative_gl": 0.0061707618815385334,
+      "uniform": 1.9548132732013528e-05,
+      "finite": 1.5025849915499139e-05,
+      "gap_max_absolute_in_bulk_units": 0.006164120438485687,
+      "momentum_max_absolute_in_gl_units": 0.0009136964121016777
+    },
+    {
+      "file": "nb_near_tc_resolved.json",
+      "sha256": "080123f3af186d1c3c0d4f66ab5619a92974072168e4e6588e4c224502a96673",
+      "cells": 192,
+      "polar": 4,
+      "azimuths": 8,
+      "field_over_bc": 1.2184821858623278,
+      "field_relative_gl": 0.0034180520805786596,
+      "uniform": 5.8910492563665035e-06,
+      "finite": 1.079991241603742e-06,
+      "gap_max_absolute_in_bulk_units": 0.0031476406006462065,
+      "momentum_max_absolute_in_gl_units": 0.0012178045715217078
+    },
+    {
+      "file": "nb_near_tc_256.json",
+      "sha256": "b9bcf3673bf9cb42f8a2626251e9ba8d88a2b1ab6c58ee1eeb9f4aecf3474bd1",
+      "cells": 256,
+      "polar": 4,
+      "azimuths": 8,
+      "field_over_bc": 1.2171873644676356,
+      "field_relative_gl": 0.0023517688170817674,
+      "uniform": 2.34815401823309e-06,
+      "finite": -1.7993757034859281e-06,
+      "gap_max_absolute_in_bulk_units": 0.0020023571145074692,
+      "momentum_max_absolute_in_gl_units": 0.0014040943779986548
+    },
+    {
+      "file": "nb_near_tc_resolved_angular.json",
+      "sha256": "eeb70ef24e1a9bb87f4be267febceba1758cd653607a01b3f6d15abf5c2287fa",
+      "cells": 128,
+      "polar": 8,
+      "azimuths": 8,
+      "field_over_bc": 1.2218047702307644,
+      "field_relative_gl": 0.006154194778053235,
+      "uniform": 1.9507659898568343e-05,
+      "finite": 1.4966108091665415e-05,
+      "gap_max_absolute_in_bulk_units": 0.006141448640137326,
+      "momentum_max_absolute_in_gl_units": 0.0009135257662522267
+    }
+  ],
+  "metrics": {
+    "field_step_relative": -0.001062651066807252,
+    "uniform_step": -3.5428952381334135e-06,
+    "finite_step": -2.87936694508967e-06,
+    "uniform_step_over_fine_margin": 1.5088001939495126,
+    "finite_step_over_fine_margin": 1.6002033035743877
+  },
+  "gl_field": 1.2143315374243222,
+  "wall_seconds": 0.013418833999999998,
+  "protocol_python": "import sys,json,time,hashlib\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,\"research/srf\")\nfrom gl_reference import GL\nfrom stability import bulk_gap\ns=Path(\"research/srf\");started=time.monotonic();rows=[]\nref=json.loads((s/\"nb_gl_wave.json\").read_text())[\"results\"][-1]\nfiles=[\"nb_near_tc_resolved_mesh.json\",\"nb_near_tc_resolved.json\",\"nb_near_tc_256.json\",\"nb_near_tc_resolved_angular.json\"]\nbase=json.loads((s/files[0]).read_text())[\"settings\"]\ngl=GL(192,ref[\"kappa_gl\"]);profile=gl.solve(base[\"qs_gl\"],gl.solve(.5)[\"state\"])\nfor name in files:\n p=s/name;d=json.loads(p.read_text());settings=d[\"settings\"]\n for key in [\"ratio\",\"gamma\",\"kappa_clean\",\"depth\",\"frequency_nodes\",\"frequency_weights\",\"xi_gl_over_xi0\",\"lambda_gl_over_xi0\",\"qs_gl\",\"qs\"]:\n  if key==\"depth\":assert abs(settings[key]-base[key])<1e-12\n  else:assert settings[key]==base[key],key\n h=np.array(d[\"widths\"]);x=(np.cumsum(h)-h/2)/settings[\"lambda_gl_over_xi0\"]\n f=np.array(d[\"gap\"])/bulk_gap(settings[\"ratio\"]);q=np.array(d[\"potential\"])*settings[\"xi_gl_over_xi0\"]\n fg=np.interp(x,gl.x,profile[\"f\"]);qg=np.interp(x,gl.x,profile[\"q\"])\n rows.append(dict(file=name,sha256=hashlib.sha256(p.read_bytes()).hexdigest(),cells=settings[\"cells\"],polar=settings[\"polar\"],azimuths=settings[\"azimuths\"],field_over_bc=d[\"field_over_bc\"],field_relative_gl=d[\"field_over_bc\"]/profile[\"field\"]-1,uniform=d[\"uniform\"][\"lowest_real\"],finite=d[\"finite\"][\"lowest_real\"],gap_max_absolute_in_bulk_units=float(max(abs(f-fg))),momentum_max_absolute_in_gl_units=float(max(abs(q-qg)))))\nfine,old=rows[2],rows[1]\nmetrics=dict(field_step_relative=fine[\"field_over_bc\"]/old[\"field_over_bc\"]-1,uniform_step=fine[\"uniform\"]-old[\"uniform\"],finite_step=fine[\"finite\"]-old[\"finite\"],uniform_step_over_fine_margin=abs((fine[\"uniform\"]-old[\"uniform\"])/fine[\"uniform\"]),finite_step_over_fine_margin=abs((fine[\"finite\"]-old[\"finite\"])/fine[\"finite\"]))\nout=dict(scope=\"Fixed-temperature mesh/polar comparison; GL cell-center profile interpolation; sensitivities, not continuum error bounds\",reference_sha256={name:hashlib.sha256((s/name).read_bytes()).hexdigest() for name in [\"nb_gl_wave.json\",\"gl_reference.py\",\"stability.py\"]},rows=rows,metrics=metrics,gl_field=profile[\"field\"],wall_seconds=time.monotonic()-started)\n(s/\"nb_near_tc_256_comparison.json\").write_text(json.dumps(out,indent=2)+\"\\n\")\nprint(json.dumps(out))"
+}

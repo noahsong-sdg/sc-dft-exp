@@ -1,3 +1,5 @@
+> **256-cell follow-up:** the unchanged model now reproduces the qualitative GL mode signs on this grid. Depth sensitivity still exceeds the mode margins; quantitative convergence remains open. [Combined results and next scientific gate](SPATIAL_GL_PILOT.md).
+
 # Resolved transport on the Mac: exact resolution predictor and angular streaming
 
 ## Result and scope

@@ -1,0 +1,27 @@
+{
+  "original_remaining_seconds": 38.01026082597673,
+  "additional_allocation_seconds": 3600,
+  "authorization": "User: yeah do it, 5 December 2026; additional hour for prepared PR22 finer-grid GL pilot",
+  "command_cap_seconds": 3290,
+  "status": "completed pilot and same-state controls; GL stability acceptance remains open",
+  "charged_seconds": 1144.6225644582883,
+  "remaining_additional_seconds": 455.673311249353,
+  "controls_planned": [
+    {
+      "cells": 128,
+      "polar": 4,
+      "azimuths": 8,
+      "reason": "same-temperature spatial control"
+    },
+    {
+      "cells": 128,
+      "polar": 8,
+      "azimuths": 8,
+      "reason": "polar-only control at fixed temperature and mesh"
+    }
+  ],
+  "mesh_control_charged_seconds": 690.8462956259027,
+  "profile_analysis_charged_seconds": 0.16073829121887684,
+  "angular_control_charged_seconds": 1308.6970903752372,
+  "total_charged_seconds": 3144.326688750647
+}
