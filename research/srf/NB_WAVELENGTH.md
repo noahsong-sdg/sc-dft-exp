@@ -30,6 +30,8 @@ These are operator sensitivities, not field-error bounds. The same-width depth c
 
 In plain terms, the long-domain cells are too wide to capture scattering-mediated variation inside them. Exact integration and an exact tangent of the chosen cell approximation do not make that approximation continuum-accurate. Production equations have not been patched or fitted to GL.
 
+Follow-up: [the exact discrete dispersion and angular streaming fix](CELL_RESOLUTION.md) now predict required widths and reduce the memory barrier. The matched spatial rerun is prepared but unexecuted pending additional compute allocation.
+
 ## Shortest next step
 
 **Revise the validation path before another physical sweep.** Use this inexpensive Fourier/normal-gradient comparison to choose a physically resolved mesh and measure its cost, including relevant low-temperature cells. Then repeat one matched spatial GL control with the qualified discretization. The physical wavelength claim stays withdrawn until that passes and competing low-temperature thresholds are resolved. The tiny GL field separation also weakens the case for making wavelength disagreement the central impact claim; the missing finite-kappa scattering curve remains the broader candidate.

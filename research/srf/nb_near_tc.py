@@ -1,9 +1,11 @@
 """Matched near-Tc Born/GL sign control at one discriminating state, not Bsh."""
+import argparse
 import hashlib
 import json
 import math
 from pathlib import Path
 import time
+import sys
 import numpy as np
 from bcs_reference import free_energy_field_ratio
 from born_cell import evaluate
@@ -16,9 +18,19 @@ ROOT = Path(__file__).parent
 
 
 def main():
-    output = ROOT/'nb_near_tc.json'
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--ratio', type=float, default=.999)
+    parser.add_argument('--cells', type=int, default=32)
+    parser.add_argument('--polar', type=int, default=8)
+    parser.add_argument('--azimuths', type=int, default=16)
+    parser.add_argument('--angular-batch', type=int)
+    parser.add_argument('--output', type=Path, default=ROOT/'nb_near_tc.json')
+    args = parser.parse_args()
+    output = args.output
     if output.exists():
         raise FileExistsError(output)
+    if not 0 < args.ratio < 1 or args.cells < 4 or args.polar < 2 or args.azimuths < 4:
+        raise ValueError('Superconducting temperature and positive resolved mesh/angular rules required')
     source = ROOT/'nb_gl_wave.json'
     comparator = json.loads(source.read_text())
     if comparator['status'] != 'complete':
@@ -29,13 +41,13 @@ def main():
     if not finite['qs_gl'][1] < uniform['qs_gl'][0]:
         raise ValueError('Distinct finite/uniform GL thresholds required')
     qs_gl = (finite['qs_gl'][1]+uniform['qs_gl'][0])/2
-    ratio, gamma = .999, math.pi/2
+    ratio, gamma = args.ratio, math.pi/2
     chi = .7/reference['kappa_gl']
     xi_gl = math.pi/math.exp(.5772156649015329)*math.sqrt(7*1.2020569031595943/48)*math.sqrt(chi/(1-ratio))
     lambda_gl = reference['kappa_gl']*xi_gl
     gl = GL(192, reference['kappa_gl'])
     profile_gl = gl.solve(qs_gl, gl.solve(.5)['state'])
-    edges = 8*lambda_gl*np.expm1(2*np.linspace(0, 1, 33))/np.expm1(2)
+    edges = 8*lambda_gl*np.expm1(2*np.linspace(0, 1, args.cells+1))/np.expm1(2)
     h = np.diff(edges)
     centers = (edges[:-1]+edges[1:])/2
     bulk = bulk_gap(ratio)
@@ -47,10 +59,10 @@ def main():
     sources = [Path(__file__), source, ROOT/'born_cell.py', ROOT/'cell_stack.py',
                ROOT/'cell_film.py', ROOT/'exploratory_map.py', ROOT/'stability.py',
                ROOT/'gl_reference.py', ROOT/'bcs_reference.py']
-    out = dict(scope=__doc__, protocol_python=Path(__file__).read_text(), status='running',
+    out = dict(scope=__doc__, protocol_python=Path(__file__).read_text(), command=sys.argv, status='running',
                source_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},
-               settings=dict(ratio=ratio, gamma=gamma, kappa_clean=KAPPA, cells=32,
-                             depth=float(sum(h)), polar=8, azimuths=16,
+               settings=dict(ratio=ratio, gamma=gamma, kappa_clean=KAPPA, cells=args.cells,
+                             depth=float(sum(h)), polar=args.polar, azimuths=args.azimuths, angular_batch=args.angular_batch,
                              frequency_nodes=rule[0].tolist(), frequency_weights=rule[1].tolist(),
                              xi_gl_over_xi0=xi_gl, lambda_gl_over_xi0=lambda_gl,
                              qs_gl=qs_gl, qs=qs_gl/xi_gl), evaluations=[],
@@ -62,7 +74,7 @@ def main():
         out['wall_seconds'] = time.monotonic()-start
         output.write_text(json.dumps(out, indent=2)+'\n')
     def transport(gap, q, wave):
-        response = evaluate(gap, q, h, ratio, gamma, rule, bulk, wave, 8, 16)
+        response = evaluate(gap, q, h, ratio, gamma, rule, bulk, wave, args.polar, args.azimuths, args.angular_batch)
         out['evaluations'].append(dict(wave=wave, born_residual=response['born_residual']))
         save()
         return response

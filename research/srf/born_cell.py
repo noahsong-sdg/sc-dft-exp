@@ -114,7 +114,7 @@ def _green(a,b,da,db):
     return g,dg
 
 
-def _bare(gap,q,widths,omega,sigma,wave,mu,vy,weight):
+def _bare_angles(gap,q,widths,omega,sigma,wave,mu,vy,weight):
     n = len(gap); columns = 5*n-1; size = len(mu)
     d = gap[:,None]+sigma[1,:,None]
     d = np.broadcast_to(d,(n,size))
@@ -126,7 +126,7 @@ def _bare(gap,q,widths,omega,sigma,wave,mu,vy,weight):
     mean = np.zeros((3,n),complex); kernel = np.zeros((3,n,columns),complex)
     jy = np.zeros((n,columns),complex); flux = np.zeros((n+1,columns),complex)
     current = np.zeros(n,complex)
-    previous_right = None; flux_jump = 0.
+    previous_right = None; jumps = np.zeros((n-1,columns),complex)
     for i,h in enumerate(widths):
         right_flux = np.zeros((columns,),complex)
         H = np.stack((d[i],np.zeros(size),z[i]),axis=1)
@@ -158,13 +158,29 @@ def _bare(gap,q,widths,omega,sigma,wave,mu,vy,weight):
             current[i] += np.sum(weight*vy*gm[:,2])
             flux[i] += np.einsum('v,v,vc->c',weight,sign*mu,dl[:,2])
             right_flux += np.einsum('v,v,vc->c',weight,sign*mu,dr[:,2])
-        if previous_right is not None: flux_jump = max(flux_jump,float(np.max(abs(flux[i]-previous_right))))
+        if previous_right is not None: jumps[i-1] = flux[i]-previous_right
         previous_right = right_flux
     flux[-1] = previous_right
-    return mean,kernel,jy,flux,current,flux_jump
+    return mean,kernel,jy,flux,current,jumps
 
 
-def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16):
+def _bare(gap,q,widths,omega,sigma,wave,mu,vy,weight,angular_batch=8):
+    # Angular contributions are linear before the common Born vertex solve.
+    # Stream them so retained characteristic tangents scale with batch size.
+    total = None
+    for start in range(0,len(mu),angular_batch):
+        sl = slice(start,start+angular_batch)
+        part = _bare_angles(gap,q,widths,omega,sigma,wave,mu[sl],vy[sl],weight[sl])
+        if total is None:
+            total = list(part)
+        else:
+            for summed,value in zip(total,part): summed += value
+    jumps = total.pop()
+    # Sum signed jumps before taking the norm, preserving the original metric.
+    return (*total,float(np.max(abs(jumps))) if jumps.size else 0.)
+
+
+def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16,angular_batch=None):
     """Return self-consistent mean, U/link/V tangent, and physical currents.
 
     External columns: gap amplitudes N, integrated normal links N-1,
@@ -174,12 +190,17 @@ def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16):
     if (gap.ndim!=1 or not len(gap) or q.shape!=gap.shape or widths.shape!=gap.shape
         or not np.isfinite([gap,q,widths]).all() or min(widths)<=0 or min(gap)<0
         or not np.isfinite([omega,gamma,wave]).all() or omega<=0 or gamma<0
-        or polar<2 or azimuths<4): raise ValueError('Invalid cell transport inputs.')
+        or polar<2 or azimuths<4
+        or angular_batch is not None and (not isinstance(angular_batch,(int,np.integer)) or angular_batch<1)): raise ValueError('Invalid cell transport inputs.')
     n = len(gap); mu,vy,weight = angles(polar,azimuths)
+    if angular_batch is None:
+        # Four retained 2*N*V*(5*N-1) complex tangent arrays plus transfers.
+        # Keep small problems unsplit and target about64MiB of characteristics.
+        angular_batch = max(1,min(len(mu),64*1024**2//(160*n*(5*n-1))))
     energy = np.hypot(omega,gap)
     sigma = gamma*np.array([omega/energy,gap/energy])
     for iteration in range(40):
-        values = _bare(gap,q,widths,omega,sigma,0.,mu,vy,weight)
+        values = _bare(gap,q,widths,omega,sigma,0.,mu,vy,weight,angular_batch)
         mean,kernel = values[:2]
         residual = sigma-gamma*mean[[2,0]].real
         norm = np.max(abs(residual))
@@ -189,12 +210,12 @@ def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16):
         for power in range(12):
             trial = sigma-step*2.**(-power)
             if min(omega+trial[0])<=0 or min(gap+trial[1])<0: continue
-            test = _bare(gap,q,widths,omega,trial,0.,mu,vy,weight)[0]
+            test = _bare(gap,q,widths,omega,trial,0.,mu,vy,weight,angular_batch)[0]
             if np.max(abs(trial-gamma*test[[2,0]].real)) < norm:
                 sigma = trial; break
         else: raise BornConvergenceError('Cell Born line search failed.')
     else: raise BornConvergenceError('Cell Born background did not converge.')
-    if wave!=0: values = _bare(gap,q,widths,omega,sigma,wave,mu,vy,weight)
+    if wave!=0: values = _bare(gap,q,widths,omega,sigma,wave,mu,vy,weight,angular_batch)
     mean,kernel,jy,flux,current,flux_jump = values
     external = np.r_[np.arange(n,2*n),np.arange(3*n,5*n-1)]
     vertex = kernel[[2,0,1]].reshape(3*n,5*n-1)
@@ -207,7 +228,7 @@ def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16):
         current=-np.sqrt(6)*current.imag,iterations=iteration,residual=norm,flux_jump=flux_jump)
 
 
-def evaluate(gap,q,widths,ratio,gamma,rule,bulk,wave=0.,polar=8,azimuths=16):
+def evaluate(gap,q,widths,ratio,gamma,rule,bulk,wave=0.,polar=8,azimuths=16,angular_batch=None):
     """Stream a supplied positive Matsubara rule; BCS counterterm as legacy.
 
     rule contains discrete frequency indices and weights (not energies).
@@ -223,7 +244,7 @@ def evaluate(gap,q,widths,ratio,gamma,rule,bulk,wave=0.,polar=8,azimuths=16):
         jy=np.zeros((n,3*n-1)),current=np.zeros(n),born_residual=0.)
     for node,weight in zip(nodes,weights):
         omega=factor*(node+.5);w=factor*weight
-        r=frequency(gap,q,widths,omega,gamma,wave,polar,azimuths)
+        r=frequency(gap,q,widths,omega,gamma,wave,polar,azimuths,angular_batch)
         result['gap']+=w*(gap/np.hypot(omega,bulk)-r['mean'][0].real)
         result['gap_tangent']-=w*r['response'][0].real
         result['gap_tangent'][:,:n]+=w*np.eye(n)/np.hypot(omega,bulk)

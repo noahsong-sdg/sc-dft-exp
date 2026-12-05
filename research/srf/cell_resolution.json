@@ -1,0 +1,98 @@
+{
+  "scope": "Validate exact discrete Bloch prediction and price spatial qualification.",
+  "protocol_python": "\"\"\"Validate exact discrete Bloch prediction and price spatial qualification.\"\"\"\nimport hashlib\nimport json\nimport math\nfrom pathlib import Path\nimport time\nimport numpy as np\nfrom born_cell import evaluate\nfrom cell_bloch_reference import gradient\nfrom fourier_born_reference import response\nfrom stability import bulk_gap, matsubara_rule\n\nROOT = Path(__file__).parent\n\n\ndef main():\n    output = ROOT/'cell_resolution.json'\n    if output.exists():\n        raise FileExistsError(output)\n    start = time.monotonic()\n    ratio, gamma = .999, math.pi/2\n    gap = bulk_gap(ratio)\n    nodes, weights = matsubara_rule(8, 8192, 6)\n    factor = 2*ratio*math.exp(.5772156649015329)\n    omega, weights = factor*(nodes+.5), factor*weights\n    sources = [Path(__file__), ROOT/'cell_bloch_reference.py', ROOT/'born_cell.py',\n               ROOT/'stability.py', ROOT/'fourier_born_reference.py',\n               ROOT/'nb_near_tc_dispersion.json', ROOT/'nb_near_tc_dispersion_refined.json']\n    out = dict(scope=__doc__, protocol_python=Path(__file__).read_text(), status='running',\n        source_sha256={p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sources},\n        ratio=ratio, gamma=gamma, matched_previous=[], predictions=[])\n    def save():\n        out['wall_seconds'] = time.monotonic()-start\n        output.write_text(json.dumps(out, indent=2)+'\\n')\n    save()\n    try:\n        for name in ['nb_near_tc_dispersion.json', 'nb_near_tc_dispersion_refined.json']:\n            for row in json.loads((ROOT/name).read_text())['records']:\n                if not row['label'].startswith('uniform'):\n                    continue\n                predicted = gradient(gap, gamma, omega, weights, row['wave_xi0'], row['widths'][0])\n                out['matched_previous'].append(dict(label=row['label'], predicted=predicted,\n                    measured=row['normal_gradient_coefficient'],\n                    relative_difference=predicted/row['normal_gradient_coefficient']-1))\n        wave = math.pi/16\n        local = response(gap, 0., gamma, omega, weights, gap, 0., 0., 32, 32)[0, 0]\n        continuum = (response(gap, 0., gamma, omega, weights, gap, wave, 0., 32, 32)[0, 0]-local)/wave**2\n        for width in [1., .5, .25, .125, .0625, .03125, .015625]:\n            predicted = gradient(gap, gamma, omega, weights, wave, width)\n            out['predictions'].append(dict(width=width, coefficient=predicted,\n                independent_continuum=float(continuum), relative_excess=float(predicted/continuum-1)))\n        save()\n        # Unseen full cell calculation: same width as a new prediction,\n        # shorter domain to keep the original remaining allocation intact.\n        h = np.full(64, .125)\n        wave = math.pi/sum(h)\n        tick = time.monotonic()\n        r = evaluate(np.full(64, gap), np.zeros(64), h, ratio, gamma,\n                     matsubara_rule(8, 8192, 6), gap, 0., 8, 16)\n        jac = r['gap_tangent'][:, :64]\n        v = np.cos(wave*(np.cumsum(h)-h/2))\n        local_mass = float(np.dot(h, jac@np.ones(64))/sum(h))\n        measured = float(np.dot(h*v, jac@v-local_mass*v)/(wave**2*np.dot(h*v, v)))\n        predicted = gradient(gap, gamma, omega, weights, wave, .125)\n        out['unseen_full_control'] = dict(cells=64, width=.125, depth=8., wave=float(wave),\n            coefficient=measured, predicted=predicted, relative_difference=predicted/measured-1,\n            wall_seconds=time.monotonic()-tick, born_residual=float(r['born_residual']))\n        if abs(predicted/measured-1) > 1e-9:\n            raise RuntimeError('Independent cell Bloch prediction failed unseen full control')\n        out['status'] = 'complete'\n    except Exception as error:\n        out.update(status='unresolved', failure=repr(error))\n        raise\n    finally:\n        save()\n\n\nif __name__ == '__main__':\n    main()\n",
+  "status": "complete",
+  "source_sha256": {
+    "cell_resolution.py": "9b75e88c74e8d6a1437bef0ae4eddcc1e90c83ebd4a286c9fb8cf8852f2da411",
+    "cell_bloch_reference.py": "ff20cf3dc38aef34fe7483493746e50d09b638959c43c0fabe0f5891cb448b0f",
+    "born_cell.py": "56ae28a4d0e4f2c4f857cfd2d8991baf7c5e8e1fe4bd423297736241f6361db9",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "fourier_born_reference.py": "8434d5daacd49df069ff600dc29a1ce82d34ffd3bc19dafa0898da428aae6065",
+    "nb_near_tc_dispersion.json": "eee0af71a02b5a5fe88019fcab3b6a3c318d7e8133c4b39bc73cdc8715f75cb0",
+    "nb_near_tc_dispersion_refined.json": "9754e367e973541bb0428305c1ea5cb2819c38b5e9fc874c9a0a1dd88c0b758f"
+  },
+  "ratio": 0.999,
+  "gamma": 1.5707963267948966,
+  "matched_previous": [
+    {
+      "label": "uniform16_depth16",
+      "predicted": 0.5877190015536488,
+      "measured": 0.5877190015536383,
+      "relative_difference": 1.7763568394002505e-14
+    },
+    {
+      "label": "uniform32_depth16",
+      "predicted": 0.3914658914217097,
+      "measured": 0.3914658914217063,
+      "relative_difference": 8.659739592076221e-15
+    },
+    {
+      "label": "uniform64_depth16",
+      "predicted": 0.3242073366180984,
+      "measured": 0.3242073366181057,
+      "relative_difference": -2.2426505097428162e-14
+    },
+    {
+      "label": "uniform32_depth8",
+      "predicted": 0.31767932800153953,
+      "measured": 0.3176793280015389,
+      "relative_difference": 1.9984014443252818e-15
+    }
+  ],
+  "predictions": [
+    {
+      "width": 1.0,
+      "coefficient": 0.5877190015536488,
+      "independent_continuum": 0.29488032633397976,
+      "relative_excess": 0.9930763400200582
+    },
+    {
+      "width": 0.5,
+      "coefficient": 0.3914658914217097,
+      "independent_continuum": 0.29488032633397976,
+      "relative_excess": 0.32754157012949614
+    },
+    {
+      "width": 0.25,
+      "coefficient": 0.3242073366180984,
+      "independent_continuum": 0.29488032633397976,
+      "relative_excess": 0.09945394000582808
+    },
+    {
+      "width": 0.125,
+      "coefficient": 0.30335895543213753,
+      "independent_continuum": 0.29488032633397976,
+      "relative_excess": 0.028752779826196173
+    },
+    {
+      "width": 0.0625,
+      "coefficient": 0.2972634652942275,
+      "independent_continuum": 0.29488032633397976,
+      "relative_excess": 0.008081715690820834
+    },
+    {
+      "width": 0.03125,
+      "coefficient": 0.29553846509180853,
+      "independent_continuum": 0.29488032633397976,
+      "relative_excess": 0.002231884256270744
+    },
+    {
+      "width": 0.015625,
+      "coefficient": 0.29505968553719425,
+      "independent_continuum": 0.29488032633397976,
+      "relative_excess": 0.0006082440474897144
+    }
+  ],
+  "wall_seconds": 40.802078375,
+  "unseen_full_control": {
+    "cells": 64,
+    "width": 0.125,
+    "depth": 8.0,
+    "wave": 0.39269908169872414,
+    "coefficient": 0.29716823675789045,
+    "predicted": 0.29716823675788745,
+    "relative_difference": -1.0103029524088925e-14,
+    "wall_seconds": 40.689373459,
+    "born_residual": 1.7763568394002505e-15
+  }
+}
