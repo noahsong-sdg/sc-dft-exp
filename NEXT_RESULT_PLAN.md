@@ -1,3 +1,5 @@
+> **5 December: low-temperature instability survives halved cell widths.** At T/Tc=.2, ell/xi0=1 and Qs=1.82,64cells retain a negative uniform mode (-.00140495); field241.895592mT versus242.536446mT at32cells. Cost37.89min, peak116MiB. This does not validate the critical field or32.7mT suppression. Next obtain matched clean/scattered64-cell crossing controls before extending the curve. No scientific worker remains running. [Evidence and cost decision](research/srf/LOW_T_RESOLUTION.md).
+
 # Fastest credible scientific result: low-kappa Nb versus mean free path
 
 Decision, 4 December 2026: use the full existing single-material Born/Eilenberger solver to answer **how nonmagnetic scattering changes the intrinsic Meissner stability limit of Nb-like low-kappa material near 2 K, and whether its critical instability changes wavelength**. Do not build a reduced coating solver. Multilayer data and code remain preserved; this first result supplies the substrate baseline for returning to them.
