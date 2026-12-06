@@ -1,3 +1,5 @@
+> **6 December: matched finer-grid suppression survives.** At T/Tc=.2,64-cell clean/ell1 uniform field-fold estimates are275.093/242.129mT: suppression32.964mT, versus32.740mT at32cells. Both lower states remain positive at kxi0=.125; Ward defects below6e-13. This is a sampled uniform-fold contrast, not global Bsh or a continuum error bound. Batch161.88min including two sleep-interrupted attempts, peak118MiB;18.12min and all earlier balances preserved. No scientific worker remains running. [Consolidated evidence and next gate](research/srf/MATCHED_WIDTH_CONTROLS.md).
+
 > **5 December: low-temperature instability survives halved cell widths.** At T/Tc=.2, ell/xi0=1 and Qs=1.82,64cells retain a negative uniform mode (-.00140495); field241.895592mT versus242.536446mT at32cells. Cost37.89min, peak116MiB. This does not validate the critical field or32.7mT suppression. Next obtain matched clean/scattered64-cell crossing controls before extending the curve. No scientific worker remains running. [Evidence and cost decision](research/srf/LOW_T_RESOLUTION.md).
 
 # Fastest credible scientific result: low-kappa Nb versus mean free path

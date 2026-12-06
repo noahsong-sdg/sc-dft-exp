@@ -67,6 +67,8 @@ def main():
     parser.add_argument('--qs', type=float, nargs='+', required=True)
     parser.add_argument('--waves', type=float, nargs='+',
                         default=[.00390625, .125, .5, 1., 2., 4.])
+    parser.add_argument('--uniform-only', action='store_true',
+                        help='Save equilibrium and uniform stability without finite-wave qualification')
     parser.add_argument('--cells', type=int, default=24)
     parser.add_argument('--depth', type=float, default=8.)
     parser.add_argument('--polar', type=int, default=16)
@@ -135,7 +137,7 @@ def main():
                         field_slope_tesla=float(-slope*field_scale))
             case['uniform'] = eigen_record(model.zero_wave(p), model.work_weights())
             save()
-            if case['uniform']['lowest_real'] > 0:
+            if case['uniform']['lowest_real'] > 0 and not args.uniform_only:
                 for wave in args.waves:
                     r = transport(p['gap'], p['potential'], wave)
                     record = eigen_record(finite_wave_matrix(r, h, wave, coefficient), wave_weights)
@@ -149,7 +151,8 @@ def main():
                     if record['lowest_real'] < 0:
                         break
             case['status'] = 'sampled_negative' if min(
-                m['lowest_real'] for m in [case['uniform'], *case['modes']]) < 0 else 'sampled_positive'
+                m['lowest_real'] for m in [case['uniform'], *case['modes']]) < 0 else (
+                    'uniform_positive_unprobed' if args.uniform_only else 'sampled_positive')
             save()
             print('STATE', qs, 1000*field, case['status'], case['field_slope_tesla'], flush=True)
             if case['status'] == 'sampled_negative':

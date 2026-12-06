@@ -1,3 +1,5 @@
+Follow-up: [the matched clean/scattered64-cell batch](MATCHED_WIDTH_CONTROLS.md) is complete; it retains32.964mT uniform-fold suppression with one matched positive finite-wave control. The original pilot below remains unchanged.
+
 # Low-temperature spatial-resolution pilot
 
 ## Decision

@@ -5,14 +5,57 @@ from pathlib import Path
 import sys
 import unittest
 import tempfile
+from unittest.mock import patch
 import numpy as np
 sys.path.insert(0, str(Path(__file__).parent/'srf'))
 from nb_scattering import configuration, seed_state
+import nb_scattering as study
 from nb_scattering_summary import summarize
 from stability import KAPPA
 
 
 class NbScatteringTests(unittest.TestCase):
+    def test_uniform_only_preserves_background_without_claiming_wave_qualification(self):
+        class Model:
+            def __init__(self, layers):
+                self.n = len(layers[0][1])
+            def solve(self, q, seed):
+                return dict(state=seed, gap=seed[:self.n], potential=seed[self.n:],
+                            magnetic=np.zeros(self.n+1), history=[1e-12])
+            def branch_tangent(self, profile):
+                return None, 0.
+            def zero_wave(self, profile):
+                return np.eye(2*self.n)
+            def work_weights(self):
+                return np.ones(2*self.n)
+        def response(gap, *args):
+            n = len(gap)
+            return dict(phase=np.zeros((n, 3*n-1)), jx=np.zeros((n+1, 3*n-1)),
+                        jy=np.zeros((n, 3*n-1)), born_residual=0.)
+        with tempfile.TemporaryDirectory() as temporary:
+            seed = Path(temporary)/'seed.json'
+            seed.write_text(json.dumps(dict(widths=[[1.]*4], gap=[1.]*4,
+                                           potential=[.2]*4, history=[1e-12])))
+            for uniform_only in [False, True]:
+                path = Path(temporary)/f'{uniform_only}.json'
+                argv = ['experiment', '--clean', '--qs', '1.5', '--cells', '4',
+                        '--seed', str(seed), '--waves', '.125', '--output', str(path)]
+                if uniform_only:
+                    argv.append('--uniform-only')
+                with patch.object(sys, 'argv', argv), patch.object(study, 'Background', Model), \
+                     patch.object(study, 'evaluate', side_effect=response) as transport, \
+                     patch.object(study, 'finite_wave_matrix', return_value=np.eye(1)), \
+                     patch.object(study, 'eigen_record', return_value={'lowest_real': .1}):
+                    study.main()
+                result = json.loads(path.read_text())
+                case = result['cases'][0]
+                self.assertEqual(result['status'], 'complete')
+                self.assertTrue(case['background_qualified'])
+                self.assertEqual(transport.call_count, 0 if uniform_only else 1)
+                self.assertEqual(len(case['modes']), 0 if uniform_only else 1)
+                self.assertEqual(case['status'], 'uniform_positive_unprobed' if uniform_only
+                                 else 'sampled_positive')
+
     def test_scattering_does_not_rescale_clean_material(self):
         for ell in [math.inf, 10., 3., 1.]:
             s, h = configuration(ell, 24, 8.)
