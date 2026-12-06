@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "error": null,
+  "command": [
+    "/usr/bin/time",
+    "-l",
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+    "-u",
+    "-c",
+    "p=\"import json,hashlib,importlib.util,time,resource,sys\\nfrom pathlib import Path\\nfrom unittest.mock import patch\\nimport numpy as np\\nroot=Path.cwd();r=root/'research/srf';sys.path.insert(0,str(r))\\ns=importlib.util.spec_from_file_location('before',Path('/tmp/srf-inquiry/born_cell_before_reuse.py'));cell=importlib.util.module_from_spec(s);s.loader.exec_module(cell)\\nsource=r/'nb_scattering_width_ell1_lower.json';d=json.loads(source.read_text());c=d['cases'][0];assert c['background_qualified'] and c['history'][-1]<2e-8\\nh=np.array(c['widths'][0]);gap=np.array(c['gap']);q=np.array(c['potential']);factor=2*.2*np.exp(.5772156649015329)\\nkeys=['mean','sigma','response','phase','jx','jy','current'];arrays={};records=[];start=time.monotonic()\\nfor index in [0,24,48]:\\n omega=factor*(d['settings']['frequency_nodes'][index]+.5)\\n for wave in [0.,.125,.5,1.]:\\n  calls=[];bare=cell._bare\\n  def traced(*args,**kwargs):\\n   calls.append(np.asarray(args[4]).copy());return bare(*args,**kwargs)\\n  tick=time.monotonic()\\n  with patch.object(cell,'_bare',side_effect=traced):result=cell.frequency(gap,q,h,omega,np.pi/2,wave,24,48)\\n  duplicates=sum(np.array_equal(a,b) for a,b in zip(calls,calls[1:]))\\n  records.append(dict(index=index,omega=float(omega),wave=wave,seconds=time.monotonic()-tick,bare_calls=len(calls),adjacent_repeated_sigma=duplicates,iterations=result['iterations'],residual=float(result['residual'])))\\n  for key in keys:arrays[f'n{index}_k{wave}_{key}']=result[key]\\n  print(records[-1],flush=True)\\nnp.savez_compressed('/tmp/srf-inquiry/reuse_baseline_arrays.npz',**arrays)\\nout=dict(status='complete',scope='Before-change representative64-cell single-frequency wave costs; not an end-to-end forecast.',protocol_python=PROTOCOL,input=dict(path=source.name,sha256=hashlib.sha256(source.read_bytes()).hexdigest()),source_sha256=hashlib.sha256(Path('/tmp/srf-inquiry/born_cell_before_reuse.py').read_bytes()).hexdigest(),records=records,wall_seconds=time.monotonic()-start,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)\\n(r/'inquiry_reuse_baseline.json').write_text(json.dumps(out,indent=2)+'\\\\n')\\n\";exec(p,{'PROTOCOL':p})"
+  ],
+  "cwd": "/Users/noahs/Developer/sc-dft-exp",
+  "wall_s": 207.27828879095614,
+  "exit": 0,
+  "max_individual_descendant_rss_bytes": 135610368,
+  "sampled_peak_group_rss_bytes": 138657792,
+  "macos_ru_maxrss_units": "bytes",
+  "rss_sample_interval_s": 2,
+  "continuous_deadline_s": 590,
+  "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+}

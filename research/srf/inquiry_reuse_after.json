@@ -1,0 +1,25 @@
+{
+  "status": "complete",
+  "protocol_python": "import sys,json,time,resource,hashlib\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf');import born_cell as cell\nr=Path('research/srf');d=json.loads((r/'nb_scattering_width_ell1_lower.json').read_text());c=d['cases'][0]\nh=np.array(c['widths'][0]);gap=np.array(c['gap']);q=np.array(c['potential']);reference=np.load('/tmp/srf-inquiry/reuse_baseline_arrays.npz');records=[];start=time.monotonic()\nfor index in [0,24,48]:\n omega=2*.2*np.exp(.5772156649015329)*(d['settings']['frequency_nodes'][index]+.5);tick=time.monotonic()\n results=cell.frequency_waves(gap,q,h,omega,np.pi/2,[0.,.125,.5,1.],24,48)\n errors=[]\n for wave,result in results.items():\n  for key in ['mean','sigma','response','phase','jx','jy','current']:\n   old=reference[f'n{index}_k{wave}_{key}'];new=result[key];np.testing.assert_allclose(new,old,rtol=2e-11,atol=2e-12);errors.append(float(np.max(abs(new-old))))\n records.append(dict(index=index,seconds=time.monotonic()-tick,max_absolute_difference=max(errors)));print(records[-1],flush=True)\nout=dict(status='complete',protocol_python=PROTOCOL,records=records,wall_seconds=time.monotonic()-start,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,source_sha256=hashlib.sha256((r/'born_cell.py').read_bytes()).hexdigest(),reference_sha256=hashlib.sha256(Path('/tmp/srf-inquiry/reuse_baseline_arrays.npz').read_bytes()).hexdigest())\n(r/'inquiry_reuse_after.json').write_text(json.dumps(out,indent=2)+'\\n')\n",
+  "records": [
+    {
+      "index": 0,
+      "seconds": 26.255830540999998,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "index": 24,
+      "seconds": 15.864535292,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "index": 48,
+      "seconds": 15.722875375000001,
+      "max_absolute_difference": 0.0
+    }
+  ],
+  "wall_seconds": 57.843355249999995,
+  "peak_rss_bytes": 120717312,
+  "source_sha256": "11cde10fa474fed2aec2cf6ebec1a06f0b845578702a24e1e05e7cc398c8cb4f",
+  "reference_sha256": "c0f3e019f89feeed8fa03004590b9d0daa232a9d776315dadb255bb893ec9298"
+}

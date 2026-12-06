@@ -14,6 +14,49 @@ cell=load('born_cell');fourier=load('fourier_born_reference');film=load('cell_fi
 
 
 class CellBornTests(unittest.TestCase):
+    def test_accepted_born_trial_tangent_is_not_recomputed(self):
+        calls = []
+        bare = cell._bare
+        def traced(*args, **kwargs):
+            calls.append(np.array(args[4], copy=True))
+            return bare(*args, **kwargs)
+        with patch.object(cell, '_bare', side_effect=traced):
+            result = cell.frequency([.8,.9,.95], [1.1,.7,.2], [.1,.3,.7], .31, 3., 0., 4, 8)
+        self.assertGreater(result['iterations'], 0)
+        self.assertEqual(len(calls), result['iterations']+1)
+        self.assertFalse(any(np.array_equal(a,b) for a,b in zip(calls,calls[1:])))
+        self.assertLess(result['residual'], 8e-12)
+
+    def test_rejected_born_trial_is_never_reused_as_accepted(self):
+        args = ([.8,.9,.95], [1.1,.7,.2], [.1,.3,.7], .31, 3., .5, 4, 8)
+        expected = cell.frequency(*args)
+        bare = cell._bare
+        calls = 0
+        def reject_first_trial(*values, **kwargs):
+            nonlocal calls
+            result = bare(*values, **kwargs)
+            calls += 1
+            if calls == 2:
+                result = (np.zeros_like(result[0]), *result[1:])
+            return result
+        with patch.object(cell, '_bare', side_effect=reject_first_trial):
+            measured = cell.frequency(*args)
+        for name in ['mean','sigma','response','phase','jx','jy','current']:
+            np.testing.assert_allclose(measured[name], expected[name], atol=3e-11, rtol=3e-10)
+        self.assertLess(measured['residual'], 8e-12)
+
+    def test_failed_born_trials_still_raise(self):
+        bare = cell._bare
+        calls = 0
+        def reject_trials(*args, **kwargs):
+            nonlocal calls
+            result = bare(*args, **kwargs)
+            calls += 1
+            return result if calls == 1 else (np.zeros_like(result[0]), *result[1:])
+        with patch.object(cell, '_bare', side_effect=reject_trials):
+            with self.assertRaisesRegex(cell.BornConvergenceError, 'line search'):
+                cell.frequency([.8,.9,.95], [1.1,.7,.2], [.1,.3,.7], .31, 3., 0., 4, 8)
+
     def test_high_rate_current_carrying_state_reaches_born_tolerance(self):
         gap, q, omega, gamma = .6714499829149035, 8.221921916437788, .1830546651823259, 160.
         r = cell.frequency([gap], [q], [.7], omega, gamma, 0., 16, 32)

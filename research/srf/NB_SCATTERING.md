@@ -1,3 +1,5 @@
+Active execution now follows the [end-to-end inquiry plan](../INQUIRY_PLAN.md). This file records the existing low-temperature curve and its limited controls; it is not the complete temperature/mechanism or coating result.
+
 # Low-temperature Nb scattering crossover: first microscopic curve
 
 Question: at fixed intrinsic clean kappa0=0.73109236 and T/Tc=0.2, how does uniform nonmagnetic scattering change the ideal Meissner stability limit? This isolates the low-kappa, intermediate-mean-free-path regime left open in Table I of [Kubo, PRAB29 L111201, 17 November2026](https://journals.aps.org/prab/abstract/10.1103/2hv4-v8wf). It does not optimize a coating or predict an RF quench field.

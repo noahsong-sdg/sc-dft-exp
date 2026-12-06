@@ -1,14 +1,15 @@
-# Acceptance gates for the active scientific goal
+# Acceptance through the end of the inquiry
 
-Canonical scope: [SRF research plan](SRF_RESEARCH_PLAN.md). These supersede the parked SCDFT response campaign's acceptance gates, preserved in the archive.
+Canonical scope and execution: [INQUIRY_PLAN.md](INQUIRY_PLAN.md). Scientific completion and project closure without scientific completion are distinct.
 
-**First deliverable, authorized4 December:** the [low-kappa Nb mean-free-path crossover](../NEXT_RESULT_PLAN.md), with [current experiments](srf/NB_SCATTERING.md). Apply the transport, substrate, physical-interpretation and reproduction criteria below to each conclusion-bearing scattering rate. The scientific comparison for this first deliverable is a resolved low-temperature field/wave crossover against a matched clean control and the impurity-dependent near-Tc GL comparator, with appropriate limiting references. A sampled uniform crossing or interpolated field fold is provisional. Interface/coating and stack-enhancement gates remain required for the broader multilayer goal; they do not require restarting the rejected ideal-map search now.
+| Gate | Required evidence | Does not suffice |
+|---|---|---|
+|Exact computation/cost|Default-preserving exact reuse, independent component controls and measured representative end-to-end cost/memory|A small-kernel speedup or passing tests alone|
+|Bulk mechanism answer|Branch-connected first-loss field brackets, competing uniform/finite-wave sectors and a supported wave-window minimum across the conclusion-bearing T/scattering points|An interpolated uniform fold, one positive wave or raw determinant sign|
+|Numerical qualification|Critical fields/modes stable under relevant independent spatial/angular/frequency/domain changes, with claimed differences resolved|Small residuals/Ward defects presented as continuum accuracy|
+|External/physical qualification|Matched clean finite-kappa and near-Tc references, applicable dirty/homogeneous controls with transfer limits, units/current/renormalization and energy-tangent checks|High-kappa/zero-current agreement transferred to a finite-current finite-kappa film|
+|Substantive contribution|Current prior-art distinction and a consequential resolved mechanism, approximation failure or quantitatively unavailable regime|A surprise asserted from a plot or every negative result called impactful|
+|Public paper/replay|Complete manuscript, raw states and provenance, exact commands/environment, figures/convergence/limitations and actual Mac costs; final required CI passed and artifacts reopened|A draft title, unverified public link or claimed journal acceptance|
+|Original coating question|Coupled scattering-coating/nonlocal-clean-Nb first-loss result versus both matched bulk controls, interface/phase consistency and justified numerical/model sensitivity|The bulk paper, profile agreement, independent bulk thresholds or an exploratory thickness map|
 
-1. **Transport:** independent weak-field nonlocal kernel, local and zero-temperature limits; consistent energy/length/current units; zero-field bulk solution; angular, frequency and depth controls. Passing this is only component qualification.
-2. **Bare substrate:** converged nonlinear Maxwell–Eilenberger profiles and coupled linearized stability, minimizing over in-plane wave number. Reproduce Kubo 2026's clean-Nb benchmark with documented conventions and resolved numerical uncertainty. Do not substitute a local depairing criterion for finite-k stability.
-3. **Interface/coating:** correct electromagnetic matching and no pair transport across an ideal insulator; controlled coating scattering regime; relevant dirty-limit and near-Tc references. Demonstrate that coupled perturbations, rather than independent bulk thresholds, determine stability.
-4. **Scientific comparison:** at one stated low temperature, compare the best resolved stack thickness against both semi-infinite bulk controls under consistent models. Report field, enhancement, unstable mode and wave number. Resolve depth, domain, angle, Matsubara and k-search sensitivity separately; report observed changes without inventing rigorous error bounds.
-5. **Physical interpretation:** distinguish weak-coupling ideal-model findings from real Nb/Nb3Sn and RF performance. Assess strong coupling and scattering where they could overturn the sign of the advantage. An unresolved small advantage is not an engineering recommendation.
-6. **Reproduction/cost:** public rights-safe inputs, pinned sources/code and exact commands, actual representative wall time, peak memory, setup/storage and failures. Show that the complete calculation fits the authorized laptop budget, or explicitly report that feasibility remains unproven.
-
-Success is a validated scientific answer or a justified stop/revise decision with a concrete blocking result. A stop decision does not mean the original scientific calculation was achieved.
+The original coating goal remains unfinished until its gate passes. A decision to stop must explicitly name that unmet goal and the evidence/resource/novelty blocker. It closes the project honestly; it does not achieve the original scientific calculation. No automatic pivot, budget reset or lowering of acceptance is permitted.

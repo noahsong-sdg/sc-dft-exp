@@ -1,0 +1,100 @@
+{
+  "authorization": "6December2026 user: make a large plan to follow and execute through the end of the inquiry; announced24h prospective numerical ceiling with stage gates",
+  "new_ceiling_seconds": 86400,
+  "phase_caps_seconds": {
+    "A": 3600,
+    "B": 28800,
+    "C": 36000,
+    "D": 18000
+  },
+  "historical_balances_preserved_seconds": {
+    "original": 38.01026082597673,
+    "near_tc": 455.673311249353,
+    "near_tc_256": 1071.564477625303,
+    "low_t_pilot": 726.7784798331559,
+    "matched_width": 1087.3571506235749
+  },
+  "commands": [
+    {
+      "phase": "A",
+      "receipt": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "-c",
+          "p=\"import json,hashlib,importlib.util,time,resource,sys\\nfrom pathlib import Path\\nfrom unittest.mock import patch\\nimport numpy as np\\nroot=Path.cwd();r=root/'research/srf';sys.path.insert(0,str(r))\\ns=importlib.util.spec_from_file_location('before',Path('/tmp/srf-inquiry/born_cell_before_reuse.py'));cell=importlib.util.module_from_spec(s);s.loader.exec_module(cell)\\nsource=r/'nb_scattering_width_ell1_lower.json';d=json.loads(source.read_text());c=d['cases'][0];assert c['background_qualified'] and c['history'][-1]<2e-8\\nh=np.array(c['widths'][0]);gap=np.array(c['gap']);q=np.array(c['potential']);factor=2*.2*np.exp(.5772156649015329)\\nkeys=['mean','sigma','response','phase','jx','jy','current'];arrays={};records=[];start=time.monotonic()\\nfor index in [0,24,48]:\\n omega=factor*(d['settings']['frequency_nodes'][index]+.5)\\n for wave in [0.,.125,.5,1.]:\\n  calls=[];bare=cell._bare\\n  def traced(*args,**kwargs):\\n   calls.append(np.asarray(args[4]).copy());return bare(*args,**kwargs)\\n  tick=time.monotonic()\\n  with patch.object(cell,'_bare',side_effect=traced):result=cell.frequency(gap,q,h,omega,np.pi/2,wave,24,48)\\n  duplicates=sum(np.array_equal(a,b) for a,b in zip(calls,calls[1:]))\\n  records.append(dict(index=index,omega=float(omega),wave=wave,seconds=time.monotonic()-tick,bare_calls=len(calls),adjacent_repeated_sigma=duplicates,iterations=result['iterations'],residual=float(result['residual'])))\\n  for key in keys:arrays[f'n{index}_k{wave}_{key}']=result[key]\\n  print(records[-1],flush=True)\\nnp.savez_compressed('/tmp/srf-inquiry/reuse_baseline_arrays.npz',**arrays)\\nout=dict(status='complete',scope='Before-change representative64-cell single-frequency wave costs; not an end-to-end forecast.',protocol_python=PROTOCOL,input=dict(path=source.name,sha256=hashlib.sha256(source.read_bytes()).hexdigest()),source_sha256=hashlib.sha256(Path('/tmp/srf-inquiry/born_cell_before_reuse.py').read_bytes()).hexdigest(),records=records,wall_seconds=time.monotonic()-start,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)\\n(r/'inquiry_reuse_baseline.json').write_text(json.dumps(out,indent=2)+'\\\\n')\\n\";exec(p,{'PROTOCOL':p})"
+        ],
+        "cwd": "/Users/noahs/Developer/sc-dft-exp",
+        "wall_s": 207.27828879095614,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 135610368,
+        "sampled_peak_group_rss_bytes": 138657792,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 590,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "A",
+      "receipt": {
+        "status": "FAIL",
+        "error": "RuntimeError: Native command exit 1",
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/bin/python3.9",
+          "-u",
+          "-c",
+          "p=\"import sys,json,time,resource,hashlib\\nfrom pathlib import Path\\nimport numpy as np\\nsys.path.insert(0,'research/srf');import born_cell as cell\\nr=Path('research/srf');d=json.loads((r/'nb_scattering_width_ell1_lower.json').read_text());c=d['cases'][0]\\nh=np.array(c['widths'][0]);gap=np.array(c['gap']);q=np.array(c['potential']);reference=np.load('/tmp/srf-inquiry/reuse_baseline_arrays.npz');records=[];start=time.monotonic()\\nfor index in [0,24,48]:\\n omega=2*.2*np.exp(.5772156649015329)*(d['settings']['frequency_nodes'][index]+.5);tick=time.monotonic()\\n results=cell.frequency_waves(gap,q,h,omega,np.pi/2,[0.,.125,.5,1.],24,48)\\n errors=[]\\n for wave,result in results.items():\\n  for key in ['mean','sigma','response','phase','jx','jy','current']:\\n   old=reference[f'n{index}_k{wave}_{key}'];new=result[key];np.testing.assert_allclose(new,old,rtol=2e-11,atol=2e-12);errors.append(float(np.max(abs(new-old))))\\n records.append(dict(index=index,seconds=time.monotonic()-tick,max_absolute_difference=max(errors)));print(records[-1],flush=True)\\nout=dict(status='complete',protocol_python=PROTOCOL,records=records,wall_seconds=time.monotonic()-start,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,source_sha256=hashlib.sha256((r/'born_cell.py').read_bytes()).hexdigest(),reference_sha256=hashlib.sha256(Path('/tmp/srf-inquiry/reuse_baseline_arrays.npz').read_bytes()).hexdigest())\\n(r/'inquiry_reuse_after.json').write_text(json.dumps(out,indent=2)+'\\\\n')\\n\";exec(p,{\"PROTOCOL\":p})"
+        ],
+        "cwd": "/Users/noahs/Developer/sc-dft-exp",
+        "wall_s": 0.1787936668843031,
+        "exit": 1,
+        "max_individual_descendant_rss_bytes": 11255808,
+        "sampled_peak_group_rss_bytes": 3588096,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 400,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "A",
+      "receipt": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "-c",
+          "p=\"import sys,json,time,resource,hashlib\\nfrom pathlib import Path\\nimport numpy as np\\nsys.path.insert(0,'research/srf');import born_cell as cell\\nr=Path('research/srf');d=json.loads((r/'nb_scattering_width_ell1_lower.json').read_text());c=d['cases'][0]\\nh=np.array(c['widths'][0]);gap=np.array(c['gap']);q=np.array(c['potential']);reference=np.load('/tmp/srf-inquiry/reuse_baseline_arrays.npz');records=[];start=time.monotonic()\\nfor index in [0,24,48]:\\n omega=2*.2*np.exp(.5772156649015329)*(d['settings']['frequency_nodes'][index]+.5);tick=time.monotonic()\\n results=cell.frequency_waves(gap,q,h,omega,np.pi/2,[0.,.125,.5,1.],24,48)\\n errors=[]\\n for wave,result in results.items():\\n  for key in ['mean','sigma','response','phase','jx','jy','current']:\\n   old=reference[f'n{index}_k{wave}_{key}'];new=result[key];np.testing.assert_allclose(new,old,rtol=2e-11,atol=2e-12);errors.append(float(np.max(abs(new-old))))\\n records.append(dict(index=index,seconds=time.monotonic()-tick,max_absolute_difference=max(errors)));print(records[-1],flush=True)\\nout=dict(status='complete',protocol_python=PROTOCOL,records=records,wall_seconds=time.monotonic()-start,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,source_sha256=hashlib.sha256((r/'born_cell.py').read_bytes()).hexdigest(),reference_sha256=hashlib.sha256(Path('/tmp/srf-inquiry/reuse_baseline_arrays.npz').read_bytes()).hexdigest())\\n(r/'inquiry_reuse_after.json').write_text(json.dumps(out,indent=2)+'\\\\n')\\n\";exec(p,{\"PROTOCOL\":p})"
+        ],
+        "cwd": "/Users/noahs/Developer/sc-dft-exp",
+        "wall_s": 58.04121970850974,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 120717312,
+        "sampled_peak_group_rss_bytes": 123731968,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 400,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    }
+  ],
+  "charged_seconds": 265.4983021663502,
+  "remaining_seconds": 86134.50169783365,
+  "status": "A: establish original cost and implement exact reuse; no scientific completion claimed"
+}

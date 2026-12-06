@@ -1,0 +1,134 @@
+{
+  "status": "complete",
+  "scope": "Before-change representative64-cell single-frequency wave costs; not an end-to-end forecast.",
+  "protocol_python": "import json,hashlib,importlib.util,time,resource,sys\nfrom pathlib import Path\nfrom unittest.mock import patch\nimport numpy as np\nroot=Path.cwd();r=root/'research/srf';sys.path.insert(0,str(r))\ns=importlib.util.spec_from_file_location('before',Path('/tmp/srf-inquiry/born_cell_before_reuse.py'));cell=importlib.util.module_from_spec(s);s.loader.exec_module(cell)\nsource=r/'nb_scattering_width_ell1_lower.json';d=json.loads(source.read_text());c=d['cases'][0];assert c['background_qualified'] and c['history'][-1]<2e-8\nh=np.array(c['widths'][0]);gap=np.array(c['gap']);q=np.array(c['potential']);factor=2*.2*np.exp(.5772156649015329)\nkeys=['mean','sigma','response','phase','jx','jy','current'];arrays={};records=[];start=time.monotonic()\nfor index in [0,24,48]:\n omega=factor*(d['settings']['frequency_nodes'][index]+.5)\n for wave in [0.,.125,.5,1.]:\n  calls=[];bare=cell._bare\n  def traced(*args,**kwargs):\n   calls.append(np.asarray(args[4]).copy());return bare(*args,**kwargs)\n  tick=time.monotonic()\n  with patch.object(cell,'_bare',side_effect=traced):result=cell.frequency(gap,q,h,omega,np.pi/2,wave,24,48)\n  duplicates=sum(np.array_equal(a,b) for a,b in zip(calls,calls[1:]))\n  records.append(dict(index=index,omega=float(omega),wave=wave,seconds=time.monotonic()-tick,bare_calls=len(calls),adjacent_repeated_sigma=duplicates,iterations=result['iterations'],residual=float(result['residual'])))\n  for key in keys:arrays[f'n{index}_k{wave}_{key}']=result[key]\n  print(records[-1],flush=True)\nnp.savez_compressed('/tmp/srf-inquiry/reuse_baseline_arrays.npz',**arrays)\nout=dict(status='complete',scope='Before-change representative64-cell single-frequency wave costs; not an end-to-end forecast.',protocol_python=PROTOCOL,input=dict(path=source.name,sha256=hashlib.sha256(source.read_bytes()).hexdigest()),source_sha256=hashlib.sha256(Path('/tmp/srf-inquiry/born_cell_before_reuse.py').read_bytes()).hexdigest(),records=records,wall_seconds=time.monotonic()-start,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)\n(r/'inquiry_reuse_baseline.json').write_text(json.dumps(out,indent=2)+'\\n')\n",
+  "input": {
+    "path": "nb_scattering_width_ell1_lower.json",
+    "sha256": "b2625c36394ff3260f5440b8a03da9e735b9cf8a411ae68b6e2aa641d4e88f51"
+  },
+  "source_sha256": "69391f9b1968dae2d7c7905ba2f8dee00dcd7427bb0f5a518e039d0ffca17caa",
+  "records": [
+    {
+      "index": 0,
+      "omega": 0.35621448359803964,
+      "wave": 0.0,
+      "seconds": 25.97782275,
+      "bare_calls": 9,
+      "adjacent_repeated_sigma": 4,
+      "iterations": 4,
+      "residual": 4.263256414560601e-14
+    },
+    {
+      "index": 0,
+      "omega": 0.35621448359803964,
+      "wave": 0.125,
+      "seconds": 29.992664666,
+      "bare_calls": 10,
+      "adjacent_repeated_sigma": 5,
+      "iterations": 4,
+      "residual": 4.263256414560601e-14
+    },
+    {
+      "index": 0,
+      "omega": 0.35621448359803964,
+      "wave": 0.5,
+      "seconds": 29.79645908399999,
+      "bare_calls": 10,
+      "adjacent_repeated_sigma": 5,
+      "iterations": 4,
+      "residual": 4.263256414560601e-14
+    },
+    {
+      "index": 0,
+      "omega": 0.35621448359803964,
+      "wave": 1.0,
+      "seconds": 29.775056375000005,
+      "bare_calls": 10,
+      "adjacent_repeated_sigma": 5,
+      "iterations": 4,
+      "residual": 4.263256414560601e-14
+    },
+    {
+      "index": 24,
+      "omega": 41.68595231957748,
+      "wave": 0.0,
+      "seconds": 9.492666791000005,
+      "bare_calls": 3,
+      "adjacent_repeated_sigma": 1,
+      "iterations": 1,
+      "residual": 1.3233858453531866e-13
+    },
+    {
+      "index": 24,
+      "omega": 41.68595231957748,
+      "wave": 0.125,
+      "seconds": 12.266133542000006,
+      "bare_calls": 4,
+      "adjacent_repeated_sigma": 2,
+      "iterations": 1,
+      "residual": 1.3233858453531866e-13
+    },
+    {
+      "index": 24,
+      "omega": 41.68595231957748,
+      "wave": 0.5,
+      "seconds": 12.214733332999998,
+      "bare_calls": 4,
+      "adjacent_repeated_sigma": 2,
+      "iterations": 1,
+      "residual": 1.3233858453531866e-13
+    },
+    {
+      "index": 24,
+      "omega": 41.68595231957748,
+      "wave": 1.0,
+      "seconds": 12.262609166999994,
+      "bare_calls": 4,
+      "adjacent_repeated_sigma": 2,
+      "iterations": 1,
+      "residual": 1.3233858453531866e-13
+    },
+    {
+      "index": 48,
+      "omega": 667.7350673715373,
+      "wave": 0.0,
+      "seconds": 8.927655708000003,
+      "bare_calls": 3,
+      "adjacent_repeated_sigma": 1,
+      "iterations": 1,
+      "residual": 6.661338147750939e-16
+    },
+    {
+      "index": 48,
+      "omega": 667.7350673715373,
+      "wave": 0.125,
+      "seconds": 12.083338125000012,
+      "bare_calls": 4,
+      "adjacent_repeated_sigma": 2,
+      "iterations": 1,
+      "residual": 6.661338147750939e-16
+    },
+    {
+      "index": 48,
+      "omega": 667.7350673715373,
+      "wave": 0.5,
+      "seconds": 12.068557999999996,
+      "bare_calls": 4,
+      "adjacent_repeated_sigma": 2,
+      "iterations": 1,
+      "residual": 6.661338147750939e-16
+    },
+    {
+      "index": 48,
+      "omega": 667.7350673715373,
+      "wave": 1.0,
+      "seconds": 12.067392832999985,
+      "bare_calls": 4,
+      "adjacent_repeated_sigma": 2,
+      "iterations": 1,
+      "residual": 6.661338147750939e-16
+    }
+  ],
+  "wall_seconds": 207.088624667,
+  "peak_rss_bytes": 135610368
+}

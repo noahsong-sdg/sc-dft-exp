@@ -180,6 +180,28 @@ def _bare(gap,q,widths,omega,sigma,wave,mu,vy,weight,angular_batch=8):
     return (*total,float(np.max(abs(jumps))) if jumps.size else 0.)
 
 
+def _angular_rule(n,polar,azimuths,angular_batch):
+    mu,vy,weight = angles(polar,azimuths)
+    if angular_batch is None:
+        # Four retained 2*N*V*(5*N-1) complex tangent arrays plus transfers.
+        angular_batch = max(1,min(len(mu),64*1024**2//(160*n*(5*n-1))))
+    return mu,vy,weight,angular_batch
+
+
+def _frequency_response(values,sigma,gamma,iteration,norm):
+    mean,kernel,jy,flux,current,flux_jump = values
+    n = sigma.shape[1]
+    external = np.r_[np.arange(n,2*n),np.arange(3*n,5*n-1)]
+    vertex = kernel[[2,0,1]].reshape(3*n,5*n-1)
+    ds = (np.linalg.solve(np.eye(3*n)-gamma*vertex[:,:3*n],gamma*vertex[:,external])
+        if gamma else np.zeros((3*n,len(external)),complex))
+    def total(raw): return raw[...,external]+np.einsum('...i,ij->...j',raw[...,:3*n],ds)
+    response = total(kernel)
+    return dict(mean=mean,sigma=sigma,response=response,phase=-response[1].imag,
+        jx=-np.sqrt(6)*total(flux).real,jy=-np.sqrt(6)*total(jy).imag,
+        current=-np.sqrt(6)*current.imag,iterations=iteration,residual=norm,flux_jump=flux_jump)
+
+
 def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16,angular_batch=None):
     """Return self-consistent mean, U/link/V tangent, and physical currents.
 
@@ -192,15 +214,11 @@ def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16,angular_batch
         or not np.isfinite([omega,gamma,wave]).all() or omega<=0 or gamma<0
         or polar<2 or azimuths<4
         or angular_batch is not None and (not isinstance(angular_batch,(int,np.integer)) or angular_batch<1)): raise ValueError('Invalid cell transport inputs.')
-    n = len(gap); mu,vy,weight = angles(polar,azimuths)
-    if angular_batch is None:
-        # Four retained 2*N*V*(5*N-1) complex tangent arrays plus transfers.
-        # Keep small problems unsplit and target about64MiB of characteristics.
-        angular_batch = max(1,min(len(mu),64*1024**2//(160*n*(5*n-1))))
+    n = len(gap); mu,vy,weight,angular_batch = _angular_rule(n,polar,azimuths,angular_batch)
     energy = np.hypot(omega,gap)
     sigma = gamma*np.array([omega/energy,gap/energy])
+    values = _bare(gap,q,widths,omega,sigma,0.,mu,vy,weight,angular_batch)
     for iteration in range(40):
-        values = _bare(gap,q,widths,omega,sigma,0.,mu,vy,weight,angular_batch)
         mean,kernel = values[:2]
         residual = sigma-gamma*mean[[2,0]].real
         norm = np.max(abs(residual))
@@ -210,22 +228,62 @@ def frequency(gap,q,widths,omega,gamma,wave=0.,polar=8,azimuths=16,angular_batch
         for power in range(12):
             trial = sigma-step*2.**(-power)
             if min(omega+trial[0])<=0 or min(gap+trial[1])<0: continue
-            test = _bare(gap,q,widths,omega,trial,0.,mu,vy,weight,angular_batch)[0]
-            if np.max(abs(trial-gamma*test[[2,0]].real)) < norm:
-                sigma = trial; break
+            tested = _bare(gap,q,widths,omega,trial,0.,mu,vy,weight,angular_batch)
+            if np.max(abs(trial-gamma*tested[0][[2,0]].real)) < norm:
+                sigma = trial; values = tested; break
         else: raise BornConvergenceError('Cell Born line search failed.')
     else: raise BornConvergenceError('Cell Born background did not converge.')
     if wave!=0: values = _bare(gap,q,widths,omega,sigma,wave,mu,vy,weight,angular_batch)
-    mean,kernel,jy,flux,current,flux_jump = values
-    external = np.r_[np.arange(n,2*n),np.arange(3*n,5*n-1)]
-    vertex = kernel[[2,0,1]].reshape(3*n,5*n-1)
-    ds = (np.linalg.solve(np.eye(3*n)-gamma*vertex[:,:3*n],gamma*vertex[:,external])
-        if gamma else np.zeros((3*n,len(external)),complex))
-    def total(raw): return raw[...,external]+np.einsum('...i,ij->...j',raw[...,:3*n],ds)
-    response = total(kernel)
-    return dict(mean=mean,sigma=sigma,response=response,phase=-response[1].imag,
-        jx=-np.sqrt(6)*total(flux).real,jy=-np.sqrt(6)*total(jy).imag,
-        current=-np.sqrt(6)*current.imag,iterations=iteration,residual=norm,flux_jump=flux_jump)
+    return _frequency_response(values,sigma,gamma,iteration,norm)
+
+
+def _wave_numbers(waves):
+    values = np.asarray(waves,dtype=float)
+    if (values.ndim!=1 or not len(values) or not np.isfinite(values).all()
+            or len(set(values))!=len(values)):
+        raise ValueError('Distinct finite wave numbers required.')
+    return tuple(float(wave) for wave in values)
+
+
+def frequency_waves(gap,q,widths,omega,gamma,waves,polar=8,azimuths=16,angular_batch=None):
+    """Share one Born equilibrium; retain the implicit vertex at every wave."""
+    waves = _wave_numbers(waves)
+    background = frequency(gap,q,widths,omega,gamma,0.,polar,azimuths,angular_batch)
+    gap,q,widths = [np.asarray(v,dtype=float) for v in (gap,q,widths)]
+    mu,vy,weight,angular_batch = _angular_rule(len(gap),polar,azimuths,angular_batch)
+    result = {}
+    for wave in waves:
+        if wave==0:
+            result[wave] = background
+        else:
+            values = _bare(gap,q,widths,omega,background['sigma'],wave,mu,vy,weight,angular_batch)
+            result[wave] = _frequency_response(values,background['sigma'].copy(),gamma,
+                                              background['iterations'],background['residual'])
+    return result
+
+
+def _empty_response(n):
+    return dict(gap=np.zeros(n),gap_tangent=np.zeros((n,3*n-1)),
+        phase=np.zeros((n,3*n-1)),jx=np.zeros((n+1,3*n-1)),
+        jy=np.zeros((n,3*n-1)),current=np.zeros(n),born_residual=0.)
+
+
+def _add_frequency(result,response,gap,bulk,omega,weight):
+    n = len(gap)
+    result['gap']+=weight*(gap/np.hypot(omega,bulk)-response['mean'][0].real)
+    result['gap_tangent']-=weight*response['response'][0].real
+    result['gap_tangent'][:,:n]+=weight*np.eye(n)/np.hypot(omega,bulk)
+    for name in ['phase','jx','jy','current']:result[name]+=weight*response[name]
+    result['born_residual']=max(result['born_residual'],response['residual'])
+
+
+def _matsubara_rule(rule,ratio,bulk):
+    nodes,weights=[np.asarray(v,dtype=float) for v in rule]
+    if (nodes.ndim!=1 or not len(nodes) or weights.shape!=nodes.shape
+        or not np.isfinite([nodes,weights]).all() or min(nodes)<0 or min(weights)<=0
+        or not 0<ratio<1 or not np.isfinite(bulk) or bulk<=0):
+        raise ValueError('Positive Matsubara rule and superconducting temperature required.')
+    return nodes,weights
 
 
 def evaluate(gap,q,widths,ratio,gamma,rule,bulk,wave=0.,polar=8,azimuths=16,angular_batch=None):
@@ -233,21 +291,29 @@ def evaluate(gap,q,widths,ratio,gamma,rule,bulk,wave=0.,polar=8,azimuths=16,angu
 
     rule contains discrete frequency indices and weights (not energies).
     """
-    nodes,weights=[np.asarray(v,dtype=float) for v in rule]
-    if (nodes.ndim!=1 or not len(nodes) or weights.shape!=nodes.shape
-        or not np.isfinite([nodes,weights]).all() or min(nodes)<0 or min(weights)<=0
-        or not 0<ratio<1 or not np.isfinite(bulk) or bulk<=0):
-        raise ValueError('Positive Matsubara rule and superconducting temperature required.')
+    nodes,weights = _matsubara_rule(rule,ratio,bulk)
     gap=np.asarray(gap,dtype=float);n=len(gap);factor=2*ratio*np.exp(.5772156649015329)
-    result=dict(gap=np.zeros(n),gap_tangent=np.zeros((n,3*n-1)),
-        phase=np.zeros((n,3*n-1)),jx=np.zeros((n+1,3*n-1)),
-        jy=np.zeros((n,3*n-1)),current=np.zeros(n),born_residual=0.)
+    result=_empty_response(n)
     for node,weight in zip(nodes,weights):
         omega=factor*(node+.5);w=factor*weight
         r=frequency(gap,q,widths,omega,gamma,wave,polar,azimuths,angular_batch)
-        result['gap']+=w*(gap/np.hypot(omega,bulk)-r['mean'][0].real)
-        result['gap_tangent']-=w*r['response'][0].real
-        result['gap_tangent'][:,:n]+=w*np.eye(n)/np.hypot(omega,bulk)
-        for name in ['phase','jx','jy','current']:result[name]+=w*r[name]
-        result['born_residual']=max(result['born_residual'],r['residual'])
+        _add_frequency(result,r,gap,bulk,omega,w)
     return result
+
+
+def evaluate_waves(gap,q,widths,ratio,gamma,rule,bulk,waves,polar=8,azimuths=16,angular_batch=None):
+    """Stream frequencies with one Born solve shared by the requested waves.
+
+    Nothing persists across profiles, rules or calls. Storage grows with the
+    requested output waves, not with frequencies or all angular trajectories.
+    """
+    waves = _wave_numbers(waves)
+    nodes,weights = _matsubara_rule(rule,ratio,bulk)
+    gap=np.asarray(gap,dtype=float);factor=2*ratio*np.exp(.5772156649015329)
+    results={wave:_empty_response(len(gap)) for wave in waves}
+    for node,weight in zip(nodes,weights):
+        omega=factor*(node+.5)
+        responses=frequency_waves(gap,q,widths,omega,gamma,waves,polar,azimuths,angular_batch)
+        for wave,response in responses.items():
+            _add_frequency(results[wave],response,gap,bulk,omega,factor*weight)
+    return results
