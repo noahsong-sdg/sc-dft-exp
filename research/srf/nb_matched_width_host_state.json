@@ -1,0 +1,11 @@
+{
+  "evidence": "Direct ioreg lid-state observations and macOS pmset sleep log inspected locally.",
+  "earlier_lid_closed": true,
+  "later_lid_open": true,
+  "repeated_maintenance_sleep_on_battery": true,
+  "resource_conclusion": "Two commands timed out while the laptop was not continuously available; elapsed durations are not pure compute benchmarks.",
+  "recovery": "Retry only after lid reopened; command-scoped idle-sleep assertion, permanent power settings unchanged.",
+  "charged_continuous_seconds": 5205.868336375803,
+  "remaining_seconds_at_recovery": 5594.131663624197,
+  "privacy": "Raw host activity timestamps are retained outside the repository and are not published."
+}
