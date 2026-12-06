@@ -1,0 +1,30 @@
+{
+  "authorization": "User: go, following proposed finer-resolution check of existing low-temperature scattering point",
+  "new_allocation_seconds": 3000,
+  "preserved_original_remaining_seconds": 38.01026082597673,
+  "preserved_near_tc_hour_remaining_seconds": 455.673311249353,
+  "preserved_256_remaining_seconds": 1071.564477625303,
+  "question": "Does the existing strongly-scattered Nb unstable endpoint survive halving spatial cell widths, and what does the full calculation cost?",
+  "protocol": {
+    "ell_over_xi0": 1,
+    "qs": 1.82,
+    "cells": 64,
+    "depth": 10,
+    "polar": 24,
+    "azimuths": 48,
+    "exact_prefix": 8,
+    "cutoff": 8192,
+    "seed": "nb_scattering_joint_ell1.json",
+    "waves": [
+      0.125
+    ]
+  },
+  "cheaper_alternative": "Reuse32cell states and existing GL/Fourier controls; neither qualifies low-temperature transport widths. First reconverge the unstable endpoint; skip finite waves if uniform mode is negative.",
+  "acceptance": "Completed independently reconverged background<2e-8, qualified work-weighted eigenpair; compare state field and mode, not accepted Bsh. Verify source and seed hashes. Any evaluated finite wave must meet existing Ward threshold1e-8.",
+  "cost": "Unknown at64cells;32cell baseline full evaluations took157s. Stop at2990s continuous or existing resource guard. Add matched clean control only if measured cost and remaining allocation support it.",
+  "status": "complete; negative endpoint survives refinement; no critical-field acceptance",
+  "resource_status": "PASS",
+  "scattered_charged_seconds": 2273.221520166844,
+  "remaining_new_seconds": 726.7784798331559,
+  "clean_control": "Not run: 726.78s remaining is insufficient for a defensible positive-state clean control with a finite-wave check."
+}

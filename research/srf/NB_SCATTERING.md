@@ -2,7 +2,7 @@
 
 Question: at fixed intrinsic clean kappa0=0.73109236 and T/Tc=0.2, how does uniform nonmagnetic scattering change the ideal Meissner stability limit? This isolates the low-kappa, intermediate-mean-free-path regime left open in Table I of [Kubo, PRAB29 L111201, 17 November2026](https://journals.aps.org/prab/abstract/10.1103/2hv4-v8wf). It does not optimize a coating or predict an RF quench field.
 
-Follow-up: [the256-cell spatial GL control](SPATIAL_GL_PILOT.md) recovers the qualitative GL signs after transport-scale refinement. Quantitative mode convergence remains open; next test the existing low-temperature scattering point at finer cell width before extending the curve or interpreting a wavelength contrast.
+Follow-up: [the64-cell low-temperature pilot](LOW_T_RESOLUTION.md) retains the ell/xi0=1 negative uniform mode at Qs=1.82; field shifts by-.641mT. Cost37.89min /116MiB. This is endpoint robustness, not validated Bsh suppression. Next obtain matched clean/scattered64-cell crossing controls before extending the curve. The [256-cell GL control](SPATIAL_GL_PILOT.md) remains qualitatively recovered but quantitatively unconverged.
 
 ## Observed first curve
 
