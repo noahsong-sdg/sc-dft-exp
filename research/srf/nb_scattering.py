@@ -16,7 +16,7 @@ import time
 import numpy as np
 
 from bcs_reference import free_energy_field_ratio, matsubara_field_ratio
-from born_cell import evaluate
+from born_cell import evaluate, evaluate_waves
 from cell_stack import Background, finite_wave_matrix
 from exploratory_map import eigen_record
 from stability import KAPPA, bulk_gap, matsubara_rule
@@ -27,15 +27,16 @@ BC0 = .2
 RATIO = .2
 
 
-def configuration(ell, cells, depth):
+def configuration(ell, cells, depth, ratio=RATIO):
     if (not (math.isinf(ell) and ell > 0) and (not math.isfinite(ell) or ell <= 0)
-            or cells < 4 or not math.isfinite(depth) or depth <= 0):
-        raise ValueError('Positive mean free path/domain and >=4 cells required')
+            or cells < 4 or not math.isfinite(depth) or depth <= 0
+            or not math.isfinite(ratio) or not 0 < ratio < 1):
+        raise ValueError('Positive mean free path/domain, 0<T/Tc<1 and >=4 cells required')
     edges = depth*np.expm1(2*np.linspace(0, 1, cells+1))/np.expm1(2)
     return dict(gamma=0. if math.isinf(ell) else math.pi/(2*ell),
                 ell_over_xi=None if math.isinf(ell) else ell,
                 ell_nm=None if math.isinf(ell) else ell*XI_NM,
-                kappa_clean=KAPPA, ratio=RATIO, bc0_tesla=BC0,
+                kappa_clean=KAPPA, ratio=ratio, bc0_tesla=BC0,
                 xi0_nm=XI_NM), np.diff(edges)
 
 
@@ -67,6 +68,9 @@ def main():
     parser.add_argument('--qs', type=float, nargs='+', required=True)
     parser.add_argument('--waves', type=float, nargs='+',
                         default=[.00390625, .125, .5, 1., 2., 4.])
+    parser.add_argument('--ratio', type=float, default=RATIO, help='Temperature T/Tc')
+    parser.add_argument('--joint-waves', action='store_true',
+                        help='Share Born equilibria and record all requested wave probes')
     parser.add_argument('--uniform-only', action='store_true',
                         help='Save equilibrium and uniform stability without finite-wave qualification')
     parser.add_argument('--cells', type=int, default=24)
@@ -83,9 +87,11 @@ def main():
     if (not np.isfinite(args.qs).all() or min(args.qs) <= 0 or
             not np.isfinite(args.waves).all() or min(args.waves) <= 0):
         raise ValueError('Positive finite surface momenta and nonzero wave probes required')
-    settings, h = configuration(math.inf if args.clean else args.ell, args.cells, args.depth)
+    if args.joint_waves and len(set(args.waves)) != len(args.waves):
+        raise ValueError('Distinct wave probes required for joint evaluation')
+    settings, h = configuration(math.inf if args.clean else args.ell, args.cells, args.depth, args.ratio)
     rule = matsubara_rule(args.exact_prefix, args.cutoff, 6)
-    bulk = bulk_gap(RATIO)
+    bulk = bulk_gap(args.ratio)
     coefficient = math.sqrt(6)/(math.pi*KAPPA**2)
     field_scale = math.pi*KAPPA/math.sqrt(6)*BC0
     beta = math.pi/(2*math.sqrt(6)*coefficient)
@@ -101,9 +107,10 @@ def main():
                settings=dict(settings, cells=args.cells, depth=args.depth, polar=args.polar,
                              azimuths=args.azimuths, frequency_nodes=rule[0].tolist(),
                              frequency_weights=rule[1].tolist(), requested_qs=args.qs,
-                             requested_waves=args.waves, workers=1, blas_threads=1),
-               bc_temperature_over_bc0=free_energy_field_ratio(RATIO, bulk),
-               independent_bc_temperature_over_bc0=matsubara_field_ratio(RATIO, bulk),
+                             requested_waves=args.waves, joint_waves=args.joint_waves,
+                             workers=1, blas_threads=1),
+               bc_temperature_over_bc0=free_energy_field_ratio(args.ratio, bulk),
+               independent_bc_temperature_over_bc0=matsubara_field_ratio(args.ratio, bulk),
                cases=[], status='running')
     def save():
         out.update(wall_seconds=time.monotonic()-started,
@@ -112,7 +119,7 @@ def main():
     case = None
     def transport(gap, q, wave):
         tick = time.monotonic()
-        result = evaluate(gap, q, h, RATIO, settings['gamma'], rule, bulk,
+        result = evaluate(gap, q, h, args.ratio, settings['gamma'], rule, bulk,
                           wave, args.polar, args.azimuths)
         case['evaluations'].append(dict(wave=wave, seconds=time.monotonic()-tick,
                                         born_residual=result['born_residual']))
@@ -138,8 +145,17 @@ def main():
             case['uniform'] = eigen_record(model.zero_wave(p), model.work_weights())
             save()
             if case['uniform']['lowest_real'] > 0 and not args.uniform_only:
+                shared = None
+                if args.joint_waves:
+                    tick = time.monotonic()
+                    shared = evaluate_waves(p['gap'], p['potential'], h, args.ratio,
+                        settings['gamma'], rule, bulk, args.waves, args.polar, args.azimuths)
+                    case['evaluations'].append(dict(waves=args.waves,
+                        seconds=time.monotonic()-tick,
+                        born_residual=max(r['born_residual'] for r in shared.values())))
+                    save()
                 for wave in args.waves:
-                    r = transport(p['gap'], p['potential'], wave)
+                    r = shared[wave] if shared is not None else transport(p['gap'], p['potential'], wave)
                     record = eigen_record(finite_wave_matrix(r, h, wave, coefficient), wave_weights)
                     ward = np.diff(r['jx'], axis=0)/h[:, None]-wave*r['jy']-2*math.sqrt(6)/math.pi*p['gap'][:, None]*r['phase']
                     record.update(wave=wave, ward_defect=float(np.max(abs(ward))))
@@ -148,7 +164,7 @@ def main():
                     case['modes'].append(record)
                     save()
                     print('MODE', qs, wave, record['lowest_real'], flush=True)
-                    if record['lowest_real'] < 0:
+                    if record['lowest_real'] < 0 and shared is None:
                         break
             case['status'] = 'sampled_negative' if min(
                 m['lowest_real'] for m in [case['uniform'], *case['modes']]) < 0 else (

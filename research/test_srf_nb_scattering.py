@@ -36,25 +36,43 @@ class NbScatteringTests(unittest.TestCase):
             seed = Path(temporary)/'seed.json'
             seed.write_text(json.dumps(dict(widths=[[1.]*4], gap=[1.]*4,
                                            potential=[.2]*4, history=[1e-12])))
-            for uniform_only in [False, True]:
-                path = Path(temporary)/f'{uniform_only}.json'
+            def shared_response(gap, q, h, ratio, gamma, rule, bulk, waves, *angles):
+                self.assertEqual(ratio, .6)
+                return {wave: response(gap) for wave in waves}
+            for uniform_only, joint in [(False, False), (True, False), (False, True), (True, True)]:
+                path = Path(temporary)/f'{uniform_only}_{joint}.json'
                 argv = ['experiment', '--clean', '--qs', '1.5', '--cells', '4',
                         '--seed', str(seed), '--waves', '.125', '--output', str(path)]
                 if uniform_only:
                     argv.append('--uniform-only')
+                if joint:
+                    argv.extend(['--joint-waves', '--ratio', '.6', '--waves', '.125', '.5'])
                 with patch.object(sys, 'argv', argv), patch.object(study, 'Background', Model), \
                      patch.object(study, 'evaluate', side_effect=response) as transport, \
+                     patch.object(study, 'evaluate_waves', side_effect=shared_response) as shared, \
                      patch.object(study, 'finite_wave_matrix', return_value=np.eye(1)), \
-                     patch.object(study, 'eigen_record', return_value={'lowest_real': .1}):
+                     patch.object(study, 'eigen_record', side_effect=[{'lowest_real': .1},
+                         {'lowest_real': -.1 if joint else .1}, {'lowest_real': .2}]):
                     study.main()
                 result = json.loads(path.read_text())
                 case = result['cases'][0]
                 self.assertEqual(result['status'], 'complete')
                 self.assertTrue(case['background_qualified'])
-                self.assertEqual(transport.call_count, 0 if uniform_only else 1)
-                self.assertEqual(len(case['modes']), 0 if uniform_only else 1)
+                self.assertEqual(transport.call_count, 0 if uniform_only or joint else 1)
+                self.assertEqual(shared.call_count, int(joint and not uniform_only))
+                self.assertEqual(result['settings']['ratio'], .6 if joint else .2)
+                self.assertEqual(result['settings']['joint_waves'], joint)
+                self.assertEqual(len(case['modes']), 0 if uniform_only else (2 if joint else 1))
                 self.assertEqual(case['status'], 'uniform_positive_unprobed' if uniform_only
-                                 else 'sampled_positive')
+                                 else ('sampled_negative' if joint else 'sampled_positive'))
+
+    def test_duplicate_joint_waves_fail_before_loading_a_seed(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            argv = ['experiment', '--clean', '--qs', '1.5', '--joint-waves',
+                    '--waves', '.125', '.125', '--seed', '/missing/seed.json',
+                    '--output', str(Path(temporary)/'result.json')]
+            with patch.object(sys, 'argv', argv), self.assertRaisesRegex(ValueError, 'Distinct'):
+                study.main()
 
     def test_scattering_does_not_rescale_clean_material(self):
         for ell in [math.inf, 10., 3., 1.]:
@@ -66,6 +84,17 @@ class NbScatteringTests(unittest.TestCase):
             self.assertGreater(min(h), 0.)
         with self.assertRaises(ValueError):
             configuration(0., 24, 8.)
+
+    def test_temperature_changes_only_the_requested_material_temperature(self):
+        original, h = configuration(1., 8, 10.)
+        changed, new_h = configuration(1., 8, 10., .6)
+        self.assertEqual(changed['ratio'], .6)
+        np.testing.assert_array_equal(h, new_h)
+        changed['ratio'] = original['ratio']
+        self.assertEqual(changed, original)
+        for ratio in [0., 1., -.1, np.nan, np.inf]:
+            with self.assertRaises(ValueError):
+                configuration(1., 8, 10., ratio)
 
     def test_preexisting_nb_seed_is_only_an_interpolated_guess(self):
         old = dict(widths=[[1., 1.]], gap=[.8, 1.], potential=[.6, .2], history=[1e-10])
