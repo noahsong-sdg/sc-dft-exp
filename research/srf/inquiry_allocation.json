@@ -335,9 +335,146 @@
         "continuous_deadline_s": 1800,
         "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
       }
+    },
+    {
+      "phase": "B",
+      "receipt": {
+        "status": "FAIL",
+        "error": "RuntimeError: Host memory pressure not normal",
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "research/srf/nb_scattering.py",
+          "--ell",
+          "1",
+          "--qs",
+          "1.783",
+          "1.784",
+          "--cells",
+          "64",
+          "--depth",
+          "10",
+          "--polar",
+          "24",
+          "--azimuths",
+          "48",
+          "--uniform-only",
+          "--seed",
+          "research/srf/inquiry_ell1_nearfold_quiet.json",
+          "--output",
+          "research/srf/inquiry_ell1_angular_bracket.json"
+        ],
+        "cwd": "/Users/noahs/Developer/sc-dft-exp",
+        "wall_s": 670.7104302076623,
+        "exit": -15,
+        "max_individual_descendant_rss_bytes": 1212416,
+        "sampled_peak_group_rss_bytes": 121487360,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 3000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "B",
+      "receipt": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "research/srf/nb_scattering.py",
+          "--ell",
+          "1",
+          "--qs",
+          "1.783",
+          "1.784",
+          "--cells",
+          "64",
+          "--depth",
+          "10",
+          "--polar",
+          "24",
+          "--azimuths",
+          "48",
+          "--uniform-only",
+          "--seed",
+          "research/srf/inquiry_ell1_angular_bracket.json",
+          "--seed-iterate",
+          "--output",
+          "research/srf/inquiry_ell1_angular_bracket_resumed.json"
+        ],
+        "cwd": "/Users/noahs/Developer/sc-dft-exp",
+        "wall_s": 2622.8852126672864,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 120668160,
+        "sampled_peak_group_rss_bytes": 123715584,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 3000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "B",
+      "receipt": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "/tmp/srf-inquiry/quiet_waves.py"
+        ],
+        "cwd": "/Users/noahs/Developer/sc-dft-exp",
+        "wall_s": 2150.6626222496852,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 135331840,
+        "sampled_peak_group_rss_bytes": 138346496,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 3000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "B",
+      "receipt": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "/tmp/srf-inquiry/quiet_waves.py"
+        ],
+        "cwd": "/Users/noahs/Developer/sc-dft-exp",
+        "wall_s": 1062.8709754589945,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 123748352,
+        "sampled_peak_group_rss_bytes": 126828544,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 1800,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
     }
   ],
-  "charged_seconds": 5924.839198000729,
-  "remaining_seconds": 80475.16080199927,
-  "status": "B near-collapse background and three-wavelength screen complete; all sampled modes positive, uniform lowest; global first-loss and angular qualification remain open"
+  "charged_seconds": 12431.968438584358,
+  "remaining_seconds": 73968.03156141564,
+  "status": "B angular control and uniform crossing bracket complete; seven positive lower-end modes, closest long-wave ordering checked at both endpoints; continuous global/continuum qualification open"
 }

@@ -1,39 +1,39 @@
-# Near-collapse first-loss comparison
+# Near-collapse angular control and uniform crossing bracket
 
-Deliverable B of the [end-to-end plan](../INQUIRY_PLAN.md). **The background and three-wavelength screen are complete; all sampled modes remain positive, with the uniform mode lowest.** This is not a global superheating field or a completed bulk/coating inquiry.
+Deliverable B of the [end-to-end plan](../INQUIRY_PLAN.md). **The three-wave result survives 16×32 → 24×48 angles.** All seven sampled finite-wave modes are positive at the lower endpoint; uniform remains below the two closest tested long-wave modes at both endpoints. This supports a uniform-limited interpretation of the sampled sector, not an accepted global Bsh or completion of the bulk/coating inquiry.
 
-## Scientific result
+## Matched angular comparison
 
-The [reconverged background](inquiry_ell1_nearfold_quiet.json) has T/Tc=.2, ell/xi0=1, Qs=1.783, 64 graded cells to 10 xi0, 16×32 angles and the full 68-node frequency rule. Field is **242.129264 mT**, background residual 8.87e-14 and field slope +0.240088 mT per Qs. The older 24×48-angle state supplied only an initial guess; equilibrium was independently reconverged. This exploratory angular rule does not replace the unfinished 24×48 control.
+T/Tc=.2, ell/xi0=1, Qs=1.783; 64 graded cells to 10 xi0 and the same full 68-node frequency rule. Every background was independently reconverged. Lowest work-weighted eigenvalues:
 
-The [shared-response comparison](inquiry_ell1_nearfold_quiet_waves_resumed.json) reproduces the saved uniform operator/eigenvalue at the identical inputs. Uniform lowest eigenvalue is **+2.74800265e-5**.
+| k xi0 | 16×32 | 24×48 | Observed change |
+|---|---:|---:|---:|
+| uniform | +2.7480027e-05 | +2.7451502e-05 | -0.1038% |
+| 0.03125 | +2.8511914e-05 | +2.8483416e-05 | -0.1000% |
+| 0.125 | +4.4998854e-05 | +4.4970734e-05 | -0.0625% |
+| 0.5 | +0.00048742536 | +0.00048740249 | -0.0047% |
 
-| k xi0 | Wavelength (µm, model xi0) | Lowest work-weighted eigenvalue |
-|---|---|---|
-| 0.03125 | 8.422858 | +2.85119145e-05 |
-| 0.125 | 2.105715 | +4.49988543e-05 |
-| 0.5 | 0.526429 | +0.000487425363 |
+[16×32 response](inquiry_ell1_nearfold_quiet_waves_resumed.json), [24×48 response](inquiry_ell1_angular_waves.json) and [reconverged backgrounds](inquiry_ell1_angular_bracket_resumed.json). Mode overlaps exceed .999999999999. Field changes from242.129263822 to242.129227942mT (−.000035880mT). The finite/uniform separations at the three matched waves change by at most .00248%. These are observed sensitivities on one spatial grid, **not accuracy/error bounds**. The earlier 32→64-cell scattered fold shift was about .5606mT, much larger.
 
-No sampled finite wavelength preempts the uniform mode at this state. The nearest competitor exceeds the uniform eigenvalue by 1.03188795e-06. These eigenvalues use one fixed discretization/work normalization; their raw differences are not physical field separations or error bounds. Work-conjugacy asymmetry <1.6e-16, eigen-residual <8.8e-15, Born residual <4.71e-12 and Ward defect <5.51e-13. Such checks verify algebra/conservation, not continuum accuracy.
+## Crossing and broader wave window
 
-The [lower-state replay](EXACT_REUSE.md) was positive at seven finite waves with 24×48 angles, Qs=1.76, B=242.029947 mT. That wider band cannot qualify the new state. A global first-loss bracket and angular/continuum controls remain open.
+| Qs | Field (mT) | Uniform eigenvalue | Equilibrium residual |
+|---|---:|---:|---:|
+| 1.783 | 242.129227942 | +2.74515023e-5 | 9.34e-14 |
+| 1.784 | 242.129290384 | −1.31414360e-5 | 3.36e-13 |
 
-## Memory diagnosis and actual cost
+This brackets a **uniform zero in Qs**. Linear eigenvalue interpolation gives Qs≈1.783676263; field-slope interpolation gives1.783675996. These are guides, not certified roots. Slopes change sign across the interval, so endpoint fields do not bound Bsh: the field maximum lies inside this turning branch.
 
-[Direct host evidence](inquiry_memory_reclaim.json) found 32 GiB RAM, about 8 GiB compressed memory and 4.6 GiB used swap initially. A verified idle OrbStack service occupied about 1 GiB: zero running/paused containers, no Linux/Kubernetes machines and no active build history entries. Graceful `orbctl stop` preserved all containers, images, volumes and configuration. Unused memory rose from approximately 329 to 1,361 MiB. This reversible release of an identified idle allocation avoids changing active work or purging global caches; snapshot differences include ordinary host variation.
+At the positive endpoint, kxi0=.00390625,.03125,.125,.5,1,2,4 all have positive eigenvalues. The additional k=.00390625,1,2,4 values are +2.74658666e-5,+.00240043117,+.00443252505,+.00241015557, respectively. They extend the searched band; only the original three finite probes have this matched angular control. No continuous-k or high-k-tail bound follows.
 
-The larger observed pressure surges coincided with unrelated renderers: roughly 8.8–9.6 GiB footprints, an 8.36 GiB GPU system-memory allocation in use and wired memory rising from about 3.7 to 11 GiB. These measurements overlap and must not be added. The batches finished naturally; Brave, renderers and other work were never stopped, paused or limited. This identifies the observed surges, not every historical interruption. Stopping the idle VM service cannot prevent future large renders from causing pressure.
+The [upper-endpoint response](inquiry_ell1_upper_waves.json) gives −1.31271007e-5 at k=.00390625 and −1.21117627e-5 at k=.03125. Their separations above uniform remain +1.43352e-8 and +1.02967e-6 (lower endpoint: +1.43642e-8 and +1.03191e-6). Thus no ordering reversal is observed. All three zeros share the Qs bracket; tiny interpolated root separations are not resolved crossing-order bounds. Untested waves, reentrant crossings and continuum sensitivity remain qualification questions.
 
-One worker/BLAS thread and the unchanged guard gave: [background](inquiry_ell1_nearfold_quiet_receipt.json) 897.04 s/119.42 MiB peak group RSS; [successful response](inquiry_ell1_nearfold_quiet_waves_resumed_receipt.json) 517.55 s/121.48 MiB. The [75.38 s restart](inquiry_ell1_nearfold_reclaimed_receipt.json) and [405.47 s response](inquiry_ell1_nearfold_quiet_waves_receipt.json) were pressure-stopped. Their raw `running` statuses are stale; receipts govern. All failures are preserved/charged, admission waits separate. No source changes were needed for this resumption.
+## Cost, verification and decision
 
-## Recovery fix and verification
+No source changes or new continuation/admission machinery. Reused the existing driver and embedded shared-response protocol, retaining the full Born vertex. Runtime assertions passed for exact inputs/rule, uniform replay, equilibrium, work-conjugate eigensystems and Ward closure (<5.51e-13). Artifact/source-hash, receipt and allocation checks plus final CI are reported in [PR27](https://github.com/noahsong-sdg/sc-dft-exp/pull/27). Historical coating `FIRST_LOSS.md` is unchanged.
 
-Earlier, `nb_scattering -> Background.solve -> transport -> save` retained accepted Newton states only in memory: logs survived interruption, restart progress did not. The existing focused fix atomically saves copied, explicitly unqualified iterates. `--seed-iterate` permits only fresh reconvergence; ordinary seeds remain qualified and legacy files without iterates are rejected. This preserves equations/defaults without a continuation framework, stale spectra or weaker guard. Regression tests cover recovery, observer isolation and stale data.
+[Background pair](inquiry_ell1_angular_bracket_resumed_receipt.json):43.71min/117.98MiB peak group RSS. [Seven-wave response](inquiry_ell1_angular_waves_receipt.json):35.84min/131.94MiB. [Upper response](inquiry_ell1_upper_waves_receipt.json):17.71min/120.95MiB. The [initial attempt](inquiry_ell1_angular_bracket_receipt.json) was pressure-stopped after11.18min when an unrelated renderer used about8.7GiB; its stale raw `running` status is not qualification. Its unqualified iterate was only a restart guess. The retry and responses passed the unchanged guard; Brave/unrelated work were untouched. All attempts are preserved/charged; admission waits are separate.
 
-Source CI at99524b8 passed 1,335 tests (10 skipped), native fixtures and moment replay. This response's runtime assertions verify input/rule consistency, uniform replay, residual, spectrum and Ward closure. Embedded protocols/hashes and receipts support replay; final artifact/ledger checks and commit CI are reported in the PR. Historical coating `FIRST_LOSS.md` is unchanged.
+Continue toward the planned contrasting-temperature/reference comparison rather than finer Qs refinement here. This establishes a stronger low-temperature anchor, not a physical mechanism transition or publication result. The near-Tc GL sampled field split is only~20ppm; prioritize consequential approximation/disorder effects. Global/continuum and independent physical qualification, manuscript and original coupled coating gates remain open.
 
-## Decision and next decisive work
-
-Continue: the next decisive work is angular qualification, a branch-connected first-loss bracket and justified wave-window search, then the contrasting temperature anchor if valuable. This supports a uniform-like limiting sector among the tested competitors, not a mechanism transition. Avoid a dense map or optimization layer. The near-Tc GL sampled field split is only~20ppm; prioritize consequential physics over certifying that tiny difference.
-
-[Allocation](inquiry_allocation.json): 5924.84 s charged of the prospective 24 h ceiling, including failures; 80475.16 s (22.35 h) remain. All historical balances are unchanged. Global/continuum first-loss, substantive novelty qualification, manuscript and original coupled coating gates remain open.
+[Allocation](inquiry_allocation.json):12431.97s charged, 73968.03s (20.55h) remain of the prospective24h ceiling. Historical balances are unchanged.
