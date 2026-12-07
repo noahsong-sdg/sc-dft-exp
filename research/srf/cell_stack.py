@@ -53,10 +53,11 @@ class Background:
         return np.r_[rg,maxwell],np.vstack([jg,jac]),dict(gap=gap.copy(),potential=potential.copy(),
             magnetic=magnetic,responses=responses,surface_q=surface_q)
 
-    def solve(self,surface_q,seed,tolerance=2e-8):
+    def solve(self,surface_q,seed,tolerance=2e-8,progress=None):
         state=np.array(seed,dtype=float);history=[];values=self.assemble(state,surface_q)
         for _ in range(18):
             residual,jac,profile=values;norm=float(max(abs(residual)));history.append(norm)
+            if progress is not None:progress(state.copy(),tuple(history))
             if norm<tolerance:
                 profile.update(state=state,history=history,jacobian=jac.copy());return profile
             step=np.linalg.solve(jac,-residual)

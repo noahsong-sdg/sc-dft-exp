@@ -28,6 +28,22 @@ class CellStackTests(unittest.TestCase):
         def nb(gap,q,k):return born.evaluate(gap,q,hs,.2,0.,rule,1.,k,4,8)
         return coupled.Stack(coat,nb,hc,hs,.5,.2,.1)
 
+    def test_interrupted_progress_recovers_an_accepted_state_without_aliasing(self):
+        model=self.model();seed=np.r_[np.ones(6),np.zeros(6)]
+        expected=model.solve(.2,seed);saved=[]
+        def observe(state,history):
+            saved.append((state.copy(),history))
+            state[:]=-999.  # The observer cannot mutate the live Newton state.
+            if len(history)==2:raise InterruptedError('simulated interruption')
+        with self.assertRaises(InterruptedError):model.solve(.2,seed,progress=observe)
+        state,history=saved[-1]
+        self.assertIsInstance(history,tuple)
+        residual=model.assemble(state,.2)[0]
+        self.assertAlmostEqual(max(abs(residual)),history[-1])
+        self.assertLess(history[-1],history[0])
+        recovered=model.solve(.2,state)
+        np.testing.assert_allclose(recovered['state'],expected['state'],atol=2e-9,rtol=2e-9)
+
     def test_interface_and_full_implicit_jacobian(self):
         model=self.model();state=np.r_[[.8,.85,.9,.9,.95,.99],[.4,.35,.3,.25,.12,.03]]
         _,jac,profile=model.assemble(state,.45);eps=1e-5

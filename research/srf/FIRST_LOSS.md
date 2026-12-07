@@ -1,34 +1,23 @@
-# First-loss candidates: wave extension and resolution controls
+# First-loss inquiry: scientific decision and execution
 
-**Decision: continue to independent physical validation: the selected 59.8 mT tested-state separation survives the completed separate controls.** At 1.85 K the baseline 250 nm, doubled-scattering stack changes sign on its Nb long-wave branch between **544.8 and 545.1 mT**; the matching bulk coating changes sign in its sampled interior wave band between **475 and 485 mT**. These are finite-grid, selected-sector crossing candidates, not globally minimized or continuum-converged superheating fields.
+This is Deliverable B of the [end-to-end plan](../INQUIRY_PLAN.md), not an accepted global superheating field.
 
-The next independent homogeneous threshold benchmark is now complete; see [its matched-limit result and remaining spatial gate](BULK_THRESHOLD.md). It does not promote these selected crossings to accepted global thresholds.
+The completed [full-rule lower-state comparison](EXACT_REUSE.md) is positive at seven sampled finite wavelengths and costs33min at about129MiB peak RSS. The next discriminating state is close to the64-cell scattered uniform-fold estimate, Qs~1.78366. Recompute equilibrium there, then compare the uniform mode with kxi0=.03125,.125,.5. The earlier wider lower-state band informs this economical screen; it does not qualify all wavelengths at the new state. Refine/expand only if the result justifies it.
 
-## Evidence that changes the decision
+## Value gate
 
-The stack's coupled uniform mode stays positive at 545.1 mT, while its Nb k→0+ sector is negative. The explicit kξ=.00390625 mode follows that endpoint: +.000322156 at 544.8 mT and −.000100310 at 545.1 mT. At 545.1 mT, kξ=.125 is still positive. The limiting sector permits no perturbed field through the ideal current-free insulator at nonzero k; it differs from the coupled uniform sector, whose interface field may vary. The calculated interface background is approximately 275 mT near this crossing.
+The saved `nb_gl_wave.json` sampled GL roots at kappa_GL=1.28499113 predict a uniform threshold B/Bc~1.21433758 and an earlier sampled finite-wave threshold~1.21431327. Their relative field separation is about2.00e-5 (0.002%,20ppm), not a numerical error bound or an exactly minimized GL threshold. Do not spend the campaign certifying this tiny field difference. A low-temperature mechanism change could still be scientifically informative, but its significance must be assessed separately from the much larger candidate disorder-dependent field contrast. No physical transition is established.
 
-For bulk coating, kξ=.5–1.1 probes are positive at 475 mT. At 485 mT, .648813 and .9 are negative, while .5, 1.3, 2.6 and 5.2 are positive. This identifies an interior finite-wave competitor rather than a uniform turning point. A continuous wave minimum and ordering among unsampled waves remain unproved. Separately, both stack layers remain positive at kξ=8,16,32 at the reused 539.596 mT state; this extends the previous window beyond kξ=4 without repeating completed kernels. It neither proves positivity beyond 32 nor repeats the high-wave window at the crossing.
+## Interrupted run and root-cause fix
 
-| System / isolated control | Field, mT | Selected wave eigenvalue |
-|---|---:|---:|
-| Stack baseline | 544.8 | +0.0003221560 |
-| Stack, 30/60 cells | 544.8 | +0.0001441193 |
-| Stack, 88 frequency nodes | 544.8 | +0.0003221560 |
-| Stack, doubled cutoff | 544.8 | +0.0003225087 |
-| Bulk baseline | 485.0 | -0.0014150452 |
-| Bulk, 48 cells | 485.0 | -0.0019508828 |
-| Bulk, 88 frequency nodes | 485.0 | -0.0014150452 |
-| Bulk, doubled cutoff | 485.0 | -0.0014145110 |
+The first Qs1.783,64-cell,24×48-angle background was stopped by the unchanged host-pressure guard after1,766.05s. Sampled peak group RSS was124,239,872bytes (~118.48MiB); the receipt's killed leader `ru_maxrss` does not measure the scientific child's true peak. Three full evaluations finished (490.40,500.80,551.67s), but no qualified background or spectrum was returned. The raw JSON's `running` status is stale after termination; its [failure receipt](inquiry_ell1_nearfold_receipt.json) is authoritative. This is a resource interruption, not a negative physical result. Brave and unrelated workloads were not changed. The time is charged.
 
-Each control freshly solves at fixed field; identical reported fields are imposed, not zero field error. Across depth grids, eigenvalue sizes depend on coordinates: compare signs or relocalized crossings. Compression and cutoff are varied separately, with the bulk-gap calibration still using its shared 8192-frequency definition. Neither both-endpoint checks at every resolution nor joint convergence/error bounds are established. Earlier angular/domain witnesses retain their original scope.
+The execution path was `nb_scattering.main -> Background.solve -> transport/evaluate -> save`. Completed transport evaluations were saved, but accepted Newton states existed only inside `Background.solve` until convergence. Killing the process therefore lost the state needed to restart. In simple terms, the log survived but the useful work-in-progress did not.
 
-## Shared model, cost and reproduction
+The focused fix adds an optional accepted-state observer to `Background.solve`, passing a copied state and immutable residual history. The driver atomically saves only the latest iterate, explicitly unqualified. `--seed-iterate` permits that saved state only as an initial guess for a new solve; the normal seed path continues to reject unqualified data. Older interrupted files without an iterate are rejected rather than inventing recovery data. No Jacobian, cached spectrum or stale qualification is reused. This small local save is preferable to a new continuation framework or weakening the memory guard.
 
-Both coating calculations share conserving Born Gamma=6.1906426383, ell/xi=.2537372, weak-coupling material constants and clean London parameter 89 nm. Impurity renormalization is already included in the response; no second London-depth rescaling is applied. The substrate remains nonlocal clean Nb. Base resolution is 24/48 stack cells or 32 bulk cells, 16×32 angles and 68 compressed frequency nodes. No solver, tolerance, current convention or physical boundary equation changed. Bracketing profiles provide only initial guesses; each new field is independently equilibrated.
+The existing driver also now supports `--ratio` and opt-in `--joint-waves`, preserving its original temperature and single-wave defaults. Temperature reaches equilibrium, transport and both field normalizations consistently. Joint evaluation records all requested competitors even after an early negative witness.
 
-Charged numerical time is **173.51/180 minutes**, with **1.317 GiB** peak sampled study-group RSS (0.973 GiB for completed runs). Completed timed children report zero process swaps; interrupted child CPU/swap totals are unknown. One 36/72-cell stack attempt was pressure-stopped before equilibrium and supplies no sign. Its cost is charged, and fresh 120-second normal-pressure admission preceded the smaller retry. Brave and unrelated processes were untouched. Generated model outputs contain no third-party experimental inputs. `first_loss_receipt.json` includes exact embedded protocols/configurations, source and artifact hashes, geometry pin, guard receipts, diagnostic maxima, costs and replay instructions. The historical 118.22/120-minute map ledger remains separate.
+A retry uses64cells and16×32angles for a cheaper exploratory screen, with the same guard and recoverable iterates. It is a different angular rule and must not be relabelled as the interrupted24×48 control. It launches only after120s of normal pressure. If supported, compare the selected finite waves on that exact qualified state before investing in finer angular qualification.
 
-## What is needed for a publishable result
-
-Next match an independent bulk-threshold/energy reference in shared conventions, then jointly refine and minimize the critical sectors before expanding the thickness/disorder map. Measured pilots cost minutes per equilibrium/control on this Mac; the evidence does not support a reliable total cost to the original validated goal. Existing kernel, Ward, energy and static dirty-stiffness checks support components, not the full threshold. A matched finite-kappa bulk benchmark and candidate-mode energy test remain. [Lin–Gurevich](https://arxiv.org/html/1202.5513) gives an independent large-kappa reference, whose asymptotic threshold cannot simply be imposed on the present finite-kappa coating. Real Nb3Sn strong coupling, anisotropy, interface imperfections, defects and RF dynamics remain outside this ideal model. The full validated goal is open; Milestone 2 stays frozen and no pre-SRF archive is performed.
+Verification covers interruption/recovery from an accepted state, observer isolation from the live Newton state, persisted unqualified guesses and old files without recovery data; default/uniform/joint CLI paths; temperature/material separation; and pre-existing coupled Jacobian, current, fixed-field, failure and seed controls. Required final CI is recorded in the PR. The full scientific first-loss and continuum gates remain open.

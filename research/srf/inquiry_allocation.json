@@ -117,9 +117,51 @@
         "continuous_deadline_s": 3000,
         "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
       }
+    },
+    {
+      "phase": "B",
+      "receipt": {
+        "status": "FAIL",
+        "error": "RuntimeError: Host memory pressure not normal",
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "research/srf/nb_scattering.py",
+          "--ell",
+          "1",
+          "--qs",
+          "1.783",
+          "--cells",
+          "64",
+          "--depth",
+          "10",
+          "--polar",
+          "24",
+          "--azimuths",
+          "48",
+          "--uniform-only",
+          "--seed",
+          "research/srf/nb_scattering_width_ell1_lower.json",
+          "--output",
+          "research/srf/inquiry_ell1_nearfold.json"
+        ],
+        "cwd": "/Users/noahs/Developer/sc-dft-exp",
+        "wall_s": 1766.0519648753107,
+        "exit": -15,
+        "max_individual_descendant_rss_bytes": 1212416,
+        "sampled_peak_group_rss_bytes": 124239872,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 3000,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
     }
   ],
-  "charged_seconds": 2244.4695444162935,
-  "remaining_seconds": 84155.5304555837,
-  "status": "A complete; B near-fold background launched with 120s normal-pressure admission"
+  "charged_seconds": 4010.521509291604,
+  "remaining_seconds": 82389.4784907084,
+  "status": "B: near-fold equilibrium and competing first-loss modes"
 }

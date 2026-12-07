@@ -40,13 +40,16 @@ def configuration(ell, cells, depth, ratio=RATIO):
                 xi0_nm=XI_NM), np.diff(edges)
 
 
-def seed_state(data, widths):
+def seed_state(data, widths, use_iterate=False):
     cases = data.get('cases', [data])
+    if use_iterate:
+        cases = [c['last_iterate'] for c in cases if c.get('last_iterate')]
     qualified = [c for c in cases if c.get('history') and
-                 np.isfinite(c['history'][-1]) and c['history'][-1] < 2e-8
-                 and c.get('background_qualified', True)]
+                 np.isfinite(c['history'][-1]) and (use_iterate or (c['history'][-1] < 2e-8
+                 and c.get('background_qualified', True)))]
     if not qualified:
-        raise ValueError('Qualified saved background required as initial guess')
+        raise ValueError('Saved iterate required as initial guess' if use_iterate else
+                         'Qualified saved background required as initial guess')
     case = qualified[-1]
     old = np.asarray(case['widths'][0], dtype=float)
     gap = np.asarray(case['gap'], dtype=float)
@@ -80,6 +83,8 @@ def main():
     parser.add_argument('--exact-prefix', type=int, default=8)
     parser.add_argument('--cutoff', type=int, default=8192)
     parser.add_argument('--seed', type=Path, default=ROOT/'cell_nb_reference.json')
+    parser.add_argument('--seed-iterate', action='store_true',
+                        help='Use a saved unqualified Newton iterate only as an initial guess')
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
     if args.output.exists():
@@ -96,14 +101,15 @@ def main():
     field_scale = math.pi*KAPPA/math.sqrt(6)*BC0
     beta = math.pi/(2*math.sqrt(6)*coefficient)
     wave_weights = np.r_[h, np.full(len(h)-1, beta), h*beta]
-    seed = seed_state(json.loads(args.seed.read_text()), h)
+    seed = seed_state(json.loads(args.seed.read_text()), h, args.seed_iterate)
     sources = ['nb_scattering.py', 'born_cell.py', 'cell_stack.py', 'cell_film.py',
                'exploratory_map.py', 'stability.py', 'bcs_reference.py']
     started = time.monotonic()
     out = dict(scope=__doc__, protocol_python=Path(__file__).read_text(), command=sys.argv,
                source_sha256={n: hashlib.sha256((ROOT/n).read_bytes()).hexdigest() for n in sources},
                seed=dict(path=str(args.seed), sha256=hashlib.sha256(args.seed.read_bytes()).hexdigest(),
-                         role='Initial guess only; all new backgrounds independently reconverged'),
+                         role=('Unqualified saved iterate; reconvergence required' if args.seed_iterate else
+                               'Initial guess only; all new backgrounds independently reconverged')),
                settings=dict(settings, cells=args.cells, depth=args.depth, polar=args.polar,
                              azimuths=args.azimuths, frequency_nodes=rule[0].tolist(),
                              frequency_weights=rule[1].tolist(), requested_qs=args.qs,
@@ -115,8 +121,15 @@ def main():
     def save():
         out.update(wall_seconds=time.monotonic()-started,
                    peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
-        args.output.write_text(json.dumps(out, indent=2)+'\n')
+        temporary = args.output.with_name(args.output.name+'.tmp')
+        temporary.write_text(json.dumps(out, indent=2)+'\n')
+        temporary.replace(args.output)
     case = None
+    def record_iterate(state, history):
+        case['last_iterate'] = dict(gap=state[:len(h)].tolist(),
+            potential=state[len(h):].tolist(), widths=[h.tolist()], history=list(history),
+            background_qualified=False)
+        save()
     def transport(gap, q, wave):
         tick = time.monotonic()
         result = evaluate(gap, q, h, args.ratio, settings['gamma'], rule, bulk,
@@ -134,7 +147,8 @@ def main():
                         background_qualified=False)
             out['cases'].append(case)
             save()
-            p = model.solve(qs, seed)
+            p = model.solve(qs, seed, progress=record_iterate)
+            case.pop('last_iterate', None)
             seed = p['state']
             _, slope = model.branch_tangent(p)
             field = -p['magnetic'][0]*field_scale

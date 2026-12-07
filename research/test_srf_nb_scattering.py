@@ -19,7 +19,8 @@ class NbScatteringTests(unittest.TestCase):
         class Model:
             def __init__(self, layers):
                 self.n = len(layers[0][1])
-            def solve(self, q, seed):
+            def solve(self, q, seed, progress=None):
+                if progress is not None:progress(seed.copy(), (1e-12,))
                 return dict(state=seed, gap=seed[:self.n], potential=seed[self.n:],
                             magnetic=np.zeros(self.n+1), history=[1e-12])
             def branch_tangent(self, profile):
@@ -73,6 +74,46 @@ class NbScatteringTests(unittest.TestCase):
                     '--output', str(Path(temporary)/'result.json')]
             with patch.object(sys, 'argv', argv), self.assertRaisesRegex(ValueError, 'Distinct'):
                 study.main()
+
+    def test_driver_interruption_persists_an_unqualified_iterate(self):
+        class InterruptedModel:
+            def __init__(self,layers):pass
+            def solve(self,q,seed,progress=None):
+                progress(seed,(10.,))
+                trial=seed.copy();trial[0]=.7
+                progress(trial,(10.,1e-4))
+                raise InterruptedError('simulated pressure interruption')
+        with tempfile.TemporaryDirectory() as temporary:
+            seed=Path(temporary)/'seed.json';output=Path(temporary)/'output.json'
+            seed.write_text(json.dumps(dict(widths=[[1.]*4],gap=[1.]*4,
+                potential=[.2]*4,history=[1e-12])))
+            argv=['experiment','--clean','--qs','1.5','--cells','4',
+                  '--seed',str(seed),'--output',str(output)]
+            with patch.object(sys,'argv',argv), patch.object(study,'Background',InterruptedModel):
+                with self.assertRaises(InterruptedError):study.main()
+            saved=json.loads(output.read_text());case=saved['cases'][0]
+            self.assertEqual(saved['status'],'unresolved')
+            self.assertFalse(case['background_qualified'])
+            self.assertNotIn('uniform',case)
+            self.assertFalse(case['last_iterate']['background_qualified'])
+            self.assertEqual(case['last_iterate']['history'],[10.,1e-4])
+            self.assertEqual(seed_state(saved,np.array(case['last_iterate']['widths'][0]),use_iterate=True)[0],.7)
+            self.assertFalse(output.with_name(output.name+'.tmp').exists())
+
+    def test_saved_unqualified_iterate_is_an_explicit_guess_only(self):
+        iterate=dict(widths=[[1.,1.]],gap=[.8,1.],potential=[.6,.2],
+                     history=[10.,1e-4],background_qualified=False)
+        data=dict(cases=[dict(background_qualified=False,last_iterate=iterate)])
+        with self.assertRaisesRegex(ValueError,'Qualified'):
+            seed_state(data,np.ones(2))
+        np.testing.assert_allclose(seed_state(data,np.ones(2),use_iterate=True),[.8,1.,.6,.2])
+        self.assertFalse(iterate['background_qualified'])
+        # Pre-change interrupted artifacts have no iterate and cannot invent one.
+        with self.assertRaisesRegex(ValueError,'Saved iterate'):
+            seed_state(dict(cases=[dict(background_qualified=False)]),np.ones(2),use_iterate=True)
+        iterate['gap']=[np.nan,1.]
+        with self.assertRaisesRegex(ValueError,'Finite positive'):
+            seed_state(data,np.ones(2),use_iterate=True)
 
     def test_scattering_does_not_rescale_clean_material(self):
         for ell in [math.inf, 10., 3., 1.]:
