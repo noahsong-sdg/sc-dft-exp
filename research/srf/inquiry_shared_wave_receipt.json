@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "error": null,
+  "command": [
+    "/usr/bin/time",
+    "-l",
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+    "-u",
+    "/tmp/srf-inquiry/full_wave_replay.py"
+  ],
+  "cwd": "/Users/noahs/Developer/sc-dft-exp",
+  "wall_s": 1978.9712422499433,
+  "exit": 0,
+  "max_individual_descendant_rss_bytes": 135462912,
+  "sampled_peak_group_rss_bytes": 138346496,
+  "macos_ru_maxrss_units": "bytes",
+  "rss_sample_interval_s": 2,
+  "continuous_deadline_s": 3000,
+  "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+}

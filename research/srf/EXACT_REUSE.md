@@ -26,6 +26,23 @@ Use one BLAS thread and the repository environment. The original implementation 
 
 ## Verification scope
 
-The focused 23-test run covered `research.test_srf_born_waves`, `research.test_srf_born_cell` and `research.test_srf_born_batching`: all passed. Controls include independent RK4/Fourier limits, conserving response, accepted/rejected Newton trials, failure propagation and changed-profile isolation. The required final repository CI/native fixtures/moment replay gate remains to be recorded at the final commit.
+The focused 23-test run covered `research.test_srf_born_waves`, `research.test_srf_born_cell` and `research.test_srf_born_batching`: all passed. Controls include independent RK4/Fourier limits, conserving response, accepted/rejected Newton trials, failure propagation and changed-profile isolation. Full CI at source commit `4987ce61dcdf109412a798bd3b3aa321cd8da722` passed 1,330 tests (10 skipped), including required native fixtures and committed moment replay.
 
-The next gate is a full-frequency-rule replay, including the existing kxi0=.125 result and a broader seven-wave search at the same qualified background. That will price the scientific search. Neither a speedup nor positive sampled modes establishes the first-loss field.
+## Full-rule result — 7 December
+
+The [complete shared-wave replay](inquiry_shared_wave_replay.json), with its [guard receipt](inquiry_shared_wave_receipt.json), finished in 1,978.81 s (32.98 min), at129.03 MiB process peak RSS. The recorded pressure-guard wall time, which includes launch/cleanup, is charged in the allocation. It uses the original68-node frequency rule,64cells,24×48angles and seven finite waves plus the uniform response. The background residual is6.25e-11. The uniform mode and previously computed kxi0=.125 mode reproduce their saved values exactly. Current-conservation defects are below5.66e-13.
+
+|kxi0|Lowest work-weighted eigenvalue|
+|---:|---:|
+|0 (uniform)|+.0009870716155|
+|.00390625|+.0009870862291|
+|.03125|+.0009881292745|
+|.125|+.0010049474370|
+|.5|+.0014395414514|
+|1|+.0032214327974|
+|2|+.0047737259488|
+|4|+.0025212386712|
+
+All sampled sectors are positive at Qs=1.76, B=242.029947mT. This is a searched set at a lower state, not a global stability theorem or Bsh. The decline between k=2 and4 is another reason not to infer a global minimum from monotonicity. Small-k modes approach the uniform result consistently here; their tiny differences are not continuum error bounds.
+
+The exact-reuse cost gate passes: a complete seven-wave scattered search costs about33min on this Mac at this resolution, versus the earlier measured15.93min for one independently solved scattered finite wave. That is a practical campaign price, not a measured old-versus-new full-seven-wave speedup. Next: newly reconverge close to the estimated uniform fold Qs~1.78366, then test finite-wave preemption there. Stop optimization and spend the next allocation on that scientific distinction.
