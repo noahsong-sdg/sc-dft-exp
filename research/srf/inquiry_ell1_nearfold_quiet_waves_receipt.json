@@ -1,0 +1,22 @@
+{
+  "status": "FAIL",
+  "error": "RuntimeError: Host memory pressure not normal",
+  "command": [
+    "/usr/bin/time",
+    "-l",
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/noahs/Developer/sc-dft-exp/.venv/bin/python",
+    "-u",
+    "/tmp/srf-inquiry/quiet_waves.py"
+  ],
+  "cwd": "/Users/noahs/Developer/sc-dft-exp",
+  "wall_s": 405.4742320002988,
+  "exit": -15,
+  "max_individual_descendant_rss_bytes": 1212416,
+  "sampled_peak_group_rss_bytes": 133775360,
+  "macos_ru_maxrss_units": "bytes",
+  "rss_sample_interval_s": 2,
+  "continuous_deadline_s": 1800,
+  "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+}

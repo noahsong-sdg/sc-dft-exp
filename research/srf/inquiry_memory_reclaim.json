@@ -1,0 +1,89 @@
+{
+  "scope": "Observed host-resource diagnosis and reversible reclamation before native study restart; no raw unrelated process inventory published.",
+  "physical_ram_bytes": 34359738368,
+  "before": {
+    "pressure_level": 1,
+    "unused_mib_approx": 329,
+    "compressor_mib_approx": 8188,
+    "idle_vm_service_footprint_mib_approx": 1015
+  },
+  "ownership_checks": {
+    "docker_context": "orbstack",
+    "running_containers": 0,
+    "paused_containers": 0,
+    "linux_machines": 0,
+    "kubernetes_machine_present": false,
+    "active_build_history_entries": 0,
+    "stopped_container_data_preserved": true
+  },
+  "action": {
+    "command": [
+      "orbctl",
+      "stop"
+    ],
+    "mode": "graceful; no force; no deletions; no configuration changes",
+    "status": "Stopped"
+  },
+  "after": {
+    "pressure_level": 1,
+    "unused_mib_approx": 1361,
+    "compressor_mib_approx": 7711
+  },
+  "interpretation": "Pressure reflected a busy host with substantial compressed application/system memory, not a surviving scientific worker. Stopping the verified idle virtualization service was followed by about1GiB additional unused memory; snapshots include normal variability of other workloads. Brave and unrelated running work were not modified.",
+  "probe_commands": [
+    "sysctl hw.memsize kern.memorystatus_vm_pressure_level vm.swapusage",
+    "vm_stat",
+    "top -l 1 -n 25 -o mem -stats pid,command,mem",
+    "docker info",
+    "docker ps -a",
+    "orb list --format json",
+    "orbctl info k8s",
+    "docker buildx history ls --format json",
+    "orbctl stop",
+    "orb status"
+  ],
+  "source": "Direct local CLI observations on7December2026; absolute free-memory values are not permanent guarantees.",
+  "subsequent_pressure_event": {
+    "restart_guard_wall_seconds": 75.37898558285087,
+    "scientific_group_peak_bytes": 121389056,
+    "unrelated_renderer_peak_footprint_mib_approx": 8975,
+    "gpu_system_memory_in_use_bytes": 8978432000,
+    "gpu_system_memory_allocated_bytes": 11834769408,
+    "wired_memory_before_mib_approx": 3797,
+    "wired_memory_during_spike_mib_approx": 11300,
+    "interpretation": "An unrelated GPU-render batch repeatedly appeared during renewed pressure and later finished without intervention. The measured renderer footprint, GPU system-memory use and wired-memory rise explain a current large allocation/surge; ownership of all earlier transient events is not established. No renderer or parent task was changed. Admission waited until sustained normal pressure after the batch ended.",
+    "post_render": {
+      "pressure_level": 1,
+      "unused_mib_approx": 6228
+    }
+  },
+  "resumed_background": {
+    "path": "inquiry_ell1_nearfold_quiet.json",
+    "receipt": "inquiry_ell1_nearfold_quiet_receipt.json",
+    "status": "complete",
+    "wall_seconds": 897.0410729590803,
+    "sampled_peak_group_rss_bytes": 125222912,
+    "background_residual": 8.870681966755001e-14,
+    "field_tesla": 0.24212926382194067,
+    "uniform_lowest_real": 2.748002654039114e-05
+  },
+  "finite_wave_interruption": {
+    "receipt": "inquiry_ell1_nearfold_quiet_waves_receipt.json",
+    "wall_seconds": 405.4742320002988,
+    "sampled_peak_group_rss_bytes": 133775360,
+    "pressure_level_at_followup": 2,
+    "renderer_footprint_mib_approx": 9820,
+    "wired_memory_gib_approx": 11,
+    "compressor_gib_approx": 12,
+    "interpretation": "A new unrelated render started while the shared comparison was active. The unchanged guard terminated only the owned numerical process group. No wave eigenvalues were returned. The completed background survives. The renderer and parent exited naturally without intervention."
+  },
+  "resumed_three_wavelength_comparison": {
+    "path": "inquiry_ell1_nearfold_quiet_waves_resumed.json",
+    "receipt": "inquiry_ell1_nearfold_quiet_waves_resumed_receipt.json",
+    "status": "complete",
+    "wall_seconds": 517.5473195426166,
+    "sampled_peak_group_rss_bytes": 127385600,
+    "pressure_level_after": 1,
+    "interpretation": "All three sampled finite-wave modes positive; uniform mode lower at the identical saved background. No global minimum or continuum accuracy claim."
+  }
+}

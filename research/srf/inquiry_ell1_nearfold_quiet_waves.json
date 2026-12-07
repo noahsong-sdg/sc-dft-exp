@@ -1,0 +1,32 @@
+{
+  "status": "running",
+  "scope": "Finite-wave competitors at a newly reconverged near-fold background; searched discrete waves, not global Bsh.",
+  "protocol_python": "import sys,json,time,resource,hashlib,math\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom born_cell import evaluate_waves\nfrom stability import bulk_gap,matsubara_rule\nfrom cell_stack import Background,finite_wave_matrix\nfrom exploratory_map import eigen_record\nr=Path('research/srf');source=r/'inquiry_ell1_nearfold_quiet.json';d=json.loads(source.read_text());c=d['cases'][0]\nh=np.array(c['widths'][0]);gap=np.array(c['gap']);q=np.array(c['potential']);n=len(h);waves=[0.,.03125,.125,.5]\nassert c['background_qualified'] and c['history'][-1]<2e-8\nrule=matsubara_rule(8,8192,6)\nassert np.array_equal(rule[0],d['settings']['frequency_nodes']) and np.array_equal(rule[1],d['settings']['frequency_weights'])\noutput=r/'inquiry_ell1_nearfold_quiet_waves.json';start=time.monotonic()\nout=dict(status='running',scope='Finite-wave competitors at a newly reconverged near-fold background; searched discrete waves, not global Bsh.',protocol_python=Path(__file__).read_text(),input=dict(path=source.name,sha256=hashlib.sha256(source.read_bytes()).hexdigest()),source_sha256={name:hashlib.sha256((r/name).read_bytes()).hexdigest() for name in ['born_cell.py','cell_stack.py','stability.py','exploratory_map.py']},waves=waves,modes=[])\ndef save():\n out.update(wall_seconds=time.monotonic()-start,peak_rss_bytes=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)\n temporary=output.with_name(output.name+'.tmp')\n temporary.write_text(json.dumps(out,indent=2)+chr(10));temporary.replace(output)\nsettings=d['settings'];assert settings['ratio']==.2 and settings['gamma']==np.pi/2\nout['settings']={key:settings[key] for key in ['ratio','gamma','cells','depth','polar','azimuths']}\nsave();responses=evaluate_waves(gap,q,h,settings['ratio'],settings['gamma'],rule,bulk_gap(settings['ratio']),waves,settings['polar'],settings['azimuths'])\ncoefficient=math.sqrt(6)/(math.pi*d['settings']['kappa_clean']**2);beta=math.pi/(2*math.sqrt(6)*coefficient)\ndef transport(g,p,w):\n assert w==0 and np.array_equal(g,gap) and np.array_equal(p,q)\n return responses[0.]\nmodel=Background([(transport,h,1.,coefficient)])\nresidual,jac,profile=model.assemble(np.r_[gap,q],c['surface_q']);profile['jacobian']=jac\nout['background_residual']=float(max(abs(residual)));assert out['background_residual']<2e-8\nout['uniform']=eigen_record(model.zero_wave(profile),model.work_weights())\nnp.testing.assert_allclose(out['uniform']['lowest_real'],c['uniform']['lowest_real'],atol=2e-12,rtol=2e-10)\nfor wave in waves[1:]:\n response=responses[wave];mode=eigen_record(finite_wave_matrix(response,h,wave,coefficient),np.r_[h,np.full(n-1,beta),h*beta])\n ward=np.diff(response['jx'],axis=0)/h[:,None]-wave*response['jy']-2*math.sqrt(6)/math.pi*gap[:,None]*response['phase'];defect=float(np.max(abs(ward)));assert defect<1e-8\n out['modes'].append(dict(wave=wave,mode=mode,ward_defect=defect,born_residual=float(response['born_residual'])))\n print('MODE',wave,mode['lowest_real'],'WARD',defect,flush=True);save()\nout['status']='complete';save()\n",
+  "input": {
+    "path": "inquiry_ell1_nearfold_quiet.json",
+    "sha256": "30adad87cdea824fb4318ff0f4222b31dd8c80c7087402d6a7007e8b2967826a"
+  },
+  "source_sha256": {
+    "born_cell.py": "11cde10fa474fed2aec2cf6ebec1a06f0b845578702a24e1e05e7cc398c8cb4f",
+    "cell_stack.py": "ebbc6031959b341d5d7888ff2571969c9fa0f588de99b4c9249f9bcbdcdeb161",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "exploratory_map.py": "47dbd58ba45f8ec5a4639ac4f0266b9e6d212ab0ae169e4357ea076e3c0b33a9"
+  },
+  "waves": [
+    0.0,
+    0.03125,
+    0.125,
+    0.5
+  ],
+  "modes": [],
+  "settings": {
+    "ratio": 0.2,
+    "gamma": 1.5707963267948966,
+    "cells": 64,
+    "depth": 10.0,
+    "polar": 16,
+    "azimuths": 32
+  },
+  "wall_seconds": 0.0006276249999999997,
+  "peak_rss_bytes": 23625728
+}
