@@ -1,0 +1,20 @@
+{
+  "commands": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "research",
+        "-p",
+        "test_srf_*.py",
+        "-v"
+      ],
+      "exit": 1,
+      "seconds": 50.924523832999995
+    }
+  ],
+  "scope": "Required active SRF CI and committed moment replay; implementation checks do not qualify global Bsh."
+}

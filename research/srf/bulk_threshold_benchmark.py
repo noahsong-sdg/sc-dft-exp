@@ -35,7 +35,11 @@ def analytic_state(gap, q, gamma, omega, weight):
         g = e.imag/p
         f = d*a.imag/p
         r, t = s-omega-gamma*g, d-gap-gamma*f
-        if max(np.max(abs(r)), np.max(abs(t))) < 2e-12*(1+gamma):
+        # Subtracting omega from s loses an ulp at large Matsubara energy.
+        # Do not demand an absolute residual below that arithmetic floor.
+        tolerance = 2e-12*(1+gamma)
+        if (np.all(abs(r) <= tolerance+4*np.spacing(s))
+                and np.max(abs(t)) < tolerance):
             break
         gs, gd = (z/e).imag/p, (d/e).imag/p
         fs, fd = d*(1/e).imag/p, a.imag/p-gs

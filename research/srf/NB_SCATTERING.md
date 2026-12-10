@@ -1,3 +1,5 @@
+**10 December update:** [the stronger approximation comparison](APPROXIMATION_COMPARISON.md) shows impurity-adjusted GL already captures almost all the low-T scattering contrast. The suppression curve alone does not establish the intended novel mechanism; follow the revised value gate before expanding a map.
+
 Active execution now follows the [end-to-end inquiry plan](../INQUIRY_PLAN.md). This file records the existing low-temperature curve and its limited controls; it is not the complete temperature/mechanism or coating result.
 
 # Low-temperature Nb scattering crossover: first microscopic curve

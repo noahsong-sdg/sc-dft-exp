@@ -27,6 +27,17 @@ class BulkThresholdBenchmarkTests(unittest.TestCase):
             np.testing.assert_allclose(f, .83/np.hypot(omega, .83), atol=1e-16)
             self.assertEqual(current, 0.)
 
+    def test_high_frequency_born_residual_respects_floating_point_spacing(self):
+        nodes, weights = benchmark.matsubara_rule(16, 16384, 6)
+        factor = 2*.6*math.exp(.5772156649015329)
+        omega = factor*(nodes+.5)
+        delta, q = .2720981897987428, .017007936622937907
+        f, g, current = benchmark.analytic_state(delta, q, math.pi/20, omega, factor*weights)
+        self.assertTrue(np.isfinite(f).all() and np.isfinite(g).all())
+        self.assertLess(current, 0.)
+        self.assertLess(abs(f[-1]*omega[-1]/delta-1), 1e-8)
+        self.assertLess(abs(g[-1]-1), 1e-9)
+
     def test_dirty_published_threshold_matches_maxwell_current_integral(self):
         result = benchmark.dirty_zero_temperature()
         z = result['zeta']

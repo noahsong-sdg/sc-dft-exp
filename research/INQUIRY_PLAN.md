@@ -31,6 +31,10 @@ This supports a bounded regime gap, not proof of absence or guaranteed impact. R
 
 Value test: a robust mechanism boundary; a substantial wrong field trend/limiting sector from an approximation; or a quantitatively resolved missing regime that changes how impurity effects must be assessed. The existing12% uniform-fold contrast is a lead, not that final result. If the answer merely reproduces known limits or only an unresolvable/negligible distinction remains, close that path. Do not call every negative result publishable.
 
+## 3a. Decisive approximation comparison, 10 December
+
+The [completed comparison](srf/APPROXIMATION_COMPARISON.md) revises the value thesis: local large-kappa predicts only0.916mT scattering suppression, but impurity-adjusted GL extrapolation predicts33.407mT against the existing nonlocal32.964mT. The0.443mT discrepancy is not well separated from observed nonlocal spatial sensitivity and is not a new mechanism. Absolute GL deficits9.3–9.8mT remain provisional because global/continuum and clean-reference qualification are open. Do not market the suppression curve alone as the substantive discovery. Qualify the decisive anchors, then use one matched intermediate-temperature clean/ell1 comparison to decide whether a consequential deviation remains. Local references at other temperatures do not constitute microscopic nonlocal temperature results. No map or manuscript expansion until this stronger comparator/value gate passes.
+
 ## 4. Deliverable A — remove repeated exact work and price the campaign
 
 Trace two demonstrated costs before editing: frequency() recomputes the full accepted-trial characteristic/tangent at the next Born iteration; independent wave calls repeat the same wave-independent Born equilibrium. Reuse accepted trial values and stream multiple waves through each already-converged frequency background. Keep the implicit impurity vertex at each requested wave; never freeze its variational feedback. Retain angular streaming, single-threaded operation and existing public defaults. Prefer this direct reuse over a persistent cache framework with stale-profile risks.
