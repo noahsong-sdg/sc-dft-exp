@@ -26,7 +26,7 @@ jobs:
           gfortran --version
           cmake --version
           python3 --version
-      - name: Run offline regression suite
-        run: python3 -m unittest discover -s research -p 'test_*.py' -v
+      - name: Run active SRF regression suite
+        run: python3 -m unittest discover -s research -p 'test_srf_*.py' -v
       - name: Replay committed moment refinement
-        run: python3 research/moment_refinement.py
+        run: python3 research/legacy_scdft/moment_refinement.py

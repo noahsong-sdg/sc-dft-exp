@@ -1,15 +1,17 @@
 import json,math,sys
 from fractions import Fraction as F
 from pathlib import Path
-P=Path('/Users/noahs/Developer/sc-dft-exp');R=P/'research';sys.path.insert(0,str(R))
+R = Path(__file__).resolve().parent
+P = Path(__file__).resolve().parents[2] if R.name == 'legacy_scdft' else Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(R))
 from inverse_material_run import identity
 from block_frobenius_enclosure import outward
-r=json.loads((R/'joint_projected_pilot001_result.json').read_text());a=json.loads((R/'joint_projected_pilot001_terminal_accounting.json').read_text());m=r['measured'];root=R/'raw/joint-projected-pilot-001'
+r=json.loads((R/'joint_projected_pilot001_result.json').read_text());a=json.loads((R/'joint_projected_pilot001_terminal_accounting.json').read_text());m=r['measured'];root=P/'research/raw/joint-projected-pilot-001'
 assert r['terminal_guard_pass'] and r['independent_persisted_recheck']
 y=__import__('array').array('d');y.frombytes((root/'projected-columns.bin').read_bytes());assert len(y)==32768
 width=max(F(hi)-F(lo) for lo,hi in zip(y[::2],y[1::2]));cov=m['covariance_intervals'];cw=max(F(hi)-F(lo) for row in cov for lo,hi in row)
 tiles=[sum(row[k] for k in ('input_s','projection_s','reference_s','covariance_s')) for row in m['timing']]
-recipe=R/'joint_projected_pilot001_publication_recipe.py';recipe.write_bytes(Path(__file__).read_bytes())
+recipe = Path(__file__).resolve()
 v=dict(accepted_result=identity(R/'joint_projected_pilot001_result.json'),columns=512,rows=32,exact_controls=64,maximum_projected_entry_interval_width_upper=outward(width,True),maximum_covariance_entry_interval_width_upper=outward(cw,True),tile_wall_s=tiles,full_tile_count=528,linear_max_tile_forecast_s=max(tiles)*528,forecast_is_guarantee=False,selected_spectral_upper_exceeds_selected_trace_lower=m['projected_norms']['projected_spectral_square_upper']>m['projected_norms']['projected_frobenius_square_lower'],full_run_admitted=False,full_space_norm_certified=False,physical_response_verified=False,publication_recipe=identity(recipe))
 (R/'joint_projected_pilot001_validation.json').write_text(json.dumps(v,indent=2)+'\n')
 for kind,tmp in [('readback','readback'),('acceptance','accept')]:

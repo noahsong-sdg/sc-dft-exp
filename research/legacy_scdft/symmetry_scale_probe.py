@@ -12,7 +12,7 @@ import shutil
 import subprocess
 import tempfile
 
-FIXTURE = Path(__file__).parent / 'fixtures/pinned_symm_dosk.f90'
+FIXTURE = Path(__file__).resolve().parents[1] / 'fixtures/pinned_symm_dosk.f90'
 
 
 def relative_selection(source):
