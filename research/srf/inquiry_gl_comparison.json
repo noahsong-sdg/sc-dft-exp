@@ -1,0 +1,93 @@
+{
+  "scope": "Near-Tc GL uniform-fold extrapolation to low temperature; not a low-T theory or global finite-wave threshold.",
+  "protocol_python": "import sys,json,time,hashlib\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom gl_reference import GL\nstart=time.monotonic();out=dict(scope='Near-Tc GL uniform-fold extrapolation to low temperature; not a low-T theory or global finite-wave threshold.',protocol_python=Path(__file__).read_text(),source_sha256={s:hashlib.sha256(Path('research/srf',s).read_bytes()).hexdigest() for s in ['gl_reference.py','stability.py','nb_scattering_gl_coefficients.json']},cases=[],status='running')\noutput=Path('research/srf/inquiry_gl_comparison.json')\nif output.exists():raise FileExistsError(output)\ntry:\n for cells in [192,384]:\n  for kappa in [.7000000001549552,1.2849911303232795]:\n   m=GL(cells,kappa);cache={}\n   def p(q):\n    if q not in cache:\n     seed=cache[min(cache,key=lambda v:abs(v-q))]['state'] if cache else None\n     cache[q]=m.solve(q,seed)\n     if min(cache[q]['f'])<=0:raise RuntimeError('Nonpositive GL branch')\n    return cache[q]\n   low=.5;p(low)\n   for high in np.arange(.7,2.01,.2):\n    high=float(high)\n    if m.eigenvalue(p(high),0)<0:break\n    low=high\n   else:raise RuntimeError('No GL uniform crossing')\n   for i in range(18):\n    mid=(low+high)/2\n    if m.eigenvalue(p(mid),0)>0:low=mid\n    else:high=mid\n   row=dict(cells=cells,kappa=kappa,qs_interval=[low,high],fields=[p(low)['field'],p(high)['field']],eigenvalues=[m.eigenvalue(p(low),0),m.eigenvalue(p(high),0)],residuals=[p(low)['residual'],p(high)['residual']])\n   out['cases'].append(row);output.write_text(json.dumps(out,indent=2)+'\\n');print(row,flush=True)\n out['status']='complete'\nexcept Exception as e:\n out.update(status='unresolved',failure=repr(e));raise\nfinally:\n out['wall_seconds']=time.monotonic()-start;output.write_text(json.dumps(out,indent=2)+'\\n')\n",
+  "source_sha256": {
+    "gl_reference.py": "9c787a682388506c70c28d5b2cc9b8bf3aa8cf02fe1aae147aace85559273880",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33",
+    "nb_scattering_gl_coefficients.json": "ccfa1bf1041bf29187cde4051106c45937a2afba3101a2561ac37385934446d4"
+  },
+  "cases": [
+    {
+      "cells": 192,
+      "kappa": 0.7000000001549552,
+      "qs_interval": [
+        1.4361640930175776,
+        1.4361648559570308
+      ],
+      "fields": [
+        1.3889196843270926,
+        1.3889196843298426
+      ],
+      "eigenvalues": [
+        6.00826485496037e-07,
+        -2.2300990550309817e-08
+      ],
+      "residuals": [
+        3.7964900320708317e-13,
+        2.900106370329336e-13
+      ]
+    },
+    {
+      "cells": 192,
+      "kappa": 1.2849911303232795,
+      "qs_interval": [
+        1.2618080139160155,
+        1.2618087768554687
+      ],
+      "fields": [
+        1.214337592211296,
+        1.2143375922152797
+      ],
+      "eigenvalues": [
+        4.6048757664156616e-07,
+        -2.06637004971976e-07
+      ],
+      "residuals": [
+        3.7451075227123987e-13,
+        3.1754557750646173e-13
+      ]
+    },
+    {
+      "cells": 384,
+      "kappa": 0.7000000001549552,
+      "qs_interval": [
+        1.436183929443359,
+        1.436184692382812
+      ],
+      "fields": [
+        1.3888869595532456,
+        1.388886959556934
+      ],
+      "eigenvalues": [
+        5.228510499220459e-09,
+        -6.179536138344392e-07
+      ],
+      "residuals": [
+        7.637740266630555e-13,
+        8.593148978844334e-13
+      ]
+    },
+    {
+      "cells": 384,
+      "kappa": 1.2849911303232795,
+      "qs_interval": [
+        1.2618263244628907,
+        1.2618270874023438
+      ],
+      "fields": [
+        1.2143098140754267,
+        1.2143098140807738
+      ],
+      "eigenvalues": [
+        6.264027124636147e-07,
+        -4.0694880701905435e-08
+      ],
+      "residuals": [
+        9.05519637137836e-13,
+        6.963097633205795e-13
+      ]
+    }
+  ],
+  "status": "complete",
+  "wall_seconds": 1.867843084
+}

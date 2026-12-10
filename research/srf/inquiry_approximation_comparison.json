@@ -1,0 +1,55 @@
+{
+  "scope": "Exploratory comparison of local large-kappa thresholds, GL uniform-fold extrapolation and existing finite-kappa uniform folds; not global Bsh or a discovery.",
+  "units": "mT; Bc0=200mT; T/Tc=.2; intrinsic kappa0=.73109236; ell/xi0=1 has Gamma=pi/2",
+  "inputs": {
+    "inquiry_local_born.json": "5c8e9a2b75cb85927a0231c6dfbb8c423daa97b3973594f05d26c108f558dc2b",
+    "inquiry_local_born_controls.json": "d096933c8321377a0f5891d6ffb08296af1b2fe70d9dbee0edf0dc27b312b492",
+    "inquiry_local_born_controls_retry.json": "c1b1999b95cfbad696129dbac74884b603980b0d1c180ae73f0f877160aea45d",
+    "inquiry_gl_comparison.json": "ebb32e90e8d7ecf5b73cdd01a9a01b0f9c08d1b13885870b147c582a6fcf7145",
+    "nb_matched_width_comparison.json": "dec3e0bb66c1c054eb5963d23e02ae82476051a114844676e01872ffb0513c8d",
+    "nb_gl_wave.json": "be6db809d4e1b02d6722e5c0ba4baae564bd322442fcf65b26f7cb72b6bb7ed7"
+  },
+  "nonlocal_uniform_folds_mt": [
+    275.09275202395276,
+    242.1291453091502
+  ],
+  "large_kappa_mt": [
+    159.037183201283,
+    158.12085323279882
+  ],
+  "gl_uniform_extrapolation_mt": {
+    "192": [
+      265.78370252059614,
+      232.37566938540527
+    ],
+    "384": [
+      265.77744030721504,
+      232.37035376082122
+    ]
+  },
+  "nonlocal_suppression_mt": 32.96360671480255,
+  "large_kappa_suppression_mt": 0.9163299684841775,
+  "gl_suppression_mt": 33.40708654639383,
+  "gl_minus_nonlocal_suppression_mt": 0.4434798315912758,
+  "gl_absolute_underprediction_mt": [
+    9.31531171673771,
+    9.758791548328986
+  ],
+  "observed_controls": {
+    "nonlocal_32_to_64_contrast_change_mt": 0.22362085669331577,
+    "gl_192_to_384_contrast_change_mt": -0.0009465887970350195,
+    "local_maxwell_identity_max_difference_mt": 1.0692513541243898e-08,
+    "local_rule_change_mt": [
+      -0.00047537067033864844,
+      -0.0004119613411068812
+    ]
+  },
+  "decision": "REVISE: local large-kappa extrapolation misses the scattering effect, but impurity-adjusted GL already captures almost all of its magnitude. Do not claim the suppression itself is the novel mechanism. Qualify finite-kappa fields and test a matched intermediate temperature before investing in a mechanism map or manuscript.",
+  "limitations": [
+    "Two-grid sensitivities are observations, not error bounds.",
+    "GL has no low-temperature validity claim; this is an extrapolation test, not a refutation.",
+    "GL comparison is uniform; existing ell1 near-Tc finite-wave splitting is only about20ppm.",
+    "No new nonlocal temperature state was computed; .6/.9 results here are local comparators only.",
+    "Clean-reference figure/abstract mismatch, continuous-k/global first loss, continuum and original coating acceptance remain open."
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "scope": "Large-kappa homogeneous Born comparator; not a finite-kappa Bsh solver.\n\nReuse the independent analytic angular reference and Lin/Gurevich field\nidentity in bulk_threshold_benchmark. Locate the first current maximum on\nthe branch continued from zero current, then check a Maxwell integral.\n",
+  "protocol_python": "\"\"\"Large-kappa homogeneous Born comparator; not a finite-kappa Bsh solver.\n\nReuse the independent analytic angular reference and Lin/Gurevich field\nidentity in bulk_threshold_benchmark. Locate the first current maximum on\nthe branch continued from zero current, then check a Maxwell integral.\n\"\"\"\nimport argparse\nimport hashlib\nimport json\nimport math\nfrom pathlib import Path\nimport time\n\nimport numpy as np\nfrom bulk_threshold_benchmark import reference_gap\nfrom stability import bulk_gap, matsubara_rule\n\n\ndef threshold(gamma, ratio, rule, integral_order=24):\n    factor = 2*ratio*math.exp(.5772156649015329)\n    omega, weight = factor*(rule[0]+.5), factor*rule[1]\n    bulk = bulk_gap(ratio)\n    states = []\n    # Search, rather than extend the old Gamma>=6 depairing bracket into Nb.\n    # Stop at the first current maximum while the positive-gap branch exists.\n    step = .025*math.sqrt((1+gamma)*(1-ratio))\n    for index in range(1, 121):\n        s = reference_gap(index*step, gamma, omega, weight, bulk)\n        states.append(s)\n        if len(states) >= 3 and states[-1]['current'] > states[-2]['current']:\n            break\n    else:\n        raise RuntimeError('No current maximum in bounded search')\n    low, high = states[-3]['q'], states[-1]['q']\n    fraction = (math.sqrt(5)-1)/2\n    left, right = high-fraction*(high-low), low+fraction*(high-low)\n    a = reference_gap(left, gamma, omega, weight, bulk)\n    b = reference_gap(right, gamma, omega, weight, bulk)\n    for _ in range(24):\n        if a['current'] < b['current']:\n            high, right, b = right, left, a\n            left = high-fraction*(high-low)\n            a = reference_gap(left, gamma, omega, weight, bulk)\n        else:\n            low, left, a = left, right, b\n            right = low+fraction*(high-low)\n            b = reference_gap(right, gamma, omega, weight, bulk)\n    peak = reference_gap((low+high)/2, gamma, omega, weight, bulk)\n    energy = np.hypot(omega, bulk)\n    bc2 = 2*np.dot(weight, bulk**4/(energy*(energy+omega)**2))\n    field2 = bc2-2*np.dot(weight, omega*(1-peak['g'])**2/peak['g'])\n    nodes, weights = np.polynomial.legendre.leggauss(integral_order)\n    currents = [reference_gap(float(q), gamma, omega, weight, bulk)['current']\n                for q in (nodes+1)*peak['q']/2]\n    integral2 = -math.pi/math.sqrt(6)*peak['q']*np.dot(weights, currents)\n    def packed(s):\n        return {k: v for k, v in s.items() if k != 'g'}\n    return dict(gamma=gamma, ratio=ratio, critical=packed(peak),\n                q_bracket=[low, high], search_states=[packed(s) for s in states],\n                field_over_bc0=float(np.sqrt(field2)),\n                maxwell_field_over_bc0=float(np.sqrt(integral2)),\n                bc_over_bc0=float(np.sqrt(bc2)), integral_order=integral_order)\n\n\ndef main():\n    parser = argparse.ArgumentParser(description=__doc__)\n    parser.add_argument('--ratios', type=float, nargs='+', default=[.2])\n    parser.add_argument('--gammas', type=float, nargs='+', default=[0., math.pi/2])\n    parser.add_argument('--first', type=int, default=8)\n    parser.add_argument('--cutoff', type=int, default=8192)\n    parser.add_argument('--integral-order', type=int, default=24)\n    parser.add_argument('--output', type=Path, required=True)\n    args = parser.parse_args()\n    if (any(not math.isfinite(v) or not 0 < v < 1 for v in args.ratios)\n            or any(not math.isfinite(v) or v < 0 for v in args.gammas)):\n        raise ValueError('Require 0<T/Tc<1 and finite nonnegative scattering')\n    if args.output.exists():\n        raise FileExistsError(args.output)\n    began = time.monotonic()\n    root = Path(__file__).parent\n    files = ['local_born_comparison.py', 'bulk_threshold_benchmark.py', 'stability.py']\n    rule = matsubara_rule(args.first, args.cutoff, 6)\n    out = dict(scope=__doc__, protocol_python=Path(__file__).read_text(),\n               source_sha256={f: hashlib.sha256((root/f).read_bytes()).hexdigest() for f in files},\n               frequency_nodes=rule[0].tolist(), frequency_weights=rule[1].tolist(),\n               cases=[], status='running')\n    def save():\n        out['wall_seconds'] = time.monotonic()-began\n        args.output.write_text(json.dumps(out, indent=2)+'\\n')\n    try:\n        for ratio in args.ratios:\n            for gamma in args.gammas:\n                result = threshold(gamma, ratio, rule, args.integral_order)\n                out['cases'].append(result)\n                save()\n                print('RESULT', {k: v for k, v in result.items() if k != 'search_states'}, flush=True)\n        out['status'] = 'complete'\n    except Exception as error:\n        out.update(status='unresolved', failure=repr(error))\n        raise\n    finally:\n        save()\n\n\nif __name__ == '__main__':\n    main()\n",
+  "source_sha256": {
+    "local_born_comparison.py": "d0c9e310850928958be07b5dc0fba26aa81fd5a13cebf9692913cabf5910088d",
+    "bulk_threshold_benchmark.py": "0b42428760b448cd7bdc73955139d96a72eb3e69654505de4c10760e4fc7d6dd",
+    "stability.py": "59d48448a8a82203271f6505bfd176732d00848b5d7fe023f1f36e7444b60a33"
+  },
+  "frequency_nodes": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.009888652329426,
+    9.171339734811404,
+    10.668183496408368,
+    12.331816503591632,
+    13.828660265188596,
+    14.990111347670574,
+    16.167595602637064,
+    18.34860017716041,
+    21.64287167412131,
+    25.357128325878694,
+    28.65139982283959,
+    30.832404397362932,
+    32.644995455021665,
+    36.98756684664057,
+    43.707142108778086,
+    51.292857891221914,
+    58.012433153359424,
+    62.355004544978335,
+    65.69332938403423,
+    74.37448898147063,
+    87.87660967231596,
+    103.12339032768402,
+    116.62551101852938,
+    125.30667061596577,
+    131.83814038091919,
+    149.1991605585344,
+    176.23457149234721,
+    206.76542850765279,
+    233.8008394414656,
+    251.16185961908081,
+    264.1519983692242,
+    298.8734750140346,
+    352.95984233692343,
+    414.04015766307657,
+    468.1265249859654,
+    502.8480016307758,
+    528.7918526502631,
+    598.2345347851937,
+    706.4150372475233,
+    828.5849627524767,
+    936.7654652148063,
+    1006.2081473497369,
+    1058.0776328951993,
+    1196.9628629245217,
+    1413.3277511436995,
+    1657.6722488563005,
+    1874.0371370754783,
+    2012.9223671048007,
+    2116.6522295425884,
+    2394.4226226480414,
+    2827.154340656941,
+    3315.8456593430597,
+    3748.5773773519586,
+    4026.3477704574116,
+    4233.802940955628,
+    4789.343693710823,
+    5654.808100504303,
+    6632.191899495697,
+    7497.656306289177,
+    8053.197059044372
+  ],
+  "frequency_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0413052103264224,
+    1.3251231164215203,
+    1.6335716732520582,
+    1.6335716732520613,
+    1.3251231164215198,
+    1.0413052103264198,
+    1.5351695760663069,
+    2.82251396077862,
+    3.6423164631550766,
+    3.642316463155071,
+    2.8225139607786125,
+    1.5351695760663038,
+    2.821203296156116,
+    5.740981951595702,
+    7.437814752248163,
+    7.437814752248166,
+    5.7409819515957095,
+    2.821203296156116,
+    5.522091445985234,
+    11.528868558395388,
+    14.949039995619422,
+    14.949039995619412,
+    11.528868558395379,
+    5.522091445985214,
+    10.984583727016194,
+    23.081003019768314,
+    29.934413253215457,
+    29.93441325321545,
+    23.08100301976832,
+    10.984583727016185,
+    21.93943841670434,
+    46.17361419982456,
+    59.88694738347104,
+    59.886947383470996,
+    46.173614199824634,
+    21.939438416704434,
+    43.86402115539804,
+    92.35302933553523,
+    119.78294950906685,
+    119.78294950906682,
+    92.35302933553527,
+    43.86402115539808,
+    87.72061557757009,
+    184.70895874457275,
+    239.570425677857,
+    239.57042567785723,
+    184.7089587445728,
+    87.72061557756984,
+    175.43751792677136,
+    369.4193674765475,
+    479.14311459668124,
+    479.14311459668073,
+    369.419367476547,
+    175.43751792677145,
+    350.8731792566396,
+    738.8394599406262,
+    958.2873608027352,
+    958.2873608027363,
+    738.839459940627,
+    350.8731792566384
+  ],
+  "cases": [
+    {
+      "gamma": 0.0,
+      "ratio": 0.2,
+      "critical": {
+        "q": 0.6304269048785887,
+        "gap": 0.9532374004937211,
+        "residual": 5.4496906987111515e-11,
+        "current": -0.7051147824248135
+      },
+      "q_bracket": [
+        0.6304266892126121,
+        0.6304271205445652
+      ],
+      "search_states": [
+        {
+          "q": 0.022360679774997897,
+          "gap": 0.9998747873738887,
+          "residual": -2.991004880294017e-11,
+          "current": -0.028645481414460734
+        },
+        {
+          "q": 0.044721359549995794,
+          "gap": 0.9998687263517937,
+          "residual": 6.182526040600378e-11,
+          "current": -0.057289034419839506
+        },
+        {
+          "q": 0.0670820393249937,
+          "gap": 0.9998582326175751,
+          "residual": 2.4686629422534384e-11,
+          "current": -0.08592859697733529
+        },
+        {
+          "q": 0.08944271909999159,
+          "gap": 0.9998426898513457,
+          "residual": -7.301818242926028e-11,
+          "current": -0.11456182964848023
+        },
+        {
+          "q": 0.11180339887498948,
+          "gap": 0.9998211758547342,
+          "residual": 2.7510197462068953e-11,
+          "current": -0.14318595072256754
+        },
+        {
+          "q": 0.1341640786499874,
+          "gap": 0.9997923968774538,
+          "residual": 7.984135444796814e-11,
+          "current": -0.17179753756351965
+        },
+        {
+          "q": 0.15652475842498528,
+          "gap": 0.9997545963589374,
+          "residual": -7.029676016637176e-11,
+          "current": -0.20039227874626303
+        },
+        {
+          "q": 0.17888543819998318,
+          "gap": 0.999705429448086,
+          "residual": -4.759404589188554e-11,
+          "current": -0.22896465751047482
+        },
+        {
+          "q": 0.20124611797498107,
+          "gap": 0.9996417920567956,
+          "residual": 2.9032614853874428e-11,
+          "current": -0.257507541375037
+        },
+        {
+          "q": 0.22360679774997896,
+          "gap": 0.9995595938547727,
+          "residual": 2.1789067945754415e-11,
+          "current": -0.2860116449466085
+        },
+        {
+          "q": 0.24596747752497686,
+          "gap": 0.9994534551613949,
+          "residual": 8.000034142086054e-11,
+          "current": -0.31446482227846956
+        },
+        {
+          "q": 0.2683281572999748,
+          "gap": 0.9993163021496755,
+          "residual": 3.219485528865862e-11,
+          "current": -0.3428511306543718
+        },
+        {
+          "q": 0.2906888370749727,
+          "gap": 0.9991388289107949,
+          "residual": -3.0154091029688246e-11,
+          "current": -0.371149588099966
+        },
+        {
+          "q": 0.31304951684997057,
+          "gap": 0.9989087789574357,
+          "residual": 2.4273040175049054e-11,
+          "current": -0.39933252042153955
+        },
+        {
+          "q": 0.33541019662496846,
+          "gap": 0.998609985218374,
+          "residual": -4.921949826874883e-11,
+          "current": -0.4273633578630568
+        },
+        {
+          "q": 0.35777087639996635,
+          "gap": 0.9982210863917987,
+          "residual": -1.7842840052684217e-11,
+          "current": -0.45519369347162786
+        },
+        {
+          "q": 0.38013155617496425,
+          "gap": 0.9977138029770174,
+          "residual": 6.283729092615431e-11,
+          "current": -0.48275935093205213
+        },
+        {
+          "q": 0.40249223594996214,
+          "gap": 0.9970506206156722,
+          "residual": 1.768959284609295e-11,
+          "current": -0.5099751246205729
+        },
+        {
+          "q": 0.42485291572496003,
+          "gap": 0.9961816692186171,
+          "residual": 7.49882517192546e-11,
+          "current": -0.5367277437617932
+        },
+        {
+          "q": 0.4472135954999579,
+          "gap": 0.9950405095997908,
+          "residual": -6.537606914158722e-11,
+          "current": -0.5628664721868493
+        },
+        {
+          "q": 0.4695742752749558,
+          "gap": 0.9935384449838073,
+          "residual": -7.394411472017026e-12,
+          "current": -0.5881905869154515
+        },
+        {
+          "q": 0.4919349550499537,
+          "gap": 0.9915568377034587,
+          "residual": -6.449465614344341e-11,
+          "current": -0.6124327949534455
+        },
+        {
+          "q": 0.5142956348249517,
+          "gap": 0.9889367657158754,
+          "residual": -6.445333849969259e-12,
+          "current": -0.6352374922659758
+        },
+        {
+          "q": 0.5366563145999496,
+          "gap": 0.9854651717012033,
+          "residual": 1.7995133161363697e-11,
+          "current": -0.6561327380753892
+        },
+        {
+          "q": 0.5590169943749475,
+          "gap": 0.9808565186645641,
+          "residual": 2.710100199809773e-11,
+          "current": -0.6744951211166076
+        },
+        {
+          "q": 0.5813776741499453,
+          "gap": 0.9747289209847407,
+          "residual": -5.628046639838402e-11,
+          "current": -0.6895077114161763
+        },
+        {
+          "q": 0.6037383539249432,
+          "gap": 0.9665739478359718,
+          "residual": -3.2160177299012105e-12,
+          "current": -0.7001136431667494
+        },
+        {
+          "q": 0.6260990336999411,
+          "gap": 0.9557199823025182,
+          "residual": -1.0856385235236132e-12,
+          "current": -0.7049723432743954
+        },
+        {
+          "q": 0.648459713474939,
+          "gap": 0.9412902743081805,
+          "residual": 3.627661365745993e-11,
+          "current": -0.7024324758436985
+        }
+      ],
+      "field_over_bc0": 0.7951882928597667,
+      "maxwell_field_over_bc0": 0.7951882929238363,
+      "bc_over_bc0": 0.9568001113156787,
+      "integral_order": 24
+    },
+    {
+      "gamma": 1.5707963267948966,
+      "ratio": 0.2,
+      "critical": {
+        "q": 0.9544745662219518,
+        "gap": 0.864108676450798,
+        "residual": -2.5697846628425225e-11,
+        "current": -0.4351076494277186
+      },
+      "q_bracket": [
+        0.9544742204295299,
+        0.9544749120143738
+      ],
+      "search_states": [
+        {
+          "q": 0.035852449893939584,
+          "gap": 0.9997489135701734,
+          "residual": -7.194091065324416e-11,
+          "current": -0.021238323444878533
+        },
+        {
+          "q": 0.07170489978787917,
+          "gap": 0.9993647802228316,
+          "residual": 4.968611020663913e-11,
+          "current": -0.0424496680776367
+        },
+        {
+          "q": 0.10755734968181875,
+          "gap": 0.9987226599662294,
+          "residual": -3.5209536187238294e-11,
+          "current": -0.06360684354256269
+        },
+        {
+          "q": 0.14340979957575833,
+          "gap": 0.9978196700137978,
+          "residual": 5.094385416987146e-11,
+          "current": -0.08468223038715844
+        },
+        {
+          "q": 0.17926224946969793,
+          "gap": 0.9966516986873043,
+          "residual": -6.498148156716677e-11,
+          "current": -0.10564754999628652
+        },
+        {
+          "q": 0.2151146993636375,
+          "gap": 0.9952133280102057,
+          "residual": 7.071993880260197e-11,
+          "current": -0.12647361505528432
+        },
+        {
+          "q": 0.25096714925757707,
+          "gap": 0.9934977241976074,
+          "residual": 1.0984415200337994e-11,
+          "current": -0.14713005197836418
+        },
+        {
+          "q": 0.28681959915151667,
+          "gap": 0.9914964975094914,
+          "residual": 7.642334941965201e-11,
+          "current": -0.16758498563745414
+        },
+        {
+          "q": 0.32267204904545627,
+          "gap": 0.9891995177784468,
+          "residual": -1.7965141527187534e-11,
+          "current": -0.18780467362227113
+        },
+        {
+          "q": 0.35852449893939586,
+          "gap": 0.9865946815378789,
+          "residual": -3.360352360953778e-11,
+          "current": -0.20775307480684094
+        },
+        {
+          "q": 0.3943769488333354,
+          "gap": 0.9836676133138251,
+          "residual": -8.594081175872237e-12,
+          "current": -0.22739133187584615
+        },
+        {
+          "q": 0.430229398727275,
+          "gap": 0.9804012869027394,
+          "residual": 5.7126213481861754e-11,
+          "current": -0.2466771422218142
+        },
+        {
+          "q": 0.4660818486212146,
+          "gap": 0.9767755418651181,
+          "residual": -1.2286359429847238e-11,
+          "current": -0.26556398331186737
+        },
+        {
+          "q": 0.5019342985151541,
+          "gap": 0.9727664655759997,
+          "residual": -3.480085490614737e-11,
+          "current": -0.2840001483627482
+        },
+        {
+          "q": 0.5377867484090938,
+          "gap": 0.968345597158691,
+          "residual": -4.604251008233362e-12,
+          "current": -0.3019275334424514
+        },
+        {
+          "q": 0.5736391983030333,
+          "gap": 0.9634788983837378,
+          "residual": 3.335734466425322e-13,
+          "current": -0.31928009836402754
+        },
+        {
+          "q": 0.6094916481969729,
+          "gap": 0.958125413637612,
+          "residual": 6.920006061228445e-11,
+          "current": -0.335981897362677
+        },
+        {
+          "q": 0.6453440980909125,
+          "gap": 0.9522355114066073,
+          "residual": 1.2795008108579253e-12,
+          "current": -0.3519445399234406
+        },
+        {
+          "q": 0.6811965479848521,
+          "gap": 0.9457485612625633,
+          "residual": 4.442986950570216e-11,
+          "current": -0.3670638944671591
+        },
+        {
+          "q": 0.7170489978787917,
+          "gap": 0.9385898354784086,
+          "residual": -2.8170202281962986e-11,
+          "current": -0.38121578051295024
+        },
+        {
+          "q": 0.7529014477727313,
+          "gap": 0.9306663445504474,
+          "residual": -5.2625785673665604e-11,
+          "current": -0.39425030646428527
+        },
+        {
+          "q": 0.7887538976666708,
+          "gap": 0.9218611803204513,
+          "residual": -1.857246995085049e-11,
+          "current": -0.4059843855209776
+        },
+        {
+          "q": 0.8246063475606105,
+          "gap": 0.912025754288747,
+          "residual": 3.7809640834884917e-11,
+          "current": -0.41619179712812
+        },
+        {
+          "q": 0.86045879745455,
+          "gap": 0.90096902277164,
+          "residual": 4.8503041860659124e-12,
+          "current": -0.4245899373300531
+        },
+        {
+          "q": 0.8963112473484895,
+          "gap": 0.8884423373609637,
+          "residual": -4.891942059770393e-11,
+          "current": -0.43082210985663244
+        },
+        {
+          "q": 0.9321636972424292,
+          "gap": 0.8741178351061819,
+          "residual": 1.3326416359316084e-11,
+          "current": -0.43443384360140513
+        },
+        {
+          "q": 0.9680161471363687,
+          "gap": 0.857557102347352,
+          "residual": 3.996223491009587e-11,
+          "current": -0.434841302967718
+        },
+        {
+          "q": 1.0038685970303083,
+          "gap": 0.8381648444727736,
+          "residual": -1.0446948861542182e-11,
+          "current": -0.431289467546057
+        }
+      ],
+      "field_over_bc0": 0.7906063259706997,
+      "maxwell_field_over_bc0": 0.790606325940031,
+      "bc_over_bc0": 0.9568001113156787,
+      "integral_order": 24
+    }
+  ],
+  "status": "complete",
+  "wall_seconds": 3.587112875
+}

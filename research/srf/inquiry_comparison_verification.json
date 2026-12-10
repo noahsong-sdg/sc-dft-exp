@@ -1,0 +1,37 @@
+{
+  "commands": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "research",
+        "-p",
+        "test_srf_*.py",
+        "-v"
+      ],
+      "exit": 0,
+      "seconds": 49.0212475
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "research/legacy_scdft/moment_refinement.py"
+      ],
+      "exit": 0,
+      "seconds": 0.02564650000000057
+    }
+  ],
+  "scope": "Required active SRF CI and committed moment replay; implementation checks do not qualify global Bsh.",
+  "status": "pass",
+  "source_sha256": {
+    "research/srf/local_born_comparison.py": "4f8c43b840d98d31183d77e2a75d41b69615463d470665c5f383894c27b0b81c",
+    "research/srf/bulk_threshold_benchmark.py": "066cb3586eb218674799e6a1244160d00e58b41d2711ec200a9f69d44dd2a833",
+    "research/test_srf_local_born_comparison.py": "16a5516e50290a0a6fde94af5e902bc675b5fa8e9ce0dab9f7fe1477f497c956",
+    "research/test_srf_bulk_threshold_benchmark.py": "c7e18bc11056a4ccb3abfda84b8bb394f3e72778443dacdb1108b14fab2647d7"
+  },
+  "initial_attempt": "inquiry_comparison_verification_initial.json",
+  "initial_failure": "New comparison test overinterpreted flat-current optimizer precision: two maxima differed about9e-6 in q and .000782mT in field. Field agreement target is now .002mT; independent Maxwell identity and clean-GL controls retained. This is a test adequacy threshold, not a scientific error bound."
+}

@@ -472,9 +472,195 @@
         "continuous_deadline_s": 1800,
         "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
       }
+    },
+    {
+      "phase": "B",
+      "receipt": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/omega/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "research/srf/local_born_comparison.py",
+          "--output",
+          "research/srf/inquiry_local_born.json"
+        ],
+        "cwd": "/Users/noahs/omega/sc-dft-exp",
+        "wall_s": 3.7384346248582006,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 29147136,
+        "sampled_peak_group_rss_bytes": 32112640,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 600,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "B",
+      "receipt": {
+        "status": "FAIL",
+        "error": "RuntimeError: Native command exit 1",
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/omega/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "research/srf/local_born_comparison.py",
+          "--ratios",
+          ".2",
+          ".6",
+          ".9",
+          "--gammas",
+          "0",
+          "0.15707963267948966",
+          "0.5235987755982988",
+          "1.5707963267948966",
+          "--first",
+          "16",
+          "--cutoff",
+          "16384",
+          "--integral-order",
+          "48",
+          "--output",
+          "research/srf/inquiry_local_born_controls.json"
+        ],
+        "cwd": "/Users/noahs/omega/sc-dft-exp",
+        "wall_s": 10.643250541761518,
+        "exit": 1,
+        "max_individual_descendant_rss_bytes": 26836992,
+        "sampled_peak_group_rss_bytes": 29753344,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 600,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "B",
+      "receipt": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/omega/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "/tmp/srf-inquiry/gl_comparison.py"
+        ],
+        "cwd": "/Users/noahs/omega/sc-dft-exp",
+        "wall_s": 2.03368316590786,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 50315264,
+        "sampled_peak_group_rss_bytes": 1458176,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 600,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "B",
+      "receipt": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/omega/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "research/srf/local_born_comparison.py",
+          "--ratios",
+          ".2",
+          ".6",
+          ".9",
+          "--gammas",
+          "0",
+          "0.15707963267948966",
+          "0.5235987755982988",
+          "1.5707963267948966",
+          "--first",
+          "16",
+          "--cutoff",
+          "16384",
+          "--integral-order",
+          "48",
+          "--output",
+          "research/srf/inquiry_local_born_controls_retry.json"
+        ],
+        "cwd": "/Users/noahs/omega/sc-dft-exp",
+        "wall_s": 36.35923087503761,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 27951104,
+        "sampled_peak_group_rss_bytes": 30998528,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 600,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "C",
+      "receipt": {
+        "status": "FAIL",
+        "error": "RuntimeError: Native command exit 1",
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/omega/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "/tmp/srf-inquiry/final_checks.py"
+        ],
+        "cwd": "/Users/noahs/omega/sc-dft-exp",
+        "wall_s": 51.091068582609296,
+        "exit": 1,
+        "max_individual_descendant_rss_bytes": 185794560,
+        "sampled_peak_group_rss_bytes": 256802816,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 1800,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
+    },
+    {
+      "phase": "C",
+      "receipt": {
+        "status": "PASS",
+        "error": null,
+        "command": [
+          "/usr/bin/time",
+          "-l",
+          "/usr/bin/caffeinate",
+          "-i",
+          "/Users/noahs/omega/sc-dft-exp/.venv/bin/python",
+          "-u",
+          "/tmp/srf-inquiry/final_checks.py"
+        ],
+        "cwd": "/Users/noahs/omega/sc-dft-exp",
+        "wall_s": 49.13178504258394,
+        "exit": 0,
+        "max_individual_descendant_rss_bytes": 187891712,
+        "sampled_peak_group_rss_bytes": 254656512,
+        "macos_ru_maxrss_units": "bytes",
+        "rss_sample_interval_s": 2,
+        "continuous_deadline_s": 1800,
+        "guard_source_sha256": "65cd5743a1129f8cdb1a2bb3bc56ce5f5a55e8127065f165ff59434df1322ef2"
+      }
     }
   ],
-  "charged_seconds": 12431.968438584358,
-  "remaining_seconds": 73968.03156141564,
-  "status": "B angular control and uniform crossing bracket complete; seven positive lower-end modes, closest long-wave ordering checked at both endpoints; continuous global/continuum qualification open"
+  "charged_seconds": 12584.965891417116,
+  "remaining_seconds": 73815.03410858288,
+  "status": "Comparison/value gate complete: REVISE thesis; impurity-adjusted GL captures almost all low-T scattering contrast. Required168 active SRF tests and moment replay pass; global/continuum/original coating gates open; no worker remains."
 }
