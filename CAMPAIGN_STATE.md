@@ -1,5 +1,11 @@
 # Current inquiry state — 10 December 2026
 
+## Latest decision: intermediate-temperature test complete
+
+[The matched .6Tc calculation](research/srf/INTERMEDIATE_TEMPERATURE.md) gives clean/scattered provisional uniform folds171.476/150.348mT, versus GL168.299/147.145mT. Their scattering contrasts differ by only-0.0263mT. Four sampled finite waves are positive at the scattered near-fold state; four are positive at the saved clean lower state. No sampled preemption or substantial new impurity effect was demonstrated; continuous-k/global stability is unqualified. **Do not launch the broad mechanism map.** Retain the narrower benchmark conditionally on independent novelty/usefulness and physical validation. Original coating/global/continuum goals remain open.
+
+Five guarded scientific jobs pass,76.19min numerical wall,114.20MiB sampled group peak;9 focused driver regressions and source/closure/arithmetic audit pass. Initial20–40min forecast was exceeded,90min cap respected. No solver remains; Brave and unrelated work were untouched. This completed test supersedes the older intermediate-temperature next-step text below. Raw data and exact aggregation protocol: [comparison](research/srf/inquiry_t06_comparison.json).
+
 Canonical plan: [research/INQUIRY_PLAN.md](research/INQUIRY_PLAN.md). Original evidence ([research/srf/EVIDENCE.md](research/srf/EVIDENCE.md)) and historical ledgers ([research/archive/RESEARCH_LEDGER.md](research/archive/RESEARCH_LEDGER.md)) remain intact. The original two-week planning horizon began 27 November 2026 at 16:33:55 UTC and ends 11 December at 16:33:55 UTC; the 30 November pivot and 6 December inquiry plan do not restart that clock or reset historical budgets.
 
 ## Verified

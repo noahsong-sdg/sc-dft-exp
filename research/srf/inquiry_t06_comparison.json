@@ -1,0 +1,325 @@
+{
+  "status": "complete",
+  "decision": "STOP broad mechanism map; REVISE to a conditional narrower benchmark. No established novel substantial effect, global Bsh or original coating completion.",
+  "scope": "Matched .6Tc exploratory microscopic uniform-fold estimates and discrete wave checks against a defined impurity-adjusted GL extrapolation.",
+  "protocol_python": "import json,sys,hashlib,tempfile,math\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0,'research/srf')\nfrom nb_scattering_summary import summarize\nr=Path('research/srf')\nnames=['inquiry_t06_clean_lower.json','inquiry_t06_clean_pilot.json','inquiry_t06_ell1_pilot.json','inquiry_t06_ell1_nearfold.json','inquiry_t06_clean_waves.json','inquiry_gl_comparison.json','nb_matched_width_comparison.json','nb_gl_wave.json']\ninputs={name:json.loads((r/name).read_text()) for name in names}\nfor name,d in inputs.items():\n for source,digest in d.get('source_sha256',{}).items():\n  p=r/source\n  if p.exists():\n   actual=hashlib.sha256(p.read_bytes()).hexdigest()\n   if name=='nb_gl_wave.json' and source=='born_cell.py':\n    assert digest=='56ae28a4d0e4f2c4f857cfd2d8991baf7c5e8e1fe4bd423297736241f6361db9'\n    assert actual=='11cde10fa474fed2aec2cf6ebec1a06f0b845578702a24e1e05e7cc398c8cb4f'\n   else:assert actual==digest,(name,source)\nfor name in names[:5]:assert inputs[name]['status']=='complete',name\nlower,upper,pilot,near,wave=[inputs[n] for n in names[:5]]\ndef fold(template,cases,parents):\n d=dict(template,cases=cases,status='complete')\n with tempfile.TemporaryDirectory() as directory:\n  p=Path(directory)/'composed.json';p.write_text(json.dumps(d,indent=2)+'\\n');result=summarize(p)\n for key in ['file','sha256','maximum_ward_defect']:result.pop(key)\n result['parents']=parents\n return result\nclean=fold(lower,[lower['cases'][0],upper['cases'][0]],[[names[0],0],[names[1],0]])\ninitial=fold(pilot,pilot['cases'],[[names[2],0],[names[2],1]])\nscattered=fold(near,[near['cases'][0],pilot['cases'][1]],[[names[3],0],[names[2],1]])\nassert lower['bc_temperature_over_bc0']==pilot['bc_temperature_over_bc0']\nbc_ratio=lower['bc_temperature_over_bc0'];bc=lower['settings']['bc0_tesla']*bc_ratio\nrefs=[c for c in inputs[names[5]]['cases'] if c['cells']==384]\ngl=[float(np.mean(c['fields'])*bc*1000) for c in refs]\ncontrast=clean['interpolated_field_mt']-scattered['interpolated_field_mt'];glcontrast=gl[0]-gl[1]\ndef compact(m):return {key:m[key] for key in ['lowest_real','negative_count','max_imag','asymmetry','eigen_residual']}\nchecks=[]\nfor name in names[:4]:\n for c in inputs[name]['cases']:\n  assert c['background_qualified'] and c['history'][-1]<2e-8\n  checks.append(dict(input=name,q=c['surface_q'],residual=c['history'][-1],uniform=compact(c['uniform'])))\nnp.testing.assert_allclose(wave['uniform']['lowest_real'],lower['cases'][0]['uniform']['lowest_real'],rtol=2e-10,atol=2e-12)\nassert wave['background_residual']<2e-8\nmodes=[]\nfor label,rows in [('clean_lower',wave['modes']),('scattered_nearfold',near['cases'][0]['modes'])]:\n for row in rows:\n  m=row['mode'] if label=='clean_lower' else row\n  assert m['lowest_real']>0 and m['negative_count']==0 and m['eigen_residual']<1e-8 and m['asymmetry']<1e-9 and row['ward_defect']<1e-8\n  modes.append(dict(case=label,wave=row['wave'],ward_defect=row['ward_defect'],**compact(m)))\nreceipt_names=['inquiry_t06_clean_pilot_receipt.json','inquiry_t06_clean_lower_receipt.json','inquiry_t06_ell1_pilot_receipt.json','inquiry_t06_ell1_nearfold_receipt.json','inquiry_t06_clean_waves_receipt.json']\nreceipts=[json.loads((r/name).read_text()) for name in receipt_names];assert all(x['status']=='PASS' for x in receipts)\nseconds=sum(x['wall_s'] for x in receipts);assert seconds<5400\nlengths=[math.sqrt(math.pi*lower['settings']['kappa_clean']*c['kappa']/(math.sqrt(12)*bc_ratio)) for c in refs]\nout=dict(source_sha256={'nb_scattering_summary.py':hashlib.sha256((r/'nb_scattering_summary.py').read_bytes()).hexdigest()},status='complete',decision='STOP broad mechanism map; REVISE to a conditional narrower benchmark. No established novel substantial effect, global Bsh or original coating completion.',scope='Matched .6Tc exploratory microscopic uniform-fold estimates and discrete wave checks against a defined impurity-adjusted GL extrapolation.',protocol_python=Path(__file__).read_text(),inputs={name:hashlib.sha256((r/name).read_bytes()).hexdigest() for name in names+receipt_names},clean=clean,scattered=scattered,scattered_initial=initial,scattered_interpolation_shift_mt=scattered['interpolated_field_mt']-initial['interpolated_field_mt'],gl_fields_mt=gl,microscopic_contrast_mt=contrast,gl_contrast_mt=glcontrast,contrast_discrepancy_mt=contrast-glcontrast,absolute_corrections_mt=[clean['interpolated_field_mt']-gl[0],scattered['interpolated_field_mt']-gl[1]],bc_temperature_over_bc0=bc_ratio,gl_length_convention='lambda_GL^2 = pi*kappa0*kappa_GL/(sqrt(12)*[Bc(T)/Bc0]); lengths in clean xi0',gl_lambda_over_xi0=lengths,gl_minimum_probe=.5/lengths[1],background_checks=checks,mode_checks=modes,numerical_wall_seconds=seconds,individual_peak_rss_bytes=max(x['max_individual_descendant_rss_bytes'] for x in receipts),sampled_group_peak_rss_bytes=max(x['sampled_peak_group_rss_bytes'] for x in receipts),forecast_seconds=[1200,2400],forecast_assessment='Actual4571.60s exceeded initial20-40min forecast; within90min prospective cap. Admissions, analysis, documentation and external CI are separate.',audit_notes=['An initial analysis audit assumed a common nesting for two existing wave-output schemas; corrected to read each explicit schema. No numerical output changed.','Initial metadata audit wrongly required every historical source hash to match current code. nb_gl_wave.json retains the pre-exact-reuse born_cell hash; its actual GL operator and coefficient inputs match. Both old and current hashes are explicitly checked; the new numerical raw sources all match current code. No production code changed.'],limitations=['Hermite stationary estimates are not solved critical states or bounds.','Clean waves at Qs1.15 do not qualify the remaining interval to its estimated fold1.178917.','Scattered waves at Qs1.389 do not determine crossings between this state and the uniform fold or over continuous k.','No spatial/angular/domain refinement at .6Tc; .2Tc sensitivities are not .6Tc error bounds.','Neither continuum/global stability nor the original dirty-coating goal is achieved.'])\noutput=r/'inquiry_t06_comparison.json';assert not output.exists();output.write_text(json.dumps(out,indent=2)+'\\n')\nprint(json.dumps({k:out[k] for k in ['microscopic_contrast_mt','gl_contrast_mt','contrast_discrepancy_mt','absolute_corrections_mt','numerical_wall_seconds','sampled_group_peak_rss_bytes']},indent=2))\n",
+  "inputs": {
+    "inquiry_t06_clean_lower.json": "c9ad65e5712eafbbb9cd865e74fedb3d5f7897e40b88d8b22acf56d86c9b3f1c",
+    "inquiry_t06_clean_pilot.json": "890f4ff2b39fedc9f0c2747fa4fbd96d2bf0e99c62cb72e98f4e38de361db948",
+    "inquiry_t06_ell1_pilot.json": "d686c445267ba3861cd03f8e22aa4c1e30a88b44177ed3beb581924785c88fcf",
+    "inquiry_t06_ell1_nearfold.json": "6c9f632ade0503f8a51105956ac42c8d3704d73013cab53f723976bebc67eb3a",
+    "inquiry_t06_clean_waves.json": "73e19f78b68a04ce1b344fe705ef26d10d409bf9c24b11795f8a07cf5fc951a8",
+    "inquiry_gl_comparison.json": "ebb32e90e8d7ecf5b73cdd01a9a01b0f9c08d1b13885870b147c582a6fcf7145",
+    "nb_matched_width_comparison.json": "dec3e0bb66c1c054eb5963d23e02ae82476051a114844676e01872ffb0513c8d",
+    "nb_gl_wave.json": "be6db809d4e1b02d6722e5c0ba4baae564bd322442fcf65b26f7cb72b6bb7ed7",
+    "inquiry_t06_clean_pilot_receipt.json": "45f02177ccfd2256744f4621072e81e0a92ee78d8cabfa6bb927de3a2ad86b93",
+    "inquiry_t06_clean_lower_receipt.json": "73c6af55dbf707cac48573dbe61e7d11d2ac1d1018ad08968ee0ae23182a89c6",
+    "inquiry_t06_ell1_pilot_receipt.json": "8927d151289755100b616a3e73c4fe151dbc8c75ad79e9f304e6d7ac98626fd7",
+    "inquiry_t06_ell1_nearfold_receipt.json": "e2f90fc1b9e99afbec400e6bc0a846671f30359c2f5e89b1e4dd1c31e77f9cef",
+    "inquiry_t06_clean_waves_receipt.json": "116cd6e529038553fb7ca20bff2056a759caa1c85fd96c4f932ee264d68221d8"
+  },
+  "clean": {
+    "ell_over_xi": null,
+    "cells": 32,
+    "depth": 10.0,
+    "angles": [
+      24,
+      48
+    ],
+    "frequency_nodes": 68,
+    "q_bracket": [
+      1.15,
+      1.2
+    ],
+    "endpoint_fields_mt": [
+      171.30308398135398,
+      171.38350776167024
+    ],
+    "endpoint_slopes_tesla": [
+      0.011931513054213558,
+      -0.008771970809391148
+    ],
+    "interpolated_q": 1.1789166621858644,
+    "interpolated_field_mt": 171.47587136974883,
+    "interpolated_field_over_bc_temperature": 1.415100694468746,
+    "lower_state_sampled_waves": [],
+    "lower_state_minimum_sampled_eigenvalue": 0.002470223986902617,
+    "maximum_background_residual": 3.02441405253262e-11,
+    "parents": [
+      [
+        "inquiry_t06_clean_lower.json",
+        0
+      ],
+      [
+        "inquiry_t06_clean_pilot.json",
+        0
+      ]
+    ]
+  },
+  "scattered": {
+    "ell_over_xi": 1.0,
+    "cells": 32,
+    "depth": 10.0,
+    "angles": [
+      24,
+      48
+    ],
+    "frequency_nodes": 68,
+    "q_bracket": [
+      1.389,
+      1.5
+    ],
+    "endpoint_fields_mt": [
+      150.34691216189893,
+      148.80466502795693
+    ],
+    "endpoint_slopes_tesla": [
+      0.0006503520624453666,
+      -0.027777698557924144
+    ],
+    "interpolated_q": 1.3913771225671934,
+    "interpolated_field_mt": 150.34768478492768,
+    "interpolated_field_over_bc_temperature": 1.2407408194016805,
+    "lower_state_sampled_waves": [
+      0.125,
+      0.25,
+      0.4216450733951832,
+      0.75
+    ],
+    "lower_state_minimum_sampled_eigenvalue": 0.00011605734236219345,
+    "maximum_background_residual": 3.1319505877647202e-09,
+    "parents": [
+      [
+        "inquiry_t06_ell1_nearfold.json",
+        0
+      ],
+      [
+        "inquiry_t06_ell1_pilot.json",
+        1
+      ]
+    ]
+  },
+  "scattered_initial": {
+    "ell_over_xi": 1.0,
+    "cells": 32,
+    "depth": 10.0,
+    "angles": [
+      24,
+      48
+    ],
+    "frequency_nodes": 68,
+    "q_bracket": [
+      1.35,
+      1.5
+    ],
+    "endpoint_fields_mt": [
+      150.11731506294151,
+      148.80466502795693
+    ],
+    "endpoint_slopes_tesla": [
+      0.011115642411643097,
+      -0.027777698557924144
+    ],
+    "interpolated_q": 1.390941182862478,
+    "interpolated_field_mt": 150.34357792569512,
+    "interpolated_field_over_bc_temperature": 1.2407069276400835,
+    "lower_state_sampled_waves": [],
+    "lower_state_minimum_sampled_eigenvalue": 0.002080955218445947,
+    "maximum_background_residual": 3.0746112278008633e-12,
+    "parents": [
+      [
+        "inquiry_t06_ell1_pilot.json",
+        0
+      ],
+      [
+        "inquiry_t06_ell1_pilot.json",
+        1
+      ]
+    ]
+  },
+  "scattered_interpolation_shift_mt": 0.004106859232564375,
+  "gl_fields_mt": [
+    168.29940268893714,
+    147.14488820179062
+  ],
+  "microscopic_contrast_mt": 21.12818658482115,
+  "gl_contrast_mt": 21.154514487146514,
+  "contrast_discrepancy_mt": -0.026327902325363084,
+  "absolute_corrections_mt": [
+    3.176468680811695,
+    3.202796583137058
+  ],
+  "bc_temperature_over_bc0": 0.6058786913185845,
+  "gl_length_convention": "lambda_GL^2 = pi*kappa0*kappa_GL/(sqrt(12)*[Bc(T)/Bc0]); lengths in clean xi0",
+  "gl_lambda_over_xi0": [
+    0.8752294633245986,
+    1.185831476634803
+  ],
+  "gl_minimum_probe": 0.4216450733951832,
+  "background_checks": [
+    {
+      "input": "inquiry_t06_clean_lower.json",
+      "q": 1.15,
+      "residual": 3.02441405253262e-11,
+      "uniform": {
+        "lowest_real": 0.002470223986902617,
+        "negative_count": 0,
+        "max_imag": 0.0,
+        "asymmetry": 1.0854990573305196e-16,
+        "eigen_residual": 4.825350188863986e-15
+      }
+    },
+    {
+      "input": "inquiry_t06_clean_pilot.json",
+      "q": 1.2,
+      "residual": 2.2107482511302123e-11,
+      "uniform": {
+        "lowest_real": -0.0016808967804015688,
+        "negative_count": 1,
+        "max_imag": 0.0,
+        "asymmetry": 5.42776791850096e-17,
+        "eigen_residual": 7.455082558227577e-15
+      }
+    },
+    {
+      "input": "inquiry_t06_ell1_pilot.json",
+      "q": 1.35,
+      "residual": 3.0746112278008633e-12,
+      "uniform": {
+        "lowest_real": 0.002080955218445947,
+        "negative_count": 0,
+        "max_imag": 0.0,
+        "asymmetry": 1.0852967998575929e-16,
+        "eigen_residual": 2.603928357658436e-15
+      }
+    },
+    {
+      "input": "inquiry_t06_ell1_pilot.json",
+      "q": 1.5,
+      "residual": 2.070565940925917e-14,
+      "uniform": {
+        "lowest_real": -0.004321144386328496,
+        "negative_count": 1,
+        "max_imag": 0.0,
+        "asymmetry": 1.0854448958786072e-16,
+        "eigen_residual": 4.5016074201598144e-15
+      }
+    },
+    {
+      "input": "inquiry_t06_ell1_nearfold.json",
+      "q": 1.389,
+      "residual": 3.1319505877647202e-09,
+      "uniform": {
+        "lowest_real": 0.00011605734236219345,
+        "negative_count": 0,
+        "max_imag": 0.0,
+        "asymmetry": 1.085342493905979e-16,
+        "eigen_residual": 3.65193511824187e-15
+      }
+    }
+  ],
+  "mode_checks": [
+    {
+      "case": "clean_lower",
+      "wave": 0.125,
+      "ward_defect": 2.55351295663786e-15,
+      "lowest_real": 0.0028940959811314696,
+      "negative_count": 0,
+      "max_imag": 0.0,
+      "asymmetry": 1.0854976244822589e-16,
+      "eigen_residual": 3.788093970447104e-15
+    },
+    {
+      "case": "clean_lower",
+      "wave": 0.25,
+      "ward_defect": 2.6645352591003757e-15,
+      "lowest_real": 0.004104375559973968,
+      "negative_count": 0,
+      "max_imag": 0.0,
+      "asymmetry": 1.0854932683770115e-16,
+      "eigen_residual": 4.506594750153248e-15
+    },
+    {
+      "case": "clean_lower",
+      "wave": 0.4216450733951832,
+      "ward_defect": 3.3306690738754696e-15,
+      "lowest_real": 0.00671570931065906,
+      "negative_count": 0,
+      "max_imag": 0.0,
+      "asymmetry": 1.0854822676708185e-16,
+      "eigen_residual": 1.1806961658367143e-15
+    },
+    {
+      "case": "clean_lower",
+      "wave": 0.75,
+      "ward_defect": 2.4424906541753444e-15,
+      "lowest_real": 0.012369153578298226,
+      "negative_count": 0,
+      "max_imag": 0.0,
+      "asymmetry": 1.0854444355250107e-16,
+      "eigen_residual": 6.994405055138486e-15
+    },
+    {
+      "case": "scattered_nearfold",
+      "wave": 0.125,
+      "ward_defect": 7.438494264988549e-14,
+      "lowest_real": 0.00011805840660602629,
+      "negative_count": 0,
+      "max_imag": 0.0,
+      "asymmetry": 1.085341888824286e-16,
+      "eigen_residual": 4.857008892300563e-15
+    },
+    {
+      "case": "scattered_nearfold",
+      "wave": 0.25,
+      "ward_defect": 7.593925488436071e-14,
+      "lowest_real": 0.00015454165991923868,
+      "negative_count": 0,
+      "max_imag": 0.0,
+      "asymmetry": 5.426700447702849e-17,
+      "eigen_residual": 6.289836273348781e-15
+    },
+    {
+      "case": "scattered_nearfold",
+      "wave": 0.4216450733951832,
+      "ward_defect": 7.527312106958561e-14,
+      "lowest_real": 0.00038718031292546494,
+      "negative_count": 0,
+      "max_imag": 0.0,
+      "asymmetry": 1.0853357679027158e-16,
+      "eigen_residual": 4.11854524009353e-15
+    },
+    {
+      "case": "scattered_nearfold",
+      "wave": 0.75,
+      "ward_defect": 7.527312106958561e-14,
+      "lowest_real": 0.0017537017519760375,
+      "negative_count": 0,
+      "max_imag": 0.0,
+      "asymmetry": 1.0853224451573459e-16,
+      "eigen_residual": 5.786712255206883e-15
+    }
+  ],
+  "numerical_wall_seconds": 4571.599135124125,
+  "individual_peak_rss_bytes": 118145024,
+  "sampled_group_peak_rss_bytes": 119750656,
+  "forecast_seconds": [
+    1200,
+    2400
+  ],
+  "forecast_assessment": "Actual4571.60s exceeded initial20-40min forecast; within90min prospective cap. Admissions, analysis, documentation and external CI are separate.",
+  "audit_notes": [
+    "An initial analysis audit assumed a common nesting for two existing wave-output schemas; corrected to read each explicit schema. No numerical output changed.",
+    "Initial metadata audit wrongly required every historical source hash to match current code. nb_gl_wave.json retains the pre-exact-reuse born_cell hash; its actual GL operator and coefficient inputs match. Both old and current hashes are explicitly checked; the new numerical raw sources all match current code. No production code changed."
+  ],
+  "limitations": [
+    "Hermite stationary estimates are not solved critical states or bounds.",
+    "Clean waves at Qs1.15 do not qualify the remaining interval to its estimated fold1.178917.",
+    "Scattered waves at Qs1.389 do not determine crossings between this state and the uniform fold or over continuous k.",
+    "No spatial/angular/domain refinement at .6Tc; .2Tc sensitivities are not .6Tc error bounds.",
+    "Neither continuum/global stability nor the original dirty-coating goal is achieved."
+  ],
+  "source_sha256": {
+    "nb_scattering_summary.py": "648e21208c916cd6f2eb668ca020589018f49bfcd8a8342cec8b540ac65c942c"
+  }
+}
